@@ -1,6 +1,6 @@
 # تعليمات العمل في Marketing
 
-اتبع [سياسة التوثيق](docs/governance/DOCUMENTATION_POLICY.md). إلى أن يعتمدها المالك، تعامل معها كسياسة مقترحة والتزم بقيد عدم الدمج دون إذن صريح.
+اتبع [سياسة التوثيق](docs/governance/DOCUMENTATION_POLICY.md) المعتمدة عبر PR #1، و[بروتوكول التواصل وقاموس الأوامر](docs/governance/COMMUNICATION_PROTOCOL.md) الذي يسري بعد اعتماد ودمج DOC-0006. اقرأ أيضاً دليل التشغيل ضمن مصادر مشروع ChatGPT قبل تنفيذ أوامر التوثيق.
 
 - كل دفعة إضافة أو تعديل أو أرشفة: فرع مستقل من main ثم PR.
 - لا تكتب مباشرة إلى main، ولا تستخدم auto-merge أو force-push.
