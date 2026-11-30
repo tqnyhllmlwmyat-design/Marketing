@@ -16,6 +16,12 @@
 
 - [التصنيفات الأساسية للإطلاق](docs/requirements/product-classification.md) — DOC-0005 / [ADR-0002](docs/decisions/ADR-0002-product-classification.md).
 
+## حوكمة التوثيق
+
+- [سياسة إدارة التوثيق](docs/governance/DOCUMENTATION_POLICY.md).
+- [بروتوكول التواصل وقاموس الأوامر](docs/governance/COMMUNICATION_PROTOCOL.md) — DOC-0006، يسري بعد اعتماد ودمج الطلب.
+- [تعليمات المساعدين](AGENTS.md) و[سجل التغييرات](CHANGELOG.md).
+
 ## ضوابط التوثيق
 - الاعتماد الأولي يعني الإدراج في نطاق الدراسة والتحقق، وليس اتفاقية تجارية أو تكاملاً تقنياً مثبتاً.
 - المعرفات المرجعية ثابتة، وتُحدّث الحالات وفق الأدلة.
