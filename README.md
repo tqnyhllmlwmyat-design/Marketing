@@ -16,6 +16,8 @@
 
 - [التصنيفات الأساسية للإطلاق](docs/requirements/product-classification.md) — DOC-0005؛ تحديث DOC-0007 / [ADR-0002](docs/decisions/ADR-0002-product-classification.md).
 
+- [ملفات متطلبات السوق حسب الأقسام](docs/requirements/) — [سجل الدفعات المستقلة](docs/releases/).
+
 ## حوكمة التوثيق
 
 - [سياسة إدارة التوثيق](docs/governance/DOCUMENTATION_POLICY.md).
