@@ -14,7 +14,7 @@
 
 ## متطلبات السوق
 
-- [التصنيفات الأساسية للإطلاق](docs/requirements/product-classification.md) — DOC-0005 / [ADR-0002](docs/decisions/ADR-0002-product-classification.md).
+- [التصنيفات الأساسية للإطلاق](docs/requirements/product-classification.md) — DOC-0005؛ تحديث DOC-0007 / [ADR-0002](docs/decisions/ADR-0002-product-classification.md).
 
 ## حوكمة التوثيق
 
