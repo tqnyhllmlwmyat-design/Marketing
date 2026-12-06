@@ -1,0 +1,22 @@
+product_type_id,department_id,parent_node_id,canonical_key,label_ar,label_am,label_en,am_status,definition,separation_rationale,status
+PT-04-000001,CAT-04,CAT-04-S0001,refrigerator,ثلاجة منزلية,የቤት ፍሪጅ,Refrigerator,needs_native_review,,,PROPOSED
+PT-04-000002,CAT-04,CAT-04-S0002,freezer,فريزر / مجمد عميق,ዲፕ ፍሪዘር,Freezer,needs_native_review,,,PROPOSED
+PT-04-000003,CAT-04,CAT-04-S0003,washing_machine,غسالة ملابس,የልብስ ማጠቢያ ማሽን,Washing Machine,needs_native_review,,,PROPOSED
+PT-04-000004,CAT-04,CAT-04-S0004,tumble_dryer,نشافة ملابس,የልብስ ማድረቂያ ማሽን,Tumble Dryer,needs_native_review,,,PROPOSED
+PT-04-000005,CAT-04,CAT-04-S0005,freestanding_cooker_built_in_oven,فرن وبوتاجاز منزلي,ምድጃ እና ኦቨን,Freestanding Cooker & Built-In Oven,needs_native_review,,,PROPOSED
+PT-04-000006,CAT-04,CAT-04-S0005,built_in_hob_cooktop,موقد مسطح مدمج,አብሮገነብ ስቶቭ (ሆብ),Built-In Hob / Cooktop,needs_native_review,,,PROPOSED
+PT-04-000007,CAT-04,CAT-04-S0006,dishwasher,غسالة صحون,የዕቃ ማጠቢያ ማሽን,Dishwasher,needs_native_review,,,PROPOSED
+PT-04-000008,CAT-04,CAT-04-S0007,electric_injera_mitad,ميتاد إينجيرا كهربائي,የኤሌክትሪክ እንጀራ ምጣድ,Electric Injera Mitad,needs_native_review,,,PROPOSED
+PT-04-000009,CAT-04,CAT-04-S0007,electric_hot_plate_portable_induction_stove,موقد كهربائي محمول,ተንቀሳቃሽ የኤሌክትሪክ ስቶቭ,Electric Hot Plate & Portable Induction Stove,needs_native_review,,,PROPOSED
+PT-04-000010,CAT-04,CAT-04-S0010,microwave_oven,فرن ميكروويف,ማይክሮዌቭ ኦቨን,Microwave Oven,needs_native_review,,,PROPOSED
+PT-04-000011,CAT-04,CAT-04-S0010,air_fryer_countertop_electric_oven,قلاية هوائية أو فرن طاولة كهربائي,ኤር ፍራየር / የጠረጴዛ ኦቨን,Air Fryer & Countertop Electric Oven,needs_native_review,,,PROPOSED
+PT-04-000012,CAT-04,CAT-04-S0008,blender_juicer_food_processor,خلاط أو عصارة أو محضر طعام كهربائي,ብሌንደር / ጁሰር / የምግብ መፍጫ,"Blender, Juicer & Food Processor",needs_native_review,,,PROPOSED
+PT-04-000013,CAT-04,CAT-04-S0009,electric_kettle,غلاية مياه كهربائية,የኤሌክትሪክ ውሃ ማፍያ (ኬትል),Electric Kettle,needs_native_review,,,PROPOSED
+PT-04-000014,CAT-04,CAT-04-S0009,electric_coffee_maker,صانعة قهوة كهربائية,የኤሌክትሪክ ቡና ማፍያ ማሽን,Electric Coffee Maker,needs_native_review,,,PROPOSED
+PT-04-000015,CAT-04,CAT-04-S0011,air_conditioner,مكيف هواء,ኤር ኮንዲሽነር (ኤሲ),Air Conditioner,needs_native_review,,,PROPOSED
+PT-04-000016,CAT-04,CAT-04-S0012,electric_fan_air_cooler,مروحة أو مبرد هواء كهربائي,ፋን / የአየር ማቀዝቀዣ,Electric Fan & Air Cooler,needs_native_review,,,PROPOSED
+PT-04-000017,CAT-04,CAT-04-S0013,electric_room_heater,دفاية كهربائية منزلية,የኤሌክትሪክ ክፍል ማሞቂያ,Electric Room Heater,needs_native_review,,,PROPOSED
+PT-04-000018,CAT-04,CAT-04-S0013,electric_water_heater_boiler,سخان مياه كهربائي,የኤሌክትሪክ ውሃ ማሞቂያ (ቦይለር),Electric Water Heater (Boiler),needs_native_review,,,PROPOSED
+PT-04-000019,CAT-04,CAT-04-S0014,vacuum_cleaner,مكنسة كهربائية,ቫክዩም ክሊነር,Vacuum Cleaner,needs_native_review,,,PROPOSED
+PT-04-000020,CAT-04,CAT-04-S0015,electric_iron_garment_steamer,مكواة ملابس أو كاوية بخار,የልብስ ካውያ / የእንፋሎት መተኮሻ,Electric Iron & Garment Steamer,needs_native_review,,,PROPOSED
+PT-04-000021,CAT-04,CAT-04-S0016,electric_water_dispenser,مبرد وموزع مياه كهربائي,የኤሌክትሪክ ውሃ ማከፋፈያ,Electric Water Dispenser,needs_native_review,,,PROPOSED

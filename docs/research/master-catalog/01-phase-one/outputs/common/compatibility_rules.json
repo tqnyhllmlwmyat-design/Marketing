@@ -1,0 +1,1195 @@
+{
+  "version": "1.0.0-draft",
+  "states": [
+    "compatible",
+    "incompatible",
+    "unknown"
+  ],
+  "unknown_policy": "NEVER display 'unknown' as 'compatible'. Surface explicit compatibility disclaimer.",
+  "department_compatibility": [
+    {
+      "department_id": "CAT-01",
+      "rules": [
+        {
+          "relation_type": "exact_device_fitment",
+          "source_pt": "PT-01-000011 (mobile_phone_case)",
+          "target_pt": "PT-01-000001 / PT-01-000002",
+          "matching_fields": [
+            "target_brand",
+            "target_model_id",
+            "fold_form_factor"
+          ],
+          "unknown_handling": "Mark as 'unknown' and suppress 'Guaranteed Fit' badge; never infer compatibility from similar model names (e.g., iPhone 16 vs iPhone 16 Pro)."
+        },
+        {
+          "relation_type": "exact_device_fitment",
+          "source_pt": "PT-01-000013 / PT-01-000014 (screen_protector / camera_lens_protector)",
+          "target_pt": "PT-01-000001 / PT-01-000002 / PT-01-000004",
+          "matching_fields": [
+            "target_model_id",
+            "screen_size",
+            "display_curvature"
+          ],
+          "unknown_handling": "Return 'unknown'; explicitly warn if protector interferes with ultrasonic under-display fingerprint sensors when unverified."
+        },
+        {
+          "relation_type": "exact_part_fitment",
+          "source_pt": "PT-01-000019 / PT-01-000020 / PT-01-000021 (spare_parts)",
+          "target_pt": "PT-01-000001 / PT-01-000002 / PT-01-000004",
+          "matching_fields": [
+            "target_model_number (MPN)",
+            "connector_interface",
+            "display_panel_type"
+          ],
+          "unknown_handling": "Strictly require MPN match; if MPN is absent, classify compatibility as 'unknown' and flag for technician verification before purchase."
+        },
+        {
+          "relation_type": "power_interface_compatibility",
+          "source_pt": "PT-01-000006 / PT-01-000009 / PT-01-000010 (chargers / power_banks / cables)",
+          "target_pt": "PT-01-000001..PT-01-000005",
+          "matching_fields": [
+            "connector_interface",
+            "fast_charging_protocol",
+            "charging_power_w",
+            "magsafe_compatible"
+          ],
+          "unknown_handling": "Allow basic compatibility when connector_interface matches (e.g., USB-C), but display fast-charging speed as 'unknown' unless protocol is verified on both sides."
+        },
+        {
+          "relation_type": "stylus_protocol_compatibility",
+          "source_pt": "PT-01-000016 (stylus_pen)",
+          "target_pt": "PT-01-000004 / PT-01-000001",
+          "matching_fields": [
+            "stylus_protocol",
+            "target_model_id"
+          ],
+          "unknown_handling": "If stylus_protocol is Passive Capacitive, mark as 'universal_basic'; for Active/EMR/Apple Pencil protocols, require explicit target_model_id match or mark 'unknown'."
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-02",
+      "rules": [
+        {
+          "rule_id": "COMP-02-001",
+          "relation_type": "CPU_TO_MOTHERBOARD",
+          "source_pt": "PT-02-000008",
+          "target_pt": "PT-02-000010",
+          "matching_fields": [
+            "ATTR-02-007 (CPU Socket)",
+            "ATTR-02-008 (Chipset)",
+            "cpu_tdp_w <= motherboard_max_cpu_tdp_w"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "AMD Ryzen 7000/8000/9000 (Socket AM5, <=170W) <-> ASUS TUF GAMING A620M-PLUS WIFI (Socket AM5, A620). Never mark 'unknown' as compatible.",
+          "source_ids": [
+            "SRC-16"
+          ]
+        },
+        {
+          "rule_id": "COMP-02-002",
+          "relation_type": "RAM_TO_BOARD_OR_LAPTOP",
+          "source_pt": "PT-02-000011",
+          "target_pt": [
+            "PT-02-000010",
+            "PT-02-000001",
+            "PT-02-000002"
+          ],
+          "matching_fields": [
+            "ATTR-02-006 (DDR4 vs DDR5; DIMM vs SO-DIMM)",
+            "free_ram_slots > 0",
+            "module_capacity <= max_supported_ram_gb"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "DDR4 SO-DIMM is physically/electrically incompatible with DDR5 DIMM desktop boards; laptops with soldered LPDDR5x (e.g., ThinkPad X1 Carbon Gen 13) have 0 upgrade slots -> incompatible with all aftermarket RAM modules.",
+          "source_ids": [
+            "SRC-14",
+            "SRC-15",
+            "SRC-16"
+          ]
+        },
+        {
+          "rule_id": "COMP-02-003",
+          "relation_type": "STORAGE_M2_TO_BOARD_OR_LAPTOP",
+          "source_pt": "PT-02-000014",
+          "target_pt": [
+            "PT-02-000010",
+            "PT-02-000001",
+            "PT-02-000002"
+          ],
+          "matching_fields": [
+            "ATTR-02-016 (M.2 NVMe PCIe vs M.2 SATA; length 2242/2260/2280; single-sided vs double-sided)"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "M.2 Key M PCIe-only slots reject M.2 SATA drives; ASUS TUF Gaming F15 explicitly supports only single-sided M.2 SSDs due to surface-mounted components.",
+          "source_ids": [
+            "SRC-15",
+            "SRC-16"
+          ]
+        },
+        {
+          "rule_id": "COMP-02-004",
+          "relation_type": "CHARGER_TO_LAPTOP",
+          "source_pt": "PT-02-000020",
+          "target_pt": [
+            "PT-02-000001",
+            "PT-02-000002"
+          ],
+          "matching_fields": [
+            "ATTR-02-019 (Connector Type: USB-C PD vs Barrel diameter)",
+            "ATTR-02-018 (Wattage >= laptop_required_w)",
+            "output_voltage_v == laptop_input_voltage_v"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "65W USB-C PD charger (ThinkPad X1 Carbon) is incompatible with a 150W 20V/7.5A ø6.0mm barrel gaming laptop (ASUS TUF F15).",
+          "source_ids": [
+            "SRC-14",
+            "SRC-15"
+          ]
+        },
+        {
+          "rule_id": "COMP-02-005",
+          "relation_type": "GPU_TO_CASE_AND_PSU",
+          "source_pt": "PT-02-000009",
+          "target_pt": [
+            "PT-02-000012",
+            "PT-02-000013",
+            "PT-02-000010"
+          ],
+          "matching_fields": [
+            "pcie_x16_slot_present",
+            "gpu_length_mm <= case_max_gpu_length_mm",
+            "psu_wattage_w >= gpu_recommended_psu_w"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "Verify PCIe x16 slot, chassis clearance, and PSU continuous wattage + 8-pin/12VHPWR cables before marking compatible.",
+          "source_ids": [
+            "SRC-16"
+          ]
+        },
+        {
+          "rule_id": "COMP-02-006",
+          "relation_type": "MONITOR_TO_HOST_VIDEO",
+          "source_pt": "PT-02-000007",
+          "target_pt": [
+            "PT-02-000001",
+            "PT-02-000002",
+            "PT-02-000003",
+            "PT-02-000009"
+          ],
+          "matching_fields": [
+            "ATTR-02-026 (HDMI 2.0/2.1, DisplayPort 1.4, USB-C DP Alt Mode)"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "4K@60Hz / 8K@60Hz requires matching HDMI 2.1 or DisplayPort 1.4 on both host and monitor.",
+          "source_ids": [
+            "SRC-15",
+            "SRC-16"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-03",
+      "rules": {
+        "lens_mounts": [
+          {
+            "rule_id": "CMP-03-LENS-01",
+            "source_mount": "Canon RF / RF-S Lens",
+            "target_body": "Canon EOS R-Series (RF Mount)",
+            "relation": "compatible",
+            "condition": "Native fit; RF-S lenses trigger ~1.6x APS-C crop mode on full-frame EOS R bodies.",
+            "source_ids": [
+              "SRC-OEM-05"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-LENS-02",
+            "source_mount": "Canon EF / EF-S Lens",
+            "target_body": "Canon EOS R-Series (RF Mount)",
+            "relation": "compatible_with_adapter",
+            "condition": "Requires Canon Mount Adapter EF-EOS R; EF-S applies ~1.6x crop on full-frame bodies.",
+            "source_ids": [
+              "SRC-OEM-05"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-LENS-03",
+            "source_mount": "Canon EF-M Lens",
+            "target_body": "Canon EOS R-Series (RF Mount)",
+            "relation": "incompatible",
+            "condition": "Flange distance prevents physical or adapter mounting; do not cross-recommend.",
+            "source_ids": [
+              "SRC-OEM-05"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-LENS-04",
+            "source_mount": "Sony FE / E-Mount Lens",
+            "target_body": "Sony Alpha Mirrorless (E-Mount)",
+            "relation": "compatible",
+            "condition": "Native fit; E (APS-C) lenses crop on Full-Frame Alpha bodies (A7/A7R series).",
+            "source_ids": [
+              "SRC-ET-04"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-LENS-05",
+            "source_mount": "Nikon F-Mount Lens",
+            "target_body": "Nikon Z-Mount Mirrorless",
+            "relation": "compatible_with_adapter",
+            "condition": "Requires Nikon FTZ / FTZ II adapter; AF supported on AF-S/AF-P/AF-I only; AF-D/G manual focus only; non-AI incompatible.",
+            "source_ids": [
+              "SRC-TAX-01"
+            ]
+          }
+        ],
+        "vesa_mounts": [
+          {
+            "rule_id": "CMP-03-VESA-01",
+            "rule": "Mount VESA hole pattern (mm x mm) MUST include the TV's exact VESA pattern (e.g., 200x200, 300x200, 400x400, 600x400 mm).",
+            "constraint": "TV weight (without stand) MUST be <= Mount max_load_capacity_kg AND TV diagonal size within mount min/max inch range.",
+            "source_ids": [
+              "SRC-STD-02",
+              "SRC-OEM-04"
+            ]
+          }
+        ],
+        "hdmi_and_audio_interfaces": [
+          {
+            "rule_id": "CMP-03-AV-01",
+            "interface": "HDMI 2.1 (4K@120Hz / 8K@60Hz / VRR / ALLM)",
+            "requirement": "Requires HDMI 2.1 source + HDMI 2.1 display port + certified Ultra High Speed HDMI Cable (48Gbps). Standard/High Speed HDMI 1.4/2.0 cables bottleneck at 10.2–18Gbps.",
+            "source_ids": [
+              "SRC-STD-01",
+              "SRC-OEM-03"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-AV-02",
+            "interface": "HDMI eARC (Lossless Dolby Atmos / DTS:X)",
+            "requirement": "Both TV and Soundbar/AVR must have HDMI eARC ports connected via an HDMI cable with Ethernet (HEAC/HEC) or Ultra High Speed HDMI cable; HDMI-CEC enabled.",
+            "source_ids": [
+              "SRC-STD-01",
+              "SRC-OEM-04"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-AV-03",
+            "interface": "Optical TOSLINK (SPDIF)",
+            "requirement": "Supports PCM stereo and compressed 5.1 (Dolby Digital/DTS); does NOT support uncompressed Dolby TrueHD/Atmos.",
+            "source_ids": [
+              "SRC-OEM-03"
+            ]
+          },
+          {
+            "rule_id": "CMP-03-AV-04",
+            "interface": "CCTV Signal Architecture (IP PoE vs Analog Turbo HD)",
+            "requirement": "IP cameras (RJ45 PoE/ONVIF) require an NVR; Analog Turbo HD/CVI/TVI cameras (BNC Coaxial) require a compatible DVR/XVR. Never pair IP-only camera with Analog-only DVR.",
+            "source_ids": [
+              "SRC-OEM-06",
+              "SRC-ET-05"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-04",
+      "rules": [
+        {
+          "rule_id": "COMP-04-001",
+          "title": "Ethiopia Mains Voltage & Frequency Compatibility",
+          "rule": "All AC-powered CAT-04 appliances sold on Mutaz Ethiopia must support 220V (or 220-240V) at 50 Hz. Appliances strictly rated 100-127V / 60 Hz are flagged incompatible and blocked from standard listing.",
+          "source_ids": [
+            "SRC-CAT04-013",
+            "SRC-CAT04-015"
+          ]
+        },
+        {
+          "rule_id": "COMP-04-002",
+          "title": "Plug & Grounding Compatibility (Types C, E, F, L)",
+          "rule": "High-power and metallic-chassis appliances (refrigerators, washers, cookers, electric mitads, water heaters) require grounded plugs (Type E/F/L) or proper earthing terminals; Type G (UK) imports must disclose plug type in ATTR-04-009.",
+          "source_ids": [
+            "SRC-CAT04-013"
+          ]
+        },
+        {
+          "rule_id": "COMP-04-003",
+          "title": "High-Draw Circuit Capacity for Electric Mitads & Cookers",
+          "rule": "Conventional resistive electric injera mitads (3000-3500W) draw ~13.6-16A at 220V and require dedicated 16A/20A wiring, whereas induction mitads (1200-1500W) operate safely on standard domestic circuits. Display rated_current_amperes (ATTR-04-030) for all appliances >=2000W.",
+          "source_ids": [
+            "SRC-CAT04-012"
+          ]
+        },
+        {
+          "rule_id": "COMP-04-004",
+          "title": "Built-In Cabinet & Cutout Fitment",
+          "rule": "Built-in dishwashers (45cm slimline vs 60cm standard; 81cm vs 86cm height), built-in ovens, and built-in hobs must publish exact exterior and cabinet-niche dimensions in mm (ATTR-04-012).",
+          "source_ids": [
+            "SRC-CAT04-007"
+          ]
+        },
+        {
+          "rule_id": "COMP-04-005",
+          "title": "Unit & Dimension Non-Interchangeability",
+          "rule": "Enforce strict unit separation: Power (W) vs Energy (Wh, kWh/year); Volume Capacity (L) vs Laundry Load Mass (kg) vs Net Product Weight (kg) vs Cooling Capacity (BTU/h) vs Dishwasher Place Settings.",
+          "source_ids": [
+            "SRC-CAT04-006",
+            "SRC-CAT04-008",
+            "SRC-CAT04-016"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-05",
+      "rules": {
+        "no_universal_size_conversion_policy": {
+          "statement": "Mutaz MUST NOT publish or compute undocumented universal size conversions (e.g., assuming US M always equals EU 48 or UK 12 across brands).",
+          "standard_basis": "All sizing must be anchored to ISO 8559 anthropometric body girth intervals in centimeters (chest/bust cm, waist cm, hip cm, inseam cm) scoped by (size_system, gender, age_group, brand_id, product_type_id).",
+          "source_ids": [
+            "SRC-05-005",
+            "SRC-05-012"
+          ]
+        },
+        "measurement_table_schema": {
+          "composite_key": [
+            "brand_id_or_generic_standard",
+            "product_type_id",
+            "gender",
+            "age_group",
+            "size_system",
+            "size_type"
+          ],
+          "required_columns": [
+            "size_label",
+            "chest_or_bust_cm_range",
+            "waist_cm_range",
+            "hip_cm_range",
+            "height_cm_range_if_kids",
+            "measurement_basis (body_girth_vs_garment_flat)",
+            "source_verification_status"
+          ],
+          "illustrative_iso8559_structure_examples": [
+            {
+              "scope": "Generic Reference Template — Men's Tops (INT, Regular, Body Girth cm — Brand-Specific Chart Overrides)",
+              "disclaimer": "Template schema only; merchants must supply brand/manufacturer chart or verified garment flat measurements.",
+              "rows": [
+                {
+                  "size_label": "S",
+                  "chest_cm": "88–94",
+                  "waist_cm": "76–82",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "M",
+                  "chest_cm": "96–102",
+                  "waist_cm": "84–90",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "L",
+                  "chest_cm": "104–110",
+                  "waist_cm": "92–98",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "XL",
+                  "chest_cm": "112–118",
+                  "waist_cm": "100–106",
+                  "basis": "body_girth_cm"
+                }
+              ]
+            },
+            {
+              "scope": "Generic Reference Template — Women's Dresses/Tops (EU Numeric, Regular, Body Girth cm — Brand-Specific Chart Overrides)",
+              "disclaimer": "Template schema only; merchants must supply brand/manufacturer chart or verified garment flat measurements.",
+              "rows": [
+                {
+                  "size_label": "EU 36",
+                  "bust_cm": "82–86",
+                  "waist_cm": "66–70",
+                  "hip_cm": "90–94",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "EU 38",
+                  "bust_cm": "86–90",
+                  "waist_cm": "70–74",
+                  "hip_cm": "94–98",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "EU 40",
+                  "bust_cm": "90–94",
+                  "waist_cm": "74–78",
+                  "hip_cm": "98–102",
+                  "basis": "body_girth_cm"
+                },
+                {
+                  "size_label": "EU 42",
+                  "bust_cm": "94–98",
+                  "waist_cm": "78–82",
+                  "hip_cm": "102–106",
+                  "basis": "body_girth_cm"
+                }
+              ]
+            },
+            {
+              "scope": "Generic Reference Template — Denim Numeric Waist (Inches Mapped to cm Waist Girth)",
+              "disclaimer": "1 inch = 2.54 cm exact mathematical unit conversion; garment waist ease varies by brand and rise.",
+              "rows": [
+                {
+                  "size_label": "W30",
+                  "waist_cm": "76.2",
+                  "basis": "nominal_waist_band_cm"
+                },
+                {
+                  "size_label": "W32",
+                  "waist_cm": "81.3",
+                  "basis": "nominal_waist_band_cm"
+                },
+                {
+                  "size_label": "W34",
+                  "waist_cm": "86.4",
+                  "basis": "nominal_waist_band_cm"
+                }
+              ]
+            }
+          ]
+        },
+        "ensemble_compatibility_rules": [
+          "Habesha Kemis (PT-05-000014) sold as a 2-piece set must specify matching Netela inclusion in piece_count_in_set (2) and tibeb_or_tilfi_embroidery_type.",
+          "Men's Habesha Libs (PT-05-000015) must specify whether trousers (Suri) and Netela/Gabi are included or sold separately."
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-06",
+      "rules": [
+        {
+          "rule_id": "COMP-06-001",
+          "source_product_type": "PT-06-000015",
+          "target_scope": "PT-06-000001..PT-06-000013 (closed-toe footwear)",
+          "relation_type": "fits_inside",
+          "matching_criteria": "Insole EU size range AND foot_length_cm range must cover target shoe's foot_length_cm (or be marked trim-to-fit with explicit min/max cm).",
+          "unknown_handling": "Never display as compatible when foot_length_cm or size_range is missing; mark as 'unknown'."
+        },
+        {
+          "rule_id": "COMP-06-002",
+          "source_product_type": "PT-06-000016 (Shoelaces)",
+          "target_scope": "Lace-up footwear (ATTR-06-013 == Lace-Up)",
+          "relation_type": "replacement_part_for",
+          "matching_criteria": "Lace length (cm) matched to target shoe eyelet-pair count (e.g., 4–5 eyelets ≈ 90–100 cm; 6–7 eyelets ≈ 120 cm; 8+ boot eyelets ≈ 150–180 cm).",
+          "unknown_handling": "Mark as 'unknown' if eyelet count or lace length is omitted."
+        },
+        {
+          "rule_id": "COMP-06-003",
+          "source_product_type": "PT-06-000016 (Waterproof Shoe Covers & Shoe Trees)",
+          "target_scope": "PT-06-000001..PT-06-000012",
+          "relation_type": "fits_over_or_inside",
+          "matching_criteria": "Accessory EU size range (e.g., M: EU 38–41, L: EU 42–45) plus silhouette constraint (heels/stilettos incompatible with flat silicone rain covers).",
+          "unknown_handling": "Explicitly mark heels as 'incompatible' for flat rain covers."
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-07",
+      "rules": [
+        {
+          "rule_id": "COMP-07-001",
+          "relation_type": "airline_cabin_fitment",
+          "source_entity": "PT-07-000001 / PT-07-000002 / PT-07-000007",
+          "target_standard": "Ethiopian Airlines Carry-On Policy (55 x 40 x 23 cm, max 7 kg Economy / 2x7 kg Business)",
+          "evaluation_logic": "compatible IF unexpanded (height_cm <= 55 AND width_cm <= 40 AND depth_cm <= 23); incompatible IF any dimension exceeds limit; unknown IF dimensions missing (never display unknown as compatible).",
+          "source_ids": [
+            "SRC-07-013"
+          ]
+        },
+        {
+          "rule_id": "COMP-07-002",
+          "relation_type": "device_fitment",
+          "source_entity": "PT-07-000006 / PT-07-000012",
+          "target_standard": "Laptop Screen Class (13\", 14\", 15.6\", 16\", 17.3\")",
+          "evaluation_logic": "compatible ONLY when declared max_laptop_size_inch >= target laptop size; never infer compatibility from exterior backpack height alone.",
+          "source_ids": [
+            "SRC-07-016"
+          ]
+        },
+        {
+          "rule_id": "COMP-07-003",
+          "relation_type": "accessory_fitment",
+          "source_entity": "PT-07-000016 (Protective Suitcase Cover / TSA Padlock)",
+          "target_standard": "Suitcase Height Range (S: 18–21 in, M: 22–25 in, L: 26–28 in, XL: 29–32 in) or Travel Sentry Lock Code (TSA002/TSA007)",
+          "evaluation_logic": "compatible IF suitcase luggage_size_inch falls within cover's declared inch range; unknown IF cover size range is unstated.",
+          "source_ids": [
+            "SRC-07-012"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-08",
+      "rules": [
+        {
+          "rule_id": "COMP-08-001",
+          "relation_type": "strap_fits_watch",
+          "source_product_type": "PT-08-000005",
+          "target_product_type": "PT-08-000001..000004",
+          "matching_criteria": "Strap lug_width_mm MUST equal Watch lug_width_mm (exact mm match, e.g., 20 mm == 20 mm or 22 mm == 22 mm per Seiko SRPD55) AND lug_interface_type MUST match ('standard_straight' vs 'proprietary_integrated' such as Tissot PRX 13 mm quick-release T605052213).",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "safety_rule": "Never display 'unknown' as compatible; integrated-lug watches (e.g., Tissot PRX, G-Shock GA-2100) are incompatible with standard straight spring-bar straps unless an explicit adapter/model match is verified.",
+          "source_ids": [
+            "SRC-08-005",
+            "SRC-08-006"
+          ]
+        },
+        {
+          "rule_id": "COMP-08-002",
+          "relation_type": "winder_fits_watch",
+          "source_product_type": "PT-08-000006 (Watch Winder)",
+          "target_product_type": "PT-08-000002 (Automatic Wristwatch)",
+          "matching_criteria": "Target watch MUST have movement_type == 'Automatic Mechanical' (not quartz or manual-wind) AND watch case_diameter_mm <= winder max_case_clearance_mm.",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-08-002",
+            "SRC-08-005"
+          ]
+        },
+        {
+          "rule_id": "COMP-08-003",
+          "relation_type": "box_fits_watch",
+          "source_product_type": "PT-08-000006 (Watch Box)",
+          "target_product_type": "PT-08-000001..000004",
+          "matching_criteria": "Watch case_diameter_mm <= box_slot_width_mm AND case_thickness_mm <= box_lid_clearance_mm.",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-08-004",
+            "SRC-08-005"
+          ]
+        },
+        {
+          "rule_id": "COMP-08-004",
+          "relation_type": "pendant_fits_chain",
+          "source_product_type": "PT-08-000009 (Pendant)",
+          "target_product_type": "PT-08-000008 (Necklace Chain)",
+          "matching_criteria": "Pendant bail_inner_diameter_mm >= chain_end_clasp_or_link_width_mm + 0.5 mm clearance.",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-08-002",
+            "SRC-08-009"
+          ]
+        },
+        {
+          "rule_id": "COMP-08-005",
+          "relation_type": "ring_size_conversion_equivalence",
+          "source_product_type": "PT-08-000007",
+          "target_product_type": "PT-08-000007",
+          "matching_criteria": "Normalize US/UK/EU ring sizes to ISO 8653 inner circumference (mm) / inside diameter (mm) as the authoritative physical key; flag half-step rounding tolerances explicitly.",
+          "states": [
+            "exact_mm_match",
+            "approximate_conversion",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-08-013"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-09",
+      "rules": [
+        {
+          "rule_id": "CMP-09-001",
+          "relation_type": "component_fitment",
+          "source_product_type": "PT-09-000005 (Replacement Belt Buckle)",
+          "target_product_type": "PT-09-000004 (Waist Belt Strap)",
+          "matching_constraint": "Buckle inner loop width (mm) must match strap width ATTR-09-014 within +/- 1 mm, and attachment type (ratchet track vs snap-pin vs clamp) must match explicitly; mark 'unknown' if strap width is absent.",
+          "status": "PROPOSED"
+        },
+        {
+          "rule_id": "CMP-09-002",
+          "relation_type": "optical_clip_on_fitment",
+          "source_product_type": "PT-09-000001 (Magnetic Clip-On Sun Lens)",
+          "target_product_type": "PT-09-000002 (Base Non-Prescription Frame)",
+          "matching_constraint": "Magnetic 3-in-1/5-in-1 clip-on lenses (widely sold on Jiji Ethiopia) are compatible ONLY with the exact matching base frame model code and identical lens-bridge geometry; never infer compatibility across different frames.",
+          "status": "PROPOSED"
+        },
+        {
+          "rule_id": "CMP-09-003",
+          "relation_type": "garment_fitment",
+          "source_product_type": "PT-09-000015 (Cufflinks & Tie Clips)",
+          "target_product_type": "CAT-05 Dress Shirts & PT-09-000009 Neckties",
+          "matching_constraint": "Cufflinks require French-cuff/convertible-cuff shirts; tie clip length should be 70-80% of necktie blade width (e.g., 5.5 cm clip for 7.5-8 cm tie).",
+          "status": "PROPOSED"
+        },
+        {
+          "rule_id": "CMP-09-004",
+          "relation_type": "accessory_storage_fitment",
+          "source_product_type": "PT-09-000001 / PT-09-000002 (Eyewear)",
+          "target_product_type": "CAT-07 Eyewear Hard Cases (if sold separately)",
+          "matching_constraint": "Case internal width/depth must exceed frame total front width and folded height; never claim universal fit for oversized/wraparound sunglasses.",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-10",
+      "rules": [
+        {
+          "rule_id": "COMP-10-001",
+          "relation_type": "mattress_to_bed_frame_fit",
+          "source_product_type": "PT-10-000007",
+          "target_product_type": "PT-10-000006",
+          "matching_logic": "Exact match on ATTR-10-015 (bed_mattress_standard_size) OR (|mattress_length_cm - frame_inner_length_cm| <= 2 AND |mattress_width_cm - frame_inner_width_cm| <= 2). Critically distinguish Ethiopian 150×190 cm from international Queen 150×200 cm (10 cm overhang = INCOMPATIBLE).",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ],
+          "unknown_policy": "Never display UNKNOWN as COMPATIBLE."
+        },
+        {
+          "rule_id": "COMP-10-002",
+          "relation_type": "tv_stand_to_tv_screen_fit",
+          "source_product_type": "PT-10-000004",
+          "target_product_type": "CAT-03 Television",
+          "matching_logic": "TV screen diagonal <= ATTR-10-019 (max_tv_screen_size_inch) AND TV stand base width <= ATTR-10-006 (overall_length_cm) AND TV weight_kg <= ATTR-10-011 (max_load_capacity_kg).",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        },
+        {
+          "rule_id": "COMP-10-003",
+          "relation_type": "dining_chair_to_dining_table_clearance",
+          "source_product_type": "PT-10-000012",
+          "target_product_type": "PT-10-000011",
+          "matching_logic": "Table overall_height_cm (typically 74–76 cm) minus Chair seat_height_cm (typically 44–48 cm) must be between 25 cm and 32 cm for standard leg clearance; bar stools (65–75 cm seat) are INCOMPATIBLE with standard 75 cm dining tables.",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        },
+        {
+          "rule_id": "COMP-10-004",
+          "relation_type": "office_chair_to_desk_clearance",
+          "source_product_type": "PT-10-000014",
+          "target_product_type": "PT-10-000013",
+          "matching_logic": "Desk under-apron knee clearance height >= Chair armrest height at lowest setting (or chair is armless / has flip-up arms).",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-11",
+      "rules": [
+        {
+          "relation_type": "bed_mattress_fitment",
+          "source_pt": "PT-11-000002 (bed_sheet_set) / PT-11-000005 (mattress_protector)",
+          "target_pt": "CAT-10 Mattress (90x190 / 120x190 / 150x190 / 180x200 cm)",
+          "matching_fields": [
+            "width_cm",
+            "length_cm",
+            "mattress_pocket_depth_cm"
+          ],
+          "unknown_handling": "If cm dimensions or pocket depth are missing, mark fitment as 'unknown' and prompt buyer to verify mattress height before ordering."
+        },
+        {
+          "relation_type": "duvet_insert_to_cover_fitment",
+          "source_pt": "PT-11-000003 (duvet_cover_pillowcase_set)",
+          "target_pt": "PT-11-000001 (duvet_comforter_set) / PT-11-000004 (sleeping_pillow)",
+          "matching_fields": [
+            "width_cm",
+            "length_cm"
+          ],
+          "unknown_handling": "Require cm match within +/-5 cm tolerance; never match solely by 'Queen'/'King' label because US/EU/Turkish dimensions vary."
+        },
+        {
+          "relation_type": "curtain_to_rod_hardware_fitment",
+          "source_pt": "PT-11-000009 (window_curtain_drape)",
+          "target_pt": "CAT-12 Curtain Rod / Track Rail",
+          "matching_fields": [
+            "curtain_header_style",
+            "width_cm",
+            "length_cm"
+          ],
+          "unknown_handling": "If curtain_header_style is unstated, mark hardware compatibility as 'unknown'."
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-12",
+      "rules": [
+        {
+          "rule_id": "COMP-12-001",
+          "relation_type": "COOKWARE_TO_STOVETOP",
+          "source_pt": [
+            "PT-12-000001",
+            "PT-12-000002",
+            "PT-12-000003",
+            "PT-12-000005",
+            "PT-12-000006"
+          ],
+          "target_pt": "STOVETOP_HEAT_SOURCE",
+          "matching_fields": [
+            "ATTR-12-005 (Heat Source Compatibility)",
+            "ferromagnetic_base_for_induction"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "Traditional clay Jebena and pure aluminum pots are INCOMPATIBLE with induction stovetops without a ferromagnetic diffuser plate.",
+          "source_ids": [
+            "SRC-12-02",
+            "SRC-12-05"
+          ]
+        },
+        {
+          "rule_id": "COMP-12-002",
+          "relation_type": "VESSEL_TO_MICROWAVE_OVEN",
+          "source_pt": [
+            "PT-12-000009",
+            "PT-12-000011",
+            "PT-12-000012",
+            "PT-12-000013"
+          ],
+          "target_pt": "MICROWAVE_HEATING",
+          "matching_fields": [
+            "ATTR-12-011 (Microwave Safe)",
+            "ATTR-12-002 (Material)"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "Stainless steel lunch boxes and melamine bowls are strictly INCOMPATIBLE with microwave heating.",
+          "source_ids": [
+            "SRC-12-06",
+            "SRC-12-10"
+          ]
+        },
+        {
+          "rule_id": "COMP-12-003",
+          "relation_type": "PRESSURE_COOKER_GASKET_REPLACEMENT",
+          "source_pt": "PT-12-000003",
+          "target_pt": "PT-12-000003",
+          "matching_fields": [
+            "ATTR-12-007 (Lid Diameter cm)",
+            "brand_and_model_series"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "Silicone sealing gaskets and pressure valves must match exact pressure cooker diameter and model series.",
+          "source_ids": [
+            "SRC-12-02"
+          ]
+        },
+        {
+          "rule_id": "COMP-12-004",
+          "relation_type": "MOP_REFILL_HEAD_TO_HANDLE",
+          "source_pt": "PT-12-000017",
+          "target_pt": "PT-12-000017",
+          "matching_fields": [
+            "ATTR-12-018 (Wringing Mechanism)",
+            "head_plate_diameter_cm"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "360° circular spin mop microfiber heads are incompatible with flat PVA sponge roller handles.",
+          "source_ids": [
+            "SRC-12-09"
+          ]
+        },
+        {
+          "rule_id": "COMP-12-005",
+          "relation_type": "CINI_CUPS_TO_REKEBOT",
+          "source_pt": "PT-12-000014",
+          "target_pt": "PT-12-000014",
+          "matching_fields": [
+            "ATTR-12-009 (Cup Capacity)",
+            "ATTR-12-020 (Rekebot Tray Dimensions)"
+          ],
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "example": "Standard 30x30 cm Rekebot holds 7-8 traditional Cini cups; larger 12-cup sets require oversized Rekebot trays.",
+          "source_ids": [
+            "SRC-12-07"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-13",
+      "rules": {
+        "cordless_battery_platforms": [
+          {
+            "rule_id": "CMP-13-BAT-01",
+            "platform": "INGCO P20S 20V",
+            "relation": "compatible",
+            "condition": "INGCO P20S 20V batteries and 220V chargers fit all INGCO P20S 20V bare tools; not cross-compatible with Bosch 18V or Makita 18V.",
+            "source_ids": [
+              "SRC-OEM-02"
+            ]
+          },
+          {
+            "rule_id": "CMP-13-BAT-02",
+            "platform": "TOTAL P20S 20V",
+            "relation": "compatible",
+            "condition": "TOTAL TFBLI2001/TFBLI2002 20V packs and TFCLI2001 220-240V charger fit TOTAL P20S 20V tools.",
+            "source_ids": [
+              "SRC-OEM-03"
+            ]
+          }
+        ],
+        "spindle_and_chuck_fitment": [
+          {
+            "rule_id": "CMP-13-SPN-01",
+            "interface": "Angle Grinder Disc & Spindle",
+            "requirement": "Disc diameter MUST NOT exceed grinder guard rating (115mm or 125mm or 230mm); disc bore (22.23mm) and nut thread (M14) must match spindle; disc max RPM >= grinder no-load RPM.",
+            "source_ids": [
+              "SRC-OEM-02",
+              "SRC-OEM-03"
+            ]
+          },
+          {
+            "rule_id": "CMP-13-CHK-01",
+            "interface": "Drill Bit Shank vs Chuck",
+            "requirement": "SDS-Plus masonry bits require an SDS-Plus rotary hammer (e.g., Bosch GBH 2-26 DFR); straight-shank bits fit 1.5–13mm keyed/keyless chucks (e.g., Bosch GSB 13 RE).",
+            "source_ids": [
+              "SRC-OEM-01",
+              "SRC-ET-01"
+            ]
+          }
+        ],
+        "electrical_mains": [
+          {
+            "rule_id": "CMP-13-PWR-01",
+            "interface": "Ethiopia 220V / 50Hz Mains",
+            "requirement": "All corded power tools and cordless battery chargers must be rated 220–240V / 50Hz with Type C/E/F/L plugs; flag 110V imports as incompatible without step-down transformer.",
+            "source_ids": [
+              "SRC-REG-01",
+              "SRC-OEM-01"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-14",
+      "rules": [
+        {
+          "rule_id": "COMP-14-001",
+          "title": "Structured Year-Make-Model-Engine Fitment Matrix",
+          "rule": "Vehicle-specific parts (PT-14-000001..000008, PT-14-000010, PT-14-000017) must store structured (Make, Model, Year Range, optional Engine/Chassis) records so one Master Part serves multiple compatible trims without duplicate listings.",
+          "source_ids": [
+            "SRC-CAT14-004",
+            "SRC-CAT14-005"
+          ]
+        },
+        {
+          "rule_id": "COMP-14-002",
+          "title": "OEM Part Number & Chassis Cross-Check",
+          "rule": "Require OEM/interchange part number (ATTR-14-008) on mechanical/braking/body parts to disambiguate identical model years with different regional builds (e.g., Japan-spec Vitz vs GCC/Africa-spec Yaris).",
+          "source_ids": [
+            "SRC-CAT14-005",
+            "SRC-CAT14-007"
+          ]
+        },
+        {
+          "rule_id": "COMP-14-003",
+          "title": "Strict ISO Tire & Rim Dimensional Matching",
+          "rule": "Tires must match rim diameter (in) and meet or exceed vehicle OEM load index and speed rating; rims must match PCD bolt pattern (ATTR-14-017) and diameter (ATTR-14-013).",
+          "source_ids": [
+            "SRC-CAT14-009"
+          ]
+        },
+        {
+          "rule_id": "COMP-14-004",
+          "title": "12V Passenger vs 24V Commercial Electrical Isolation",
+          "rule": "All car electronics, bulbs, and tire inflators must explicitly declare 12V DC vs 24V DC (ATTR-14-019) to prevent electrical damage in commercial Isuzu/truck fleets vs passenger cars.",
+          "source_ids": [
+            "SRC-CAT14-006"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-15",
+      "rules": {
+        "weight_vs_load_separation_rule": "All load-bearing CAT-15 products MUST store product_net_weight_kg (ATTR-15-005) and max_user_load_capacity_kg (ATTR-15-006) as distinct numeric fields with kg units; weight benches additionally require max_total_structural_load_kg (ATTR-15-007).",
+        "mechanical_compatibility_rules": [
+          "Barbell plates must match barbell sleeve diameter (ATTR-15-015): 25/28 mm Standard plates do NOT fit 50 mm Olympic barbells.",
+          "Bike pumps (PT-15-000014) must declare valve compatibility (Presta vs Schrader).",
+          "Motorized cardio machines (PT-15-000006, PT-15-000007) sold in Ethiopia must support 220–240V AC / 50Hz mains or clearly state if a step-down transformer is required.",
+          "Cycling helmets (PT-15-000014) must map S/M/L labels to exact head circumference ranges in cm (e.g., M = 55–58 cm)."
+        ],
+        "source_ids": [
+          "SRC-15-004",
+          "SRC-15-005",
+          "SRC-15-007",
+          "SRC-15-008"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-16",
+      "rules": [
+        {
+          "rule_id": "COMP-16-001",
+          "source_product_type": "PT-16-000014 (Physical Video Game Discs & Cartridges)",
+          "target_scope": "PT-16-000012 (Video Game Consoles)",
+          "relation_type": "playable_on",
+          "matching_criteria": "Exact console_platform match (plus verified backward-compatibility matrix such as PS4 Disc on PS5 Disc Edition) AND target console must have an optical disc drive (Xbox Series S Digital-Only is INCOMPATIBLE with physical discs).",
+          "unknown_handling": "Never mark as compatible unless console_platform and media_format match."
+        },
+        {
+          "rule_id": "COMP-16-002",
+          "source_product_type": "PT-16-000013 (Game Controllers & VR Headsets)",
+          "target_scope": "PT-16-000012 (Video Game Consoles)",
+          "relation_type": "accessory_for",
+          "matching_criteria": "Verified console_platform + wireless_connectivity protocol (e.g., PS5 DualSense for PS5/PC; PS VR2 requires PS5).",
+          "unknown_handling": "Mark third-party generic controllers with unverified platform support as 'unknown'."
+        },
+        {
+          "rule_id": "COMP-16-003",
+          "source_product_type": "Musical Instrument Strings / Gig Bags (CAT-16-C0004)",
+          "target_scope": "PT-16-000015 & PT-16-000016",
+          "relation_type": "fits_instrument",
+          "matching_criteria": "Match instrument family, string gauge/count (e.g., nylon Krar strings vs. steel acoustic guitar strings), and body dimensions.",
+          "unknown_handling": "Mark as 'unknown' if instrument type is unspecified."
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-17",
+      "rules": [
+        {
+          "rule_id": "COMP-17-001",
+          "relation_type": "vehicle_child_restraint_fitment",
+          "source_entity": "PT-17-000003 (Car Seat)",
+          "target_standard": "Vehicle ISOFIX Anchor Points or UN R16 3-Point Automatic Seatbelt (2-point lap-only belts NOT permitted)",
+          "evaluation_logic": "compatible IF vehicle supports seat's declared ISOFIX/belt mounting AND child height/weight within seat limits; unknown IF vehicle anchor spec unverified.",
+          "source_ids": [
+            "SRC-17-008"
+          ]
+        },
+        {
+          "rule_id": "COMP-17-002",
+          "relation_type": "mattress_crib_fitment",
+          "source_entity": "PT-17-000006 (Baby Crib) & PT-17-000009 (Crib Bedding)",
+          "target_standard": "Exact Internal Crib Mattress Dimensions (e.g., 120x60 cm or 140x70 cm; max gap <= 3 cm to prevent entrapment)",
+          "evaluation_logic": "compatible ONLY when sheet/mattress dimensions match crib internal dimensions exactly.",
+          "source_ids": [
+            "SRC-17-006"
+          ]
+        },
+        {
+          "rule_id": "COMP-17-003",
+          "relation_type": "electrical_grid_compatibility",
+          "source_entity": "PT-17-000010 (Baby Monitor) & PT-17-000013 (Bottle Warmer/Sterilizer)",
+          "target_standard": "Ethiopia Mains Grid (220–240V AC, 50Hz, Type C/E/F/L) or 5V USB",
+          "evaluation_logic": "compatible IF rated 220–240V/50Hz or 5V USB; incompatible IF 110–120V only without certified converter.",
+          "source_ids": [
+            "SRC-17-012"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-18",
+      "rules": [
+        {
+          "rule_id": "COMP-18-001",
+          "relation_type": "staples_fit_stapler",
+          "source_product_type": "PT-18-000014 (Staple Pins)",
+          "target_product_type": "PT-18-000014 (Stapler)",
+          "matching_criteria": "staple_pin_compatibility MUST match exactly (e.g., 24/6 or 26/6 standard vs No. 10 mini vs 23/13 heavy-duty).",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-18-008"
+          ]
+        },
+        {
+          "rule_id": "COMP-18-002",
+          "relation_type": "paper_fits_binder_or_cutter",
+          "source_product_type": "PT-18-000009 (Paper)",
+          "target_product_type": "PT-18-000013 (Binder/Folder) / PT-18-000014 (Paper Cutter)",
+          "matching_criteria": "Paper ISO 216 size (A5/A4/A3) MUST be <= Binder/Folder/Cutter max supported size_by_type.",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-18-004",
+            "SRC-18-008"
+          ]
+        },
+        {
+          "rule_id": "COMP-18-003",
+          "relation_type": "lead_fits_mechanical_pencil",
+          "source_product_type": "PT-18-000011 (Lead Refill)",
+          "target_product_type": "PT-18-000011 (Mechanical Pencil)",
+          "matching_criteria": "Lead diameter tip_or_lead_size_mm MUST equal mechanical pencil barrel size exactly (0.5 mm == 0.5 mm or 0.7 mm == 0.7 mm).",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-18-008"
+          ]
+        },
+        {
+          "rule_id": "COMP-18-004",
+          "relation_type": "marker_fits_whiteboard",
+          "source_product_type": "PT-18-000012 (Marker)",
+          "target_product_type": "PT-18-000016 (Whiteboard)",
+          "matching_criteria": "marker_ink_type MUST equal 'Dry-Erase Whiteboard'; permanent markers are explicitly marked 'incompatible' with dry-erase whiteboards.",
+          "states": [
+            "compatible",
+            "incompatible",
+            "unknown"
+          ],
+          "source_ids": [
+            "SRC-18-008"
+          ]
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-19",
+      "rules": [
+        {
+          "rule_id": "CMP-19-001",
+          "relation_type": "consumable_hardware_head_fitment",
+          "source_product_type": "PT-19-000012 (Replacement Electric Toothbrush Head)",
+          "target_product_type": "PT-19-000012 (Electric Toothbrush Handle)",
+          "matching_constraint": "Brush head mount system (ATTR-19-024: e.g., Philips Sonicare click-on vs Oral-B oscillating vs Oral-B iO magnetic) must match explicitly; Oral-B classic heads are incompatible with Oral-B iO handles.",
+          "status": "PROPOSED"
+        },
+        {
+          "rule_id": "CMP-19-002",
+          "relation_type": "blade_fitment",
+          "source_product_type": "PT-19-000007 (Replacement Razor Blades / Shaver Foils)",
+          "target_product_type": "PT-19-000006 / PT-19-000007 (Shaver or Manual Razor Handle)",
+          "matching_constraint": "Standard Double-Edge (DE) blades fit universal DE safety razors; proprietary cartridge blades and rotary/foil replacement heads (e.g., Philips SH30) require exact model-series match.",
+          "status": "PROPOSED"
+        },
+        {
+          "rule_id": "CMP-19-003",
+          "relation_type": "electrical_grid_compatibility",
+          "source_product_type": "All Corded/Rechargeable CAT-19 Appliances",
+          "target_product_type": "Ethiopia Mains Grid (220-230V / 50Hz, Type C & F Sockets)",
+          "matching_constraint": "Devices rated 100-127V/60Hz only are marked INCOMPATIBLE for direct Ethiopia wall use and blocked or flagged for step-down transformer requirement. Type G (UK) plugs require a physical plug adapter in standard Ethiopian Type C/F outlets.",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "department_id": "CAT-20",
+      "rules": [
+        {
+          "rule_id": "COMP-20-001",
+          "relation_type": "gift_box_to_contained_item_fit",
+          "source_product_type": "PT-20-000001",
+          "target_product_type": "Any physical item (CAT-01..CAT-20)",
+          "matching_logic": "Gift Box internal L, W, H (cm) MUST each be >= Target Item boxed L, W, H (cm) + 1.5 cm padding clearance.",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        },
+        {
+          "rule_id": "COMP-20-002",
+          "relation_type": "greeting_card_to_envelope_fit",
+          "source_product_type": "PT-20-000005",
+          "target_product_type": "PT-20-000006 / Envelope",
+          "matching_logic": "Envelope internal width and height MUST exceed folded card dimensions by >= 0.5 cm (e.g., A6 card 10.5×14.8 cm fits C6 envelope 11.4×16.2 cm).",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE",
+            "UNKNOWN"
+          ]
+        },
+        {
+          "rule_id": "COMP-20-003",
+          "relation_type": "gift_set_component_eligibility_gate",
+          "source_product_type": "PT-20-000012",
+          "target_product_type": "Component Manifest Items",
+          "matching_logic": "EVERY component in ATTR-20-017 MUST belong to an approved department (CAT-01..CAT-20) and pass all 13 exclusion checks (EX-01..EX-13). If ANY single component fails (e.g., chocolate EX-01, perfume EX-04, live flower EX-08), the ENTIRE gift set is INCOMPATIBLE / REJECTED.",
+          "states": [
+            "COMPATIBLE",
+            "INCOMPATIBLE"
+          ]
+        }
+      ]
+    }
+  ]
+}

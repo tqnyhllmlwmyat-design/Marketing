@@ -1,0 +1,11 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-12,Shopify Standard Product Taxonomy (Release 2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,GS1 Global Product Classification (GPC) Browser,GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,GS1 GPC Bricks Mapping to GDSN Context,GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Jiji Ethiopia — Kitchenware & Cookware Listings,Jiji Ethiopia,https://jiji.com.et/kitchen-and-dining,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Jiji Ethiopia — Stainless Steel Kitchenware & Cookware Listings,Jiji Ethiopia,https://jiji.com.et/kitchen-and-dining/stainless-steel,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Jiji Ethiopia — Rekebot Traditional (Coffee Ceremony) Listing,Jiji Ethiopia,https://jiji.com.et/gullele/kitchen-and-dining/rekebot-traditional-coffee-ceremony-rAbzv9LodPNZHDewwo4nprLQ.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Jiji Ethiopia — Brooms & Dustpans Listings,Jiji Ethiopia,https://jiji.com.et/53-brooms,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,Jiji Ethiopia — Mops Listings,Jiji Ethiopia,https://jiji.com.et/53-mops,2026-12-01,VERIFIED_EVIDENCE
+CAT-12,U.S. FDA Guidance: Safety of Imported Traditional Pottery Intended for Use with Food & Lead-Free Labeling,U.S. Food and Drug Administration (FDA),https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-safety-imported-traditional-pottery-intended-use-food-and-use-term-lead-free,2026-12-01,VERIFIED_EVIDENCE

@@ -1,0 +1,13 @@
+synonym_id,department_scope,canonical_term,variants_ar,variants_am,variants_en,context_scope,status
+SYN-0001,CAT-01,smartphone,هاتف ذكي | جوال | موبايل | تلفون | تليفون ذكي,ስማርት ስልክ | ሞባይል ስልክ | ተንቀሳቃሽ ስልክ,smartphone | cell phone | mobile phone | handset,CAT-01,PROPOSED
+SYN-0002,CAT-01,feature_phone,هاتف تقليدي | جوال أزرار | تلفون كشاف | جوال عادي,ባለቁልፍ ስልክ | መሰረታዊ ስልክ | ቀላል ስልክ,feature phone | basic phone | button phone | keypad phone,CAT-01-C0002,PROPOSED
+SYN-0003,CAT-01,tablet_computer,جهاز لوحي | تابلت | تاب,ታብሌት,tablet | tablet pc | pad,CAT-01-C0003,PROPOSED
+SYN-0004,CAT-01,power_bank,بنك طاقة | باور بانك | شاحن متنقل | بطارية متنقلة,ፓወር ባንክ | ተንቀሳቃሽ ቻርጀር,power bank | portable charger | external battery pack,CAT-01-S0002,PROPOSED
+SYN-0005,CAT-01,mobile_phone_case,حافظة هاتف | كفر | جراب | غطاء خلفي,የስልክ ኬስ | የስልክ ሽፋን | ካቨር,phone case | phone cover | back cover | bumper,CAT-01-S0004,PROPOSED
+SYN-0006,CAT-01,screen_protector,واقي شاشة | لصقة حماية | استيكر شاشة | زجاج حماية,የስክሪን መከላከያ | ስክሪን ፕሮቴክተር | ቴምፐርድ ግላስ,screen protector | screen guard | tempered glass | screen film,CAT-01-S0005,PROPOSED
+SYN-0007,CAT-01,wall_charger_adapter,شاحن جداري | رأس شاحن | محول شحن | أدابتر,ቻርጀር | የግድግዳ ቻርጀር | አስማሚ,wall charger | power adapter | charging brick | AC adapter,CAT-01-S0001,PROPOSED
+SYN-0008,CAT-11,duvet_comforter_set,لحاف | كوفرتة | كونفرت | مفرش سرير مبطن | دوفية,ኮንፈርተር | ዱቬት | የአልጋ ልብስ,duvet | comforter | quilt | bedding set,CAT-11-S0001,PROPOSED
+SYN-0009,CAT-11,bed_sheet_set,ملاية | شرشف سرير | ملاءة مطاطية | فرشة سرير,አንሶላ | የፍራሽ ልብስ,bed sheet | fitted sheet | flat sheet | bed linen,CAT-11-S0002,PROPOSED
+SYN-0010,CAT-11,window_curtain_drape,ستارة | برداية | ستائر نوافذ | شيفون وبلاك أوت,መጋረጃ | የመስኮት መጋረጃ,curtain | drape | window panel | blackout curtain,CAT-11-C0002,PROPOSED
+SYN-0011,CAT-11,area_rug_carpet,سجادة | زولية | موكيت مقصوص | بساط,ምንጣፍ | ካርፔት,carpet | area rug | floor rug | runner rug,CAT-11-C0003,PROPOSED
+SYN-0012,CAT-11,bath_hand_towel,منشفة | فوطة استحمام | بشكير,ፎጣ | የመታጠቢያ ፎጣ,bath towel | hand towel | washcloth | bath sheet,CAT-11-C0004,PROPOSED

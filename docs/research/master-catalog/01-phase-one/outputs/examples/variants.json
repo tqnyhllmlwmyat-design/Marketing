@@ -1,0 +1,35 @@
+[
+  {
+    "variant_id": "VAR-EX-000001",
+    "master_product_id": "MP-EX-000001",
+    "axes": {
+      "color": "CLR-007",
+      "storage_gb": 128,
+      "ram_gb": 8
+    },
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "variant_id": "VAR-EX-000002",
+    "master_product_id": "MP-EX-000001",
+    "axes": {
+      "color": "CLR-008",
+      "storage_gb": 64,
+      "ram_gb": 6
+    },
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "variant_id": "VAR-EX-000003",
+    "master_product_id": "MP-EX-000001",
+    "axes": {
+      "color": "CLR-006",
+      "storage_gb": 128,
+      "ram_gb": 8
+    },
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  }
+]

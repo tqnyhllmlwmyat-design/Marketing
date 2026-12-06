@@ -1,5 +1,5 @@
 # دليل القراءة الشخصية لمشروع معتز
-DOC-0016 | 2026-12-06 | مقترح تنظيم قراءة؛ لا قرار تجاري أو تقني جديد.
+DOC-0016 | 2026-12-06 | معتمد توثيقيًا عبر PR #16؛ لا قرار تجاري أو تقني جديد.
 
 هذا مدخل للمالك والمراجع غير المتخصص في كل تفاصيل التنفيذ. اقرأ ما تحتاجه حسب هدفك، وليس كل ملفات المستودع.
 
@@ -26,6 +26,7 @@ DOC-0016 | 2026-12-06 | مقترح تنظيم قراءة؛ لا قرار تجا�
 | ما الذي نخطط له لاحقًا؟ | [المستقبلي](مستقبلي/README.md) و[المؤجل](مؤجل/README.md) |
 | من شركاؤنا المحتملون؟ | [البنوك](docs/reference/banks.md)، [المحافظ](docs/reference/wallets.md)، [المناطق](docs/reference/geography.md)، [التوصيل](docs/reference/logistics.md) |
 | ما نتيجة دراسة الكتالوج؟ | [دليل مراحل الكتالوج](docs/research/master-catalog/READING_GUIDE_AR.md) |
+| أين أقرأ التكليف والنتائج الأصلية للمرحلة الأولى؟ | [فهرس المرحلة الأولى](docs/research/master-catalog/01-phase-one/README.md) — DOC-0017، حفظ تاريخي للمراجعة |
 | ماذا يحتاج موافقتي؟ | [قرارات المالك للكتالوج](docs/research/master-catalog/04-cross-phase-review/OWNER_DECISIONS.md) وطلبات الدمج المفتوحة |
 | ماذا تغير؟ | [CHANGELOG](CHANGELOG.md) |
 | كيف نعتمد التوثيق؟ | [سياسة التوثيق](docs/governance/DOCUMENTATION_POLICY.md) و[بروتوكول التواصل](docs/governance/COMMUNICATION_PROTOCOL.md) |

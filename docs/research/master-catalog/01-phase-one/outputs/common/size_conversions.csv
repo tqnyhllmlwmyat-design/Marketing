@@ -1,0 +1,5 @@
+conversion_id,domain,brand_or_standard,gender,source_label,target_label_1,target_label_2,physical_baseline,source_ref,warning_note
+CONV-001,Footwear,Nike,Men,US 9,UK 8,EU 42.5,26.2 cm,https://www.size.ly/size-chart/nike,Brand-specific; do NOT apply globally
+CONV-002,Footwear,adidas,Men,US 9,UK 8.5,EU 42 2/3,26.3 cm,https://www.adidas.com/us/help/size_charts/men-shoes,Brand-specific; differs from Nike US 9
+CONV-003,Footwear,Clarks,Men,US 7,UK 6,Clarks EU 39.5,24.6 cm,https://www.walshbrothersshoes.ie/pages/clarks-size-guide,Clarks EU differs from Standard EU
+CONV-004,Paper,ISO 216,All,A4,210 x 297 mm,8.27 x 11.69 in,Exact mathematical 1:sqrt(2),ISO 216,Exact international paper standard

@@ -1,0 +1,20 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-10,Shopify Standard Product Taxonomy (Release 2026-02 / GitHub Repository),Shopify,https://github.com/Shopify/product-taxonomy,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Shopify Standard Product Taxonomy Explorer (2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Google Product Taxonomy with IDs (en-US),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Google Merchant Center — Product Data Specification,Google,https://support.google.com/merchants/answer/7052112?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Furniture Google Product Category ID 436 & Cabinets & Storage ID 6356 Reference,WISEPIM,https://wisepim.com/guides/product-taxonomy/gpc/436-furniture,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,GS1 Global Product Classification (GPC) Browser & Segment 75000000 Mapping,GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,GS1 GPC Bricks Mapping to GDSN r3.1.35,GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDSN_r3.1.35_Context_i1November2025.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,IKEA Product Weight Capacity & Assembly Documentation,IKEA,https://www.ikea.com/us/en/customer-service/knowledge/articles/29e2gf72-04c4-404c-8397-18084f4975ge.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Wayfair Furniture Product Specification Conventions,Wayfair,https://www.wayfair.ca/furniture/pdp/latitude-run-865-chenille-modular-sectional-sofa-with-storage-pockets-5-seat-u-shaped-couch-set-with-pillowsfree-combinationmodern-cloud-sofa-with-2-movable-ottoman-for-living-roomapartment-c115182984.html?piid=117263066,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Jiji Ethiopia — Furniture Listings (Addis Ababa),Jiji Ethiopia,https://jiji.com.et/furniture,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Jiji Ethiopia — Wooden Furniture Listings (Addis Ababa),Jiji Ethiopia,https://jiji.com.et/furniture/wooden,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Jiji Ethiopia — Office Furniture & MDF Furniture Listings,Jiji Ethiopia,https://jiji.com.et/furniture/office,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,"Jiji Ethiopia — Kitchen, Sofa Table & Restaurant/Outdoor Furniture Listings",Jiji Ethiopia,https://jiji.com.et/furniture/sofa-table,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,3F (Finfine Furniture Factory PLC) — Official Website,Finfine Furniture Factory PLC,https://3f.vercel.app/,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Wanza Furnishings Industry PLC (MIDROC Investment Group),Wanza Furnishings Industry PLC,https://wanza.midrocinvestmentgroup.com/,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Keste Damena / Rainbow Foam & Plastic Industry,Rainbow Foam & Plastic Industry PLC,https://www.kestedamena.com/,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Ethiopian Standards Agency (ESA) Standards Catalogue & SGS Ethiopia Furniture Services,ESA / SGS Ethiopia,https://www.sgs.com/en-et/service-groups/furniture,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,ANSI/BIFMA Furniture Standards Descriptions & EN 12520:2024,BIFMA / CEN (iTeh Standards),https://www.bifma.org/page/StandardsShortDesc,2026-12-01,VERIFIED_EVIDENCE
+CAT-10,Mutaz Approved Baseline — Product Classification (DOC-0007 / ADR-0002) & Search/Filter/Sort (DOC-0008 / ADR-0003),Mutaz Marketplace Project,https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md,2026-12-01,APPROVED_BASELINE

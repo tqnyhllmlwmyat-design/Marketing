@@ -1,0 +1,26 @@
+mapping_id,category,name,engines_involved,operational_rule,status
+SE-M01,Search Mechanism,Product Name,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M02,Search Mechanism,Brand,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M03,Search Mechanism,Department & Category,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M04,Search Mechanism,Product Type,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M05,Search Mechanism,Attributes & Specifications,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M06,Search Mechanism,Price,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M07,Search Mechanism,Model,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M08,Search Mechanism,Commercial Identifiers,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M09,Search Mechanism,Merchant/Store Name,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M10,Search Mechanism,Geographic Location,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M11,Search Mechanism,Tags & Usage,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M12,Search Mechanism,Compatibility,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M13,Search Mechanism,Collections,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M14,Search Mechanism,Keywords,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M15,Search Mechanism,Multi-condition Search,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M16,Search Mechanism,Automatic Synonyms,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M17,Search Mechanism,Typo Handling,Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-M18,Search Mechanism,Trilingual Search (AR/AM/EN),Indexing/Ranking/Taxonomy/Attribute/Faceting/Compatibility,Trilingual index + OR within facet + AND across facets + single master product deduplication,APPROVED_BASELINE
+SE-E01,Functional Engine,Taxonomy Engine,Taxonomy Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E02,Functional Engine,Attribute Engine,Attribute Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E03,Functional Engine,Faceting Engine,Faceting Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E04,Functional Engine,Sorting Engine,Sorting Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E05,Functional Engine,Compatibility Engine,Compatibility Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E06,Functional Engine,Ranking Engine,Ranking Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE
+SE-E07,Functional Engine,Indexing Engine,Indexing Engine,Centralized engine operating over MDM 25 elements; NO semantic/vector search enabled,APPROVED_BASELINE

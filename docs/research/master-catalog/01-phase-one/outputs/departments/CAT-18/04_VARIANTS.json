@@ -1,0 +1,104 @@
+{
+  "department_id": "CAT-18",
+  "variant_rules": {
+    "mdm_separation": "For Printed Books, ISO 2108 mandates a separate ISBN for every distinct edition and binding format (Paperback vs Hardcover); therefore each ISBN-13 represents its own Master Product (or strictly linked ISBN-level variant if grouped under one Work ID without colliding ISBNs). For Stationery, one Master Product groups buyable variants such as Ink Color, Pack Quantity, Paper Size (A4/A5), or Ruling Type.",
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Printed Books (PT-18-000001..000006)",
+        "valid_axes": [
+          "binding_type (only if each variant stores its own distinct ISBN-13)"
+        ],
+        "requires_separate_master_product_when": [
+          "Different edition (e.g., 9th Ed vs 10th Ed of Robbins Pathology)",
+          "Different language translation (e.g., Amharic vs English edition)",
+          "Solutions manual vs main student textbook"
+        ]
+      },
+      {
+        "family": "Notebooks & Copy Paper (PT-18-000007..000009)",
+        "valid_axes": [
+          "size_by_type (A4/A5/A3)",
+          "paper_weight_gsm",
+          "paper_ruling_type",
+          "page_or_sheet_count",
+          "pack_quantity",
+          "ink_or_lead_color"
+        ]
+      },
+      {
+        "family": "Writing Instruments (PT-18-000010..000012)",
+        "valid_axes": [
+          "ink_or_lead_color",
+          "tip_or_lead_size_mm",
+          "pencil_hardness_grade",
+          "pack_quantity"
+        ]
+      },
+      {
+        "family": "Binders, Desk Hardware & Whiteboards (PT-18-000013..000016)",
+        "valid_axes": [
+          "size_by_type",
+          "ink_or_lead_color",
+          "binder_ring_or_spine_spec",
+          "pack_quantity"
+        ]
+      }
+    ],
+    "invalid_cartesian_prevention": "Never merge Used/Secondhand textbooks onto a different edition's Master Product; condition ('New' vs 'Used') lives strictly on the Merchant Offer layer.",
+    "source_ids": [
+      "SRC-18-003",
+      "SRC-18-006",
+      "SRC-18-010"
+    ]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Preserve exact book titles, author names, edition numbers, and alphanumeric stationery model codes (e.g., Casio fx-991CW, BIC Cristal 1.0 mm) verbatim.",
+      "Do not include merchant names, ETB/USD prices, 'With VAT', or condition ('Used Like New') in the Master Product title.",
+      "Always state Pack Quantity explicitly for multi-pack stationery (e.g., 'Pack of 10', '500 Sheets Ream')."
+    ],
+    "templates": [
+      {
+        "applies_to": [
+          "PT-18-000001",
+          "PT-18-000002",
+          "PT-18-000003",
+          "PT-18-000004",
+          "PT-18-000005",
+          "PT-18-000006"
+        ],
+        "pattern_en": "{Title} ({Edition_if_any}) by {Author} - {Language}, {BindingType}",
+        "pattern_ar": "{Title} ({Edition_if_any}) - تأليف {Author}، {Language}، {BindingType}",
+        "pattern_am_draft": "{Title} ({Edition_if_any}) በ {Author} - {Language}፣ {BindingType}",
+        "am_status": "needs_native_review",
+        "verified_example_en": "Physics Student Textbook Grade 11 (1st Edition, 2002 E.C.) by FDRE Ministry of Education - English, Paperback (ISBN 978-99944-2-020-9)",
+        "verified_example_source": "SRC-18-005"
+      },
+      {
+        "applies_to": [
+          "PT-18-000009"
+        ],
+        "pattern_en": "{Brand} {SizeByType} {PaperWeightGSM} {ProductType} - {PageOrSheetCount}, {PackQuantity}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] Double A A4 80 gsm Copy & Printer Paper - 500 Sheets, 1 Ream"
+      },
+      {
+        "applies_to": [
+          "PT-18-000010",
+          "PT-18-000011",
+          "PT-18-000012"
+        ],
+        "pattern_en": "{Brand} {Model} {TipOrGrade} {ProductType} - {InkColor}, {PackQuantity}",
+        "verified_example_en": "BIC Cristal Original 1.0 mm Medium Ballpoint Pen - Blue, Pack of 10",
+        "verified_example_source": "SRC-18-010"
+      },
+      {
+        "applies_to": [
+          "PT-18-000015"
+        ],
+        "pattern_en": "{Brand} {Model} {CalculatorTier} - {PowerSource}",
+        "verified_example_en": "Casio ClassWiz fx-991EX Non-Programmable Scientific Calculator (552 Functions) - Solar & Battery",
+        "verified_example_source": "SRC-18-009"
+      }
+    ]
+  }
+}

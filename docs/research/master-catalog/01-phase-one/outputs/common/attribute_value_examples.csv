@@ -1,0 +1,382 @@
+attribute_id,canonical_key,department_id,example_values,status
+ATTR-0008,storage_capacity,CAT-01,32 GB | 64 GB | 128 GB | 256 GB | 512 GB,VERIFIED_EVIDENCE
+ATTR-0009,ram_capacity,CAT-01,4 GB | 6 GB | 8 GB | 12 GB | 16 GB,VERIFIED_EVIDENCE
+ATTR-0010,operating_system,CAT-01,Android | iOS | iPadOS | HarmonyOS | KaiOS,VERIFIED_EVIDENCE
+ATTR-0011,regional_version,CAT-01,Global / International | Middle East & Africa (MEA) | USA (LL/A - eSIM Only) | China Mainland (CN) | European Union (EU),VERIFIED_EVIDENCE
+ATTR-0012,sim_configuration,CAT-01,Dual Nano-SIM | Nano-SIM + eSIM | Dual Nano-SIM + eSIM (max 2 active) | Dual eSIM Only (No Physical SIM) | Single Nano-SIM,VERIFIED_EVIDENCE
+ATTR-0013,model_number,CAT-01,SM-A556E/DS | SM-A556B/DS | A3290 | A3291 | SM-A376B,VERIFIED_EVIDENCE
+ATTR-0014,network_generation,CAT-01,5G | 4G LTE | 3G HSPA | 2G GSM | Wi-Fi Only,VERIFIED_EVIDENCE
+ATTR-0015,cellular_bands_support,CAT-01,LTE B1 | LTE B3 | LTE B7 | LTE B8 | LTE B20,VERIFIED_EVIDENCE
+ATTR-0016,carrier_lock_status,CAT-01,Factory Unlocked | Carrier Locked (Restricted),VERIFIED_EVIDENCE
+ATTR-0017,eca_type_approval_code,CAT-01,ECA/TA/NO.XXXX/YYYY,VERIFIED_EVIDENCE
+ATTR-0018,screen_size,CAT-01,6.6 in | 6.7 in | 6.78 in | 10.9 in | 11.0 in,VERIFIED_EVIDENCE
+ATTR-0019,display_panel_type,CAT-01,AMOLED | Super AMOLED | OLED | IPS LCD | TFT LCD,VERIFIED_EVIDENCE
+ATTR-0020,refresh_rate,CAT-01,60 Hz | 90 Hz | 120 Hz | 144 Hz,VERIFIED_EVIDENCE
+ATTR-0021,fold_form_factor,CAT-01,Book-Style (Fold) | Clamshell (Flip) | Tri-Fold,VERIFIED_EVIDENCE
+ATTR-0022,ip_rating,CAT-01,IP54 | IP67 | IP68 | None / Unrated,VERIFIED_EVIDENCE
+ATTR-0023,chipset_soc,CAT-01,Apple A18 | Exynos 1480 | MediaTek Helio G99 Ultimate | Snapdragon 8 Gen 3,VERIFIED_EVIDENCE
+ATTR-0024,rear_camera_mp,CAT-01,48 MP | 50 MP | 108 MP | 200 MP,VERIFIED_EVIDENCE
+ATTR-0025,expandable_storage_slot,CAT-01,Dedicated microSDXC Slot | Shared SIM Slot | No,VERIFIED_EVIDENCE
+ATTR-0026,battery_capacity_mah,CAT-01,4674 mAh | 5000 mAh | 10000 mAh | 20000 mAh | 30000 mAh,VERIFIED_EVIDENCE
+ATTR-0027,battery_energy_wh,CAT-01,37 Wh | 74 Wh | 99.9 Wh,VERIFIED_EVIDENCE
+ATTR-0028,charging_power_w,CAT-01,15 W | 20 W | 25 W | 45 W | 65 W,VERIFIED_EVIDENCE
+ATTR-0029,fast_charging_protocol,CAT-01,USB-PD 3.0 | PPS | Quick Charge 3.0 | Qi2 | MagSafe,VERIFIED_EVIDENCE
+ATTR-0030,magsafe_compatible,CAT-01,True | False,VERIFIED_EVIDENCE
+ATTR-0031,connector_interface,CAT-01,USB Type-C | Lightning | Micro-USB | USB Type-A | 3.5mm Audio,VERIFIED_EVIDENCE
+ATTR-0032,cable_length,CAT-01,0.5 m | 1.0 m | 1.5 m | 2.0 m | 3.0 m,VERIFIED_EVIDENCE
+ATTR-0033,plug_type,CAT-01,Type C (EU 2-Pin) | Type F (Schuko) | Type G (UK 3-Pin) | Type A (US 2-Pin),VERIFIED_EVIDENCE
+ATTR-0034,compatible_device_models,CAT-01,Apple iPhone 16 Pro Max | Samsung Galaxy A55 5G (SM-A556) | Tecno Camon 30 | Samsung Galaxy Tab S9 FE,VERIFIED_EVIDENCE
+ATTR-0035,case_material,CAT-01,Silicone | TPU | Polycarbonate | Aluminum Alloy | Synthetic Leather,VERIFIED_EVIDENCE
+ATTR-0036,protector_material,CAT-01,Tempered Glass (Clear) | Tempered Glass (Privacy) | Hydrogel TPU Film | Matte / Paper-Feel Film | Sapphire-Coated Glass,VERIFIED_EVIDENCE
+ATTR-0037,spare_part_grade,CAT-01,Original Service Pack (OEM) | OEM Pulled / Tested | Aftermarket High-Grade (Incell/OLED) | Standard Aftermarket,VERIFIED_EVIDENCE
+ATTR-0038,stylus_protocol,CAT-01,Apple Pencil Protocol | Samsung S Pen (EMR) | USI 2.0 | Active Capacitive | Passive Capacitive,VERIFIED_EVIDENCE
+ATTR-0039,mount_placement,CAT-01,Desktop / Table | Car Dashboard / Windshield | Car Air Vent | Bicycle / Motorcycle Handlebar,VERIFIED_EVIDENCE
+ATTR-0040,warranty_provider_type,CAT-01,Official Brand / Carlcare Warranty | Authorized Distributor Warranty | Merchant Warranty | No Warranty,VERIFIED_EVIDENCE
+ATTR-0041,attr,CAT-02,Intel Core Ultra 7 268V | Intel Core i5-1335U | AMD Ryzen 7 7840HS | Apple M3 Max,VERIFIED_EVIDENCE
+ATTR-0042,device_type,CAT-03,OLED TV | QLED TV | Over-Ear ANC | TWS Earbuds | 2.1 Soundbar,VERIFIED_EVIDENCE
+ATTR-0043,resolution,CAT-03,HD 720p | Full HD 1080p | 4K UHD (3840x2160) | 8K UHD | 2MP,VERIFIED_EVIDENCE
+ATTR-0044,screen_or_physical_size,CAT-03,32 inch | 43 inch | 55 inch | 65 inch | 75 inch,VERIFIED_EVIDENCE
+ATTR-0045,connectivity,CAT-03,Bluetooth 5.1 | Wi-Fi | HDMI 2.1 | HDMI eARC | Optical (TOSLINK),VERIFIED_EVIDENCE
+ATTR-0046,display_panel_technology,CAT-03,LED | QLED | Mini-LED | OLED | ULED,VERIFIED_EVIDENCE
+ATTR-0047,refresh_rate_hz,CAT-03,60Hz | 120Hz | 144Hz (VRR),VERIFIED_EVIDENCE
+ATTR-0048,smart_tv_os,CAT-03,webOS | Tizen | Google TV | Android TV | VIDAA,VERIFIED_EVIDENCE
+ATTR-0049,hdr_formats,CAT-03,HDR10 | HDR10+ | Dolby Vision | HLG,VERIFIED_EVIDENCE
+ATTR-0050,hdmi_version_and_count,CAT-03,4x HDMI 2.1 (48Gbps) | 3x HDMI 2.0 | 1x HDMI eARC,VERIFIED_EVIDENCE
+ATTR-0051,audio_return_channel,CAT-03,eARC | ARC | None,VERIFIED_EVIDENCE
+ATTR-0052,vesa_mount_pattern,CAT-03,100x100 mm | 200x200 mm | 300x200 mm | 400x400 mm | 600x400 mm,VERIFIED_EVIDENCE
+ATTR-0053,max_load_capacity_kg,CAT-03,35 kg | 50 kg | 3 kg (Gimbal/Tripod),VERIFIED_EVIDENCE
+ATTR-0054,brightness_ansi_lumens,CAT-03,800 ANSI lm | 3200 ANSI lm | 4100 ANSI lm | 7000 ANSI lm,VERIFIED_EVIDENCE
+ATTR-0055,throw_ratio,CAT-03,0.25:1 (Ultra Short Throw) | 0.77–1.1:1 (Short Throw) | 1.54–1.93:1 (Standard),VERIFIED_EVIDENCE
+ATTR-0056,audio_channels,CAT-03,2.0ch | 2.1ch | 3.1.2ch | 4.1ch | 5.1ch,VERIFIED_EVIDENCE
+ATTR-0057,audio_output_power_rms_w,CAT-03,20W | 30W | 170W | 330W | 600W,VERIFIED_EVIDENCE
+ATTR-0058,noise_cancellation_type,CAT-03,Active Noise Cancellation (ANC) | Environmental Noise Cancellation (ENC) | Passive Isolation | None,VERIFIED_EVIDENCE
+ATTR-0059,driver_unit_mm,CAT-03,10mm | 30mm | 40mm | 50mm,VERIFIED_EVIDENCE
+ATTR-0060,ip_ingress_rating,CAT-03,IPX4 | IP65 | IP66 | IP67 | IP67 / IK10,VERIFIED_EVIDENCE
+ATTR-0061,camera_sensor_format,CAT-03,"Full-Frame (35mm) | APS-C | Micro Four Thirds | 1-inch CMOS | 1/2.8"" Progressive Scan CMOS",VERIFIED_EVIDENCE
+ATTR-0062,lens_mount,CAT-03,Canon RF | Canon RF-S | Canon EF | Canon EF-S | Sony E / FE,VERIFIED_EVIDENCE
+ATTR-0063,focal_length_and_aperture,CAT-03,50mm f/1.8 | 24-70mm f/2.8 | 24-105mm f/4 | 18-55mm f/3.5-5.6,VERIFIED_EVIDENCE
+ATTR-0064,camera_kit_configuration,CAT-03,Body Only | With 18-45mm Kit Lens | With 28-70mm Kit Lens | With 24-105mm Lens,VERIFIED_EVIDENCE
+ATTR-0065,cctv_night_vision_type,CAT-03,IR 30m | ColorVu 24/7 Full Color | Smart Hybrid Light 40m | IR 80m,VERIFIED_EVIDENCE
+ATTR-0066,cctv_channel_count,CAT-03,4-Channel | 8-Channel | 16-Channel | 32-Channel,VERIFIED_EVIDENCE
+ATTR-0067,power_input_voltage_hz,CAT-03,AC 100–240V 50/60Hz (Ethiopia Compatible) | AC 220–240V 50Hz (Ethiopia Compatible) | DC 12V / PoE (802.3af) | Solar + Built-in Sealed Battery | AC 110–120V 60Hz (Requires Step-Down Transformer),VERIFIED_EVIDENCE
+ATTR-0068,power_plug_type,CAT-03,Type C (Europlug - Native ET) | Type F (Schuko - Native ET) | Type E (Native ET) | Type L (Native ET) | Type G (UK - Adapter Required),VERIFIED_EVIDENCE
+ATTR-0069,eca_rf_type_approval_required,CAT-03,"true (Bluetooth/Wi-Fi/2.4GHz/4G LTE devices) | false (Passive cables, mounts, wired-only)",VERIFIED_EVIDENCE
+ATTR-0070,avr_capacity_va_and_outlets,CAT-03,1000VA / 4 Outlets | 2000VA / 4 Outlets | 5000VA / Terminal | 4-Way Surge Strip (1050J),VERIFIED_EVIDENCE
+ATTR-0071,appliance_type,CAT-04,Top Mount Refrigerator | Front Load Washing Machine | Split Air Conditioner | Induction Electric Mitad | Steam Iron,VERIFIED_EVIDENCE
+ATTR-0072,volume_capacity_liters,CAT-04,1.7 L | 25 L | 310 L | 635 L,VERIFIED_EVIDENCE
+ATTR-0073,laundry_load_capacity_kg,CAT-04,7 kg | 8 kg | 10.5 kg | 14 kg,VERIFIED_EVIDENCE
+ATTR-0074,cooling_capacity_btu,CAT-04,9000 BTU/h | 12000 BTU/h | 18000 BTU/h | 24000 BTU/h,VERIFIED_EVIDENCE
+ATTR-0075,dishwasher_place_settings,CAT-04,6 | 10 | 12 | 14,VERIFIED_EVIDENCE
+ATTR-0076,rated_power_watts,CAT-04,450 W | 1000 W | 2000 W | 2400 W | 3200 W,VERIFIED_EVIDENCE
+ATTR-0077,rated_voltage_v,CAT-04,220-240V | 220V | 230V,VERIFIED_EVIDENCE
+ATTR-0078,rated_frequency_hz,CAT-04,50 Hz | 50/60 Hz,VERIFIED_EVIDENCE
+ATTR-0079,energy_efficiency_rating,CAT-04,EU Class A | EU Class E | A+ | A++ | 3-Star,VERIFIED_EVIDENCE
+ATTR-0080,installation_type,CAT-04,Freestanding | Built-In (Fully Integrated) | Built-In (Semi-Integrated) | Countertop | Wall-Mounted,VERIFIED_EVIDENCE
+ATTR-0081,product_dimensions_mm,CAT-04,"{'width_mm': 595, 'depth_mm': 570, 'height_mm': 1860}",VERIFIED_EVIDENCE
+ATTR-0082,net_weight_kg,CAT-04,27 kg | 34 kg | 55.5 kg,VERIFIED_EVIDENCE
+ATTR-0083,annual_energy_consumption_kwh,CAT-04,248 kWh/year | 251 kWh/year | 355 kWh/year,VERIFIED_EVIDENCE
+ATTR-0084,noise_level_db,CAT-04,35 dB(A) | 40 dB(A) | 72 dB(A),VERIFIED_EVIDENCE
+ATTR-0085,compressor_or_motor_technology,CAT-04,Inverter Compressor | Linear Inverter | Direct Drive Inverter | Fixed-Speed / Non-Inverter | Brushless DC,VERIFIED_EVIDENCE
+ATTR-0086,defrost_system,CAT-04,Total No Frost | Frost Free | Manual Defrost | Low Frost,VERIFIED_EVIDENCE
+ATTR-0087,climate_class,CAT-04,SN | N | ST | T,VERIFIED_EVIDENCE
+ATTR-0088,refrigerant_type,CAT-04,R600a | R32 | R410a | R134a,VERIFIED_EVIDENCE
+ATTR-0089,max_spin_speed_rpm,CAT-04,700 RPM | 1000 RPM | 1200 RPM | 1400 RPM,VERIFIED_EVIDENCE
+ATTR-0090,burner_or_cooking_zones_count,CAT-04,1 | 2 | 4 | 5,VERIFIED_EVIDENCE
+ATTR-0091,energy_source_type,CAT-04,"Electric (AC Mains) | Dual Fuel (Gas + Electric, No Cylinder) | Rechargeable Battery + AC | USB 5V Rechargeable",VERIFIED_EVIDENCE
+ATTR-0092,mitad_baking_surface_diameter_cm,CAT-04,40 cm | 45 cm | 50 cm | 55 cm,VERIFIED_EVIDENCE
+ATTR-0093,mitad_heating_technology,CAT-04,Resistive Ni-Cr Coil (Clay Plate) | Electromagnetic Induction (Cast Iron) | Ceramic Coated Electric Element,VERIFIED_EVIDENCE
+ATTR-0094,control_interface_type,CAT-04,Mechanical Dial | Electronic Push-Button | Digital Touch LED | Smart Wi-Fi App Enabled,VERIFIED_EVIDENCE
+ATTR-0095,primary_body_or_cavity_material,CAT-04,Stainless Steel | Ceramic Enamel | Tempered Glass | ABS Plastic | Cast Iron,VERIFIED_EVIDENCE
+ATTR-0096,battery_energy_capacity_wh,CAT-04,14.8 Wh | 45 Wh | 72 Wh,VERIFIED_EVIDENCE
+ATTR-0097,color_finish,CAT-04,White | Silver / Inox | Matte Black | Dark Grey | Beige Glass,VERIFIED_EVIDENCE
+ATTR-0098,smart_connectivity,CAT-04,True | False,VERIFIED_EVIDENCE
+ATTR-0099,rated_current_amperes,CAT-04,1.2 A | 7.6 A | 14.5 A | 16 A,VERIFIED_EVIDENCE
+ATTR-0100,gender,CAT-05,men | women | boys | girls | unisex,VERIFIED_EVIDENCE
+ATTR-0101,size_value,CAT-05,XS | S | M | L | XL,VERIFIED_EVIDENCE
+ATTR-0102,color_family,CAT-05,white | black | blue | green | red,VERIFIED_EVIDENCE
+ATTR-0103,display_color_name,CAT-05,Pure White with Emerald & Gold Tibeb | Midnight Navy | Stonewashed Indigo,VERIFIED_EVIDENCE
+ATTR-0104,purchasable_color_variant,CAT-05,WHT-EMR-TIBEB | NVY | BLK | BRG,VERIFIED_EVIDENCE
+ATTR-0105,size_system,CAT-05,INT | EU | UK | US | NUMERIC_WAIST_IN,VERIFIED_EVIDENCE
+ATTR-0106,size_type,CAT-05,regular | petite | tall | plus | big_and_tall,VERIFIED_EVIDENCE
+ATTR-0107,age_group,CAT-05,adult | youth_teen_12_14y | kids_2_11y,VERIFIED_EVIDENCE
+ATTR-0108,chest_or_bust_cm,CAT-05,88 cm | 96 cm | 104 cm,VERIFIED_EVIDENCE
+ATTR-0109,waist_cm,CAT-05,72 cm | 81 cm | 86 cm,VERIFIED_EVIDENCE
+ATTR-0110,hip_cm,CAT-05,94 cm | 102 cm,VERIFIED_EVIDENCE
+ATTR-0111,inseam_cm,CAT-05,76 cm (30 in) | 81 cm (32 in) | 86 cm (34 in),VERIFIED_EVIDENCE
+ATTR-0112,garment_length_cm,CAT-05,140 cm (Abaya) | 145 cm (Habesha Kemis) | 270 cm (Netela),VERIFIED_EVIDENCE
+ATTR-0113,primary_fabric_material,CAT-05,cotton | shemma_handwoven_cotton | fetel_handspun_cotton | chiffon_shifon | denim,VERIFIED_EVIDENCE
+ATTR-0114,fabric_composition_pct,CAT-05,100% Cotton | 98% Cotton / 2% Elastane | 65% Polyester / 35% Cotton,VERIFIED_EVIDENCE
+ATTR-0115,fabric_weight_gsm,CAT-05,160 g/m2 (T-Shirt) | 320 g/m2 (Hoodie) | 400 g/m2 (Heavy Denim),VERIFIED_EVIDENCE
+ATTR-0116,fit_cut,CAT-05,slim | regular | relaxed | oversized | tailored,VERIFIED_EVIDENCE
+ATTR-0117,sleeve_length,CAT-05,sleeveless | short_sleeve | three_quarter_sleeve | long_sleeve,VERIFIED_EVIDENCE
+ATTR-0118,neckline_collar_type,CAT-05,crew_neck | v_neck | spread_collar | mandarin_collar | off_the_shoulder,VERIFIED_EVIDENCE
+ATTR-0119,closure_type,CAT-05,button | zipper | pullover | drawstring | elastic_waist,VERIFIED_EVIDENCE
+ATTR-0120,pattern_design,CAT-05,solid | striped | plaid | floral | paisley,VERIFIED_EVIDENCE
+ATTR-0121,tibeb_or_tilfi_embroidery_type,CAT-05,handwoven_tibeb | hand_stitched_tilfi | machine_embroidered_tibeb | metallic_gold_silver_thread | gonder_dense_tibeb,VERIFIED_EVIDENCE
+ATTR-0122,garment_layer_ply,CAT-05,2_layer_netela_light | 4_layer_gabi_heavy | single_layer_kuta,VERIFIED_EVIDENCE
+ATTR-0123,care_instructions_iso3758,CAT-05,hand_wash_ambient | machine_wash_30c | do_not_bleach | line_dry_in_shade | iron_low_no_steam,VERIFIED_EVIDENCE
+ATTR-0124,piece_count_in_set,CAT-05,1 | 2 | 3 | 5,VERIFIED_EVIDENCE
+ATTR-0125,country_of_manufacture,CAT-05,Ethiopia | Turkey | China | Bangladesh | United Arab Emirates,VERIFIED_EVIDENCE
+ATTR-0126,occasion_usage,CAT-05,everyday_casual | office_formal | wedding_ceremony | religious_holiday_timkat_meskel | eid_ramadan,VERIFIED_EVIDENCE
+ATTR-0127,custom_tailoring_required,CAT-05,True | False,VERIFIED_EVIDENCE
+ATTR-0128,foot_length_cm,CAT-06,16.5 | 24.5 | 26.2 | 26.3 | 27.1,VERIFIED_EVIDENCE
+ATTR-0129,shoe_width,CAT-06,Narrow (B/F) | Standard/Regular (D/G) | Wide (E/2E/H) | Extra Wide (EE/4E),VERIFIED_EVIDENCE
+ATTR-0130,primary_color,CAT-06,Black | White | Brown | Tan | Navy,VERIFIED_EVIDENCE
+ATTR-0131,secondary_color,CAT-06,White | Black | Gold | Gum | Red,VERIFIED_EVIDENCE
+ATTR-0132,upper_material,CAT-06,Full-Grain Leather | Suede | Nubuck | Synthetic Leather (PU) | Breathable Mesh,VERIFIED_EVIDENCE
+ATTR-0133,lining_material,CAT-06,Leather | Textile / Mesh | Fleece / Faux Fur | Synthetic | Unlined,VERIFIED_EVIDENCE
+ATTR-0134,insole_material,CAT-06,Leather | EVA Foam | Memory Foam | Cork | Textile,VERIFIED_EVIDENCE
+ATTR-0135,outsole_material,CAT-06,Rubber | Recycled Tire Rubber | EVA | Polyurethane (PU) | TPU,VERIFIED_EVIDENCE
+ATTR-0136,toe_shape,CAT-06,Round Toe | Pointed Toe | Square Toe | Almond Toe | Open Toe,VERIFIED_EVIDENCE
+ATTR-0137,heel_height_cm,CAT-06,2.5 | 5.0 | 7.5 | 10.0,VERIFIED_EVIDENCE
+ATTR-0138,heel_type,CAT-06,Flat | Block Heel | Stiletto | Wedge | Kitten Heel,VERIFIED_EVIDENCE
+ATTR-0139,shaft_height,CAT-06,Low-Top | Mid-Top | High-Top | Ankle | Mid-Calf,VERIFIED_EVIDENCE
+ATTR-0140,intended_usage,CAT-06,Casual / Everyday | Formal / Office | Running / Walking | Gym Training | School Uniform,VERIFIED_EVIDENCE
+ATTR-0141,water_resistance,CAT-06,Not Water-Resistant | Water-Resistant | Waterproof,VERIFIED_EVIDENCE
+ATTR-0142,slip_resistance,CAT-06,Standard Grip | Anti-Slip (General) | ISO 20345 SRA | ISO 20345 SRB | ISO 20345 SRC,VERIFIED_EVIDENCE
+ATTR-0143,protective_toe_cap,CAT-06,None | Steel Toe | Composite Toe | Aluminum Toe,VERIFIED_EVIDENCE
+ATTR-0144,safety_standard_rating,CAT-06,EN ISO 20345 SB | EN ISO 20345 S1P | EN ISO 20345 S3 | ASTM F2413 I/C EH | Unverified / Non-Certified Work Shoe,VERIFIED_EVIDENCE
+ATTR-0145,seasonality,CAT-06,All-Season | Dry / Warm Season | Rainy Season (Kiremt) | Cold / Winter,VERIFIED_EVIDENCE
+ATTR-0146,cushioning_comfort_feature,CAT-06,Padded Collar | Memory Foam Footbed | Shock-Absorbing Midsole | Removable Insole,VERIFIED_EVIDENCE
+ATTR-0147,pair_weight_grams,CAT-06,480 | 620 | 1250,VERIFIED_EVIDENCE
+ATTR-0148,bag_type,CAT-07,Carry-On Suitcase | Checked Suitcase | Laptop Backpack | Handbag | Tote Bag,VERIFIED_EVIDENCE
+ATTR-0149,size_class,CAT-07,Cabin / 20 in | Medium / 24 in | Large / 28 in | XL / 32 in | Small,VERIFIED_EVIDENCE
+ATTR-0150,capacity_liters,CAT-07,20 | 35.5 | 42 | 68 | 94,VERIFIED_EVIDENCE
+ATTR-0151,height_cm,CAT-07,55 | 69 | 75 | 81 | 45,VERIFIED_EVIDENCE
+ATTR-0152,width_cm,CAT-07,40 | 46 | 51 | 55 | 32,VERIFIED_EVIDENCE
+ATTR-0153,depth_cm,CAT-07,20 | 23 | 29 | 31 | 34,VERIFIED_EVIDENCE
+ATTR-0154,luggage_size_inch,CAT-07,20 | 22 | 24 | 28 | 30,VERIFIED_EVIDENCE
+ATTR-0155,empty_weight_kg,CAT-07,0.85 | 2.1 | 2.5 | 2.8 | 3.1,VERIFIED_EVIDENCE
+ATTR-0156,outer_material,CAT-07,Polypropylene (PP) | Polycarbonate (PC) | ABS | Curv Woven Polypropylene | Aluminum,VERIFIED_EVIDENCE
+ATTR-0157,shell_construction,CAT-07,Hard-Shell | Soft-Shell | Hybrid,VERIFIED_EVIDENCE
+ATTR-0158,wheel_configuration,CAT-07,4 Double Spinner Wheels (360°) | 4 Single Spinner Wheels | 2 Inline Skate Wheels | Detachable 4 Wheels | No Wheels,VERIFIED_EVIDENCE
+ATTR-0159,lock_type,CAT-07,Integrated 3-Digit TSA Lock (TSA007) | Integrated 3-Digit TSA Lock (TSA002) | Standalone TSA Padlock | Non-TSA 3-Digit Combination Lock | Lockable Zipper Pulls (No Lock Included),VERIFIED_EVIDENCE
+ATTR-0160,is_expandable,CAT-07,True | False,VERIFIED_EVIDENCE
+ATTR-0161,cabin_standard_compliance,CAT-07,Ethiopian Airlines Cabin (<=55x40x23 cm) | Strict IATA Cabin (<=55x40x20 cm) | Under-Seat Personal Item | Checked Baggage Only,VERIFIED_EVIDENCE
+ATTR-0162,max_laptop_size_inch,CAT-07,13 | 14 | 15.6 | 16 | 17.3,VERIFIED_EVIDENCE
+ATTR-0163,water_resistance_level,CAT-07,Water-Resistant | Waterproof | Not Water-Resistant,VERIFIED_EVIDENCE
+ATTR-0164,handle_and_strap_type,CAT-07,Double-Tube Telescopic Handle | Top & Side Carry Handles | Padded Shoulder Straps | Detachable Crossbody Strap | Trolley Pass-Through Sleeve,VERIFIED_EVIDENCE
+ATTR-0165,is_foldable,CAT-07,True | False,VERIFIED_EVIDENCE
+ATTR-0166,has_usb_or_smart_electronics,CAT-07,None | USB Passthrough Cable Only (No Battery) | Integrated Removable Power Bank | Integrated GPS/Tracking Module,VERIFIED_EVIDENCE
+ATTR-0167,removable_battery_disclosure,CAT-07,"{""is_removable"": true, ""watt_hours"": 37, ""un38_3_certified"": true}",VERIFIED_EVIDENCE
+ATTR-0168,rfid_blocking,CAT-07,True | False,VERIFIED_EVIDENCE
+ATTR-0169,piece_count,CAT-07,1 | 2 | 3 | 4 | 6,VERIFIED_EVIDENCE
+ATTR-0170,target_gender,CAT-07,Unisex | Women | Men | Kids,VERIFIED_EVIDENCE
+ATTR-0171,item_type_style,CAT-08,Dress Watch | Sport Watch | Dive Watch | Engagement Ring | Wedding Band,VERIFIED_EVIDENCE
+ATTR-0172,primary_material,CAT-08,Solid Gold | Sterling Silver 925 | 316L Stainless Steel | Gold-Plated Brass | Titanium,VERIFIED_EVIDENCE
+ATTR-0173,watch_movement_type,CAT-08,Quartz (Battery) | Solar Quartz | Automatic Mechanical | Manual-Wind Mechanical | Quartz Chronograph,VERIFIED_EVIDENCE
+ATTR-0174,watch_display_type,CAT-08,Analog | Digital | Analog-Digital,VERIFIED_EVIDENCE
+ATTR-0175,case_diameter_mm,CAT-08,25 mm | 35 mm | 40 mm | 41 mm | 42.5 mm,VERIFIED_EVIDENCE
+ATTR-0176,case_thickness_mm,CAT-08,10.4 mm | 11.65 mm | 11.8 mm | 13.4 mm,VERIFIED_EVIDENCE
+ATTR-0177,lug_to_lug_mm,CAT-08,44.6 mm | 46.0 mm | 48.5 mm,VERIFIED_EVIDENCE
+ATTR-0178,lug_width_mm,CAT-08,13 mm (Integrated PRX) | 18 mm | 20 mm | 22 mm | 24 mm,VERIFIED_EVIDENCE
+ATTR-0179,water_resistance_rating,CAT-08,Not Water Resistant | 3 ATM (30 m) | 5 ATM (50 m) | 10 ATM (100 m) | 20 ATM (200 m),VERIFIED_EVIDENCE
+ATTR-0180,crystal_material,CAT-08,Sapphire Crystal | Mineral Glass | Hardlex | Acrylic / Resin,VERIFIED_EVIDENCE
+ATTR-0181,strap_material,CAT-08,316L Stainless Steel | Genuine Leather | Resin | Silicone | Nylon / NATO,VERIFIED_EVIDENCE
+ATTR-0182,clasp_buckle_type,CAT-08,Pin Buckle | Three-Fold Clasp with Push Button | Butterfly Deployment Clasp | Lobster Claw | Spring Ring,VERIFIED_EVIDENCE
+ATTR-0183,wrist_fit_range_mm,CAT-08,145-215 mm | 150-200 mm,VERIFIED_EVIDENCE
+ATTR-0184,watch_complications,CAT-08,Date | Day-Date | Chronograph (1/10 sec) | World Time (31 zones) | Unidirectional Rotating Bezel,VERIFIED_EVIDENCE
+ATTR-0185,precious_metal_fineness,CAT-08,24K (999) | 22K (916) | 21K (875) | 18K (750) | 14K (585),VERIFIED_EVIDENCE
+ATTR-0186,plating_and_finish,CAT-08,18K Gold Plated | PVD Rose Gold | Rhodium Plated | Anti-Tarnish Polished Stainless | Brushed Steel,VERIFIED_EVIDENCE
+ATTR-0187,net_weight_g,CAT-08,3.5 g | 12.4 g | 51 g | 151 g | 170 g,VERIFIED_EVIDENCE
+ATTR-0188,ring_size,CAT-08,US 7 / ISO 54.4 mm (17.3 mm ID) | US 8 / ISO 57.0 mm (18.1 mm ID) | Adjustable (Open Band),VERIFIED_EVIDENCE
+ATTR-0189,chain_bracelet_length_cm,CAT-08,18 cm (Bracelet) | 24 cm (Anklet) | 45 cm (Princess Necklace) | 50 cm | 60 cm,VERIFIED_EVIDENCE
+ATTR-0190,gemstone_type,CAT-08,Natural Diamond | Lab-Grown Diamond | Ethiopian Welo Opal | Sapphire | Emerald,VERIFIED_EVIDENCE
+ATTR-0191,gemstone_carat_weight,CAT-08,0.25 ct | 0.50 ct | 1.00 ct | 2.00 ct,VERIFIED_EVIDENCE
+ATTR-0192,diamond_4cs_grading,CAT-08,Color: G | Clarity: VS1 | Cut: Excellent | Lab: GIA,VERIFIED_EVIDENCE
+ATTR-0193,hallmark_authenticity_proof,CAT-08,750 Fineness Stamp + Craft Licensee Mark | 925 Stamp | Manufacturer Warranty Card + Serial Verification,VERIFIED_EVIDENCE
+ATTR-0194,primary_dial_or_metal_color,CAT-08,Black | Silver | Yellow Gold | Rose Gold | Two-Tone,VERIFIED_EVIDENCE
+ATTR-0195,piece_or_slot_count,CAT-08,3 pcs (Necklace + Earrings + Ring) | 6-Slot Watch Box | 12-Slot Watch Box,VERIFIED_EVIDENCE
+ATTR-0196,frame_material,CAT-10,Kiln-Dried Solid Wanza | Powder-Coated Steel | Plywood | Engineered Wood,VERIFIED_EVIDENCE
+ATTR-0197,upholstery_material,CAT-10,Polyester Fabric | Chenille | Velvet | Breathable Mesh | PU Faux Leather,VERIFIED_EVIDENCE
+ATTR-0198,surface_finish,CAT-10,Matte Lacquer | High-Gloss Melamine | Powder-Coated | Oil-Rubbed Wood | Natural Varnish,VERIFIED_EVIDENCE
+ATTR-0199,overall_length_cm,CAT-10,120 | 150 | 160 | 180 | 200,VERIFIED_EVIDENCE
+ATTR-0200,overall_width_depth_cm,CAT-10,45 | 60 | 80 | 90 | 120,VERIFIED_EVIDENCE
+ATTR-0201,overall_height_cm,CAT-10,45 | 75 | 85 | 110 | 180,VERIFIED_EVIDENCE
+ATTR-0202,dimensions_lwh_cm,CAT-10,200×150×105 cm | 150×60×75 cm | 120×60×45 cm,VERIFIED_EVIDENCE
+ATTR-0203,item_net_weight_kg,CAT-10,12.5 | 28 | 45 | 72,VERIFIED_EVIDENCE
+ATTR-0204,assembly_required,CAT-10,No (Ready Assembled) | Partial Assembly | Full Assembly Required,VERIFIED_EVIDENCE
+ATTR-0205,seating_capacity,CAT-10,2 | 3 | 4 | 6 | 8,VERIFIED_EVIDENCE
+ATTR-0206,bed_mattress_standard_size,CAT-10,90×190 cm (Single) | 120×190 cm (1.20m Ethiopia Standard) | 150×190 cm (1.50m Ethiopia Standard) | 150×200 cm (Queen) | 180×200 cm (King),VERIFIED_EVIDENCE
+ATTR-0207,mattress_thickness_cm,CAT-10,12 | 15 | 18 | 20 | 24,VERIFIED_EVIDENCE
+ATTR-0208,mattress_core_type,CAT-10,High-Density Polyurethane Foam | Extra Bonded Foam | Memory Foam | Pocket Spring | Bonnell Spring,VERIFIED_EVIDENCE
+ATTR-0209,seat_height_cm,CAT-10,44 | 46 | 48 | 65 | 75,VERIFIED_EVIDENCE
+ATTR-0210,max_tv_screen_size_inch,CAT-10,55 | 65 | 75 | 85,VERIFIED_EVIDENCE
+ATTR-0211,storage_compartments,CAT-10,"{""doors"": 3, ""drawers"": 2, ""shelves"": 4}",VERIFIED_EVIDENCE
+ATTR-0212,ergonomic_features,CAT-10,Pneumatic Height Lift | Adjustable Lumbar Support | 3D Armrests | Synchro-Tilt Lock | 360 Swivel Casters,VERIFIED_EVIDENCE
+ATTR-0213,weather_uv_resistant,CAT-10,True | False,VERIFIED_EVIDENCE
+ATTR-0214,anti_tip_restraint_included,CAT-10,True | False,VERIFIED_EVIDENCE
+ATTR-0215,wood_species_or_panel_grade,CAT-10,Ethiopian Wanza (Cordia africana) | Tid (Juniperus procera) | E1 Grade 18mm MDF | CARB P2 Plywood | Solid Acacia,VERIFIED_EVIDENCE
+ATTR-0216,space_saving_mechanism,CAT-10,Fixed | Foldable | Stackable | Extendable Leaf | Lift-Top Storage,VERIFIED_EVIDENCE
+ATTR-0217,shipping_package_details,CAT-10,"{""box_count"": 2, ""gross_weight_kg"": 52, ""flat_pack"": true}",VERIFIED_EVIDENCE
+ATTR-0218,size,CAT-11,Single (90x190 cm) | Twin XL / Full (120x190 cm) | Queen (150x190 / 160x200 cm) | King (180x200 cm) | 200x300 cm,VERIFIED_EVIDENCE
+ATTR-0219,length_cm,CAT-11,180 cm | 190 cm | 200 cm | 220 cm | 260 cm,VERIFIED_EVIDENCE
+ATTR-0220,mattress_pocket_depth_cm,CAT-11,20 cm | 25 cm | 30 cm | 35 cm,VERIFIED_EVIDENCE
+ATTR-0221,thread_count,CAT-11,200 | 300 | 400 | 600 | 800,VERIFIED_EVIDENCE
+ATTR-0222,fabric_gsm,CAT-11,250 g/m2 | 400 g/m2 | 500 g/m2 | 600 g/m2 | 700 g/m2,VERIFIED_EVIDENCE
+ATTR-0223,filling_material,CAT-11,Hollowfiber Polyester | Microfiber Down Alternative | Memory Foam | Cotton Batting | Duck/Goose Feather & Down,VERIFIED_EVIDENCE
+ATTR-0224,fiber_composition_detail,CAT-11,100% Cotton | 80% Cotton / 20% Polyester | 100% Polypropylene | 100% Microfiber Polyester,VERIFIED_EVIDENCE
+ATTR-0225,weave_construction,CAT-11,Percale | Sateen | Terry | Waffle | Jacquard,VERIFIED_EVIDENCE
+ATTR-0226,curtain_light_filtering,CAT-11,Blackout (90–100%) | Room Darkening (70–85%) | Light Filtering | Sheer / Transparent,VERIFIED_EVIDENCE
+ATTR-0227,curtain_header_style,CAT-11,Grommet / Eyelet Rings | Rod Pocket | Pencil Pleat Tape (Track Hooks) | Tab Top | Shower Hook Holes,VERIFIED_EVIDENCE
+ATTR-0228,rug_pile_height,CAT-11,Flatweave (<5 mm) | Low Pile (5–10 mm) | Medium Pile (10–20 mm) | High Pile / Shaggy (>25 mm),VERIFIED_EVIDENCE
+ATTR-0229,anti_slip_backing,CAT-11,True | False,VERIFIED_EVIDENCE
+ATTR-0230,waterproof_resistant,CAT-11,True | False,VERIFIED_EVIDENCE
+ATTR-0231,pillow_firmness,CAT-11,Soft | Medium | Firm,VERIFIED_EVIDENCE
+ATTR-0232,pattern_style,CAT-11,Solid / Plain | Striped | Geometric | Floral | Traditional Tibeb Border,VERIFIED_EVIDENCE
+ATTR-0233,shape,CAT-11,Rectangular | Round | Square | Oval | Runner,VERIFIED_EVIDENCE
+ATTR-0234,product_weight_kg,CAT-11,2.5 kg | 4.0 kg | 6.0 kg | 12.0 kg,VERIFIED_EVIDENCE
+ATTR-0235,care_instructions,CAT-11,Machine Wash Cold (30°C) | Hand Wash Only | Dry Clean Only | Do Not Bleach | Tumble Dry Low,VERIFIED_EVIDENCE
+ATTR-0236,tool_type,CAT-13,Impact Drill | Rotary Hammer | Angle Grinder | Circular Saw | Digital Multimeter,VERIFIED_EVIDENCE
+ATTR-0237,power_rating,CAT-13,570W | 600W | 750W | 1100W | 2200W,VERIFIED_EVIDENCE
+ATTR-0238,usage_application,CAT-13,Woodworking | Metalworking | Masonry & Concrete | Electrical Work | Plumbing,VERIFIED_EVIDENCE
+ATTR-0239,power_source,CAT-13,Corded Electric (220V/50Hz) | Cordless Li-Ion Battery | AA/AAA/9V Battery | Manual,VERIFIED_EVIDENCE
+ATTR-0240,mains_voltage_frequency,CAT-13,220–240V ~ 50/60Hz (Ethiopia Compatible) | 110–120V ~ 60Hz (Incompatible without Transformer),VERIFIED_EVIDENCE
+ATTR-0241,plug_type_ethiopia,CAT-13,Type C (Native ET) | Type F Schuko (Native ET) | Type E/L (Native ET) | Type G UK (Adapter Required),VERIFIED_EVIDENCE
+ATTR-0242,motor_type,CAT-13,Brushless | Brushed,VERIFIED_EVIDENCE
+ATTR-0243,no_load_speed_rpm,CAT-13,"0–2,800 rpm | 3,000–9,000 rpm | 11,000 rpm | 14,000 rpm",VERIFIED_EVIDENCE
+ATTR-0244,max_torque_nm,CAT-13,45 Nm | 55 Nm | 65 Nm | 300 Nm (Impact Wrench),VERIFIED_EVIDENCE
+ATTR-0245,chuck_or_holder_type,CAT-13,"1.5–13 mm Keyless Chuck | 13 mm Keyed Chuck | SDS-Plus | SDS-Max | 1/4"" Hex",VERIFIED_EVIDENCE
+ATTR-0246,disc_or_blade_diameter_mm,CAT-13,115 mm | 125 mm | 185 mm | 230 mm | 355 mm (Cut-Off),VERIFIED_EVIDENCE
+ATTR-0247,spindle_thread,CAT-13,M14 | M10 | 22.23 mm Bore,VERIFIED_EVIDENCE
+ATTR-0248,battery_platform_and_inclusion,CAT-13,Bare Tool (Body Only - No Battery/Charger) | With 2x 2.0Ah Battery + 220V Charger | With 2x 4.0Ah Battery + 220V Charger | INGCO P20S 20V | TOTAL P20S 20V,VERIFIED_EVIDENCE
+ATTR-0249,battery_chemistry_disclosure,CAT-13,Lithium-Ion 20V 2.0Ah (40Wh - Sealed OEM Pack) | Lithium-Ion 20V 4.0Ah (80Wh - Sealed OEM Pack),VERIFIED_EVIDENCE
+ATTR-0250,max_drilling_capacity_mm,CAT-13,Wood 25mm / Steel 10mm / Concrete 13mm,VERIFIED_EVIDENCE
+ATTR-0251,material_grade,CAT-13,Chrome Vanadium (Cr-V) Steel | High-Speed Steel (HSS) | Carbide-Tipped | Solid Brass | 304 Stainless Steel,VERIFIED_EVIDENCE
+ATTR-0252,tool_or_fastener_size,CAT-13,8–24 mm | 14 mm Drill Bit | 5 m Tape | 50 mm Padlock | 3.8 m Telescopic Ladder,VERIFIED_EVIDENCE
+ATTR-0253,measurement_range_and_accuracy,CAT-13,"0.05–50 m (±1.5 mm) | 600V AC/DC, 10A, True RMS",VERIFIED_EVIDENCE
+ATTR-0254,electrical_safety_category,CAT-13,CAT II 600V | CAT III 600V | CAT IV 600V | VDE 1000V Insulated,VERIFIED_EVIDENCE
+ATTR-0255,ladder_steps_and_height_m,CAT-13,5 Steps / 1.8 m | 12 Steps / 3.8 m Telescopic,VERIFIED_EVIDENCE
+ATTR-0256,ppe_safety_standard,CAT-13,EN 397 (Hard Hat) | ANSI/ISEA Z89.1 | ANSI/ISEA Z87.1+ | EN 166 | EN 388 (Mechanical Gloves),VERIFIED_EVIDENCE
+ATTR-0257,lock_security_mechanism,CAT-13,Keyed Hardened Steel Shackle | 4-Digit Combination | Euro Profile Cylinder | Deadbolt,VERIFIED_EVIDENCE
+ATTR-0258,tool_weight_kg,CAT-13,1.6 kg | 1.98 kg | 4.5 kg,VERIFIED_EVIDENCE
+ATTR-0259,duty_grade,CAT-13,Home / DIY | Semi-Professional | Heavy-Duty Industrial,VERIFIED_EVIDENCE
+ATTR-0260,compatible_vehicle_make,CAT-14,Toyota | Suzuki | Hyundai | BYD | Isuzu,VERIFIED_EVIDENCE
+ATTR-0261,compatible_vehicle_model,CAT-14,Corolla | Vitz / Yaris | Hilux / Revo | Land Cruiser | RAV4,VERIFIED_EVIDENCE
+ATTR-0262,compatible_model_year_range,CAT-14,2005-2019 | 2018-2021 | 2022-2025,VERIFIED_EVIDENCE
+ATTR-0263,compatible_engine_or_trim,CAT-14,1.3L 2NZ-FE | 1.2L K12M | 2.4L 2GD-FTV D-4D | EV Electric,VERIFIED_EVIDENCE
+ATTR-0264,chassis_or_vin_code_prefix,CAT-14,NZE121 | NCP90 | GUN125 | VDJ200,VERIFIED_EVIDENCE
+ATTR-0265,vehicle_category_type,CAT-14,Passenger Car | SUV / 4x4 | Pickup / Light Truck | Minibus / Van | Electric Vehicle (EV),VERIFIED_EVIDENCE
+ATTR-0266,part_provenance_grade,CAT-14,Genuine OE | OEM | Aftermarket Direct-Fit | Performance Upgrade,VERIFIED_EVIDENCE
+ATTR-0267,oem_or_interchange_part_number,CAT-14,13753-54260 | 04465-02220 | 90915-YZZD2,VERIFIED_EVIDENCE
+ATTR-0268,placement_on_vehicle,CAT-14,Front | Rear | Front Left (Driver) | Front Right (Passenger) | Left & Right Pair,VERIFIED_EVIDENCE
+ATTR-0269,fitment_type,CAT-14,Direct Vehicle-Specific Fit | Universal Fit | Semi-Universal (Trim-to-Fit),VERIFIED_EVIDENCE
+ATTR-0270,tire_section_width_mm,CAT-14,185 mm | 195 mm | 205 mm | 265 mm,VERIFIED_EVIDENCE
+ATTR-0271,tire_aspect_ratio_pct,CAT-14,55 | 60 | 65 | 70,VERIFIED_EVIDENCE
+ATTR-0272,rim_diameter_inches,CAT-14,14 in | 15 in | 16 in | 17 in | 18 in,VERIFIED_EVIDENCE
+ATTR-0273,tire_load_index,CAT-14,88 | 91 | 95 | 112,VERIFIED_EVIDENCE
+ATTR-0274,tire_speed_rating,CAT-14,S | T | H | V | W,VERIFIED_EVIDENCE
+ATTR-0275,tire_construction_and_tread_type,CAT-14,Radial All-Season (H/T) | Radial All-Terrain (A/T) | Radial Mud-Terrain (M/T) | Commercial C-Rated,VERIFIED_EVIDENCE
+ATTR-0276,wheel_pcd_bolt_pattern,CAT-14,4x100 | 5x100 | 5x114.3 | 6x139.7,VERIFIED_EVIDENCE
+ATTR-0277,bulb_socket_base_code,CAT-14,H4 | H7 | H11 | 9005 / HB3 | T10 / W5W,VERIFIED_EVIDENCE
+ATTR-0278,operating_dc_voltage_v,CAT-14,12V DC | 24V DC (Truck/Bus) | 12V/24V Dual,VERIFIED_EVIDENCE
+ATTR-0279,wiper_blade_length_in,CAT-14,16 in | 18 in | 22 in | 24 in,VERIFIED_EVIDENCE
+ATTR-0280,screen_or_video_resolution,CAT-14,1080p Full HD | 1296p Super HD | 2K QHD | 4K UHD,VERIFIED_EVIDENCE
+ATTR-0281,connectivity_interface,CAT-14,Bluetooth | Wi-Fi | OBD-II 16-Pin | USB | Android Auto / Apple CarPlay,VERIFIED_EVIDENCE
+ATTR-0282,dot_manufacture_year,CAT-14,2024 | 2025 | 2026,VERIFIED_EVIDENCE
+ATTR-0283,helmet_size,CAT-14,S (55-56 cm) | M (57-58 cm) | L (59-60 cm) | XL (61-62 cm),VERIFIED_EVIDENCE
+ATTR-0284,helmet_safety_certification,CAT-14,ECE 22.06 | ECE 22.05 | DOT FMVSS 218 | Unverified / Not Stated,VERIFIED_EVIDENCE
+ATTR-0285,sport_type,CAT-15,strength_training | cardio_running | yoga_pilates | football_soccer | basketball,VERIFIED_EVIDENCE
+ATTR-0286,equipment_size,CAT-15,5 kg | 10 kg | 20 kg | Size 5 (Football) | Size 7 (Basketball),VERIFIED_EVIDENCE
+ATTR-0287,usage_environment_and_grade,CAT-15,home_fitness | commercial_gym | indoor_court | outdoor_field | trail_mountain,VERIFIED_EVIDENCE
+ATTR-0288,product_net_weight_kg,CAT-15,2.5 kg | 10 kg | 14.5 kg (Bicycle) | 85 kg (Treadmill),VERIFIED_EVIDENCE
+ATTR-0289,max_user_load_capacity_kg,CAT-15,120 kg | 150 kg | 180 kg,VERIFIED_EVIDENCE
+ATTR-0290,max_total_structural_load_kg,CAT-15,250 kg (Bench: user + barbell) | 300 kg (Olympic barbell rating),VERIFIED_EVIDENCE
+ATTR-0291,assembled_dimensions_cm,CAT-15,173 × 60 × 0.8 cm (Yoga Mat) | 210 × 150 × 130 cm (2P Tent) | 180 × 85 × 140 cm (Treadmill),VERIFIED_EVIDENCE
+ATTR-0292,foldable_or_collapsible,CAT-15,True | False,VERIFIED_EVIDENCE
+ATTR-0293,motor_power_hp,CAT-15,2.5 HP | 3.5 HP | 4.0 HP,VERIFIED_EVIDENCE
+ATTR-0294,electrical_voltage_frequency,CAT-15,"220-240V AC, 50Hz (Type C/E/F/L compatible) | Manual / Non-electric",VERIFIED_EVIDENCE
+ATTR-0295,max_speed_kmh_and_incline_pct,CAT-15,"Max 18 km/h, 15% motorized incline | Max 20 km/h, 12 levels",VERIFIED_EVIDENCE
+ATTR-0296,adjustable_weight_mechanism,CAT-15,fixed | spinlock_plate_adjustable | selectorized_dial,VERIFIED_EVIDENCE
+ATTR-0297,bar_sleeve_diameter_mm,CAT-15,25 mm (Standard) | 28 mm (Standard) | 50 mm (Olympic),VERIFIED_EVIDENCE
+ATTR-0298,resistance_level_or_system,CAT-15,Light (5-10 kg) | Medium (10-20 kg) | Heavy (20-35 kg) | Magnetic 16-Level,VERIFIED_EVIDENCE
+ATTR-0299,mat_thickness_mm,CAT-15,4 mm | 6 mm | 8 mm | 10 mm,VERIFIED_EVIDENCE
+ATTR-0300,inflation_pressure_or_valve_type,CAT-15,8.5–15.6 PSI (Football) | 7–9 PSI (Basketball) | Presta & Schrader Dual Valve,VERIFIED_EVIDENCE
+ATTR-0301,bicycle_wheel_size_in,CAT-15,20 in | 24 in | 26 in | 27.5 in | 29 in,VERIFIED_EVIDENCE
+ATTR-0302,bicycle_speed_and_brake_type,CAT-15,"21-Speed, Mechanical Disc Brake | 24-Speed, Hydraulic Disc Brake | Single-Speed, V-Brake",VERIFIED_EVIDENCE
+ATTR-0303,weather_or_temperature_rating,CAT-15,2000 mm Waterproof Flysheet (3-Season) | Comfort 5°C to 15°C (Highland Night),VERIFIED_EVIDENCE
+ATTR-0304,safety_standard_certification,CAT-15,EN ISO 20957-6 (Class H) | EN ISO 20957-6 (Class S) | EN ISO 20957-4 | CE EN 1078 | CPSC 16 CFR 1203,VERIFIED_EVIDENCE
+ATTR-0305,piece_count_in_pack,CAT-15,1 | 2 | 5 | 12,VERIFIED_EVIDENCE
+ATTR-0306,hydration_capacity_ml,CAT-15,500 mL | 750 mL | 1000 mL | 2000 mL,VERIFIED_EVIDENCE
+ATTR-0307,entertainment_type,CAT-16,Building Blocks | Dolls & Plush | Action Figures | Educational & STEM | RC & Vehicles,VERIFIED_EVIDENCE
+ATTR-0308,recommended_age_range,CAT-16,0–12 Months | 1–2 Years | 3–5 Years | 6–8 Years | 9–12 Years,VERIFIED_EVIDENCE
+ATTR-0309,min_age_months,CAT-16,0 | 12 | 36 | 72 | 96,VERIFIED_EVIDENCE
+ATTR-0310,choking_hazard_small_parts,CAT-16,True | False,VERIFIED_EVIDENCE
+ATTR-0311,toy_safety_standard,CAT-16,EN 71-1/2/3 | ASTM F963 | ISO 8124 | CE Marked | Unverified / Not Declared,VERIFIED_EVIDENCE
+ATTR-0312,player_count_range,CAT-16,1 Player | 2 Players | 2–4 Players | 2–8 Players,VERIFIED_EVIDENCE
+ATTR-0313,play_duration_minutes,CAT-16,15–30 min | 30–60 min | 60+ min,VERIFIED_EVIDENCE
+ATTR-0314,batteries_included,CAT-16,True | False,VERIFIED_EVIDENCE
+ATTR-0315,wireless_connectivity,CAT-16,2.4 GHz RF | Bluetooth | Wi-Fi | USB-C Wired | HDMI,VERIFIED_EVIDENCE
+ATTR-0316,console_platform,CAT-16,PlayStation 5 | PlayStation 4 | Xbox Series X/S | Xbox One | Xbox 360,VERIFIED_EVIDENCE
+ATTR-0317,storage_capacity_gb,CAT-16,64 | 128 | 500 | 512 | 825,VERIFIED_EVIDENCE
+ATTR-0318,media_format,CAT-16,Blu-ray Disc | Game Cartridge | Console with Optical Disc Drive | Digital-Only Console Hardware (No Codes Included),VERIFIED_EVIDENCE
+ATTR-0319,region_code,CAT-16,Region Free / Global | Region 2 (Europe / Middle East / Africa) | Region 1 (North America) | Region 3 (Asia),VERIFIED_EVIDENCE
+ATTR-0320,content_age_rating,CAT-16,PEGI 3 / ESRB E | PEGI 7 / ESRB E10+ | PEGI 12 / ESRB T | PEGI 16 | PEGI 18 / ESRB M,VERIFIED_EVIDENCE
+ATTR-0321,instrument_amplification,CAT-16,Acoustic | Electric / Amplified | Electro-Acoustic (with Pickup) | Digital / Electronic,VERIFIED_EVIDENCE
+ATTR-0322,string_or_key_count,CAT-16,1 String (Masinko) | 5 Strings (Krar) | 6 Strings (Krar / Guitar) | 10 Strings (Begena) | 4–6 Holes (Washint),VERIFIED_EVIDENCE
+ATTR-0323,language_edition,CAT-16,Amharic | English | Arabic | Language-Independent,VERIFIED_EVIDENCE
+ATTR-0324,max_rider_weight_kg,CAT-16,20 | 30 | 50,VERIFIED_EVIDENCE
+ATTR-0325,dimensions_cm,CAT-16,45 x 20 x 5 cm | 90 x 55 x 48 cm,VERIFIED_EVIDENCE
+ATTR-0326,weight_grams,CAT-16,350 | 1200 | 4500,VERIFIED_EVIDENCE
+ATTR-0327,product_subtype,CAT-17,Stroller | Car Seat | Baby Carrier | Diaper Bag | Baby Crib,VERIFIED_EVIDENCE
+ATTR-0328,max_child_weight_kg,CAT-17,9 | 13 | 15 | 22 | 36,VERIFIED_EVIDENCE
+ATTR-0329,child_height_range_cm,CAT-17,40–87 cm | 40–105 cm | 76–150 cm | 100–150 cm,VERIFIED_EVIDENCE
+ATTR-0330,safety_certification,CAT-17,UN R129 (i-Size) | ECE R44/04 | EN 1888-1:2018+A1:2022 | EN 1888-2:2018+A1:2022 | EN 14350:2020,VERIFIED_EVIDENCE
+ATTR-0331,harness_type,CAT-17,5-Point Harness | 3-Point Harness | Vehicle 3-Point Seatbelt (Booster),VERIFIED_EVIDENCE
+ATTR-0332,isofix_installation,CAT-17,ISOFIX + Support Leg | ISOFIX + Top Tether | 3-Point Vehicle Belt Only | ISOFIX or 3-Point Belt,VERIFIED_EVIDENCE
+ATTR-0333,car_seat_orientation,CAT-17,Rear-Facing Only | Rear & Forward-Facing (Convertible) | 360° Swivel Convertible | Forward-Facing Booster,VERIFIED_EVIDENCE
+ATTR-0334,bpa_phthalate_free,CAT-17,True,VERIFIED_EVIDENCE
+ATTR-0335,bottle_capacity_ml,CAT-17,120 | 150 | 240 | 260 | 330,VERIFIED_EVIDENCE
+ATTR-0336,teat_flow_rate,CAT-17,Slow Flow (0M+) | Medium Flow (3M+) | Fast Flow (6M+) | Variable Flow,VERIFIED_EVIDENCE
+ATTR-0337,bottle_slots_capacity,CAT-17,1 | 2 | 4 | 6,VERIFIED_EVIDENCE
+ATTR-0338,power_supply_voltage,CAT-17,220–240V AC / 50Hz (Ethiopia Standard) | USB 5V | Rechargeable Battery + 220V Adapter | Non-Electric,VERIFIED_EVIDENCE
+ATTR-0339,recline_positions,CAT-17,3 | 4 | 5,VERIFIED_EVIDENCE
+ATTR-0340,gate_width_range_cm,CAT-17,75–85 cm | 75–105 cm (with extension),VERIFIED_EVIDENCE
+ATTR-0341,monitor_connectivity,CAT-17,2.4GHz FHSS Non-WiFi | Wi-Fi App-Enabled | Dual FHSS + Wi-Fi | DECT Audio Only,VERIFIED_EVIDENCE
+ATTR-0342,non_consumable_verification,CAT-17,True,VERIFIED_EVIDENCE
+ATTR-0343,book_field_genre,CAT-18,Fiction & Novels | Science & Engineering | Medicine & Health | Business & Finance | Ethiopian School Curriculum,VERIFIED_EVIDENCE
+ATTR-0344,publication_language,CAT-18,Amharic (AM) | Afaan Oromo (OM) | Tigrigna (TI) | English (EN) | Arabic (AR),VERIFIED_EVIDENCE
+ATTR-0345,book_author,CAT-18,James Stewart | Ray Dalio | J.D. Salinger | FDRE Ministry of Education,VERIFIED_EVIDENCE
+ATTR-0346,size_by_type,CAT-18,A4 (210 x 297 mm) | A5 (148 x 210 mm) | A3 (297 x 420 mm) | B5 (176 x 250 mm) | 0.5 mm Tip,VERIFIED_EVIDENCE
+ATTR-0347,isbn_13,CAT-18,978-99944-2-020-9 | 978-99944-2-240-1,VERIFIED_EVIDENCE
+ATTR-0348,isbn_10_legacy,CAT-18,Pre-2007 10-digit ISBN validated via modulo-11 check digit (0-9 or X),VERIFIED_EVIDENCE
+ATTR-0349,publisher_name,CAT-18,FDRE Ministry of Education | Pearson Education Limited | Wollega University Press,VERIFIED_EVIDENCE
+ATTR-0350,edition_and_year,CAT-18,1st Edition (2002 E.C.) | 7th Edition | 10th Edition | 12th Edition,VERIFIED_EVIDENCE
+ATTR-0351,binding_type,CAT-18,Paperback | Hardcover | Spiral Bound | Saddle-Stitched | Board Book (Children),VERIFIED_EVIDENCE
+ATTR-0352,page_or_sheet_count,CAT-18,50 Leaves (Exercise Book) | 100 Leaves | 320 Pages | 500 Sheets (1 Ream),VERIFIED_EVIDENCE
+ATTR-0353,academic_grade_level,CAT-18,Grades 1-4 | Grade 5 | Grade 6 | Grades 7-8 | Grade 9,VERIFIED_EVIDENCE
+ATTR-0354,paper_weight_gsm,CAT-18,70 gsm | 80 gsm | 100 gsm | 140 gsm (Kraft Paper),VERIFIED_EVIDENCE
+ATTR-0355,paper_ruling_type,CAT-18,Single Line (Ruled) | Squared / Grid (Math) | Blank / Unruled | Dotted | Daily / Weekly Planner,VERIFIED_EVIDENCE
+ATTR-0356,ink_or_lead_color,CAT-18,Blue | Black | Red | Green | Assorted Multi-Color,VERIFIED_EVIDENCE
+ATTR-0357,tip_or_lead_size_mm,CAT-18,0.5 mm (Fine) | 0.7 mm (Medium) | 1.0 mm (Medium Ballpoint) | 2.0-5.0 mm (Chisel Highlighter),VERIFIED_EVIDENCE
+ATTR-0358,pencil_hardness_grade,CAT-18,HB | 2B | 4B | 2H | Assorted Sketching Set (2H-6B),VERIFIED_EVIDENCE
+ATTR-0359,pack_quantity,CAT-18,1 Piece | Pack of 10 | Pack of 12 (Dozen) | Box of 50 | 5 Reams (Carton),VERIFIED_EVIDENCE
+ATTR-0360,marker_ink_type,CAT-18,Dry-Erase Whiteboard (Low-Odor) | Permanent | Washable Water-Based (Kids) | Fluorescent Highlighter,VERIFIED_EVIDENCE
+ATTR-0361,binder_ring_or_spine_spec,CAT-18,2-Ring / 50 mm Spine (A4) | 4-Ring / 75 mm Lever-Arch (A4),VERIFIED_EVIDENCE
+ATTR-0362,staple_pin_compatibility,CAT-18,No. 10 (Mini) | 24/6 (Standard) | 26/6 (Standard) | 23/13 (Heavy Duty),VERIFIED_EVIDENCE
+ATTR-0363,sheet_capacity,CAT-18,12 Sheets (Paper Cutter) | 20 Sheets (Standard Stapler) | 30 Sheets (2-Hole Punch) | 500 Sheets (75 mm Lever-Arch),VERIFIED_EVIDENCE
+ATTR-0364,calculator_function_tier,CAT-18,Scientific Non-Programmable | 552 Functions | Natural Textbook Display (Casio fx-991EX) | Desktop 12-Digit Business,VERIFIED_EVIDENCE
+ATTR-0365,calculator_power_source,CAT-18,Two-Way (Solar + Button Battery) | AAA Battery | Button Cell Only,VERIFIED_EVIDENCE
+ATTR-0366,board_surface_and_magnetic,CAT-18,Magnetic Dry-Erase Melamine/Steel | Non-Magnetic Dry-Erase | Cork Pinboard,VERIFIED_EVIDENCE
+ATTR-0367,stationery_body_material,CAT-18,Polypropylene (PP) | Stainless Steel Blade | Aluminum Frame | PU Leatherette | Canvas / Fabric,VERIFIED_EVIDENCE
+ATTR-0368,calendar_system,CAT-18,Ethiopian Calendar (E.C.) | Gregorian Calendar (G.C.) | Dual Ethiopian & Gregorian | Undated,VERIFIED_EVIDENCE
+ATTR-0369,occasion,CAT-20,Wedding (ሰርግ) | Birthday (ልደት) | Graduation (ምረቃ) | Enkutatash (እንቁጣጣሽ) | Genna / Ethiopian Christmas (ገና),VERIFIED_EVIDENCE
+ATTR-0370,recipient,CAT-20,For Her | For Him | Couples / Bride & Groom | Kids | Parents (Mother / Father),VERIFIED_EVIDENCE
+ATTR-0371,gift_occasion_type,CAT-20,Gift Box | Gift Bag | Wrapping Paper | Ribbon / Bow | Greeting Card,VERIFIED_EVIDENCE
+ATTR-0372,color_and_theme,CAT-20,Gold & White | Ethiopian Flag Tricolor | Pastel Pink | Royal Blue | Kraft Brown,VERIFIED_EVIDENCE
+ATTR-0373,size_tier,CAT-20,Mini / Ring Size | Small | Medium | Large | Extra Large,VERIFIED_EVIDENCE
+ATTR-0374,printed_language,CAT-20,Amharic (አማርኛ) | Arabic (العربية) | English | Afaan Oromo | Tigrinya,VERIFIED_EVIDENCE
+ATTR-0375,envelope_included,CAT-20,True | False,VERIFIED_EVIDENCE
+ATTR-0376,pre_inscribed_message,CAT-20,Happy Birthday | Melkam Addis Amet (መልካም አዲስ ዓመት) | Eid Mubarak (عيد مبارك) | Congratulations Graduate | Blank (Ready for DIY),VERIFIED_EVIDENCE
+ATTR-0377,balloon_inflated_size_inch,CAT-20,5 | 10 | 12 | 18 | 32,VERIFIED_EVIDENCE
+ATTR-0378,balloon_inflation_method,CAT-20,Air Pump / Hand Pump Only | Air or Buyer-Sourced Helium (No Gas Cylinder Included),VERIFIED_EVIDENCE
+ATTR-0379,food_contact_safe,CAT-20,True | False,VERIFIED_EVIDENCE
+ATTR-0380,guest_serving_count,CAT-20,8 | 12 | 16 | 24 | 50,VERIFIED_EVIDENCE
+ATTR-0381,included_components_manifest,CAT-20,"[{""item"": ""Rigid Gift Box"", ""dept"": ""CAT-20""}, {""item"": ""Ceramic Mug"", ""dept"": ""CAT-12""}, {""item"": ""Hardcover Notebook"", ""dept"": ""CAT-18""}]",VERIFIED_EVIDENCE
+ATTR-0382,exclusion_compliance_verified,CAT-20,True,VERIFIED_EVIDENCE
+ATTR-0383,cultural_origin_region,CAT-20,Lalibela Style | Axumite Motif | Harar Basketry | Gondar Style | Shiro Meda / Addis Ababa Craft,VERIFIED_EVIDENCE
+ATTR-0384,handmade_craft_indicator,CAT-20,True | False,VERIFIED_EVIDENCE
+ATTR-0385,choking_and_age_warning,CAT-20,CHOKING HAZARD: Children under 8 years can choke or suffocate on uninflated or broken balloons. Adult supervision required.,VERIFIED_EVIDENCE
+ATTR-0386,gift_ready_presentation,CAT-20,True | False,VERIFIED_EVIDENCE
+ATTR-0387,reusable_or_disposable,CAT-20,Disposable | Reusable | Keepsake / Permanent,VERIFIED_EVIDENCE
+ATTR-0388,item_net_weight_g,CAT-20,50 | 180 | 450 | 1200,VERIFIED_EVIDENCE

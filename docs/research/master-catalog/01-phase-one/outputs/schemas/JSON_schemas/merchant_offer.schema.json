@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mutaz Merchant Offer Schema",
+  "type": "object",
+  "required": [
+    "offer_id",
+    "merchant_id",
+    "store_id",
+    "master_product_id",
+    "variant_id",
+    "merchant_sku",
+    "condition_id",
+    "price",
+    "currency",
+    "stock_locations",
+    "status",
+    "is_synthetic_example"
+  ],
+  "properties": {
+    "offer_id": {
+      "type": "string"
+    },
+    "merchant_id": {
+      "type": "string"
+    },
+    "store_id": {
+      "type": "string"
+    },
+    "master_product_id": {
+      "type": "string"
+    },
+    "variant_id": {
+      "type": "string"
+    },
+    "merchant_sku": {
+      "type": "string"
+    },
+    "condition_id": {
+      "type": "string",
+      "enum": [
+        "CND-01",
+        "CND-02"
+      ]
+    },
+    "price": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "ETB",
+        "USD"
+      ]
+    },
+    "stock_locations": {
+      "type": "array"
+    },
+    "status": {
+      "type": "string"
+    },
+    "is_synthetic_example": {
+      "type": "boolean"
+    }
+  }
+}

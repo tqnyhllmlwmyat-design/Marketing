@@ -1,0 +1,557 @@
+{
+  "project": "Mutaz Multi-Vendor E-Commerce Marketplace (Ethiopia)",
+  "project_ar": "مشروع معتز — السوق الإلكتروني متعدد التجار في إثيوبيا",
+  "status": "APPROVED_BASELINE_EXTRACT",
+  "snapshot": {
+    "repository": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+    "branch": "main",
+    "commit": "86daa2e6192f9683beae770151e75e376547ae4e",
+    "verified_date": "2026-12-01",
+    "source_manifest_verified": true,
+    "verified_files_count": 5
+  },
+  "product_acceptance_rules": [
+    "Physical products capable of being sold, stored, and shipped",
+    "Non-food and non-pharmaceutical",
+    "No expiration date required",
+    "No refrigeration or exceptional storage conditions required",
+    "Rules apply at Product Type level and actual product attributes, not only Department level"
+  ],
+  "approved_departments": [
+    {
+      "id": "CAT-01",
+      "ar": "الهواتف والأجهزة اللوحية",
+      "en": "Mobiles & Tablets",
+      "am": "ሞባይል ስልኮች እና ታብሌቶች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "التخزين",
+        "RAM",
+        "نظام التشغيل"
+      ]
+    },
+    {
+      "id": "CAT-02",
+      "ar": "الحواسيب وتقنية المعلومات",
+      "en": "Computers & IT",
+      "am": "ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "المعالج",
+        "RAM",
+        "التخزين",
+        "كرت الشاشة"
+      ]
+    },
+    {
+      "id": "CAT-03",
+      "ar": "الإلكترونيات",
+      "en": "Electronics",
+      "am": "ኤሌክትሮኒክስ",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "الدقة",
+        "الحجم",
+        "الاتصال"
+      ]
+    },
+    {
+      "id": "CAT-04",
+      "ar": "الأجهزة المنزلية",
+      "en": "Home Appliances",
+      "am": "የቤት ዕቃዎች (ኤሌክትሪክ)",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "السعة",
+        "القدرة"
+      ]
+    },
+    {
+      "id": "CAT-05",
+      "ar": "الملابس والأزياء",
+      "en": "Fashion",
+      "am": "ልብሶች እና ፋሽን",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "الجنس",
+        "المقاس",
+        "اللون"
+      ]
+    },
+    {
+      "id": "CAT-06",
+      "ar": "الأحذية",
+      "en": "Footwear",
+      "am": "ጫማዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "الجنس",
+        "المقاس",
+        "اللون"
+      ]
+    },
+    {
+      "id": "CAT-07",
+      "ar": "الحقائب ومستلزمات السفر",
+      "en": "Bags & Luggage",
+      "am": "ቦርሳዎች እና የጉዞ ዕቃዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "الحجم",
+        "اللون"
+      ]
+    },
+    {
+      "id": "CAT-08",
+      "ar": "الساعات والمجوهرات",
+      "en": "Watches & Jewelry",
+      "am": "ሰዓቶች እና ጌጣጌጦች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "الجنس",
+        "الخامة"
+      ]
+    },
+    {
+      "id": "CAT-09",
+      "ar": "الإكسسوارات الشخصية",
+      "en": "Personal Accessories",
+      "am": "የግል መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "اللون",
+        "الخامة"
+      ]
+    },
+    {
+      "id": "CAT-10",
+      "ar": "الأثاث",
+      "en": "Furniture",
+      "am": "የቤት ዕቃዎች (ፈርኒቸር)",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "الخامة",
+        "الأبعاد",
+        "اللون"
+      ]
+    },
+    {
+      "id": "CAT-11",
+      "ar": "المفروشات والمنسوجات المنزلية",
+      "en": "Home Textiles",
+      "am": "የቤት ጨርቃጨርቅ እና ምንጣፎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "المقاس",
+        "اللون",
+        "الخامة"
+      ]
+    },
+    {
+      "id": "CAT-12",
+      "ar": "الأدوات المنزلية والمطبخ",
+      "en": "Home & Kitchen",
+      "am": "የቤት እና የኩሽና ዕቃዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "الخامة",
+        "السعة"
+      ]
+    },
+    {
+      "id": "CAT-13",
+      "ar": "الأدوات والمعدات",
+      "en": "Tools & Equipment",
+      "am": "መሳሪያዎች እና መገልገያዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "القدرة",
+        "الاستخدام"
+      ]
+    },
+    {
+      "id": "CAT-14",
+      "ar": "السيارات وملحقاتها",
+      "en": "Automotive",
+      "am": "መኪኖች እና መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "ماركة السيارة",
+        "الموديل",
+        "سنة الصنع"
+      ]
+    },
+    {
+      "id": "CAT-15",
+      "ar": "الرياضة واللياقة البدنية",
+      "en": "Sports & Fitness",
+      "am": "ስፖርት እና የአካል ብቃት",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "نوع الرياضة",
+        "المقاس",
+        "الاستخدام"
+      ]
+    },
+    {
+      "id": "CAT-16",
+      "ar": "الألعاب والترفيه",
+      "en": "Toys & Entertainment",
+      "am": "መጫወቻዎች እና መዝናኛ",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "العمر المناسب"
+      ]
+    },
+    {
+      "id": "CAT-17",
+      "ar": "الأمومة والطفولة",
+      "en": "Mother & Baby",
+      "am": "እናቶች እና ሕፃናት",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "العمر",
+        "المقاس"
+      ]
+    },
+    {
+      "id": "CAT-18",
+      "ar": "الكتب والقرطاسية",
+      "en": "Books & Stationery",
+      "am": "መጻሕፍት እና የጽሕፈት መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "المجال",
+        "اللغة",
+        "المؤلف",
+        "المقاس حسب النوع"
+      ]
+    },
+    {
+      "id": "CAT-19",
+      "ar": "أدوات العناية الشخصية",
+      "en": "Personal Care Tools",
+      "am": "የግል እንክብካቤ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "النوع",
+        "الاستخدام",
+        "مصدر الطاقة"
+      ]
+    },
+    {
+      "id": "CAT-20",
+      "ar": "الهدايا والمناسبات",
+      "en": "Gifts & Occasions",
+      "am": "ስጦታዎች እና አጋጣሚዎች",
+      "am_status": "needs_native_review",
+      "specialized_filters_ar": [
+        "المناسبة",
+        "المستفيد",
+        "النوع"
+      ]
+    }
+  ],
+  "excluded_groups_13": [
+    {
+      "id": "EX-01",
+      "ar": "الأغذية والمشروبات",
+      "en": "Food & Beverages"
+    },
+    {
+      "id": "EX-02",
+      "ar": "الأدوية والعقاقير",
+      "en": "Medicines & Pharmaceuticals"
+    },
+    {
+      "id": "EX-03",
+      "ar": "المكملات الغذائية",
+      "en": "Dietary Supplements"
+    },
+    {
+      "id": "EX-04",
+      "ar": "العطور ومستحضرات التجميل",
+      "en": "Perfumes & Cosmetics"
+    },
+    {
+      "id": "EX-05",
+      "ar": "الزيوت والسوائل الصناعية",
+      "en": "Industrial Oils & Fluids"
+    },
+    {
+      "id": "EX-06",
+      "ar": "المنظفات الكيميائية",
+      "en": "Chemical Cleaners & Detergents"
+    },
+    {
+      "id": "EX-07",
+      "ar": "الأعلاف وأغذية الحيوانات",
+      "en": "Animal Feed & Pet Food"
+    },
+    {
+      "id": "EX-08",
+      "ar": "البذور والنباتات الحية",
+      "en": "Seeds & Live Plants"
+    },
+    {
+      "id": "EX-09",
+      "ar": "المواد اللاصقة والدهانات",
+      "en": "Adhesives & Paints"
+    },
+    {
+      "id": "EX-10",
+      "ar": "المستلزمات الطبية",
+      "en": "Medical Supplies & Devices"
+    },
+    {
+      "id": "EX-11",
+      "ar": "المنتجات الرقمية",
+      "en": "Digital Products"
+    },
+    {
+      "id": "EX-12",
+      "ar": "الخدمات والاشتراكات",
+      "en": "Services & Subscriptions"
+    },
+    {
+      "id": "EX-13",
+      "ar": "المواد الخطرة والمحظورة",
+      "en": "Hazardous & Prohibited Materials"
+    }
+  ],
+  "taxonomy_levels": {
+    "level_1": "Department (Required, Central)",
+    "level_2": "Category (Required, Central)",
+    "level_3": "Subcategory (Optional when necessary, Central)",
+    "level_4": "FORBIDDEN (Cancelled)",
+    "product_type": "Internal unified entity (NOT a 4th navigation level)"
+  },
+  "organization_methods_6": [
+    "Hierarchical Classification",
+    "Controlled Tags",
+    "Faceted Classification",
+    "Collections",
+    "Keywords",
+    "Automatic Synonyms"
+  ],
+  "languages_3": [
+    {
+      "code": "AM",
+      "name_ar": "الأمهرية",
+      "native": "አማርኛ",
+      "direction": "LTR",
+      "default": true
+    },
+    {
+      "code": "AR",
+      "name_ar": "العربية",
+      "native": "العربية",
+      "direction": "RTL",
+      "default": false
+    },
+    {
+      "code": "EN",
+      "name_ar": "الإنجليزية",
+      "native": "English",
+      "direction": "LTR",
+      "default": false
+    }
+  ],
+  "currencies_2": [
+    {
+      "code": "ETB",
+      "name_ar": "البر الإثيوبي",
+      "name_en": "Ethiopian Birr",
+      "symbol": "Br",
+      "default": true,
+      "payment_settlement_status": "APPROVED_FUNCTIONALLY_CONDITIONED_LEGALLY"
+    },
+    {
+      "code": "USD",
+      "name_ar": "الدولار الأمريكي",
+      "name_en": "US Dollar",
+      "symbol": "$",
+      "default": false,
+      "payment_settlement_status": "APPROVED_FUNCTIONALLY_CONDITIONED_LEGALLY"
+    }
+  ],
+  "general_filters_6": [
+    "التصنيف",
+    "العلامة التجارية",
+    "السعر",
+    "التقييم",
+    "حالة المنتج (جديد/مستعمل)",
+    "الموقع الجغرافي (الإقليم والمدينة)"
+  ],
+  "product_sort_options_6": [
+    "Relevance",
+    "Best Selling",
+    "Newest",
+    "Top Rated",
+    "Price: Low to High",
+    "Price: High to Low"
+  ],
+  "category_sort_options_3": [
+    "Admin Order (Default)",
+    "Most Popular",
+    "Alphabetical"
+  ],
+  "filter_tools_11": [
+    "Single Select",
+    "Multi Select",
+    "Numeric Range",
+    "Price Range",
+    "Color Selector",
+    "Size Selector",
+    "Rating Selector",
+    "Location Selector",
+    "Searchable Lists",
+    "Hierarchical & Dependent Filters",
+    "Boolean Filter"
+  ],
+  "search_mechanisms_18": [
+    "Product Name",
+    "Brand",
+    "Department & Category",
+    "Product Type",
+    "Attributes & Specifications",
+    "Price",
+    "Model",
+    "Commercial Identifiers",
+    "Merchant/Store Name",
+    "Geographic Location",
+    "Tags & Usage",
+    "Compatibility",
+    "Collections",
+    "Keywords",
+    "Multi-condition Search",
+    "Automatic Synonyms",
+    "Typo Handling",
+    "Trilingual Search (AR/AM/EN)"
+  ],
+  "functional_engines_7": [
+    "Taxonomy Engine",
+    "Attribute Engine",
+    "Faceting Engine",
+    "Sorting Engine",
+    "Compatibility Engine",
+    "Ranking Engine",
+    "Indexing Engine"
+  ],
+  "mdm_elements_25": [
+    "Departments",
+    "Categories",
+    "Product Types",
+    "Brands",
+    "Manufacturers",
+    "Models",
+    "Product Names",
+    "Attributes",
+    "Attribute Values",
+    "Variants",
+    "Colors",
+    "Sizes",
+    "Materials",
+    "Measurement Units",
+    "Selling Units",
+    "Tags",
+    "Collections",
+    "Keywords",
+    "Synonyms",
+    "Filters",
+    "Sort Criteria",
+    "Product Conditions",
+    "Countries of Origin",
+    "Compatibility Standards",
+    "Commercial Identifiers"
+  ],
+  "accounts_and_rbac": {
+    "account_types_4": [
+      "Guest",
+      "Customer",
+      "Merchant",
+      "Administration"
+    ],
+    "merchant_types_3": [
+      "Individual",
+      "Establishment",
+      "Company"
+    ],
+    "commercial_roles_5": [
+      "Retailer",
+      "Wholesaler",
+      "Distributor",
+      "Agent",
+      "Manufacturer"
+    ],
+    "auth_methods_4": [
+      "Phone",
+      "Email",
+      "Google",
+      "Apple"
+    ],
+    "store_roles_7": [
+      "Store Owner",
+      "Store Manager",
+      "Products Officer",
+      "Inventory Officer",
+      "Orders Officer",
+      "Finance Officer",
+      "Customer Service"
+    ],
+    "admin_roles_8": [
+      "Top Management",
+      "Merchant Management",
+      "Product Management",
+      "Financial Management",
+      "Orders & Delivery Management",
+      "Dispute Management",
+      "Marketing Management",
+      "Technical Support"
+    ],
+    "account_statuses_6": [
+      "Active",
+      "Unverified",
+      "Under Review",
+      "Suspended",
+      "Banned",
+      "Closed"
+    ],
+    "verification_levels_4": [
+      "Customer",
+      "Individual Merchant",
+      "Establishment",
+      "Company"
+    ],
+    "customer_menu_9": [
+      "My Orders",
+      "Wishlist",
+      "My Addresses",
+      "Payment Methods",
+      "Notifications",
+      "Settings",
+      "Help & Support",
+      "Become a Seller",
+      "Logout"
+    ]
+  },
+  "deferred_or_excluded_features": [
+    "23 Future Departments",
+    "AI/Smart Classification",
+    "Semantic / Vector Search",
+    "Recommendation Engine",
+    "Guest Checkout / Purchasing without Registration",
+    "Merchant-Specific Private Categories",
+    "Random/Uncontrolled Tags",
+    "Mandatory 4th Taxonomy Level"
+  ]
+}
