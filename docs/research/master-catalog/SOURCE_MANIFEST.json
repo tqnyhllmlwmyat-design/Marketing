@@ -1,0 +1,51 @@
+{
+  "doc": "DOC-0016",
+  "status": "READING_GUIDE_PROPOSED",
+  "date": "2026-12-06",
+  "base_develop": "8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c",
+  "stable_main": "86daa2e6192f9683beae770151e75e376547ae4e",
+  "verification": "Local ZIP CRC and SHA-256 manifest checks; manifest itself excluded. No raw output or prompt uploaded in this batch.",
+  "packages": [
+    {
+      "name": "MUTAZ_MASTER_CATALOG.zip",
+      "files": 357,
+      "uncompressed_bytes": 7178988,
+      "verified": 356,
+      "sha256": "caff81f6885a440d5299f1ae6ec3f6d3c3363fc028040c3f1010e06de86ab732",
+      "status": "PROPOSED_RESEARCH_DRAFT"
+    },
+    {
+      "name": "MUTAZ_MASTER_CATALOG_PHASE2_REVIEW_CANDIDATE.zip",
+      "files": 404,
+      "uncompressed_bytes": 8842743,
+      "verified": 403,
+      "sha256": "bddbe5596f0d5654b226dc80d8bb755a58a759293e5f32ccca9025af54986cb0",
+      "status": "PHASE2_REVIEW_CANDIDATE"
+    },
+    {
+      "name": "MUTAZ_MASTER_CATALOG_PHASE3_REVIEW_CANDIDATE.zip",
+      "files": 500,
+      "verified": 499,
+      "status": "PARTIAL_REVIEW_CANDIDATE",
+      "executive_summary_sha256": "e2e32adf95eefd083b8d95a892e73e6a41de964adb3809a615a2ad81859c548e",
+      "sha256": "8591b3f00c4d4f052869fc5a6927efc2d0a0ef112948c404d9e90465ddc146c2",
+      "uncompressed_bytes": 51092304
+    }
+  ],
+  "prompts": [
+    {
+      "path": "Marketing_AI_Research_Kit/MASTER_PROMPT_AR.md",
+      "bytes": 54954,
+      "sha256": "b33ee23956a9d32d51c45edb380f0b532d6891c779856a7499c09364426eed00"
+    },
+    {
+      "path": "MUTAZ_PHASE2_KIT/PHASE2_MASTER_PROMPT_AR.md",
+      "bytes": 52319,
+      "sha256": "0d88666cc00e21dedf02b00ce07d9f92cc6e5a6462199f34a631d9f2a7744452"
+    },
+    {
+      "phase": 3,
+      "source": "Direct assignment in project conversation; no original standalone prompt established"
+    }
+  ]
+}
