@@ -1,0 +1,569 @@
+{
+  "track_id": "track_B5_G",
+  "scope": "Phase 2 Audit — Track B5 (CAT-05 Fashion & CAT-15 Sports & Fitness) + Track G (Trilingual Localization AR/AM/EN Audit)",
+  "working_copy_path": "/working_dir/c_4d9e869dda4434fe/artifacts/file_generation/ttl=63d/intermediate/phase2_work/working_copy/MUTAZ_MASTER_CATALOG",
+  "audit_date": "2026-12-01",
+  "localization_audit_summary": {
+    "amharic_native_review_verification": {
+      "all_amharic_drafts_tagged_needs_native_review": true,
+      "human_native_review_claimed": false,
+      "finding": "Every row containing an am_status column across translations.csv (150/150), departments.csv (20/20), categories.csv (288/288), product_types.csv (351/351), tags.csv (130/130), keywords.csv (32/32), and qa/unverified_translations.csv (150/150) is honestly tagged 'needs_native_review'. However, attribute_definitions.csv (388 rows), colors.csv (17 rows), materials.csv (15 rows), and synonyms.csv (12 rows) lack an 'am_status' column entirely and must have 'am_status=needs_native_review' added.",
+      "geez_script_check": "0 rows with non-empty label_am lack Ge'ez (U+1200–U+137F) characters across departments, categories, product_types, and attribute_definitions."
+    },
+    "file_by_file_audit": [
+      {
+        "file": "common/translations.csv",
+        "total_rows": 150,
+        "entity_types_present": { "department": 20, "tag": 130 },
+        "missing_entity_types": ["category (0/288)", "product_type (0/351)", "attribute_definition (0/388)", "color (0/17)", "material (0/15)"],
+        "missing_translations_count": 116,
+        "missing_translations_detail": "116 of 130 tag rows (all tags outside CAT-01 and CAT-11, including CAT-05 TAG-0034..TAG-0040 and CAT-15 TAG-0099..TAG-0102) have empty ar, am, and en fields.",
+        "duplicate_entity_ids": 0,
+        "conflicts_with_source_tables": 0
+      },
+      {
+        "file": "common/departments.csv",
+        "total_rows": 20,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status": 0 },
+        "duplicate_labels": 0,
+        "status": "PASS_NEEDS_NATIVE_AM_REVIEW"
+      },
+      {
+        "file": "common/categories.csv",
+        "total_rows": 288,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status": 0 },
+        "duplicate_labels": 0,
+        "coverage_gap": "0 of 288 categories are mirrored in common/translations.csv."
+      },
+      {
+        "file": "common/product_types.csv",
+        "total_rows": 351,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status": 0 },
+        "duplicate_labels": 0,
+        "coverage_gap": "0 of 351 product_types are mirrored in common/translations.csv."
+      },
+      {
+        "file": "common/attribute_definitions.csv",
+        "total_rows": 388,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status_column_missing": 388 },
+        "duplicate_labels_detected": {
+          "label_ar_duplicate_groups": 15,
+          "label_am_duplicate_groups": 18,
+          "label_en_duplicate_groups": 8,
+          "notable_examples": [
+            "label_ar 'اللون' shared by ATTR-0003 (color) & ATTR-0102 (color_family); label_am 'ቀለም' shared by ATTR-0003 & ATTR-0097",
+            "label_ar 'الخامة' / label_am 'ቁሳቁስ' / label_en 'Material' shared by ATTR-0004 (material) & ATTR-0172 (primary_material)",
+            "label_ar 'المقاس' / label_am 'መጠን' / label_en 'Size' shared by ATTR-0101 (size_value), ATTR-0218 (size), ATTR-0286 (equipment_size)",
+            "label_ar 'النوع' / label_am 'ዓይነት' / label_en 'Type' shared across 8 distinct department-specific type attributes (ATTR-0042, 0071, 0148, 0171, 0236, 0307, 0327, 0371)",
+            "label_en 'Fabric Weight (GSM)' shared by ATTR-0115 & ATTR-0222",
+            "label_en 'Usage' shared by ATTR-0238 (usage_application) & ATTR-0287 (usage_environment_and_grade)"
+          ]
+        }
+      },
+      {
+        "file": "common/colors.csv",
+        "total_rows": 17,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status_column_missing": 17 },
+        "duplicate_labels": 0
+      },
+      {
+        "file": "common/materials.csv",
+        "total_rows": 15,
+        "missing_fields": { "label_ar": 0, "label_am": 0, "label_en": 0, "am_status_column_missing": 15 },
+        "duplicate_labels": 0
+      },
+      {
+        "file": "common/tags.csv",
+        "total_rows": 130,
+        "missing_fields": { "label_ar": 116, "label_am": 116, "label_en": 116, "am_status": 0 },
+        "missing_departments": ["CAT-02", "CAT-03", "CAT-04", "CAT-05 (7)", "CAT-06", "CAT-07", "CAT-08", "CAT-09", "CAT-10", "CAT-12", "CAT-13", "CAT-14", "CAT-15 (4)", "CAT-16", "CAT-17", "CAT-18", "CAT-19", "CAT-20"],
+        "populated_departments_only": ["CAT-01 (9)", "CAT-11 (5)"]
+      }
+    ],
+    "source_term_preserved_policy": {
+      "rule": "Registered brand names, manufacturer model/part numbers (MPN), technical acronyms, and international standard codes MUST remain verbatim (source_term_preserved) across AR, AM, and EN titles and attribute labels.",
+      "categories": [
+        {
+          "category": "Brands & Sub-Brands",
+          "examples": ["Samsung", "Apple", "TECNO", "Zara", "Adidas", "Nike", "Under Armour", "Umbro", "SHEIN", "Ambassador Garment", "Geez", "Reebok", "York", "Bestway", "Ergendo", "Pro Camp"],
+          "policy": "Keep Latin brand name intact or pair with standard transliteration in search aliases only; never alter official brand spelling."
+        },
+        {
+          "category": "Model Codes & MPNs",
+          "examples": ["Jet300", "FR30z", "T-700", "SM-A556E/DS", "A3290", "CL6"],
+          "policy": "Strictly verbatim across AR/AM/EN master titles."
+        },
+        {
+          "category": "Technical Acronyms, Units & Standards",
+          "examples": ["5G", "RAM", "CPU", "GPU", "USB-C", "HDMI", "Wi-Fi", "Bluetooth", "GTIN", "EAN", "MPN", "SKU", "GSM", "HP", "Hz", "V", "mAh", "Wh", "EVA", "TPE", "PU", "MDF", "BPA", "ISO 3758", "ISO 8559", "ISO 20957", "EN 1078", "CPSC", "OBD2"],
+          "policy": "Preserve technical tokens in Latin/numeric form within AR and AM labels (e.g., 'ذاكرة الوصول العشوائي (RAM)', 'የሞተር ኃይል (HP)')."
+        },
+        {
+          "category": "Ethiopian Cultural Garment Proper Nouns",
+          "examples": ["Habesha Kemis (ሀበሻ ቀሚስ)", "Netela (ነጠላ)", "Gabi (ጋቢ)", "Zuria (ዙርያ)", "Shifon (ሽፎን)", "Kaba (ካባ)", "Shemma (ሸማ)", "Tibeb (ጥበብ)", "Tilfi (ጥልፍ)"],
+          "policy": "Preserve canonical Ethiopian cultural terms via transliteration in EN/AR rather than over-translating into generic 'dress' or 'scarf'."
+        }
+      ]
+    }
+  },
+  "keywords": [
+    {
+      "keyword_id": "KW-000033",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0009",
+      "term_ar": "['هبيشا كميس', 'فستان حبشي', 'فستان إثيوبي تقليدي', 'كميس']",
+      "term_am": "['ሀበሻ ቀሚስ', 'የባህል ቀሚስ', 'የኢትዮጵያ የባህል ልብስ']",
+      "term_en": "['habesha kemis', 'habesha dress', 'ethiopian traditional dress']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000034",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0011",
+      "term_ar": "['نطيلا', 'نتيلا', 'شال قطني إثيوبي']",
+      "term_am": "['ነጠላ', 'የባህል ነጠላ']",
+      "term_en": "['netela', 'netsela', 'ethiopian cotton shawl']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000035",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0011",
+      "term_ar": "['غابي', 'جابي', 'لفافة قطنية سميكة']",
+      "term_am": "['ጋቢ', 'የጥጥ ጋቢ']",
+      "term_en": "['gabi', 'ethiopian gabi wrap', '4-layer cotton wrap']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000036",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-C0004",
+      "term_ar": "['طيبب', 'طلفي', 'شيما', 'فتيل', 'تطريز إثيوبي']",
+      "term_am": "['ጥበብ', 'ጥልፍ', 'ሸማ', 'ፈትል']",
+      "term_en": "['tibeb', 'tilfi', 'shemma', 'fetel', 'ethiopian embroidery']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000037",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0010",
+      "term_ar": "['زي حبشي رجالي', 'كوتا وسوري', 'كابا إثيوبية']",
+      "term_am": "['የወንዶች የባህል ልብስ', 'ኩታና ሱሪ', 'ካባ']",
+      "term_en": "['habesha libs', 'kuta and suri', 'ethiopian kaba', 'ceremonial cape']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000038",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-C0005",
+      "term_ar": "['عباية', 'عباية تركية', 'قفطان', 'جلابية', 'لباس محتشم']",
+      "term_am": "['አባያ', 'ካፍታን', 'ጨዋ ልብስ']",
+      "term_en": "['abaya', 'turkish abaya', 'kaftan', 'jalabiya', 'modest dress']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000039",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0003",
+      "term_ar": "['بدلة رجالية', 'بليزر', 'بدلة رسمية', 'أمباسادور']",
+      "term_am": "['የወንዶች ሱፍ', 'ሙሉ ሱፍ', 'ብሌዘር', 'አምባሳደር ሱፍ']",
+      "term_en": "['mens suit', '2-piece suit', '3-piece suit', 'blazer', 'ambassador suit']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000040",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0002",
+      "term_ar": "['بنطال جينز', 'جينز رجالي', 'جينز نسائي', 'تشينو']",
+      "term_am": "['ጂንስ ሱሪ', 'የጨርቅ ሱሪ', 'ቺኖ ሱሪ']",
+      "term_en": "['jeans', 'denim pants', 'chinos', 'trousers']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000041",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0001",
+      "term_ar": "['تيشيرت', 'قميص بولو', 'قميص رسمي', 'بلوزة']",
+      "term_am": "['ቲሸርት', 'ፖሎ ቲሸርት', 'ሸሚዝ', 'ብላውዝ']",
+      "term_en": "['t-shirt', 'polo shirt', 'button down shirt', 'blouse']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000042",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-C0007",
+      "term_ar": "['جاكيت', 'معطف مطر', 'سويتر', 'هودي', 'معطف شتوي']",
+      "term_am": "['ጃኬት', 'የዝናብ ኮት', 'ሹራብ', 'ሁዲ']",
+      "term_en": "['jacket', 'bomber jacket', 'raincoat', 'sweater', 'hoodie']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000043",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-C0006",
+      "term_ar": "['بدلة رياضية', 'ترنج', 'تيشيرت رياضي', 'قميص منتخب إثيوبيا']",
+      "term_am": "['የስፖርት ቱታ', 'ትራክስ', 'የእግር ኳስ ማልያ', 'የኢትዮጵያ ብሔራዊ ቡድን ማልያ']",
+      "term_en": "['tracksuit', 'tech fleece', 'gym t-shirt', 'ethiopia football jersey']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000044",
+      "department_id": "CAT-05",
+      "scope_id": "CAT-05-S0008",
+      "term_ar": "['زي مدرسي', 'ملابس أطفال', 'بدلة أطفال']",
+      "term_am": "['የትምህርት ቤት ዩኒፎርም', 'የልጆች ልብስ', 'የልጆች ሱፍ']",
+      "term_en": "['school uniform', 'kids clothes', 'kids formal suit']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000045",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0002",
+      "term_ar": "['جهاز مشي', 'تريدميل', 'سير كهربائي', 'مشاية رياضية']",
+      "term_am": "['ትሬድሚል', 'የመሮጫ ማሽን', 'የቤት ትሬድሚል']",
+      "term_en": "['treadmill', 'foldable treadmill', 'running machine', 'motorized treadmill']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000046",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-S0001",
+      "term_ar": "['دمبل', 'بار أوزان', 'أثقال حديد', 'كيتل بيل']",
+      "term_am": "['ዳምቤል', 'ባርቤል', 'የክብደት ሳህን', 'ኬትልቤል']",
+      "term_en": "['dumbbells', 'adjustable dumbbell', 'barbell', 'weight plates', 'kettlebell']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000047",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-S0002",
+      "term_ar": "['بنش تمارين', 'عقلة سحب', 'حبال مقاومة', 'نادي منزلي']",
+      "term_am": "['የአካል ብቃት ቤንች', 'ፑል-አፕ ባር', 'የመለጠጥ ላስቲክ', 'የቤት ጂም']",
+      "term_en": "['weight bench', 'pull up bar', 'resistance band', 'home gym equipment']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000048",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0002",
+      "term_ar": "['دراجة تمرين ثابتة', 'أوربتراك', 'حبل قفز']",
+      "term_am": "['የቤት ውስጥ ብስክሌት', 'ኤሊፕቲካል', 'የዝላይ ገመድ']",
+      "term_en": "['exercise bike', 'spin bike', 'cross trainer', 'jump rope']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000049",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0003",
+      "term_ar": "['بساط يوغا', 'مكعب يوغا', 'فرشة تمارين']",
+      "term_am": "['የዮጋ ምንጣፍ', 'የስፖርት ምንጣፍ', 'የፒላቴስ ምንጣፍ']",
+      "term_en": "['yoga mat', 'pilates mat', 'exercise mat', 'yoga block']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000050",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0004",
+      "term_ar": "['كرة قدم', 'كرة سلة', 'كرة طائرة', 'شبكة مرمى', 'منفاخ كرات']",
+      "term_am": "['እግር ኳስ', 'የቅርጫት ኳስ', 'የመረብ ኳስ', 'የኳስ ፓምፕ']",
+      "term_en": "['football', 'soccer ball', 'basketball', 'volleyball', 'ball pump']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000051",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0005",
+      "term_ar": "['مضرب تنس', 'مضرب ريشة', 'مضرب تنس طاولة']",
+      "term_am": "['የቴኒስ ራኬት', 'የባድሚንተን ራኬት', 'የጠረጴዛ ቴኒስ']",
+      "term_en": "['tennis racket', 'badminton racket', 'table tennis paddle']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000052",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0006",
+      "term_ar": "['دراجة هوائية', 'دراجة جبلية', 'خوذة دراجة', 'منفاخ دراجة']",
+      "term_am": "['ብስክሌት', 'የተራራ ብስክሌት', 'የብስክሌት ሄልሜት', 'የብስክሌት ፓምፕ']",
+      "term_en": "['bicycle', 'mountain bike', 'road bike', 'cycling helmet', 'bike light']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000053",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-S0003",
+      "term_ar": "['خيمة تخييم', 'خيمة رحلات أوتوماتيك', 'خيمة جبلية']",
+      "term_am": "['የጉዞ ድንኳን', 'መስክ ድንኳን', 'የካምፒንግ ድንኳን']",
+      "term_en": "['camping tent', 'automatic folding tent', 'hiking tent']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000054",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-S0003",
+      "term_ar": "['كيس نوم للتخييم', 'حقيبة نوم شتوية', 'بساط تخييم']",
+      "term_am": "['የመስክ መኝታ ከረጢት', 'የመኝታ ቦርሳ', 'የካምፒንግ ምንጣፍ']",
+      "term_en": "['sleeping bag', 'waterproof sleeping bag', 'camping mat']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000055",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-S0004",
+      "term_ar": "['عصا مشي جبلي', 'قارورة ماء رياضية', 'زمزمية']",
+      "term_am": "['የእግር ጉዞ ዘንግ', 'የስፖርት ውሃ ጠርሙስ']",
+      "term_en": "['trekking poles', 'hiking poles', 'sports water bottle', 'hydration bottle']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000056",
+      "department_id": "CAT-15",
+      "scope_id": "CAT-15-C0004",
+      "term_ar": "['أقماع تدريب', 'سلم رشاقة', 'تدريب لياقة كرة قدم']",
+      "term_am": "['የስፖርት ኮኖች', 'የቅልጥፍና መሰላል', 'የእግር ኳስ ልምምድ']",
+      "term_en": "['agility ladder', 'training cones', 'football training gear']",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "synonyms": [
+    {
+      "synonym_id": "SYN-0013",
+      "department_scope": "CAT-05",
+      "canonical_term": "habesha_kemis",
+      "variants_ar": "هبيشا كميس | فستان حبشي | فستان إثيوبي تقليدي | كميس إثيوبي | زوريا",
+      "variants_am": "ሀበሻ ቀሚስ | የባህል ቀሚስ | የባህል ልብስ | ዙርያ",
+      "variants_en": "habesha kemis | habesha dress | ethiopian traditional dress | tibeb dress | zuria",
+      "context_scope": "CAT-05-S0009",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0014",
+      "department_scope": "CAT-05",
+      "canonical_term": "netela_and_gabi",
+      "variants_ar": "نطيلا | نتيلا | غابي | جابي | شال إثيوبي تقليدي",
+      "variants_am": "ነጠላ | ጋቢ | የጥጥ ነጠላ",
+      "variants_en": "netela | netsela | gabi | ethiopian cotton shawl | traditional cotton wrap",
+      "context_scope": "CAT-05-S0011 (wearable wraps only; bed-blanket Gabi routes to CAT-11)",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0015",
+      "department_scope": "CAT-05",
+      "canonical_term": "trousers_pants",
+      "variants_ar": "بنطال | بنطلون | سروال | تشينو",
+      "variants_am": "ሱሪ | የጨርቅ ሱሪ",
+      "variants_en": "trousers | pants | chinos | slacks | suri",
+      "context_scope": "CAT-05-S0002;CAT-05-S0006",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0016",
+      "department_scope": "CAT-05",
+      "canonical_term": "suit_formal",
+      "variants_ar": "بدلة | بدلة رسمية | طقم رسمي | بليزر",
+      "variants_am": "ሱፍ | ሙሉ ሱፍ | ኮትና ሱሪ",
+      "variants_en": "suit | formal suit | blazer | tuxedo | 2-piece suit | 3-piece suit",
+      "context_scope": "CAT-05-S0003;CAT-05-S0007 (Amharic 'ሱፍ' disambiguated to tailored suit, not wool fiber)",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0017",
+      "department_scope": "CAT-05",
+      "canonical_term": "sweater_hoodie",
+      "variants_ar": "سويتر | كنزة | بلوفر | هودي | سويت شيرت",
+      "variants_am": "ሹራብ | ሁዲ",
+      "variants_en": "sweater | jumper | pullover | hoodie | sweatshirt | knitwear",
+      "context_scope": "CAT-05-C0007",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0018",
+      "department_scope": "CAT-05",
+      "canonical_term": "tracksuit_athleisure",
+      "variants_ar": "بدلة رياضية | ترنج رياضي | طقم رياضي",
+      "variants_am": "ቱታ | ትራክስ | የስፖርት ቱታ",
+      "variants_en": "tracksuit | track suit | jogger set | sweatsuit",
+      "context_scope": "CAT-05-C0006 (wearable apparel only; equipment routes to CAT-15)",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0019",
+      "department_scope": "CAT-05",
+      "canonical_term": "abaya_kaftan",
+      "variants_ar": "عباية | عباءة | قفطان | جلابية",
+      "variants_am": "አባያ | ካፍታን",
+      "variants_en": "abaya | kaftan | jalabiya | modest dress",
+      "context_scope": "CAT-05-C0005",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0020",
+      "department_scope": "CAT-15",
+      "canonical_term": "treadmill",
+      "variants_ar": "تريدميل | جهاز مشي | سير كهربائي | مشاية كهربائية",
+      "variants_am": "ትሬድሚል | የመሮጫ ማሽን",
+      "variants_en": "treadmill | running machine | walking pad | trademill",
+      "context_scope": "CAT-15-C0002",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0021",
+      "department_scope": "CAT-15",
+      "canonical_term": "dumbbell_weights",
+      "variants_ar": "دمبل | أوزان يدوية | أثقال",
+      "variants_am": "ዳምቤል | የእጅ ክብደት",
+      "variants_en": "dumbbell | dumbell | hand weight | free weights",
+      "context_scope": "CAT-15-S0001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0022",
+      "department_scope": "CAT-15",
+      "canonical_term": "yoga_mat",
+      "variants_ar": "بساط يوغا | فرشة رياضة | سجادة يوغا",
+      "variants_am": "የዮጋ ምንጣፍ | የስፖርት ምንጣፍ",
+      "variants_en": "yoga mat | exercise mat | pilates mat | gym mat",
+      "context_scope": "CAT-15-C0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0023",
+      "department_scope": "CAT-15",
+      "canonical_term": "football_soccer",
+      "variants_ar": "كرة قدم | كرة سوكير",
+      "variants_am": "እግር ኳስ | ኳስ",
+      "variants_en": "football | soccer ball | match ball",
+      "context_scope": "CAT-15-C0004",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0024",
+      "department_scope": "CAT-15",
+      "canonical_term": "bicycle",
+      "variants_ar": "دراجة هوائية | سيكل | دراجة جبلية",
+      "variants_am": "ብስክሌት",
+      "variants_en": "bicycle | bike | mountain bike | MTB | road bike",
+      "context_scope": "CAT-15-C0006 (excludes stationary exercise bike in CAT-15-C0002)",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0025",
+      "department_scope": "CAT-15",
+      "canonical_term": "camping_tent",
+      "variants_ar": "خيمة تخييم | خيمة رحلات",
+      "variants_am": "የጉዞ ድንኳን | መስክ ድንኳን | ድንኳን",
+      "variants_en": "camping tent | travel tent | folding tent | pop-up tent",
+      "context_scope": "CAT-15-S0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0026",
+      "department_scope": "CAT-15",
+      "canonical_term": "sleeping_bag",
+      "variants_ar": "كيس نوم | حقيبة نوم للتخييم",
+      "variants_am": "የመስክ መኝታ ከረጢት | የመኝታ ቦርሳ",
+      "variants_en": "sleeping bag | camping sleeping bag | hiking sleeping bag",
+      "context_scope": "CAT-15-S0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat05_cat15_findings": {
+    "cat05_summary": {
+      "categories_count": 19,
+      "product_types_count": 19,
+      "attribute_matrix_rows": 301,
+      "distinct_attributes": 35,
+      "tags_count": 7,
+      "approved_specialized_filters": ["الجنس (Gender)", "المقاس (Size)", "اللون (Color)"],
+      "findings": [
+        {
+          "severity": "HIGH",
+          "issue": "All 7 CAT-05 tags (TAG-0034 to TAG-0040) have empty label_ar, label_am, and label_en in common/tags.csv and common/translations.csv."
+        },
+        {
+          "severity": "HIGH",
+          "issue": "common/keywords.csv and common/synonyms.csv contain 0 rows for CAT-05 (resolved by KW-000033..KW-000044 and SYN-0013..SYN-0019 in this patch)."
+        },
+        {
+          "severity": "HIGH",
+          "issue": "common/filter_applicability.csv incorrectly attaches 14 specialized filters from CAT-01..CAT-04 (e.g., RAM, CPU, GPU, Resolution) to CAT-05 with filter_scope='general' and scope_rule='ALL', violating the 3-specialized-filter rule."
+        },
+        {
+          "severity": "MEDIUM",
+          "issue": "28 of 35 CAT-05 attributes in common/attribute_definitions.csv have empty 'definition' fields and lack an 'am_status' column."
+        },
+        {
+          "severity": "MEDIUM",
+          "issue": "common/size_conversions.csv contains 4 Footwear rows and 0 Apparel (CAT-05) ISO 8559 chest/waist/hip cm measurement tables."
+        }
+      ]
+    },
+    "cat15_summary": {
+      "categories_count": 11,
+      "product_types_count": 17,
+      "attribute_matrix_rows": 275,
+      "distinct_attributes": 33,
+      "tags_count": 4,
+      "approved_specialized_filters": ["نوع الرياضة (Sport Type)", "المقاس (Size)", "الاستخدام (Usage)"],
+      "findings": [
+        {
+          "severity": "HIGH",
+          "issue": "All 4 CAT-15 tags (TAG-0099 to TAG-0102) have empty label_ar, label_am, and label_en in common/tags.csv and common/translations.csv."
+        },
+        {
+          "severity": "HIGH",
+          "issue": "common/keywords.csv and common/synonyms.csv contain 0 rows for CAT-15 (resolved by KW-000045..KW-000056 and SYN-0020..SYN-0026 in this patch)."
+        },
+        {
+          "severity": "HIGH",
+          "issue": "common/filter_applicability.csv incorrectly attaches 38 specialized filters from CAT-01..CAT-14 (e.g., Car Make, Model, Year, RAM, CPU) to CAT-15 with filter_scope='general' and scope_rule='ALL', leaving CAT-15 with 47 filters instead of 6 general + 3 specialized."
+        },
+        {
+          "severity": "MEDIUM",
+          "issue": "26 of 33 CAT-15 attributes in common/attribute_definitions.csv have empty 'definition' fields and lack an 'am_status' column; additionally ATTR-0286 (equipment_size) duplicates label_en='Size' / label_ar='المقاس' / label_am='መጠን' with ATTR-0101 and ATTR-0218, and ATTR-0287 (usage_environment_and_grade) duplicates label_en='Usage' with ATTR-0238."
+        },
+        {
+          "severity": "LOW",
+          "issue": "Weight vs load separation (product_net_weight_kg ATTR-0289 vs max_user_load_capacity_kg ATTR-0290) and platform exclusions (EX-01/03/10/12/13) are properly represented in CAT-15/03_ATTRIBUTE_MATRIX.csv and 11_EDGE_CASES_AND_TESTS.csv."
+        }
+      ]
+    }
+  }
+}

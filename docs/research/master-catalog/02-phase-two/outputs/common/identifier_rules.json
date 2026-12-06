@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0-draft",
+  "strict_separation": [
+    "GTIN (EAN-8/UPC-A/EAN-13/GTIN-14) is a global GS1 commercial item identifier, NEVER invented or confused with merchant_sku or internal master_product_id.",
+    "MPN (Manufacturer Part Number) + Brand identifies a manufacturer model/variant when GTIN is unavailable.",
+    "Serial Number / IMEI belongs strictly to physical-unit layer, never master or variant layer.",
+    "ISBN-13 / ISBN-10 (ISO 2108) applies to printed books (CAT-18) with modulo-10/11 check-digit validation."
+  ],
+  "gs1_check_digit_algorithm": "Modulo-10 weighted sum (alternating weights 3 and 1 from rightmost payload digit).",
+  "matching_hierarchy": [
+    {
+      "priority": 1,
+      "rule": "Exact valid GTIN (with check-digit pass) + matching Product Type",
+      "action": "Auto-candidate / exact match"
+    },
+    {
+      "priority": 2,
+      "rule": "Brand + MPN + Regional Edition + Variant Axes",
+      "action": "Strong match candidate"
+    },
+    {
+      "priority": 3,
+      "rule": "Model + Version + Core Distinguishing Attributes",
+      "action": "Review queue match"
+    },
+    {
+      "priority": 4,
+      "rule": "Title similarity alone",
+      "action": "FORBIDDEN as deterministic merge proof"
+    }
+  ],
+  "special_cases": [
+    "unbranded_no_brand",
+    "handmade_ethiopian_artisan",
+    "private_label",
+    "compatible_spare_parts",
+    "oem_vs_aftermarket",
+    "regional_editions",
+    "multi_pack_bundles"
+  ]
+}

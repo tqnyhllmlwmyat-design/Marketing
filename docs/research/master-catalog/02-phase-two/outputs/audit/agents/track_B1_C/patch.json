@@ -1,0 +1,1680 @@
+{
+  "track": "track_B1_C",
+  "departments": [
+    "CAT-01",
+    "CAT-11"
+  ],
+  "keywords": {
+    "CAT-01": [
+      {
+        "keyword_id": "KW-000001",
+        "department_id": "CAT-01",
+        "scope_id": "CAT-01-C0001",
+        "term_ar": "موبايل",
+        "term_am": "ሞባይል",
+        "term_en": "mobile phone",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000002",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000001",
+        "term_ar": "جوال ذكي",
+        "term_am": "ስማርት ስልክ",
+        "term_en": "smartphone",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000003",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000002",
+        "term_ar": "هاتف قابل للطي",
+        "term_am": "የሚታጠፍ ስልክ",
+        "term_en": "foldable phone",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000004",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000003",
+        "term_ar": "جوال أزرار",
+        "term_am": "ባለቁልፍ ስልክ",
+        "term_en": "keypad phone",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000005",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000004",
+        "term_ar": "تابلت",
+        "term_am": "ታብሌት",
+        "term_en": "tablet",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000006",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000009",
+        "term_ar": "باور بانك",
+        "term_am": "ፓወር ባንክ",
+        "term_en": "power bank",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000007",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000006",
+        "term_ar": "شاحن سريع",
+        "term_am": "ፈጣን ቻርጀር",
+        "term_en": "fast charger",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000008",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000011",
+        "term_ar": "كفر جوال",
+        "term_am": "የስልክ ኬስ",
+        "term_en": "phone cover",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000009",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000013",
+        "term_ar": "لصقة حماية",
+        "term_am": "የስክሪን ፕሮቴክተር",
+        "term_en": "tempered glass",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000010",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000019",
+        "term_ar": "شاشة هاتف بديلة",
+        "term_am": "የስልክ ስክሪን መለዋወጫ",
+        "term_en": "phone screen replacement",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-01-0011",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000008",
+        "term_ar": "شاحن لاسلكي ماج سيف",
+        "term_am": "ሽቦ አልባ ቻርጀር",
+        "term_en": "wireless magsafe charger",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-01-0012",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000010",
+        "term_ar": "كابل شحن تايب سي",
+        "term_am": "ታይፕ-ሲ ቻርጅ ኬብል",
+        "term_en": "usb-c charging cable",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-01-0013",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000015",
+        "term_ar": "حامل جوال للسيارة",
+        "term_am": "የመኪና ስልክ መያዣ",
+        "term_en": "car phone holder",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-01-0014",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000017",
+        "term_ar": "جيمبال وعصا سيلفي",
+        "term_am": "የስልክ ጂምባል እና ሴልፊ ስቲክ",
+        "term_en": "smartphone gimbal selfie stick",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-01-0015",
+        "department_id": "CAT-01",
+        "scope_id": "PT-01-000020",
+        "term_ar": "بطارية هاتف أصلية",
+        "term_am": "የስልክ ባትሪ መለዋወጫ",
+        "term_en": "replacement phone battery",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ],
+    "CAT-11": [
+      {
+        "keyword_id": "KW-000019",
+        "department_id": "CAT-11",
+        "scope_id": "CAT-11-C0001",
+        "term_ar": "مفرش سرير",
+        "term_am": "የአልጋ ልብስ",
+        "term_en": "bedding set",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000020",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000006",
+        "term_ar": "بطانية",
+        "term_am": "ብርድ ልብስ",
+        "term_en": "blanket",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000021",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000007",
+        "term_ar": "غابي",
+        "term_am": "ጋቢ",
+        "term_en": "gabi blanket",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000022",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000003",
+        "term_ar": "تلبيسة لحاف",
+        "term_am": "የኮንፈርት መክተቻ",
+        "term_en": "duvet cover",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000023",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000002",
+        "term_ar": "ملاية سرير",
+        "term_am": "አንሶላ",
+        "term_en": "bed sheet",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000024",
+        "department_id": "CAT-11",
+        "scope_id": "CAT-11-C0002",
+        "term_ar": "ستارة",
+        "term_am": "መጋረጃ",
+        "term_en": "curtain",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000025",
+        "department_id": "CAT-11",
+        "scope_id": "CAT-11-C0003",
+        "term_ar": "سجادة",
+        "term_am": "ምንጣፍ",
+        "term_en": "carpet rug",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000026",
+        "department_id": "CAT-11",
+        "scope_id": "CAT-11-C0004",
+        "term_ar": "منشفة",
+        "term_am": "ፎጣ",
+        "term_en": "towel",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0009",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000004",
+        "term_ar": "وسادة نوم",
+        "term_am": "የመኝታ ትራስ",
+        "term_en": "sleeping pillow",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0010",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000005",
+        "term_ar": "واقي مرتبة ضد الماء",
+        "term_am": "ውሃ የማያሳልፍ የፍራሽ መከላከያ",
+        "term_en": "waterproof mattress protector",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0011",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000008",
+        "term_ar": "غطاء مجلس وكوشات",
+        "term_am": "የመጅሊስ እና ሶፋ ትራስ ሽፋን",
+        "term_en": "cushion and majlis cover",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0012",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000010",
+        "term_ar": "ستارة دش حمام",
+        "term_am": "የሻወር ቤት መጋረጃ",
+        "term_en": "shower curtain",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0013",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000012",
+        "term_ar": "دواسة حمام مانعة للانزلاق",
+        "term_am": "የመታጠቢያ ቤት ምንጣፍ",
+        "term_en": "absorbent bath mat",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0014",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000014",
+        "term_ar": "روب استحمام قطن",
+        "term_am": "የመታጠቢያ ጋውን",
+        "term_en": "cotton bathrobe",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-11-0015",
+        "department_id": "CAT-11",
+        "scope_id": "PT-11-000015",
+        "term_ar": "مفرش طاولة طعام",
+        "term_am": "የጠረጴዛ ልብስ",
+        "term_en": "dining tablecloth",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ]
+  },
+  "synonyms": {
+    "CAT-01": [
+      {
+        "synonym_id": "SYN-0001",
+        "department_scope": "CAT-01",
+        "canonical_term": "smartphone",
+        "variants_ar": [
+          "هاتف ذكي",
+          "جوال",
+          "موبايل",
+          "تلفون",
+          "تليفون ذكي"
+        ],
+        "variants_am": [
+          "ስማርት ስልክ",
+          "ሞባይል ስልክ",
+          "ተንቀሳቃሽ ስልክ"
+        ],
+        "variants_en": [
+          "smartphone",
+          "cell phone",
+          "mobile phone",
+          "handset"
+        ],
+        "context_scope": "CAT-01",
+        "anti_overexpansion_rule": "Do NOT expand 'mobile'/'تلفون' to landline desk phones (CAT-03) or smartwatches (CAT-08)."
+      },
+      {
+        "synonym_id": "SYN-0002",
+        "department_scope": "CAT-01",
+        "canonical_term": "feature_phone",
+        "variants_ar": [
+          "هاتف تقليدي",
+          "جوال أزرار",
+          "تلفون كشاف",
+          "جوال عادي"
+        ],
+        "variants_am": [
+          "ባለቁልፍ ስልክ",
+          "መሰረታዊ ስልክ",
+          "ቀላል ስልክ"
+        ],
+        "variants_en": [
+          "feature phone",
+          "basic phone",
+          "button phone",
+          "keypad phone"
+        ],
+        "context_scope": "CAT-01-C0002",
+        "anti_overexpansion_rule": "Do NOT expand 'basic phone' to VoIP office phones (CAT-03) or toy phones (CAT-16)."
+      },
+      {
+        "synonym_id": "SYN-0003",
+        "department_scope": "CAT-01",
+        "canonical_term": "tablet_computer",
+        "variants_ar": [
+          "جهاز لوحي",
+          "تابلت",
+          "تاب"
+        ],
+        "variants_am": [
+          "ታብሌት"
+        ],
+        "variants_en": [
+          "tablet",
+          "tablet pc",
+          "pad"
+        ],
+        "context_scope": "CAT-01-C0003",
+        "anti_overexpansion_rule": "Do NOT expand 'tablet'/'pad' to PC graphics drawing tablets (CAT-02), writing notepads (CAT-18), or pharmaceutical tablets (EX-02)."
+      },
+      {
+        "synonym_id": "SYN-0004",
+        "department_scope": "CAT-01",
+        "canonical_term": "power_bank",
+        "variants_ar": [
+          "بنك طاقة",
+          "باور بانك",
+          "شاحن متنقل",
+          "بطارية متنقلة"
+        ],
+        "variants_am": [
+          "ፓወር ባንክ",
+          "ተንቀሳቃሽ ቻርጀር"
+        ],
+        "variants_en": [
+          "power bank",
+          "portable charger",
+          "external battery pack"
+        ],
+        "context_scope": "CAT-01-S0002",
+        "anti_overexpansion_rule": "Do NOT expand 'battery pack' to car jump starters (CAT-14) or loose uncertified 18650 lithium cells (EX-13)."
+      },
+      {
+        "synonym_id": "SYN-0005",
+        "department_scope": "CAT-01",
+        "canonical_term": "mobile_phone_case",
+        "variants_ar": [
+          "حافظة هاتف",
+          "كفر",
+          "جراب",
+          "غطاء خلفي"
+        ],
+        "variants_am": [
+          "የስልክ ኬስ",
+          "የስልክ ሽፋን",
+          "ካቨር"
+        ],
+        "variants_en": [
+          "phone case",
+          "phone cover",
+          "back cover",
+          "bumper"
+        ],
+        "context_scope": "CAT-01-S0004",
+        "anti_overexpansion_rule": "Do NOT expand 'case'/'cover'/'كفر' to luggage covers (CAT-07), laptop sleeves (CAT-02), or bed duvet covers (CAT-11)."
+      },
+      {
+        "synonym_id": "SYN-0006",
+        "department_scope": "CAT-01",
+        "canonical_term": "screen_protector",
+        "variants_ar": [
+          "واقي شاشة",
+          "لصقة حماية",
+          "استيكر شاشة",
+          "زجاج حماية"
+        ],
+        "variants_am": [
+          "የስክሪን መከላከያ",
+          "ስክሪን ፕሮቴክተር",
+          "ቴምፐርድ ግላስ"
+        ],
+        "variants_en": [
+          "screen protector",
+          "screen guard",
+          "tempered glass",
+          "screen film"
+        ],
+        "context_scope": "CAT-01-S0005",
+        "anti_overexpansion_rule": "Do NOT expand 'glass'/'زجاج' to replacement LCD/OLED digitizer assemblies (PT-01-000019) or household glassware (CAT-12)."
+      },
+      {
+        "synonym_id": "SYN-0007",
+        "department_scope": "CAT-01",
+        "canonical_term": "wall_charger_adapter",
+        "variants_ar": [
+          "شاحن جداري",
+          "رأس شاحن",
+          "محول شحن",
+          "أدابتر"
+        ],
+        "variants_am": [
+          "ቻርጀር",
+          "የግድግዳ ቻርጀር",
+          "አስማሚ"
+        ],
+        "variants_en": [
+          "wall charger",
+          "power adapter",
+          "charging brick",
+          "AC adapter"
+        ],
+        "context_scope": "CAT-01-S0001",
+        "anti_overexpansion_rule": "Do NOT expand 'adapter'/'charger' to laptop proprietary barrel chargers (CAT-02) or EV/automotive battery chargers (CAT-14)."
+      },
+      {
+        "synonym_id": "SYN-01-0008",
+        "department_scope": "CAT-01",
+        "canonical_term": "replacement_display_assembly",
+        "variants_ar": [
+          "شاشة جوال بديلة",
+          "تاتش وشاشة",
+          "شاشة أصلية سيرفس باك"
+        ],
+        "variants_am": [
+          "የስልክ ስክሪን",
+          "የስልክ መስታወት መለዋወጫ"
+        ],
+        "variants_en": [
+          "phone replacement screen",
+          "lcd digitizer",
+          "service pack display"
+        ],
+        "context_scope": "CAT-01-C0007",
+        "anti_overexpansion_rule": "Do NOT expand 'screen' to external computer monitors (CAT-02), TV panels (CAT-03), or screen repair labor services (EX-12)."
+      }
+    ],
+    "CAT-11": [
+      {
+        "synonym_id": "SYN-0008",
+        "department_scope": "CAT-11",
+        "canonical_term": "duvet_comforter_set",
+        "variants_ar": [
+          "لحاف",
+          "كوفرتة",
+          "كونفرت",
+          "مفرش سرير مبطن",
+          "دوفية"
+        ],
+        "variants_am": [
+          "ኮንፈርተር",
+          "ዱቬት",
+          "የአልጋ ልብስ"
+        ],
+        "variants_en": [
+          "duvet",
+          "comforter",
+          "quilt",
+          "bedding set"
+        ],
+        "context_scope": "CAT-11-S0001",
+        "anti_overexpansion_rule": "Do NOT expand 'duvet'/'comforter' to empty duvet covers without filling (PT-11-000003) or baby crib sets (CAT-17)."
+      },
+      {
+        "synonym_id": "SYN-0009",
+        "department_scope": "CAT-11",
+        "canonical_term": "bed_sheet_set",
+        "variants_ar": [
+          "ملاية",
+          "شرشف سرير",
+          "ملاءة مطاطية",
+          "فرشة سرير"
+        ],
+        "variants_am": [
+          "አንሶላ",
+          "የፍራሽ ልብስ"
+        ],
+        "variants_en": [
+          "bed sheet",
+          "fitted sheet",
+          "flat sheet",
+          "bed linen"
+        ],
+        "context_scope": "CAT-11-S0002",
+        "anti_overexpansion_rule": "Do NOT expand 'sheet'/'فرشة' to mattresses (CAT-10), paper sheets (CAT-18), or sterile hospital sheets (EX-10)."
+      },
+      {
+        "synonym_id": "SYN-0010",
+        "department_scope": "CAT-11",
+        "canonical_term": "window_curtain_drape",
+        "variants_ar": [
+          "ستارة",
+          "برداية",
+          "ستائر نوافذ",
+          "شيفون وبلاك أوت"
+        ],
+        "variants_am": [
+          "መጋረጃ",
+          "የመስኮት መጋረጃ"
+        ],
+        "variants_en": [
+          "curtain",
+          "drape",
+          "window panel",
+          "blackout curtain"
+        ],
+        "context_scope": "CAT-11-C0002",
+        "anti_overexpansion_rule": "Do NOT expand 'curtain' to curtain rods/hardware (CAT-12) or custom tailoring/installation services (EX-12)."
+      },
+      {
+        "synonym_id": "SYN-0011",
+        "department_scope": "CAT-11",
+        "canonical_term": "area_rug_carpet",
+        "variants_ar": [
+          "سجادة",
+          "زولية",
+          "موكيت مقصوص",
+          "بساط"
+        ],
+        "variants_am": [
+          "ምንጣፍ",
+          "ካርፔት"
+        ],
+        "variants_en": [
+          "carpet",
+          "area rug",
+          "floor rug",
+          "runner rug"
+        ],
+        "context_scope": "CAT-11-C0003",
+        "anti_overexpansion_rule": "Do NOT expand 'carpet'/'ምንጣፍ' to car floor mats (CAT-14), yoga mats (CAT-15), or carpet adhesive tapes (EX-09)."
+      },
+      {
+        "synonym_id": "SYN-0012",
+        "department_scope": "CAT-11",
+        "canonical_term": "bath_hand_towel",
+        "variants_ar": [
+          "منشفة",
+          "فوطة استحمام",
+          "بشكير"
+        ],
+        "variants_am": [
+          "ፎጣ",
+          "የመታጠቢያ ፎጣ"
+        ],
+        "variants_en": [
+          "bath towel",
+          "hand towel",
+          "washcloth",
+          "bath sheet"
+        ],
+        "context_scope": "CAT-11-C0004",
+        "anti_overexpansion_rule": "Do NOT expand 'towel'/'فوطة' to paper kitchen towels (CAT-12), baby hooded towels (CAT-17), or wet wipes (EX-04)."
+      },
+      {
+        "synonym_id": "SYN-11-0006",
+        "department_scope": "CAT-11",
+        "canonical_term": "ethiopian_gabi_home_throw",
+        "variants_ar": [
+          "غابي قطني",
+          "بولوكو",
+          "بطانية إثيوبية منسوجة"
+        ],
+        "variants_am": [
+          "ጋቢ",
+          "ቡሉኮ",
+          "የቤት ጋቢ"
+        ],
+        "variants_en": [
+          "gabi",
+          "buluko",
+          "ethiopian cotton throw"
+        ],
+        "context_scope": "PT-11-000007",
+        "anti_overexpansion_rule": "Do NOT expand 'gabi' to lightweight wearable Netela/Kemis apparel (CAT-05)."
+      },
+      {
+        "synonym_id": "SYN-11-0007",
+        "department_scope": "CAT-11",
+        "canonical_term": "sleeping_pillow",
+        "variants_ar": [
+          "وسادة نوم",
+          "مخدة",
+          "وسادة فندقية"
+        ],
+        "variants_am": [
+          "ትራስ",
+          "የመኝታ ትራስ"
+        ],
+        "variants_en": [
+          "sleeping pillow",
+          "bed pillow",
+          "memory foam pillow"
+        ],
+        "context_scope": "PT-11-000004",
+        "anti_overexpansion_rule": "Do NOT expand 'pillow' to prescription medical cervical traction pillows (EX-10) or nursing pillows (CAT-17)."
+      },
+      {
+        "synonym_id": "SYN-11-0008",
+        "department_scope": "CAT-11",
+        "canonical_term": "tablecloth_runner_placemat",
+        "variants_ar": [
+          "مفرش طاولة",
+          "سفرة قماشية",
+          "رانر طاولة"
+        ],
+        "variants_am": [
+          "የጠረጴዛ ልብስ",
+          "የጠረጴዛ መሸፈኛ"
+        ],
+        "variants_en": [
+          "tablecloth",
+          "table runner",
+          "table linen",
+          "cloth placemat"
+        ],
+        "context_scope": "PT-11-000015",
+        "anti_overexpansion_rule": "Do NOT expand 'tablecloth'/'سفرة' to dining tables (CAT-10) or disposable plastic/paper table covers (CAT-12)."
+      }
+    ]
+  },
+  "external_mappings_fixes": [
+    {
+      "internal_id": "PT-01-000001",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "267",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phones",
+      "match_type": "broader",
+      "rationale": "Google ID 267 covers all mobile phones including feature phones and foldables.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000001",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10001198",
+      "old_external_path": "",
+      "new_external_path": "Communications > Communications > Mobile Communication Devices/Services > Mobile Phones/Smartphones",
+      "match_type": "broader",
+      "rationale": "GS1 Brick 10001198 groups smartphones and feature phones together.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0014"
+    },
+    {
+      "internal_id": "PT-01-000001",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phones",
+      "match_type": "broader",
+      "rationale": "Shopify groups standard and foldable smartphones under Mobile & Smart Phones.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000002",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "267",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phones",
+      "match_type": "broader",
+      "rationale": "Google Taxonomy does not separate foldables into a distinct ID.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000002",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10001198",
+      "old_external_path": "",
+      "new_external_path": "Communications > Communications > Mobile Communication Devices/Services > Mobile Phones/Smartphones",
+      "match_type": "broader",
+      "rationale": "Covered under general Mobile Phones/Smartphones brick.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0014"
+    },
+    {
+      "internal_id": "PT-01-000003",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "543514",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phones > Unlocked Mobile Phones",
+      "match_type": "broader",
+      "rationale": "Unlocked feature phones map under unlocked mobile phones in Google Taxonomy.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000003",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10001198",
+      "old_external_path": "",
+      "new_external_path": "Communications > Communications > Mobile Communication Devices/Services > Mobile Phones/Smartphones",
+      "match_type": "broader",
+      "rationale": "GS1 combines basic feature phones and smartphones in Brick 10001198.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0014"
+    },
+    {
+      "internal_id": "PT-01-000004",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4745",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Computers > Tablet Computers",
+      "match_type": "exact",
+      "rationale": "Exact match to Google Tablet Computers category ID 4745.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000004",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Computers > Tablet Computers",
+      "match_type": "exact",
+      "rationale": "Exact match in Shopify Standard Product Taxonomy 2026-02.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000004",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10006276",
+      "old_external_path": "",
+      "new_external_path": "Computing > Personal Computers > Personal Computers - Tablets/E-Book Readers",
+      "match_type": "broader",
+      "rationale": "GS1 combines tablets and e-book readers into one brick.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0015"
+    },
+    {
+      "internal_id": "PT-01-000005",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Computers > Handheld Devices > E-Book Readers",
+      "match_type": "exact",
+      "rationale": "Dedicated E-Book Readers leaf in Google Product Taxonomy.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000005",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10006276",
+      "old_external_path": "",
+      "new_external_path": "Computing > Personal Computers > Personal Computers - Tablets/E-Book Readers",
+      "match_type": "broader",
+      "rationale": "GS1 groups e-book readers with tablets.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0015"
+    },
+    {
+      "internal_id": "PT-01-000006",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "505295",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+      "match_type": "broader",
+      "rationale": "Google ID 505295 covers all power adapters and chargers.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000006",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power",
+      "match_type": "broader",
+      "rationale": "Maps under Shopify Electronics Accessories > Power.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000007",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "505295",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+      "match_type": "broader",
+      "rationale": "Covered under Power Adapters & Chargers in Google Taxonomy.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000008",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "505295",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+      "match_type": "broader",
+      "rationale": "Maps under Power Adapters & Chargers.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000008",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power",
+      "match_type": "broader",
+      "rationale": "Supported by Shopify MagSafe compatibility attribute workflow.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000009",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "505295",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+      "match_type": "broader",
+      "rationale": "Google groups external portable chargers under Power Adapters & Chargers.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000009",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power",
+      "match_type": "broader",
+      "rationale": "Categorized under Electronics Accessories > Power.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000010",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "500035",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Cables > Storage & Data Transfer Cables",
+      "match_type": "related",
+      "rationale": "Google splits charging/data cables across Storage & Data Transfer Cables (500035) and System & Power Cables (1763).",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000010",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Cables",
+      "match_type": "broader",
+      "rationale": "Maps under Shopify Electronics Accessories > Cables.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000011",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "2353",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Cases",
+      "match_type": "exact",
+      "rationale": "Exact match to Google ID 2353.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000011",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Cases",
+      "match_type": "exact",
+      "rationale": "Exact match in Shopify Telephony releases.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0012"
+    },
+    {
+      "internal_id": "PT-01-000012",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Computer Accessories > Tablet Computer Cases",
+      "match_type": "exact",
+      "rationale": "Direct match to Google Tablet Computer Cases leaf.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000013",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Electronics Films & Shields > Screen Protectors",
+      "match_type": "exact",
+      "rationale": "Matches Google Screen Protectors category.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000013",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Electronics Films & Shields",
+      "match_type": "broader",
+      "rationale": "Parent node in Shopify Product Taxonomy 2026-02.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-01-000014",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Camera Accessories > Lens Protectors",
+      "match_type": "exact",
+      "rationale": "Exact leaf added in Shopify Product Taxonomy Telephony releases.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0012"
+    },
+    {
+      "internal_id": "PT-01-000014",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "8111",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Camera Accessories",
+      "match_type": "broader",
+      "rationale": "Google groups phone lens protectors under Mobile Phone Camera Accessories (8111).",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000015",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "499956",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Computer Accessories > Tablet Computer Docks & Stands",
+      "match_type": "related",
+      "rationale": "Google splits tablet stands (499956) and mobile phone car mounts (5566).",
+      "verification_status": "verified_with_related_5566",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000015",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Car Mounts",
+      "match_type": "related",
+      "rationale": "Shopify distinguishes car mounts and grips/holders under Mobile Phone Accessories.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0012"
+    },
+    {
+      "internal_id": "PT-01-000016",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Computer Accessories > Stylus Pens",
+      "match_type": "exact",
+      "rationale": "Direct match to Stylus Pens in Google Product Taxonomy.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000017",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Camera Accessories > Gimbals & Stabilizers",
+      "match_type": "exact",
+      "rationale": "Directly grounded in Shopify Telephony Camera Accessories release.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0012"
+    },
+    {
+      "internal_id": "PT-01-000017",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Mobile Phone & Tablet Tripods & Monopods",
+      "match_type": "related",
+      "rationale": "Covers smartphone tripods and selfie sticks in Google Taxonomy.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000018",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "258",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Adapters",
+      "match_type": "broader",
+      "rationale": "Maps under Electronics Accessories > Adapters (258).",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000018",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "10001196",
+      "old_external_path": "",
+      "new_external_path": "Communications > Communications > Mobile Communication Devices/Services > Mobile Phone SIM Cards/SIM Card Adapters",
+      "match_type": "related",
+      "rationale": "Covers physical SIM adapter kits (excluding active telecom SIM plans).",
+      "verification_status": "verified",
+      "verification_source": "SRC-0014"
+    },
+    {
+      "internal_id": "PT-01-000019",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "7347",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Replacement Parts",
+      "match_type": "broader",
+      "rationale": "Google ID 7347 covers all mobile phone replacement parts.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000019",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "el-4-8-4-5",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Replacement Parts",
+      "match_type": "broader",
+      "rationale": "Maps under Mobile Phone Replacement Parts.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/mobile-phone-replacement-parts-el-4-8-4-5"
+    },
+    {
+      "internal_id": "PT-01-000020",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Electronics Accessories > Power > Batteries > Mobile Phone Batteries",
+      "match_type": "exact",
+      "rationale": "Dedicated Mobile Phone Batteries leaf in Google Product Taxonomy.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-01-000021",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "el-4-8-4-5",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Replacement Parts > Mobile Phone Buttons & Flex Cables",
+      "match_type": "related",
+      "rationale": "Matches Shopify Mobile Phone Replacement Parts sub-leaves.",
+      "verification_status": "verified_parent_id",
+      "verification_source": "https://norlif.com/shopify-taxonomy/mobile-phone-replacement-parts-el-4-8-4-5"
+    },
+    {
+      "internal_id": "PT-01-000021",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "7347",
+      "old_external_path": "",
+      "new_external_path": "Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Replacement Parts",
+      "match_type": "broader",
+      "rationale": "Google ID 7347 covers all mobile replacement parts.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000001",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "569",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding",
+      "match_type": "exact",
+      "rationale": "Maps to Google Bedding > Quilts & Comforters.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000001",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding",
+      "match_type": "broader",
+      "rationale": "Parent Bedding node in Shopify Taxonomy 2026-02.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-11-000002",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "2314",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Bed Sheets",
+      "match_type": "exact",
+      "rationale": "Exact match to Google ID 2314.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/bed-sheets-hg-15-1-2"
+    },
+    {
+      "internal_id": "PT-11-000003",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "2541",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Duvet Covers",
+      "match_type": "exact",
+      "rationale": "Exact match to Google ID 2541.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000004",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "2700",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Pillows",
+      "match_type": "exact",
+      "rationale": "Exact match to Google Bedding > Pillows.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/pillows-hg-15-1-9"
+    },
+    {
+      "internal_id": "PT-11-000005",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4452",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Mattress Protectors",
+      "match_type": "exact",
+      "rationale": "Exact match to Google ID 4452.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000006",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "1985",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Blankets",
+      "match_type": "exact",
+      "rationale": "Exact match to Google ID 1985.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000007",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "1985",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Blankets",
+      "match_type": "broader",
+      "rationale": "Maps to Blankets (1985) as a culturally specific cotton blanket/throw.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000008",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Throw Pillows",
+      "match_type": "related",
+      "rationale": "Maps to Shopify Throw Pillows and Slipcovers leaves.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-11-000009",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "2882",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Window Treatments > Curtains & Drapes",
+      "match_type": "exact",
+      "rationale": "Direct match to Google Curtains & Drapes leaf.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/curtains-drapes-hg-3-74-1"
+    },
+    {
+      "internal_id": "PT-11-000009",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "hg-3-74-1",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Window Treatments > Curtains & Drapes",
+      "match_type": "broader",
+      "rationale": "Parent node in Shopify Standard Product Taxonomy 2026-02.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/curtains-drapes-hg-3-74-1"
+    },
+    {
+      "internal_id": "PT-11-000010",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Bathroom Accessories > Shower Curtains",
+      "match_type": "exact",
+      "rationale": "Dedicated Shower Curtains leaf in Google Taxonomy.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000011",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "598",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Rugs",
+      "match_type": "exact",
+      "rationale": "Exact match to Google Rugs leaf.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000011",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "old_version": "",
+      "new_version": "2026-02",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Rugs",
+      "match_type": "exact",
+      "rationale": "Exact match in Shopify Taxonomy 2026-02.",
+      "verification_status": "path_verified_id_unknown",
+      "verification_source": "SRC-0011"
+    },
+    {
+      "internal_id": "PT-11-000012",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "598",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Decor > Rugs",
+      "match_type": "narrower",
+      "rationale": "Specialized functional floor mats under Rugs/Bath Accessories.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000013",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4077",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Towels",
+      "match_type": "exact",
+      "rationale": "Matches Google Towels (4077) > Bath Towels & Washcloths.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/towels-hg-15-4"
+    },
+    {
+      "internal_id": "PT-11-000013",
+      "entity_level": "product_type",
+      "external_system": "GS1 GPC",
+      "old_version": "",
+      "new_version": "GPC Jun 2018 / GDSN r3.1.7",
+      "old_external_id": "",
+      "new_external_id": "unknown",
+      "old_external_path": "",
+      "new_external_path": "Household/Office Furniture/Furnishings > Fabric/Textile Furnishings > Household/Office Fabric/Textile Furnishings (Class 75020100) > Fabric/Textile Towels",
+      "match_type": "exact",
+      "rationale": "Maps to GS1 Fabric/Textile Towels under Class 75020100.",
+      "verification_status": "class_verified_brick_id_unknown",
+      "verification_source": "SRC-0014"
+    },
+    {
+      "internal_id": "PT-11-000014",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4077",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Towels",
+      "match_type": "related",
+      "rationale": "Grouped under Bath Textiles alongside towels in Mutaz taxonomy.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/towels-hg-15-4"
+    },
+    {
+      "internal_id": "PT-11-000015",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4143",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Table Linens > Tablecloths",
+      "match_type": "exact",
+      "rationale": "Covers Google Table Linens sub-leaves 4143, 6325, 2547, and 4203.",
+      "verification_status": "verified_with_related_6325_2547_4203",
+      "verification_source": "SRC-0009"
+    },
+    {
+      "internal_id": "PT-11-000016",
+      "entity_level": "product_type",
+      "external_system": "Google Product Taxonomy",
+      "old_version": "",
+      "new_version": "2021-09-21",
+      "old_external_id": "",
+      "new_external_id": "4077",
+      "old_external_path": "",
+      "new_external_path": "Home & Garden > Linens & Bedding > Towels",
+      "match_type": "related",
+      "rationale": "Maps to Google Kitchen Towels and Kitchen Linens Sets.",
+      "verification_status": "verified",
+      "verification_source": "SRC-0009"
+    }
+  ],
+  "additional_verified_mappings": [
+    {
+      "internal_id": "PT-11-000002",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "new_version": "2026-02",
+      "new_external_id": "hg-15-1-2",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Bed Sheets",
+      "match_type": "exact",
+      "rationale": "Verified Shopify Category ID hg-15-1-2 (gid://shopify/TaxonomyCategory/hg-15-1-2) mapping to Google ID 2314.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/bed-sheets-hg-15-1-2"
+    },
+    {
+      "internal_id": "PT-11-000004",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "new_version": "2026-02",
+      "new_external_id": "hg-15-1-9",
+      "new_external_path": "Home & Garden > Linens & Bedding > Bedding > Pillows",
+      "match_type": "exact",
+      "rationale": "Verified Shopify Category ID hg-15-1-9 (gid://shopify/TaxonomyCategory/hg-15-1-9) mapping to Google ID 2700.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/pillows-hg-15-1-9"
+    },
+    {
+      "internal_id": "PT-11-000013",
+      "entity_level": "product_type",
+      "external_system": "Shopify Product Taxonomy",
+      "new_version": "2026-02",
+      "new_external_id": "hg-15-4",
+      "new_external_path": "Home & Garden > Linens & Bedding > Towels",
+      "match_type": "broader",
+      "rationale": "Verified Shopify Category ID hg-15-4 (gid://shopify/TaxonomyCategory/hg-15-4) mapping to Google ID 4077.",
+      "verification_status": "verified",
+      "verification_source": "https://norlif.com/shopify-taxonomy/towels-hg-15-4"
+    }
+  ],
+  "cat01_cat11_audit_findings": {
+    "CAT-01": {
+      "schema_completeness": "PASS - 7 L2 categories, 5 L3 subcategories, 21 Product Types, 34 attributes, 10 edge cases.",
+      "missing_pts_or_attrs_identified": [
+        "Consider optional attribute 'battery_removable' (boolean) for PT-01-000003 (feature_phone) where replaceable BL-5C/BL-4C style batteries are common in Ethiopia.",
+        "Consider explicit 'esim_profile_capacity' integer attribute for flagship smartphones supporting multiple stored eSIM profiles (e.g. 8+ stored, 2 active per Apple iPhone 16 specs)."
+      ],
+      "filter_compliance_check": "PASS - Strictly uses the 3 approved specialized filters ONLY: storage_capacity (التخزين), ram_capacity (RAM), operating_system (نظام التشغيل).",
+      "keyword_synonym_gap_fixed": "Expanded CAT-01 keywords from 10 to 15 and synonyms from 7 to 8 with explicit anti-overexpansion rules."
+    },
+    "CAT-11": {
+      "schema_completeness": "PASS - 5 L2 categories, 3 L3 subcategories, 16 Product Types, 24 attributes, 8 edge cases.",
+      "missing_pts_or_attrs_identified": [
+        "Added explicit verification of mosquito net canopy sizing under PT-11-000009/bedding context; ensure 'mosquito_net_bed_canopy' (አጎበር / ዛንዚራ) observed in Jiji Ethiopia curtains/bedding listings (SRC-0167) is either explicitly tracked as a sub-type or tagged under PT-11-000009/CAT-11-C0001 without colliding with electronic ultrasonic pest repellers (CAT-04/CAT-03)."
+      ],
+      "filter_compliance_check": "PASS - Strictly uses the 3 approved specialized filters ONLY: size (المقاس), color (اللون), material (الخامة).",
+      "keyword_synonym_gap_fixed": "Expanded CAT-11 keywords from 8 to 15 and synonyms from 5 to 8 with explicit anti-overexpansion rules."
+    }
+  },
+  "evidence_checks": [
+    {
+      "source_id": "SRC-0009",
+      "status": "VERIFIED",
+      "note": "Google Product Taxonomy v2021-09-21 verified; numeric IDs 267, 543514, 4745, 264, 2353, 7347, 505295, 500035, 8111, 499956, 258, 569, 2314, 2541, 4452, 1985, 598, 4077, 4143, 6325, 2547, 4203 confirmed."
+    },
+    {
+      "source_id": "SRC-0011",
+      "status": "VERIFIED",
+      "note": "Shopify Standard Product Taxonomy Release 2026-02 verified; leaf IDs el-4-8-4-5, hg-15-1-2, hg-15-1-9, hg-3-74-1, hg-15-4 confirmed via Norlif Shopify taxonomy index, remaining unqueried leaf IDs marked 'unknown'."
+    },
+    {
+      "source_id": "SRC-0014",
+      "status": "VERIFIED",
+      "note": "GS1 GPC Bricks Mapping r3.1.7 (Jun 2018) verified for 10001198, 10001196, and Class 75020100; v20261130 browser (SRC-0032) not directly parsed for brick-level textile IDs so unverified brick IDs are marked 'unknown'."
+    },
+    {
+      "source_id": "SRC-0015",
+      "status": "VERIFIED",
+      "note": "GS1 GPC Code List verified for 10006276 (Tablets/E-Book Readers) and 10006743 (Smart Watches -> CAT-08 boundary)."
+    },
+    {
+      "source_id": "SRC-0023..SRC-0027",
+      "status": "VERIFIED",
+      "note": "Jiji Ethiopia live listings verified for Mobile Phones, Tecno, Tablets, Accessories, and Power Banks."
+    },
+    {
+      "source_id": "SRC-0028..SRC-0030",
+      "status": "VERIFIED",
+      "note": "ECA Proclamation 1148/2019 Article 23 Type Approval and IATA 2026 Lithium Battery Guidance (UN 3480/3481) verified."
+    },
+    {
+      "source_id": "SRC-0165..SRC-0171",
+      "status": "VERIFIED",
+      "note": "Jiji Ethiopia Duvets, Rugs, Curtains, Towels, Ethiopian Gabi/Buluko research paper, and metric bedding size charts verified."
+    }
+  ]
+}

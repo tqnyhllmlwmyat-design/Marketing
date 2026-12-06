@@ -1,0 +1,137 @@
+synonym_id,department_scope,canonical_term,variants_ar,variants_am,variants_en,context_scope,anti_overexpansion_rule,status
+SYN-0001,CAT-10,sofa_sectional,كنبة | أريكة | طقم كنب | كنب زاوية | مجلس عربي,ሶፋ | ኤል ቅርጽ ሶፋ | አረቢያን መጅሊስ | መጅሊስ,sofa | couch | sectional | L-shape sofa | arabian majlis,PT-10-000001,,PROPOSED
+SYN-0002,CAT-10,bed_frame,سرير | هيكل سرير | تخت | سرير دورين,አልጋ | የዋንዛ አልጋ | ተደራራቢ አልጋ,bed | bed frame | platform bed | bunk bed,PT-10-000006,,PROPOSED
+SYN-0003,CAT-10,mattress,مرتبة | فرشة سرير | مرتبة إسفنج | مرتبة زنبرك,ፍራሽ | ፎም ፍራሽ | ቦንድድ ፎም | ሬይንቦው ፍራሽ,mattress | foam mattress | extra bonded foam | spring mattress,PT-10-000007,,PROPOSED
+SYN-0004,CAT-10,wardrobe,خزانة ملابس | دولاب | كبت,ቁምሳጥን | የልብስ ቁምሳጥን,wardrobe | armoire | closet cabinet | cupboard,PT-10-000008,,PROPOSED
+SYN-0005,CAT-10,tv_stand,طاولة تلفاز | وحدة تلفزيون | ستاند تلفزيون,የቲቪ ማስቀመጫ | ቲቪ ስታንድ,tv stand | tv unit | media console | entertainment center,PT-10-000004,,PROPOSED
+SYN-0006,CAT-10,office_chair,كرسي مكتب | كرسي دوار | كرسي إرجونوميك | كرسي مدير,የቢሮ ወንበር | የሚሽከረከር ወንበር | ምቹ የቢሮ ወንበር,office chair | ergonomic chair | swivel chair | mesh chair | executive chair,PT-10-000014,,PROPOSED
+SYN-0007,CAT-10,ethiopian_bed_meter_to_cm,1.20 متر = 120 سم | 1.50 متر = 150 سم | 1.80 متر = 180 سم,1.20 ሜትር = 120 ሴ.ሜ | 1.50 ሜትር = 150 ሴ.ሜ | 1.80 ሜትር = 180 ሴ.ሜ,1.20m = 120cm | 1.50m = 150cm | 1.80m = 180cm,CAT-10,,PROPOSED
+SYN-0008,CAT-20,gift_box,صندوق هدايا | علبة هدايا | بوكس هدايا | سلة هدايا فارغة,የስጦታ ሳጥን | የስጦታ ቅርጫት,gift box | present box | hamper basket | ring box,PT-20-000001,,PROPOSED
+SYN-0009,CAT-20,greeting_card,بطاقة تهنئة | كرت معايدة | كارت عيد ميلاد,የመልካም ምኞት ካርድ | የበዓል ካርድ,greeting card | holiday card | birthday card | wish card,PT-20-000005,,PROPOSED
+SYN-0010,CAT-20,ethiopian_holidays,إنكوتاتاش | رأس السنة الإثيوبية | تمقت | مسكل | جينا | فاسيكا,እንቁጣጣሽ | ጥምቀት | መስቀል | ገና | ፋሲካ,Enkutatash | Ethiopian New Year | Timkat | Timket | Meskel | Genna | Fasika,CAT-20,,PROPOSED
+SYN-0011,CAT-20,wedding_invitation,بطاقة دعوة | كرت دعوة زواج | دعوة فرح,የጥሪ ካርድ | የሰርግ ጥሪ ወረቀት,invitation | wedding card | wedding invitation | rsvp card,PT-20-000006,,PROPOSED
+SYN-0012,CAT-20,party_balloons,بالونات | بلالين حفلات | قوس بالونات,ፊኛ | የድግስ ፊኛዎች,balloons | balloon arch | foil balloons | latex balloons,PT-20-000007,,PROPOSED
+SYN-0013,CAT-20,trophy_plaque,درع تكريم | كأس | ميدالية | لوحة تقدير,ዋንጫ | የክብር ሽልማት | ሜዳሊያ,trophy | award plaque | appreciation shield | medal,PT-20-000014,,PROPOSED
+SYN-0014,CAT-20,ethiopian_souvenir,تذكار إثيوبي | حرف يدوية إثيوبية | هدية تراثية,ባህላዊ ቅርስ | የእጅ ሥራ ስጦታ | መሶብ ቅርስ,ethiopian souvenir | habesha handicraft | wooden cross | mini mesob,PT-20-000013,,PROPOSED
+SYN-0015,CAT-01,smartphone,هاتف ذكي | جوال | موبايل | تلفون | تليفون ذكي,ስማርት ስልክ | ሞባይል ስልክ | ተንቀሳቃሽ ስልክ,smartphone | cell phone | mobile phone | handset,CAT-01,Do NOT expand 'mobile'/'تلفون' to landline desk phones (CAT-03) or smartwatches (CAT-08).,PROPOSED
+SYN-0016,CAT-01,feature_phone,هاتف تقليدي | جوال أزرار | تلفون كشاف | جوال عادي,ባለቁልፍ ስልክ | መሰረታዊ ስልክ | ቀላል ስልክ,feature phone | basic phone | button phone | keypad phone,CAT-01-C0002,Do NOT expand 'basic phone' to VoIP office phones (CAT-03) or toy phones (CAT-16).,PROPOSED
+SYN-0017,CAT-01,tablet_computer,جهاز لوحي | تابلت | تاب,ታብሌት,tablet | tablet pc | pad,CAT-01-C0003,"Do NOT expand 'tablet'/'pad' to PC graphics drawing tablets (CAT-02), writing notepads (CAT-18), or pharmaceutical tablets (EX-02).",PROPOSED
+SYN-0018,CAT-01,power_bank,بنك طاقة | باور بانك | شاحن متنقل | بطارية متنقلة,ፓወር ባንክ | ተንቀሳቃሽ ቻርጀር,power bank | portable charger | external battery pack,CAT-01-S0002,Do NOT expand 'battery pack' to car jump starters (CAT-14) or loose uncertified 18650 lithium cells (EX-13).,PROPOSED
+SYN-0019,CAT-01,mobile_phone_case,حافظة هاتف | كفر | جراب | غطاء خلفي,የስልክ ኬስ | የስልክ ሽፋን | ካቨር,phone case | phone cover | back cover | bumper,CAT-01-S0004,"Do NOT expand 'case'/'cover'/'كفر' to luggage covers (CAT-07), laptop sleeves (CAT-02), or bed duvet covers (CAT-11).",PROPOSED
+SYN-0020,CAT-01,screen_protector,واقي شاشة | لصقة حماية | استيكر شاشة | زجاج حماية,የስክሪን መከላከያ | ስክሪን ፕሮቴክተር | ቴምፐርድ ግላስ,screen protector | screen guard | tempered glass | screen film,CAT-01-S0005,Do NOT expand 'glass'/'زجاج' to replacement LCD/OLED digitizer assemblies (PT-01-000019) or household glassware (CAT-12).,PROPOSED
+SYN-0021,CAT-01,wall_charger_adapter,شاحن جداري | رأس شاحن | محول شحن | أدابتر,ቻርጀር | የግድግዳ ቻርጀር | አስማሚ,wall charger | power adapter | charging brick | AC adapter,CAT-01-S0001,Do NOT expand 'adapter'/'charger' to laptop proprietary barrel chargers (CAT-02) or EV/automotive battery chargers (CAT-14).,PROPOSED
+SYN-0022,CAT-01,replacement_display_assembly,شاشة جوال بديلة | تاتش وشاشة | شاشة أصلية سيرفس باك,የስልክ ስክሪን | የስልክ መስታወት መለዋወጫ,phone replacement screen | lcd digitizer | service pack display,CAT-01-C0007,"Do NOT expand 'screen' to external computer monitors (CAT-02), TV panels (CAT-03), or screen repair labor services (EX-12).",PROPOSED
+SYN-0023,CAT-11,duvet_comforter_set,لحاف | كوفرتة | كونفرت | مفرش سرير مبطن | دوفية,ኮንፈርተር | ዱቬት | የአልጋ ልብስ,duvet | comforter | quilt | bedding set,CAT-11-S0001,Do NOT expand 'duvet'/'comforter' to empty duvet covers without filling (PT-11-000003) or baby crib sets (CAT-17).,PROPOSED
+SYN-0024,CAT-11,bed_sheet_set,ملاية | شرشف سرير | ملاءة مطاطية | فرشة سرير,አንሶላ | የፍራሽ ልብስ,bed sheet | fitted sheet | flat sheet | bed linen,CAT-11-S0002,"Do NOT expand 'sheet'/'فرشة' to mattresses (CAT-10), paper sheets (CAT-18), or sterile hospital sheets (EX-10).",PROPOSED
+SYN-0025,CAT-11,window_curtain_drape,ستارة | برداية | ستائر نوافذ | شيفون وبلاك أوت,መጋረጃ | የመስኮት መጋረጃ,curtain | drape | window panel | blackout curtain,CAT-11-C0002,Do NOT expand 'curtain' to curtain rods/hardware (CAT-12) or custom tailoring/installation services (EX-12).,PROPOSED
+SYN-0026,CAT-11,area_rug_carpet,سجادة | زولية | موكيت مقصوص | بساط,ምንጣፍ | ካርፔት,carpet | area rug | floor rug | runner rug,CAT-11-C0003,"Do NOT expand 'carpet'/'ምንጣፍ' to car floor mats (CAT-14), yoga mats (CAT-15), or carpet adhesive tapes (EX-09).",PROPOSED
+SYN-0027,CAT-11,bath_hand_towel,منشفة | فوطة استحمام | بشكير,ፎጣ | የመታጠቢያ ፎጣ,bath towel | hand towel | washcloth | bath sheet,CAT-11-C0004,"Do NOT expand 'towel'/'فوطة' to paper kitchen towels (CAT-12), baby hooded towels (CAT-17), or wet wipes (EX-04).",PROPOSED
+SYN-0028,CAT-11,ethiopian_gabi_home_throw,غابي قطني | بولوكو | بطانية إثيوبية منسوجة,ጋቢ | ቡሉኮ | የቤት ጋቢ,gabi | buluko | ethiopian cotton throw,PT-11-000007,Do NOT expand 'gabi' to lightweight wearable Netela/Kemis apparel (CAT-05).,PROPOSED
+SYN-0029,CAT-11,sleeping_pillow,وسادة نوم | مخدة | وسادة فندقية,ትራስ | የመኝታ ትራስ,sleeping pillow | bed pillow | memory foam pillow,PT-11-000004,Do NOT expand 'pillow' to prescription medical cervical traction pillows (EX-10) or nursing pillows (CAT-17).,PROPOSED
+SYN-0030,CAT-11,tablecloth_runner_placemat,مفرش طاولة | سفرة قماشية | رانر طاولة,የጠረጴዛ ልብስ | የጠረጴዛ መሸፈኛ,tablecloth | table runner | table linen | cloth placemat,PT-11-000015,Do NOT expand 'tablecloth'/'سفرة' to dining tables (CAT-10) or disposable plastic/paper table covers (CAT-12).,PROPOSED
+SYN-0031,CAT-02,laptop,لابتوب | لاب توب | حاسوب محمول | كمبيوتر محمول | نوت بوك,ላፕቶፕ | ተንቀሳቃሽ ኮምፒውተር,laptop | notebook | ultrabook,CAT-02-C0001 (must NOT expand to Android/iOS tablets in CAT-01),,PROPOSED
+SYN-0032,CAT-02,graphics_card,كرت شاشة | كارت شاشة | بطاقة رسوميات | فيجا,ግራፊክስ ካርድ | ቪዲዮ ካርድ,graphics card | gpu | video card | vga card,CAT-02 (PT-02-000009 & laptop/desktop GPU specs),,PROPOSED
+SYN-0033,CAT-02,computer_monitor,شاشة كمبيوتر | مونيتور | شاشة حاسوب,የኮምፒውተር ሞኒተር | ሞኒተር,computer monitor | pc display | monitor,CAT-02-C0003 (must NOT expand to Smart TVs in CAT-03),,PROPOSED
+SYN-0034,CAT-02,ssd_storage,إس إس دي | قرص صلب سريع | هارد اس اس دي,ኤስኤስዲ | ፈጣን ማከማቻ,ssd | solid state drive | nvme drive | m.2 ssd,CAT-02-C0005,,PROPOSED
+SYN-0035,CAT-02,wifi_router,راوتر | موجه واي فاي | مودم واي فاي,ዋይፋይ ራውተር | ራውተር,wifi router | wireless router | broadband router,CAT-02-C0006 (ECA Type Approval gated),,PROPOSED
+SYN-0036,CAT-02,usb_c_pd_laptop_charger,شاحن لابتوب تايب سي | محول طاقة USB-C,የላፕቶፕ ታይፕ-ሲ ቻርጀር,usb-c pd laptop charger | type-c laptop power adapter,CAT-02-C0008 ONLY when wattage >= 45W (USB-C is NOT a synonym for all laptop barrel chargers or phone chargers in CAT-01),,PROPOSED
+SYN-0037,CAT-02,ram_memory,رام | ذاكرة عشوائية | ميموري لابتوب,ራም | ራም ሜሞሪ,ram | system memory | dimm | so-dimm,CAT-02 (must NOT expand to flash drives or SSD storage),,PROPOSED
+SYN-0038,CAT-12,clay_jebena,جبنة قهوة | جبنة فخار إثيوبية | دلة فخارية إثيوبية,ጀበና | የሸክላ ጀበና | የቡና ጀበና,jebena | clay jebena | ethiopian clay coffee pot,CAT-12-S0001 (non-electric clay brewing pot ONLY),,PROPOSED
+SYN-0039,CAT-12,manual_mitad,مطاد يدوي | صاج إنجيرا تقليدي,ማኑዋል ምጣድ | የሸክላ ምጣድ | የእንጀራ ምጣድ,manual mitad | clay mitad | injera griddle,CAT-12-S0001 ONLY (must NOT expand to electric Mitad in CAT-04),,PROPOSED
+SYN-0040,CAT-12,rekebot_cini,ريكيبوت | طاولة قهوة إثيوبية | فناجين سيني,ረከቦት | የቡና ረከቦት | ሲኒ,rekebot | ethiopian coffee stand | cini cups,CAT-12-S0003,,PROPOSED
+SYN-0041,CAT-12,frying_pan,مقلاة | طاسة | قلاية,መጥበሻ | የሴራሚክ መጥበሻ,frying pan | skillet | frypan,CAT-12-S0002,,PROPOSED
+SYN-0042,CAT-12,vacuum_flask,ترمس | حافظة مشروبات ساخنة | زمزمية معزولة,ቴርሞስ | የሻይ ቴርሞስ,vacuum flask | thermos | insulated carafe,CAT-12-C0003,,PROPOSED
+SYN-0043,CAT-12,manual_mop,ممسحة أرضيات | ممسحة دوارة | مساحة أرض,መወልወያ | የቤት መወልወያ | ስፒን ሞፕ,spin mop | twist mop | floor mop,CAT-12-C0006 (must NOT expand to electric steam mops in CAT-04),,PROPOSED
+SYN-0044,CAT-12,manual_broom,مكنسة يدوية | مقشة,መጥረጊያ | የቤት መጥረጊያ,broom | sweeping broom | broom and dustpan,CAT-12-C0006 (must NOT expand to electric vacuum cleaners in CAT-04),,PROPOSED
+SYN-0045,CAT-03,television,تلفاز | تلفزيون | شاشة سمارت | تي في,ቴሌቪዥን | ቲቪ | ስማርት ቲቪ,TV | Smart TV | Televishion | Flat Screen TV,CAT-03-C0001,,PROPOSED
+SYN-0046,CAT-03,tv_wall_mount,حامل تلفاز | قاعدة شاشة | ستاند تلفزيون,ቲቪ መስቀያ | የቴሌቪዥን መስቀያ,TV Bracket | VESA Mount | TV Wall Mount,CAT-03-S0003,,PROPOSED
+SYN-0047,CAT-03,wireless_earbuds_headphones,سماعة بلوتوث | إيربودز | هيدفون | سماعة رأس,ብሉቱዝ ኤልፎን | የጆሮ ማዳመጫ | ኢርባድስ | ሄድፎን,TWS | Earbuds | Bluetooth Headphones | ANC Headset,CAT-03-C0003,,PROPOSED
+SYN-0048,CAT-03,soundbar_home_theater,ساوند بار | مكبر صوت للتلفاز | مسرح منزلي | صب ووفر,ሳውንድባር | ሳውንድ ባር | ሆም ቲያትር,Sound Bar | TV Speaker Bar | Home Theater | Subwoofer System,CAT-03-S0009,,PROPOSED
+SYN-0049,CAT-03,lavalier_microphone,ميكروفون لاسلكي | مايك ياقة | مايك بودكاست,ማይክሮፎን | ገመድ አልባ ማይክ | የኮንቴንት ክሬተር ማይክ,Lapel Mic | Collar Clip Mic | Vlogging Mic | Wireless Mic,CAT-03-C0005,,PROPOSED
+SYN-0050,CAT-03,cctv_security_camera,كاميرا مراقبة | سي سي تي في | كاميرا أمنية,የደህንነት ካሜራ | የሲሲቲቪ ካሜራ,Surveillance Camera | IP Camera | ColorVu | Turbo HD | NVR Kit,CAT-03-C0007,,PROPOSED
+SYN-0051,CAT-03,voltage_stabilizer,منظم جهد | ستابلايزر | مشترك حماية,ስታብላይዘር | የቮልቴጅ መቆጣጠሪያ | ዲቫይደር,AVR | Automatic Voltage Regulator | Surge Protector | Power Divider,CAT-03-S0018,,PROPOSED
+SYN-0052,CAT-03,av_coaxial_cables,كابل دش | سلك كواكسيال | كيبل HDMI | سلك أوبتيكال,የዲሽ ገመድ | የHDMI ገመድ,RG6 Coax | BNC Cable | Ultra High Speed HDMI | TOSLINK Optical,CAT-03-S0019,,PROPOSED
+SYN-0053,CAT-13,power_drill,مثقاب | دريل | شنيور | هيلتي | دريل شحن,ድሪል | ቻርጄብል ድሪል | ሃመር ድሪል,Cordless Drill | Chargeable Drill | Rotary Hammer | Impact Drill,CAT-13-S0003,,PROPOSED
+SYN-0054,CAT-13,angle_grinder,صاروخ قص | صاروخ جلخ | جرايندر,ግራይንደር | አንግል ግራይንደር | መቁረጫ ማሽን,Grinder | Electrical Grinder | Cutting Grinder,CAT-13-S0004,,PROPOSED
+SYN-0055,CAT-13,power_saw,منشار دائري | منشار أركت | منشار كهربائي,ጂግሶዎ | የማርብል መቁረጫ ማሽን | ሰርኩላር ሶው,Circular Saw | Jigsaw | Miter Saw | Marble Cutter,CAT-13-S0004,,PROPOSED
+SYN-0056,CAT-13,work_safety_gloves,قفازات عمل | جوانتي سلامة | قفازات جلد,የደህንነት ጓንቶች | የእጅ ጓንት | የስራ ጓንት,Safety Gloves | Nitrile Gloves | Leather Work Gloves,CAT-13-S0013,,PROPOSED
+SYN-0057,CAT-13,digital_multimeter,أفوميتر | ملتيميتر | جهاز قياس فولت | كلامب ميتر,መልቲሜትር | የኤሌክትሪክ መለኪያ,Multimeter | AVO Meter | Clamp Meter | Voltage Tester,CAT-13-S0007,,PROPOSED
+SYN-0058,CAT-13,safety_helmet_hard_hat,خوذة سلامة | خوذة بناء | خوذة عمل,የደህንነት ሄልሜት | የግንባታ ሄልሜት,Hard Hat | Safety Helmet | EN 397 Helmet,CAT-13-S0012,,PROPOSED
+SYN-0059,CAT-04,electric_injera_mitad,ميتاد كهربائي | صاج إينجيرا كهربائي | مخبز إينجيرا كهربائي,የኤሌክትሪክ ምጣድ | የእንጀራ ምጣድ | ኢንዳክሽን ምጣድ,electric mitad | injera mitad | injera stove | induction mitad | electric injera maker,CAT-04-S0007,,PROPOSED
+SYN-0060,CAT-04,refrigerator,ثلاجة | براد | ثلاجة نو فروست | ثلاجة بابين,ፍሪጅ | ማቀዝቀዣ | ባለ ሁለት በር ፍሪጅ,refrigerator | fridge | fridge freezer | double door fridge | ferig,CAT-04-S0001,,PROPOSED
+SYN-0061,CAT-04,chest_freezer,ديب فريزر | فريزر أفقي | مجمد,ዲፕ ፍሪዘር | ፍሪዘር,deep freezer | chest freezer | dip fridge | upright freezer,CAT-04-S0002,,PROPOSED
+SYN-0062,CAT-04,washing_machine,غسالة ملابس | غسالة أوتوماتيك | غسالة حوضين | غسالة فتحة أمامية,የልብስ ማጠቢያ ማሽን | አውቶማቲክ ማጠቢያ | ቱዊን ታብ ማጠቢያ,washing machine | washer | front loader | top loader | twin tub | washer dryer,CAT-04-S0003,,PROPOSED
+SYN-0063,CAT-04,blender_spice_grinder,خلاط كهربائي | مطحنة بهارات | مطحنة قهوة | عصارة,ብሌንደር | የቅመም መፍጫ | የቡና መፍጫ | የጁስ መፍጫ,blender | spice grinder | coffee grinder | juicer | food processor,CAT-04-S0008,,PROPOSED
+SYN-0064,CAT-04,garment_iron_steamer,مكواة بخار | مكواة ملابس | كاوية بخار عمودية,ካውያ | የእንፋሎት ካውያ | የልብስ መተኮሻ,steam iron | dry iron | garment steamer | clothes steamer,CAT-04-S0015,,PROPOSED
+SYN-0065,CAT-14,brake_pads_shoes,فحمات فرامل | تيل فرامل | قماش فرامل | بريك باد,የፍሬን ፓድ | የፍሬን ሸራ | ፍሬን,brake pads | brake shoes | brake rotors | brake discs,CAT-14-S0001,,PROPOSED
+SYN-0066,CAT-14,toyota_vitz_yaris_corolla_parts,قطع غيار تويوتا فيتز | يارس | كورولا | هايلكس,የቶዮታ ቪትዝ መለዋወጫ | ያሪስ | ኮሮላ | ሃይሉክስ | ሬቮ,toyota vitz parts | toyota yaris parts | toyota corolla parts | toyota hilux revo parts,CAT-14-C0001,,PROPOSED
+SYN-0067,CAT-14,suzuki_dzire_swift_hyundai_parts,قطع غيار سوزوكي ديزاير | سويفت | هيونداي i10 | توسان,የሱዙኪ ዲዛየር መለዋወጫ | ስዊፍት | ሃዩንዳይ i10 | ቱክሰን,suzuki dzire parts | suzuki swift parts | hyundai i10 parts | hyundai tucson parts,CAT-14-C0001,,PROPOSED
+SYN-0068,CAT-14,car_body_panels_mirrors,صدام أمامي | رفرف | كبوت | مراية جانبية,የፊት ፓራወልት | ፈረፋንጎ | የፊት ኮፈን | የጎን መስታወት,front bumper | fender | engine hood | bonnet | side mirror,CAT-14-S0004,,PROPOSED
+SYN-0069,CAT-14,headlight_tail_lamp,شمعة أمامية | اسطب خلفي | كشاف سيارة | لمبة H4 H7,የፊት መብራት | የዋላ ማብራት | የመኪና አምፖል,headlight | headlamp | tail light | tail lamp | H4 bulb | H7 LED,CAT-14-S0003,,PROPOSED
+SYN-0070,CAT-14,car_dashcam_dvr,داش كام | كاميرا مراقبة السيارة | كاميرا أمامية وخلفية,ዳሽ ካም | የመኪና ካሜራ | ብላክቦክስ DVR,dashcam | dash cam | car DVR | blackbox camera | dual car camera,CAT-14-S0008,,PROPOSED
+SYN-0071,CAT-14,obd2_diagnostic_scanner,جهاز فحص أعطال السيارات | فحص كمبيوتر سيارة | قارئ أكواد OBD2,OBD2 መመርመሪያ | የመኪና ኮድ አንባቢ | ኤልም 327,OBD2 scanner | OBD-II code reader | ELM327 | car diagnostic tool,CAT-14-S0009,,PROPOSED
+SYN-0072,CAT-05,habesha_kemis,هبيشا كميس | فستان حبشي | فستان إثيوبي تقليدي | كميس إثيوبي | زوريا,ሀበሻ ቀሚስ | የባህል ቀሚስ | የባህል ልብስ | ዙርያ,habesha kemis | habesha dress | ethiopian traditional dress | tibeb dress | zuria,CAT-05-S0009,,PROPOSED
+SYN-0073,CAT-05,netela_and_gabi,نطيلا | نتيلا | غابي | جابي | شال إثيوبي تقليدي,ነጠላ | ጋቢ | የጥጥ ነጠላ,netela | netsela | gabi | ethiopian cotton shawl | traditional cotton wrap,CAT-05-S0011 (wearable wraps only; bed-blanket Gabi routes to CAT-11),,PROPOSED
+SYN-0074,CAT-05,trousers_pants,بنطال | بنطلون | سروال | تشينو,ሱሪ | የጨርቅ ሱሪ,trousers | pants | chinos | slacks | suri,CAT-05-S0002;CAT-05-S0006,,PROPOSED
+SYN-0075,CAT-05,suit_formal,بدلة | بدلة رسمية | طقم رسمي | بليزر,ሱፍ | ሙሉ ሱፍ | ኮትና ሱሪ,suit | formal suit | blazer | tuxedo | 2-piece suit | 3-piece suit,"CAT-05-S0003;CAT-05-S0007 (Amharic 'ሱፍ' disambiguated to tailored suit, not wool fiber)",,PROPOSED
+SYN-0076,CAT-05,sweater_hoodie,سويتر | كنزة | بلوفر | هودي | سويت شيرت,ሹራብ | ሁዲ,sweater | jumper | pullover | hoodie | sweatshirt | knitwear,CAT-05-C0007,,PROPOSED
+SYN-0077,CAT-05,tracksuit_athleisure,بدلة رياضية | ترنج رياضي | طقم رياضي,ቱታ | ትራክስ | የስፖርት ቱታ,tracksuit | track suit | jogger set | sweatsuit,CAT-05-C0006 (wearable apparel only; equipment routes to CAT-15),,PROPOSED
+SYN-0078,CAT-05,abaya_kaftan,عباية | عباءة | قفطان | جلابية,አባያ | ካፍታን,abaya | kaftan | jalabiya | modest dress,CAT-05-C0005,,PROPOSED
+SYN-0079,CAT-15,treadmill,تريدميل | جهاز مشي | سير كهربائي | مشاية كهربائية,ትሬድሚል | የመሮጫ ማሽን,treadmill | running machine | walking pad | trademill,CAT-15-C0002,,PROPOSED
+SYN-0080,CAT-15,dumbbell_weights,دمبل | أوزان يدوية | أثقال,ዳምቤል | የእጅ ክብደት,dumbbell | dumbell | hand weight | free weights,CAT-15-S0001,,PROPOSED
+SYN-0081,CAT-15,yoga_mat,بساط يوغا | فرشة رياضة | سجادة يوغا,የዮጋ ምንጣፍ | የስፖርት ምንጣፍ,yoga mat | exercise mat | pilates mat | gym mat,CAT-15-C0003,,PROPOSED
+SYN-0082,CAT-15,football_soccer,كرة قدم | كرة سوكير,እግር ኳስ | ኳስ,football | soccer ball | match ball,CAT-15-C0004,,PROPOSED
+SYN-0083,CAT-15,bicycle,دراجة هوائية | سيكل | دراجة جبلية,ብስክሌት,bicycle | bike | mountain bike | MTB | road bike,CAT-15-C0006 (excludes stationary exercise bike in CAT-15-C0002),,PROPOSED
+SYN-0084,CAT-15,camping_tent,خيمة تخييم | خيمة رحلات,የጉዞ ድንኳን | መስክ ድንኳን | ድንኳን,camping tent | travel tent | folding tent | pop-up tent,CAT-15-S0003,,PROPOSED
+SYN-0085,CAT-15,sleeping_bag,كيس نوم | حقيبة نوم للتخييم,የመስክ መኝታ ከረጢት | የመኝታ ቦርሳ,sleeping bag | camping sleeping bag | hiking sleeping bag,CAT-15-S0003,,PROPOSED
+SYN-0086,CAT-06,shoes,أحذية | حذاء | جزمة | جزم | شوز,ጫማ | ጫማዎች | chama,shoes | footwear | shose,CAT-06,,PROPOSED
+SYN-0087,CAT-06,sneakers,سنيكرز | كوتشي | حذاء رياضي كاجوال,ስኒከር | ስኒከርስ | ሸራ ጫማ,sneakers | trainers | canvas shoes | kicks,CAT-06-S0001,,PROPOSED
+SYN-0088,CAT-06,safety_boots,أحذية سلامة | حذاء سيفتي | بوت عمل واقي,የደህንነት ጫማ | ሴፍቲ ጫማ | የስራ ቦት,safety boots | safety shoes | steel toe boots | work boots | safty,CAT-06-C0005,,PROPOSED
+SYN-0089,CAT-06,heels,كعب عالي | كعب عالٍ | أحذية سهرة | بامب,ባለ ተረከዝ ጫማ | ሂል ጫማ | hill chama,heels | high heels | pumps | stilettos | wedges,CAT-06-S0006,,PROPOSED
+SYN-0090,CAT-06,sandals_slippers,صندل | شبشب | شباشب | سلايدز | نعال,ሰንደል | ስሊፐር | የቤት ጫማ | ባርባሶ,sandals | slides | flip-flops | slippers | mules | clogs,CAT-06-S0004,,PROPOSED
+SYN-0091,CAT-06,boots,بوت | جزمة برقبة | هاف بوت | تشيلسي بوت,ቦት | ቦት ጫማ | ከስክስ,boots | ankle boots | chelsea boots | knee-high boots,CAT-06 ONLY (excludes CAT-14 car trunk boot),,PROPOSED
+SYN-0092,CAT-06,hook_and_loop,فيلكرو | شريط لاصق قماشي,መለጠፊያ ማሰሪያ,hook-and-loop | velcro | strap closure,CAT-06,,PROPOSED
+SYN-0093,CAT-16,toys,ألعاب أطفال | لعبة | لعب,መጫወቻ | የልጆች መጫወቻ | መጫወቻዎች,toys | playthings | kids toys,CAT-16-C0001,,PROPOSED
+SYN-0094,CAT-16,gebeta_mancala,جبيتا | مانكالا | لعبة المنقلة,ገበጣ | gebeta | gabata | sadeqa | gamacha,gebeta | mancala | ethiopian mancala board,CAT-16-S0006,,PROPOSED
+SYN-0095,CAT-16,krar,كرار | قيثارة إثيوبية,ክራር | krar | kirar,krar | kirar | ethiopian lyre,CAT-16-S0013,,PROPOSED
+SYN-0096,CAT-16,masinko,ماسينكو | ربابة إثيوبية,ማሲንቆ | መሰንቆ | masinko | masenqo | mesnqo,masinko | masenqo | ethiopian fiddle,CAT-16-S0013,,PROPOSED
+SYN-0097,CAT-16,game_controller,يد تحكم | ذراع ألعاب | جويستيك | كونترولر,ጆይስቲክ | የጌም መቆጣጠሪያ,controller | gamepad | joystick | joustick | dualsense | dualshock,CAT-16-S0010,,PROPOSED
+SYN-0098,CAT-16,building_blocks,مكعبات | ليغو | ألعاب تركيب,ብሎኮች | ሌጎ,building blocks | bricks | construction toys | lego,CAT-16-S0001,,PROPOSED
+SYN-0099,CAT-16,video_game_console,كونسول | جهاز ألعاب فيديو | بلايستيشن | إكس بوكس,የቪዲዮ ጌም ኮንሶል | ፕሌይስቴሽን | ኤክስቦክስ,video game console | gaming console | ps4 | ps5 | xbox,CAT-16-S0009,,PROPOSED
+SYN-0100,CAT-07,suitcase,حقيبة سفر | شنطة سفر | ترولي | شنطة بعجلات | حقيبة كابين,ሻንጣ | የጉዞ ሻንጣ | ባለ ጎማ ሻንጣ,suitcase | luggage | trolley bag | spinner | rolling luggage | lugage,CAT-07-C0001,,PROPOSED
+SYN-0101,CAT-07,backpack,حقيبة ظهر | شنطة ظهر | باك باك | شنطة لابتوب,የጀርባ ቦርሳ | የላፕቶፕ ቦርሳ | የትምህርት ቤት ቦርሳ,backpack | rucksack | daypack | pc bag | bagpack | back pak | back bag,CAT-07-C0002,,PROPOSED
+SYN-0102,CAT-07,crossbody_bag,حقيبة كروس | شنطة كروس | حقيبة سلينج | حقيبة خصر,ክሮስቦዲ ቦርሳ | የደረት ቦርሳ | የወገብ ቦርሳ,crossbody bag | sling bag | front bag | chest bag | fanny pack | waist bag,CAT-07-S0008,,PROPOSED
+SYN-0103,CAT-07,duffle_bag,حقيبة دافل | شنطة سفر قماش | حقيبة قابلة للطي,ዳፍል ቦርሳ | ተጣጣፊ የጉዞ ቦርሳ,duffle bag | duffel bag | weekender | holdall | foldable travel bag,CAT-07-C0005,,PROPOSED
+SYN-0104,CAT-07,briefcase,حقيبة أعمال | شنطة دبلوماسية | حقيبة مستندات,የቢሮ ቦርሳ | የሰነድ ቦርሳ,briefcase | attache case | messenger laptop bag | document bag,CAT-07-C0004,,PROPOSED
+SYN-0105,CAT-07,empty_toiletry_bag,حقيبة مستلزمات سفر فارغة | منظم شنط | مكعبات تنظيم,የጉዞ ማደራጃ | ባዶ የመጸዳጃ ቦርሳ,toiletry bag | dopp kit | wash bag | packing cubes | empty cosmetic pouch,CAT-07-C0006,,PROPOSED
+SYN-0106,CAT-17,baby_stroller,عربة أطفال | عربية بيبي | عربة رضيع,የህፃናት ጋሪ | የልጆች ጋሪ,stroller | pram | pushchair | buggy | travel system,CAT-17-S0001,,PROPOSED
+SYN-0107,CAT-17,diaper_bag,حقيبة حفاضات | شنطة بيبي | حقيبة أمومة,የእናቶች ቦርሳ | የዳይፐር ቦርሳ | የህፃናት ዕቃ መያዣ ቦርሳ,diaper bag | mummy bag | mamy bag | mommy bag | nappy bag | maternity bag,CAT-17-S0003,,PROPOSED
+SYN-0108,CAT-17,baby_bottle,رضاعة أطفال | ببرونة | زجاجة رضاعة | كوب تدريب,ጡጦ | የህፃናት ጡጦ | የወተት ጡጦ,baby bottle | feeding bottle | milk bottle | sippy cup,CAT-17-S0006,,PROPOSED
+SYN-0109,CAT-17,bottle_sterilizer,معقم رضاعات | مسخن رضاعات | جهاز تسخين الحليب,የጡጦ መቀቀያ | የህፃናት ጡጦ መቀቀያ | ወተት ማሞቂያ,bottle sterilizer | bottle warmer | milk warmer | steam sterilizer,CAT-17-S0007,,PROPOSED
+SYN-0110,CAT-17,baby_bathtub,حوض استحمام أطفال | بانيو أطفال قابل للطي | شبكة استحمام,የህፃናት መታጠቢያ ገንዳ | ተጣጣፊ የልጆች ማጠቢያ,baby bathtub | baby bath tub | foldable baby bather | baby bath net,CAT-17-C0005,,PROPOSED
+SYN-0111,CAT-17,baby_crib,سرير أطفال | مهد رضيع | سرير سفر للأطفال,የህፃናት አልጋ | ተጣጣፊ የህፃናት አልጋ,baby crib | baby cot | bassinet | co-sleeper | travel cot,CAT-17-S0004,,PROPOSED
+SYN-0112,CAT-08,wristwatch,ساعة يد | ساعه | ساعة معصم | ساعة رجالية | ساعة نسائية,የእጅ ሰዓት | ሰዓት | ሰአት,wristwatch | watch | timepiece | analog watch,CAT-08-C0001,,PROPOSED
+SYN-0113,CAT-08,watch_strap,حزام ساعة | سير ساعة | قشاط ساعة | سوار ساعة بديل,የሰዓት ማሰሪያ | የሰዓት ቀበቶ,watch strap | watch band | watch bracelet | replacement strap,CAT-08-C0002,,PROPOSED
+SYN-0114,CAT-08,sterling_silver_925,فضة 925 | فضة إسترليني | فضة صافي,925 ብር | ኦሪጂናል ብር,sterling silver 925 | 925 silver | S925,CAT-08,,PROPOSED
+SYN-0115,CAT-08,earrings,أقراط | قرط | حلق | حلق أذن | تراكي,የጆሮ ጌጥ | ጉትቻ,earrings | ear studs | hoops | drop earrings,CAT-08-C0006,,PROPOSED
+SYN-0116,CAT-08,wedding_ring,دبلة | دبلة زواج | خاتم زواج | محبس,የጋብቻ ቀለበት | መራ,wedding ring | wedding band | mera ring | promise ring,CAT-08-C0003,,PROPOSED
+SYN-0117,CAT-08,stainless_steel_jewelry,ستانلس ستيل | فولاذ مقاوم للصدأ | ستيل ضد الصدأ,አይዝጌ ብረት | የማይዝግ ብረት,stainless steel | 316L steel | steelness,CAT-08,,PROPOSED
+SYN-0118,CAT-18,exercise_book_notebook,دفتر | كراسة | دفتر مدرسي | دفتر ملاحظات | نوت بوك ورقي,ደብተር | የትምህርት ደብተር | ማስታወሻ ደብተር,exercise book | notebook | copybook | ruled notebook,CAT-18-C0002,,PROPOSED
+SYN-0119,CAT-18,ballpoint_pen,قلم جاف | قلم حبر | قلم أزرق | بيرو,እስክሪብቶ | ቦልፖይንት,ballpoint pen | biro | ball pen | writing pen,CAT-18-C0003,,PROPOSED
+SYN-0120,CAT-18,a4_copy_paper,ورق A4 | ورق طباعة | ورق تصوير | رزمة ورق,A4 ወረቀት | የፎቶኮፒ ወረቀት | የፕሪንተር ወረቀት,A4 paper | copy paper | printer paper | photocopy ream,CAT-18-C0002,,PROPOSED
+SYN-0121,CAT-18,printed_textbook,كتاب مدرسي | كتاب جامعي | مقرر دراسي | كتاب منهج,የትምህርት መማሪያ መጽሐፍ | የመማሪያ መጽሐፍ,textbook | school book | coursebook | student textbook,CAT-18-S0001,,PROPOSED
+SYN-0122,CAT-18,ring_binder_folder,ملف | بوكس فايل | حافظة أوراق | دوسيه,ፋይል | ቦክስ ፋይል | የሰነድ ማህደር,ring binder | lever arch file | file folder | document organizer,CAT-18-C0004,,PROPOSED
+SYN-0123,CAT-18,scientific_calculator,آلة حاسبة علمية | حاسبة | كالكوليتر,ካልኩሌተር | ሳይንቲፊክ ካልኩሌተር,scientific calculator | calculator | Casio fx-991,CAT-18-C0005,,PROPOSED
+SYN-0124,CAT-09,sunglasses,نظارة شمسية | نظارات شمس | نضارة شمسية | نظارة بولارايزد,የፀሐይ መነጽር | መነጽር | ዘናጭ መነፅር,sunglasses | shades | sun glasses | polarized glasses | UV400 glasses,CAT-09-S0001,,PROPOSED
+SYN-0125,CAT-09,non_prescription_eyeglass_frame,إطار نظارة | شنبر نظارة | نظارة زينة | نظارة بلو كت | نظارة حماية شاشة,የመነጽር ክፈፍ | ብሉ ከት መነጽር,eyeglass frame | fashion glasses | clear lens glasses | blue cut glasses | blue light glasses,CAT-09-S0002,,PROPOSED
+SYN-0126,CAT-09,waist_belt,حزام خصر | حزام جلد | قشاط | حزام أوتوماتيك,ቀበቶ | የቆዳ ቀበቶ | የጨርቅ ቀበቶ | kebeto,belt | waist belt | leather belt | ratchet belt | automatic belt,CAT-09-C0002,,PROPOSED
+SYN-0127,CAT-09,wallet_and_cardholder,محفظة | بوك | حاملة بطاقات | حافظة كروت | مشبك نقود,የኪስ ቦርሳ | ዋሌት | የካርድ መያዣ,wallet | bifold wallet | cardholder | pop-up card holder | money clip,CAT-09-C0003,,PROPOSED
+SYN-0128,CAT-09,hat_cap_beanie,قبعة | كاب | طاقية | بيني | قبعة شمسية,ኮፍያ | ካፕ | ቢኒ,hat | baseball cap | snapback | beanie | sun hat | fedora | docker cap,CAT-09-C0005,,PROPOSED
+SYN-0129,CAT-09,scarf_shawl_necktie,وشاح | شال | سكارف | ربطة عنق | كرافة | فيونكة,ሻርፕ | ሻል | ክራባት | ቦውታይ,scarf | shawl | pashmina | necktie | tie | bowtie | pocket square,CAT-09-C0004,,PROPOSED
+SYN-0130,CAT-09,personal_umbrella,مظلة | شمسية | مظلة مطر | مظلة قابلة للطي,ጃንጥላ | የዝናብ ጃንጥላ | የፀሐይ ጃንጥላ,umbrella | rain umbrella | folding umbrella | UV parasol | pocket umbrella,CAT-09-C0007,,PROPOSED
+SYN-0131,CAT-19,hair_clipper_and_trimmer,ماكينة حلاقة | ماكينة قص شعر | تريمر | ماكينة تحديد لحية,ቶንዶስ | የፀጉር ማሽን | የፀጉር መቁረጫ | የፂም ማስተካከያ,hair clipper | beard trimmer | tondos | barber machine | grooming kit,CAT-19-S0003,,PROPOSED
+SYN-0132,CAT-19,electric_shaver,ماكينة حلاقة كهربائية | ماكينة تنعيم | ماكينة دوارة,የኤሌክትሪክ መላጫ | መላጫ ማሽን,electric shaver | electric razor | rotary shaver | foil shaver,PT-19-000006,,PROPOSED
+SYN-0133,CAT-19,hair_dryer_and_straightener,سشوار | مجفف شعر | مكواة شعر | سيراميك شعر | فير,የፀጉር ማድረቂያ | የፀጉር ካውያ | ፍላት አይረን,hair dryer | blow dryer | flat iron | hair straightener | curling iron,CAT-19-C0001,,PROPOSED
+SYN-0134,CAT-19,oral_care_hardware,فرشاة أسنان كهربائية | خيط أسنان مائي | مضخة أسنان,የኤሌክትሪክ የጥርስ ብሩሽ | የውሃ የጥርስ ማጽጃ | ዎተር ፍሎሰር,electric toothbrush | sonic toothbrush | water flosser | oral irrigator,CAT-19-C0004,,PROPOSED
+SYN-0135,CAT-19,nail_and_manicure_tools,قصافة أظافر | مقص أظافر | طقم مانيكير | طقم باديكير,የጥፍር መቁረጫ | የማኒኪዩር ስብስብ,nail clipper | nail cutter | manicure set | pedicure kit | cuticle pusher,PT-19-000010,,PROPOSED
+SYN-0136,CAT-19,personal_bathroom_scale,ميزان حمام | ميزان شخصي | ميزان وزن رقمي,የግል ሚዛን | የሰውነት ክብደት ሚዛን | ዲጂታል ሚዛን,bathroom scale | body weight scale | personal digital scale,PT-19-000016,,PROPOSED

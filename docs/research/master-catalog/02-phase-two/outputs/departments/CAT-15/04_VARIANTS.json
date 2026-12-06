@@ -1,0 +1,70 @@
+{
+  "department_id": "CAT-15",
+  "variant_rules": {
+    "purchasable_variant_axes": [
+      {
+        "axis": "equipment_size",
+        "attribute_id": "ATTR-15-002",
+        "rule": "Primary purchasable axis for free weights (5 kg / 10 kg / 15 kg), ball sizes (Size 4 / Size 5), helmet sizes (S/M/L head cm), tent capacities (2P / 4P), or bike wheel sizes."
+      },
+      {
+        "axis": "color_family",
+        "attribute_id": "ATTR-15-004",
+        "rule": "Secondary purchasable axis only when identical hardware is offered in multiple colorways (yoga mats, helmets, bottles, tents)."
+      },
+      {
+        "axis": "mat_thickness_mm",
+        "attribute_id": "ATTR-15-017",
+        "rule": "Purchasable axis for yoga/pilates mats offered in distinct cushion thicknesses (4 mm vs 6 mm vs 8 mm)."
+      }
+    ],
+    "anti_cartesian_product_enforcement": {
+      "rule": "Never auto-generate full Weight/Size × Color Cartesian products; register explicit valid SKU combinations only.",
+      "example": "A neoprene dumbbell line where 2 kg is pink, 5 kg is blue, and 10 kg is black must only instantiate those 3 valid tuples—never 9 phantom combinations."
+    },
+    "separate_master_product_triggers": [
+      "Different motor HP or ISO 20957 class (Home 3.5 HP treadmill vs Commercial 4.0 HP treadmill -> separate master products).",
+      "Single dumbbell vs Pair/Set of dumbbells with different piece_count_in_pack -> separate master products.",
+      "Different barbell sleeve diameter (28 mm Standard vs 50 mm Olympic -> separate master products).",
+      "Manual vs Motorized treadmill -> separate master products."
+    ],
+    "source_ids": [
+      "SRC-15-002",
+      "SRC-15-004",
+      "SRC-15-005"
+    ]
+  },
+  "naming_rules": {
+    "master_title_policies": [
+      "Format: [Brand] [Model Code] [Product Type] — [Key Spec: Weight/HP/Capacity/Size] ([Usage Grade if relevant]).",
+      "Always state unit explicitly (kg, HP, mm, cm, mL, Person) and distinguish single unit vs pair/set.",
+      "NEVER include ETB/USD price, merchant shop name, or promotional spam ('best price', 'free delivery') in the central master name.",
+      "Preserve exact manufacturer model codes (e.g., 'Jet300', 'FR30z', 'T-700') verbatim across AR/AM/EN."
+    ],
+    "examples": [
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-15-004",
+        "en": "Reebok Jet300 Foldable Motorized Treadmill — 3.5 HP, Home Use",
+        "ar": "جهاز مشي كهربائي قابل للطي ريبوك Jet300 — محرك 3.5 حصان للاستخدام المنزلي",
+        "am": "ሪቦክ Jet300 ተጣጣፊ የኤሌክትሪክ ትሬድሚል — 3.5 HP (ለቤት አጠቃቀም)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-15-005",
+        "en": "York Adjustable Cast-Iron Dumbbell & Barbell Weight Set — 50 kg",
+        "ar": "طقم دمبل وبار أوزان قابل للتعديل من يورك — 50 كجم",
+        "am": "ዮርክ የሚስተካከል የዳምቤልና ባርቤል ስብስብ — 50 ኪ.ግ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "synthetic_test_example",
+        "en": "Bestway All-Season Waterproof Outdoor Camping Sleeping Bag — 200 cm",
+        "ar": "كيس نوم للتخييم مقاوم للماء لجميع الفصول من بيست واي — 200 سم",
+        "am": "ቤስትዌይ ውሃ የማያስገባ የመስክ መኝታ ከረጢት — 200 ሴ.ሜ",
+        "am_status": "needs_native_review"
+      }
+    ]
+  }
+}

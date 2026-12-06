@@ -1,0 +1,273 @@
+keyword_id,department_id,scope_id,term_ar,term_am,term_en,am_status,status
+KW-000001,CAT-10,CAT-10-C0001,أثاث غرفة المعيشة,የሳሎን ዕቃዎች,living room furniture,needs_native_review,PROPOSED
+KW-000002,CAT-10,PT-10-000001,طقم كنب زاوية,ኤል ቅርጽ ሶፋ,L-shape sectional sofa,needs_native_review,PROPOSED
+KW-000003,CAT-10,PT-10-000001,مجلس عربي,አረቢያን መጅሊስ,arabian majlis sofa,needs_native_review,PROPOSED
+KW-000004,CAT-10,PT-10-000003,طاولة قهوة,የቡና ጠረጴዛ,coffee center table,needs_native_review,PROPOSED
+KW-000005,CAT-10,PT-10-000004,طاولة تلفاز,የቲቪ ማስቀመጫ,TV stand media console,needs_native_review,PROPOSED
+KW-000006,CAT-10,PT-10-000006,سرير خشب وانزا,የዋንዛ እንጨት አልጋ,wanza solid wood bed frame,needs_native_review,PROPOSED
+KW-000007,CAT-10,PT-10-000006,سرير دورين,ተደራራቢ አልጋ,bunk bed,needs_native_review,PROPOSED
+KW-000008,CAT-10,PT-10-000007,مرتبة إسفنج كيستي دامينا رينبو,ቀስተ ዳመና ሬይንቦው ፎም ፍራሽ,Keste Damena Rainbow foam mattress,needs_native_review,PROPOSED
+KW-000009,CAT-10,PT-10-000008,دولاب ملابس ثلاثي الأبواب,ባለ 3 በር ቁምሳጥን,3-door wardrobe armoire,needs_native_review,PROPOSED
+KW-000010,CAT-10,PT-10-000011,طقم سفرة 3F فينفيني,3F ፊንፊኔ የምግብ ጠረጴዛ ስብስብ,3F Finfine dining table set,needs_native_review,PROPOSED
+KW-000011,CAT-10,PT-10-000014,كرسي مكتب إرجونوميك,ምቹ የቢሮ ወንበር,ergonomic mesh office chair,needs_native_review,PROPOSED
+KW-000012,CAT-10,PT-10-000013,مكتب دراسة خشب MDF,MDF የጥናት ጠረጴዛ,MDF study office desk,needs_native_review,PROPOSED
+KW-000013,CAT-10,PT-10-000016,طقم جلوس حدائق راتان,የበረንዳ ራታን ጠረጴዛ እና ወንበር,outdoor rattan patio set,needs_native_review,PROPOSED
+KW-000014,CAT-10,PT-10-000018,خزانة مطبخ كوندومينيوم,የኮንዶሚኒየም የወጥ ቤት ካቢኔት,condominium freestanding kitchen cabinet,needs_native_review,PROPOSED
+KW-000015,CAT-20,PT-20-000001,صندوق هدايا فاخر,የስጦታ ሳጥን,rigid gift box,needs_native_review,PROPOSED
+KW-000016,CAT-20,PT-20-000002,أكياس هدايا ورقية,የስጦታ ከረጢት,decorative gift bag,needs_native_review,PROPOSED
+KW-000017,CAT-20,PT-20-000003,ورق تغليف هدايا وشرائط,የስጦታ መጠቅለያ ወረቀት እና ሪባን,gift wrapping paper ribbon,needs_native_review,PROPOSED
+KW-000018,CAT-20,PT-20-000005,بطاقة تهنئة إنكوتاتاش,የእንቁጣጣሽ የመልካም ምኞት ካርድ,Enkutatash Ethiopian New Year greeting card,needs_native_review,PROPOSED
+KW-000019,CAT-20,PT-20-000005,بطاقة تهنئة تمقت وجينا وفاسيكا,የጥምቀት፣ ገና እና ፋሲካ ካርድ,Timkat Genna Fasika greeting card,needs_native_review,PROPOSED
+KW-000020,CAT-20,PT-20-000005,بطاقة تهنئة عيد مبارك ومهرجان مسكل,የዒድ እና የመስቀል በዓል ካርድ,Eid Mubarak Meskel greeting card,needs_native_review,PROPOSED
+KW-000021,CAT-20,PT-20-000006,بطاقات دعوة زفاف,የሰርግ ጥሪ ካርድ,wedding invitation cards,needs_native_review,PROPOSED
+KW-000022,CAT-20,PT-20-000007,قوس بالونات حفلات,የድግስ ፊኛዎች ስብስብ,non-pressurized balloon arch kit,needs_native_review,PROPOSED
+KW-000023,CAT-20,PT-20-000008,لافتة وزينة عيد ميلاد,የልደት ባነር እና ማስጌጫ,birthday party banner garland,needs_native_review,PROPOSED
+KW-000024,CAT-20,PT-20-000009,زينة كيك أكريليك,የኬክ ማስጌጫ ቶፐር,acrylic cake topper,needs_native_review,PROPOSED
+KW-000025,CAT-20,PT-20-000010,أطباق وأكواب حفلات ورقية,የድግስ ወረቀት ሳህን እና ኩባያ,disposable party tableware set,needs_native_review,PROPOSED
+KW-000026,CAT-20,PT-20-000013,تذكار مسوب إثيوبي مصغر,ባህላዊ የመሶብ ቅርስ ስጦታ,Ethiopian decorative miniature mesob souvenir,needs_native_review,PROPOSED
+KW-000027,CAT-20,PT-20-000014,درع تكريم وكأس تخرج,የምረቃ ዋንጫ እና የክብር ሽልማት,graduation trophy appreciation plaque,needs_native_review,PROPOSED
+KW-000028,CAT-20,PT-20-000015,توزيعات زفاف للضيوف,የሰርግ የእንግዳ ስጦታ,wedding party favors,needs_native_review,PROPOSED
+KW-000029,CAT-01,CAT-01-C0001,موبايل,ሞባይል,mobile phone,needs_native_review,PROPOSED
+KW-000030,CAT-01,PT-01-000001,جوال ذكي,ስማርት ስልክ,smartphone,needs_native_review,PROPOSED
+KW-000031,CAT-01,PT-01-000002,هاتف قابل للطي,የሚታጠፍ ስልክ,foldable phone,needs_native_review,PROPOSED
+KW-000032,CAT-01,PT-01-000003,جوال أزرار,ባለቁልፍ ስልክ,keypad phone,needs_native_review,PROPOSED
+KW-000033,CAT-01,PT-01-000004,تابلت,ታብሌት,tablet,needs_native_review,PROPOSED
+KW-000034,CAT-01,PT-01-000009,باور بانك,ፓወር ባንክ,power bank,needs_native_review,PROPOSED
+KW-000035,CAT-01,PT-01-000006,شاحن سريع,ፈጣን ቻርጀር,fast charger,needs_native_review,PROPOSED
+KW-000036,CAT-01,PT-01-000011,كفر جوال,የስልክ ኬስ,phone cover,needs_native_review,PROPOSED
+KW-000037,CAT-01,PT-01-000013,لصقة حماية,የስክሪን ፕሮቴክተር,tempered glass,needs_native_review,PROPOSED
+KW-000038,CAT-01,PT-01-000019,شاشة هاتف بديلة,የስልክ ስክሪን መለዋወጫ,phone screen replacement,needs_native_review,PROPOSED
+KW-000039,CAT-01,PT-01-000008,شاحن لاسلكي ماج سيف,ሽቦ አልባ ቻርጀር,wireless magsafe charger,needs_native_review,PROPOSED
+KW-000040,CAT-01,PT-01-000010,كابل شحن تايب سي,ታይፕ-ሲ ቻርጅ ኬብል,usb-c charging cable,needs_native_review,PROPOSED
+KW-000041,CAT-01,PT-01-000015,حامل جوال للسيارة,የመኪና ስልክ መያዣ,car phone holder,needs_native_review,PROPOSED
+KW-000042,CAT-01,PT-01-000017,جيمبال وعصا سيلفي,የስልክ ጂምባል እና ሴልፊ ስቲክ,smartphone gimbal selfie stick,needs_native_review,PROPOSED
+KW-000043,CAT-01,PT-01-000020,بطارية هاتف أصلية,የስልክ ባትሪ መለዋወጫ,replacement phone battery,needs_native_review,PROPOSED
+KW-000044,CAT-11,CAT-11-C0001,مفرش سرير,የአልጋ ልብስ,bedding set,needs_native_review,PROPOSED
+KW-000045,CAT-11,PT-11-000006,بطانية,ብርድ ልብስ,blanket,needs_native_review,PROPOSED
+KW-000046,CAT-11,PT-11-000007,غابي,ጋቢ,gabi blanket,needs_native_review,PROPOSED
+KW-000047,CAT-11,PT-11-000003,تلبيسة لحاف,የኮንፈርት መክተቻ,duvet cover,needs_native_review,PROPOSED
+KW-000048,CAT-11,PT-11-000002,ملاية سرير,አንሶላ,bed sheet,needs_native_review,PROPOSED
+KW-000049,CAT-11,CAT-11-C0002,ستارة,መጋረጃ,curtain,needs_native_review,PROPOSED
+KW-000050,CAT-11,CAT-11-C0003,سجادة,ምንጣፍ,carpet rug,needs_native_review,PROPOSED
+KW-000051,CAT-11,CAT-11-C0004,منشفة,ፎጣ,towel,needs_native_review,PROPOSED
+KW-000052,CAT-11,PT-11-000004,وسادة نوم,የመኝታ ትራስ,sleeping pillow,needs_native_review,PROPOSED
+KW-000053,CAT-11,PT-11-000005,واقي مرتبة ضد الماء,ውሃ የማያሳልፍ የፍራሽ መከላከያ,waterproof mattress protector,needs_native_review,PROPOSED
+KW-000054,CAT-11,PT-11-000008,غطاء مجلس وكوشات,የመጅሊስ እና ሶፋ ትራስ ሽፋን,cushion and majlis cover,needs_native_review,PROPOSED
+KW-000055,CAT-11,PT-11-000010,ستارة دش حمام,የሻወር ቤት መጋረጃ,shower curtain,needs_native_review,PROPOSED
+KW-000056,CAT-11,PT-11-000012,دواسة حمام مانعة للانزلاق,የመታጠቢያ ቤት ምንጣፍ,absorbent bath mat,needs_native_review,PROPOSED
+KW-000057,CAT-11,PT-11-000014,روب استحمام قطن,የመታጠቢያ ጋውን,cotton bathrobe,needs_native_review,PROPOSED
+KW-000058,CAT-11,PT-11-000015,مفرش طاولة طعام,የጠረጴዛ ልብስ,dining tablecloth,needs_native_review,PROPOSED
+KW-000059,CAT-02,CAT-02-C0001,لابتوب,ላፕቶፕ,laptop,needs_native_review,PROPOSED
+KW-000060,CAT-02,CAT-02-S0001,لابتوب ألعاب,የጌሚንግ ላፕቶፕ,gaming laptop,needs_native_review,PROPOSED
+KW-000061,CAT-02,CAT-02-S0002,لابتوب أعمال,የቢዝነስ ላፕቶፕ,business laptop,needs_native_review,PROPOSED
+KW-000062,CAT-02,CAT-02-C0002,كمبيوتر مكتبي,ዴስክቶፕ ኮምፒውተር,desktop pc,needs_native_review,PROPOSED
+KW-000063,CAT-02,CAT-02-S0003,كمبيوتر الكل في واحد,ኦል ኢን ዋን ኮምፒውተር,all in one pc,needs_native_review,PROPOSED
+KW-000064,CAT-02,CAT-02-C0003,شاشة كمبيوتر,የኮምፒውተር ሞኒተር,computer monitor,needs_native_review,PROPOSED
+KW-000065,CAT-02,PT-02-000008,معالج كمبيوتر,ፕሮሰሰር,cpu processor,needs_native_review,PROPOSED
+KW-000066,CAT-02,PT-02-000009,كرت شاشة,ግራፊክስ ካርድ,graphics card gpu,needs_native_review,PROPOSED
+KW-000067,CAT-02,PT-02-000010,لوحة أم,ማዘርቦርድ,motherboard,needs_native_review,PROPOSED
+KW-000068,CAT-02,PT-02-000011,ذاكرة رام,ራም ሜሞሪ,ram memory,needs_native_review,PROPOSED
+KW-000069,CAT-02,CAT-02-C0005,قرص تخزين SSD,ኤስኤስዲ ስቶሬጅ,nvme ssd hard drive,needs_native_review,PROPOSED
+KW-000070,CAT-02,PT-02-000016,راوتر واي فاي,ዋይፋይ ራውተር,wifi router,needs_native_review,PROPOSED
+KW-000071,CAT-02,PT-02-000017,سويتش شبكة,ኔትወርክ ስዊች,network switch,needs_native_review,PROPOSED
+KW-000072,CAT-02,PT-02-000018,طابعة ليزر,ሌዘር ፕሪንተር,laser printer,needs_native_review,PROPOSED
+KW-000073,CAT-12,PT-12-000001,قدر طهي,ድስት,cooking pot,needs_native_review,PROPOSED
+KW-000074,CAT-12,PT-12-000002,مقلاة,መጥበሻ,frying pan,needs_native_review,PROPOSED
+KW-000075,CAT-12,PT-12-000003,قدر ضغط يدوي,ፕሬዠር ኩከር,stovetop pressure cooker,needs_native_review,PROPOSED
+KW-000076,CAT-12,PT-12-000005,جبنة قهوة فخارية,የሸክላ ጀበና,clay jebena,needs_native_review,PROPOSED
+KW-000077,CAT-12,PT-12-000006,مطاد يدوي,ማኑዋል ምጣድ,manual mitad,needs_native_review,PROPOSED
+KW-000078,CAT-12,PT-12-000007,سكين مطبخ,የኩሽና ቢላ,kitchen knife,needs_native_review,PROPOSED
+KW-000079,CAT-12,PT-12-000009,حافظة طعام,የምግብ ማስቀመጫ,food storage container,needs_native_review,PROPOSED
+KW-000080,CAT-12,PT-12-000010,ترمس قهوة,ቴርሞስ,vacuum flask thermos,needs_native_review,PROPOSED
+KW-000081,CAT-12,PT-12-000011,صندوق غداء,የምሳ ዕቃ,lunch box,needs_native_review,PROPOSED
+KW-000082,CAT-12,PT-12-000012,طقم سفرة وأطباق,የመመገቢያ ሳህኖች,dinnerware plates bowls,needs_native_review,PROPOSED
+KW-000083,CAT-12,PT-12-000014,طقم ريكيبوت وفناجين سيني,ረከቦት እና ሲኒ,rekebot cini coffee set,needs_native_review,PROPOSED
+KW-000084,CAT-12,PT-12-000015,رف تجفيف أطباق,የሳህን ማድረቂያ ራክ,dish drainer rack,needs_native_review,PROPOSED
+KW-000085,CAT-12,PT-12-000016,مكنسة يدوية وجاروف,መጥረጊያ እና አቧራ ማንሻ,broom and dustpan,needs_native_review,PROPOSED
+KW-000086,CAT-12,PT-12-000017,ممسحة دوارة ودلو,መወልወያ እና ባልዲ,spin mop bucket,needs_native_review,PROPOSED
+KW-000087,CAT-03,PT-03-000001,تلفاز ذكي 4K,ስማርት ቴሌቪዥን 4K,4K Smart TV,needs_native_review,PROPOSED
+KW-000088,CAT-03,PT-03-000001,شاشة OLED,OLED ቴሌቪዥን,OLED TV,needs_native_review,PROPOSED
+KW-000089,CAT-03,PT-03-000002,أندرويد تي في بوكس,አንድሮይድ ቲቪ ቦክስ,Android TV Box,needs_native_review,PROPOSED
+KW-000090,CAT-03,PT-03-000004,حامل تلفاز جداري,የቴሌቪዥን መስቀያ,TV Wall Mount,needs_native_review,PROPOSED
+KW-000091,CAT-03,PT-03-000006,بروجكتر عرض,ፕሮጀክተር,Projector,needs_native_review,PROPOSED
+KW-000092,CAT-03,PT-03-000008,سماعة رأس عازلة للضوضاء,የጆሮ ማዳመጫ ANC,ANC Headphones,needs_native_review,PROPOSED
+KW-000093,CAT-03,PT-03-000009,سماعات أذن لاسلكية,ገመድ አልባ ኢርባድስ,Wireless Earbuds,needs_native_review,PROPOSED
+KW-000094,CAT-03,PT-03-000010,سبيكر بلوتوث,ብሉቱዝ ስፒከር,Bluetooth Speaker,needs_native_review,PROPOSED
+KW-000095,CAT-03,PT-03-000011,ساوند بار,ሳውንድባር,Soundbar,needs_native_review,PROPOSED
+KW-000096,CAT-03,PT-03-000013,ميكروفون لاسلكي,ገመድ አልባ ማይክሮፎን,Wireless Lavalier Microphone,needs_native_review,PROPOSED
+KW-000097,CAT-03,PT-03-000015,كاميرا احترافية,ዲጂታል ካሜራ,Mirrorless / DSLR Camera,needs_native_review,PROPOSED
+KW-000098,CAT-03,PT-03-000018,كاميرا مراقبة,የደህንነት ሲሲቲቪ ካሜራ,CCTV Security Camera,needs_native_review,PROPOSED
+KW-000099,CAT-03,PT-03-000020,منظم جهد كهربائي,ስታብላይዘር (AVR),Voltage Stabilizer AVR,needs_native_review,PROPOSED
+KW-000100,CAT-03,PT-03-000021,كيبل HDMI 2.1,HDMI ገመድ,HDMI 2.1 Cable,needs_native_review,PROPOSED
+KW-000101,CAT-13,PT-13-000001,طقم مفاتيح ربط,መፍቻ ሴት,Wrench & Socket Set,needs_native_review,PROPOSED
+KW-000102,CAT-13,PT-13-000004,صندوق عدة,የመሳሪያ ሳጥን,Toolbox,needs_native_review,PROPOSED
+KW-000103,CAT-13,PT-13-000005,دريل شحن,ቻርጄብል ድሪል,Cordless Drill,needs_native_review,PROPOSED
+KW-000104,CAT-13,PT-13-000005,هيلتي تكسير,ሃመር ድሪል,Rotary Hammer Drill,needs_native_review,PROPOSED
+KW-000105,CAT-13,PT-13-000006,صاروخ جلخ,አንግል ግራይንደር,Angle Grinder,needs_native_review,PROPOSED
+KW-000106,CAT-13,PT-13-000007,منشار دائري,የእንጨት መቁረጫ ማሽን,Circular Saw,needs_native_review,PROPOSED
+KW-000107,CAT-13,PT-13-000010,ميزان ليزر,ሌዘር ሌቭል,Laser Level,needs_native_review,PROPOSED
+KW-000108,CAT-13,PT-13-000011,ملتيميتر رقمي,ዲጂታል መልቲሜትር,Digital Multimeter,needs_native_review,PROPOSED
+KW-000109,CAT-13,PT-13-000012,قفل باب,የበር ቁልፍ,Padlock / Door Lock,needs_native_review,PROPOSED
+KW-000110,CAT-13,PT-13-000014,سلم ألمنيوم,የአሉሚኒየም መሰላል,Aluminum Ladder,needs_native_review,PROPOSED
+KW-000111,CAT-13,PT-13-000016,خوذة سلامة,የደህንነት ሄልሜት,Safety Helmet,needs_native_review,PROPOSED
+KW-000112,CAT-13,PT-13-000017,قفازات عمل,የደህንነት ጓንት,Work Gloves,needs_native_review,PROPOSED
+KW-000113,CAT-04,PT-04-000001,ثلاجة منزلية,የቤት ፍሪጅ,refrigerator,needs_native_review,PROPOSED
+KW-000114,CAT-04,PT-04-000002,فريزر أفقي,ዲፕ ፍሪዘር,chest freezer,needs_native_review,PROPOSED
+KW-000115,CAT-04,PT-04-000003,غسالة ملابس أوتوماتيك,አውቶማቲክ የልብስ ማጠቢያ ማሽን,automatic washing machine,needs_native_review,PROPOSED
+KW-000116,CAT-04,PT-04-000005,فرن كهربائي منزلي,የኤሌክትሪክ ምድጃ እና ኦቨን,electric cooker oven,needs_native_review,PROPOSED
+KW-000117,CAT-04,PT-04-000007,غسالة صحون,የዕቃ ማጠቢያ ማሽን,dishwasher,needs_native_review,PROPOSED
+KW-000118,CAT-04,PT-04-000008,ميتاد إينجيرا كهربائي,የኤሌክትሪክ እንጀራ ምጣድ,electric injera mitad,needs_native_review,PROPOSED
+KW-000119,CAT-04,PT-04-000010,فرن ميكروويف,ማይክሮዌቭ ኦቨን,microwave oven,needs_native_review,PROPOSED
+KW-000120,CAT-04,PT-04-000011,قلاية هوائية,ኤር ፍራየር,air fryer,needs_native_review,PROPOSED
+KW-000121,CAT-04,PT-04-000012,خلاط ومطحنة بهارات,ብሌንደር እና የቅመም መፍጫ,blender and spice grinder,needs_native_review,PROPOSED
+KW-000122,CAT-04,PT-04-000013,غلاية مياه كهربائية,የኤሌክትሪክ ውሃ ማፍያ,electric kettle,needs_native_review,PROPOSED
+KW-000123,CAT-04,PT-04-000015,مكيف هواء سبليت,ስፕሊት ኤር ኮንዲሽነር,split air conditioner,needs_native_review,PROPOSED
+KW-000124,CAT-04,PT-04-000019,مكنسة كهربائية,ቫክዩም ክሊነር,vacuum cleaner,needs_native_review,PROPOSED
+KW-000125,CAT-04,PT-04-000020,مكواة بخار,የእንፋሎት ካውያ,steam iron,needs_native_review,PROPOSED
+KW-000126,CAT-04,PT-04-000021,موزع مياه كهربائي,የውሃ ማከፋፈያ,water dispenser,needs_native_review,PROPOSED
+KW-000127,CAT-14,PT-14-000001,فحمات فرامل سيارة,የመኪና ፍሬን ፓድ,car brake pads,needs_native_review,PROPOSED
+KW-000128,CAT-14,PT-14-000002,فلتر هواء ومكيف جاف,የመኪና አየር ፊልተር,car air filter,needs_native_review,PROPOSED
+KW-000129,CAT-14,PT-14-000003,بواجي إشعال سيارة,ስፓርክ ፕላግ,spark plug,needs_native_review,PROPOSED
+KW-000130,CAT-14,PT-14-000005,مصباح أمامي سيارة,የመኪና የፊት መብራት,car headlight,needs_native_review,PROPOSED
+KW-000131,CAT-14,PT-14-000006,مساحات زجاج أمامي,የመስታወት መጥረጊያ,wiper blade,needs_native_review,PROPOSED
+KW-000132,CAT-14,PT-14-000007,مرآة جانبية وصدام,የጎን መስታወት እና ፓራወልት,side mirror and bumper,needs_native_review,PROPOSED
+KW-000133,CAT-14,PT-14-000009,إطارات سيارات,የመኪና ጎማ,car tire,needs_native_review,PROPOSED
+KW-000134,CAT-14,PT-14-000010,جنوط ألمنيوم,የመኪና ሪም,alloy wheel rim,needs_native_review,PROPOSED
+KW-000135,CAT-14,PT-14-000011,شاشة أندرويد للسيارة,የመኪና አንድሮይድ ስክሪን,android car stereo,needs_native_review,PROPOSED
+KW-000136,CAT-14,PT-14-000012,كاميرا داش كام للسيارة,የመኪና ዳሽ ካም,car dashcam,needs_native_review,PROPOSED
+KW-000137,CAT-14,PT-14-000013,جهاز فحص أعطال OBD2,OBD2 የመኪና መመርመሪያ,obd2 diagnostic scanner,needs_native_review,PROPOSED
+KW-000138,CAT-14,PT-14-000014,منفاخ إطارات 12 فولت,12V የጎማ ንፋስ መሙያ,12v tire inflator,needs_native_review,PROPOSED
+KW-000139,CAT-14,PT-14-000015,تلبيسة مقاعد ودواسات,የመኪና ወንበር ልብስ,car seat cover,needs_native_review,PROPOSED
+KW-000140,CAT-14,PT-14-000018,خوذة دراجة نارية,የሞተርሳይክል ሄልሜት,motorcycle helmet,needs_native_review,PROPOSED
+KW-000141,CAT-05,CAT-05-S0009,"['هبيشا كميس', 'فستان حبشي', 'فستان إثيوبي تقليدي', 'كميس']","['ሀበሻ ቀሚስ', 'የባህል ቀሚስ', 'የኢትዮጵያ የባህል ልብስ']","['habesha kemis', 'habesha dress', 'ethiopian traditional dress']",needs_native_review,PROPOSED
+KW-000142,CAT-05,CAT-05-S0011,"['نطيلا', 'نتيلا', 'شال قطني إثيوبي']","['ነጠላ', 'የባህል ነጠላ']","['netela', 'netsela', 'ethiopian cotton shawl']",needs_native_review,PROPOSED
+KW-000143,CAT-05,CAT-05-S0011,"['غابي', 'جابي', 'لفافة قطنية سميكة']","['ጋቢ', 'የጥጥ ጋቢ']","['gabi', 'ethiopian gabi wrap', '4-layer cotton wrap']",needs_native_review,PROPOSED
+KW-000144,CAT-05,CAT-05-C0004,"['طيبب', 'طلفي', 'شيما', 'فتيل', 'تطريز إثيوبي']","['ጥበብ', 'ጥልፍ', 'ሸማ', 'ፈትል']","['tibeb', 'tilfi', 'shemma', 'fetel', 'ethiopian embroidery']",needs_native_review,PROPOSED
+KW-000145,CAT-05,CAT-05-S0010,"['زي حبشي رجالي', 'كوتا وسوري', 'كابا إثيوبية']","['የወንዶች የባህል ልብስ', 'ኩታና ሱሪ', 'ካባ']","['habesha libs', 'kuta and suri', 'ethiopian kaba', 'ceremonial cape']",needs_native_review,PROPOSED
+KW-000146,CAT-05,CAT-05-C0005,"['عباية', 'عباية تركية', 'قفطان', 'جلابية', 'لباس محتشم']","['አባያ', 'ካፍታን', 'ጨዋ ልብስ']","['abaya', 'turkish abaya', 'kaftan', 'jalabiya', 'modest dress']",needs_native_review,PROPOSED
+KW-000147,CAT-05,CAT-05-S0003,"['بدلة رجالية', 'بليزر', 'بدلة رسمية', 'أمباسادور']","['የወንዶች ሱፍ', 'ሙሉ ሱፍ', 'ብሌዘር', 'አምባሳደር ሱፍ']","['mens suit', '2-piece suit', '3-piece suit', 'blazer', 'ambassador suit']",needs_native_review,PROPOSED
+KW-000148,CAT-05,CAT-05-S0002,"['بنطال جينز', 'جينز رجالي', 'جينز نسائي', 'تشينو']","['ጂንስ ሱሪ', 'የጨርቅ ሱሪ', 'ቺኖ ሱሪ']","['jeans', 'denim pants', 'chinos', 'trousers']",needs_native_review,PROPOSED
+KW-000149,CAT-05,CAT-05-S0001,"['تيشيرت', 'قميص بولو', 'قميص رسمي', 'بلوزة']","['ቲሸርት', 'ፖሎ ቲሸርት', 'ሸሚዝ', 'ብላውዝ']","['t-shirt', 'polo shirt', 'button down shirt', 'blouse']",needs_native_review,PROPOSED
+KW-000150,CAT-05,CAT-05-C0007,"['جاكيت', 'معطف مطر', 'سويتر', 'هودي', 'معطف شتوي']","['ጃኬት', 'የዝናብ ኮት', 'ሹራብ', 'ሁዲ']","['jacket', 'bomber jacket', 'raincoat', 'sweater', 'hoodie']",needs_native_review,PROPOSED
+KW-000151,CAT-05,CAT-05-C0006,"['بدلة رياضية', 'ترنج', 'تيشيرت رياضي', 'قميص منتخب إثيوبيا']","['የስፖርት ቱታ', 'ትራክስ', 'የእግር ኳስ ማልያ', 'የኢትዮጵያ ብሔራዊ ቡድን ማልያ']","['tracksuit', 'tech fleece', 'gym t-shirt', 'ethiopia football jersey']",needs_native_review,PROPOSED
+KW-000152,CAT-05,CAT-05-S0008,"['زي مدرسي', 'ملابس أطفال', 'بدلة أطفال']","['የትምህርት ቤት ዩኒፎርም', 'የልጆች ልብስ', 'የልጆች ሱፍ']","['school uniform', 'kids clothes', 'kids formal suit']",needs_native_review,PROPOSED
+KW-000153,CAT-15,CAT-15-C0002,"['جهاز مشي', 'تريدميل', 'سير كهربائي', 'مشاية رياضية']","['ትሬድሚል', 'የመሮጫ ማሽን', 'የቤት ትሬድሚል']","['treadmill', 'foldable treadmill', 'running machine', 'motorized treadmill']",needs_native_review,PROPOSED
+KW-000154,CAT-15,CAT-15-S0001,"['دمبل', 'بار أوزان', 'أثقال حديد', 'كيتل بيل']","['ዳምቤል', 'ባርቤል', 'የክብደት ሳህን', 'ኬትልቤል']","['dumbbells', 'adjustable dumbbell', 'barbell', 'weight plates', 'kettlebell']",needs_native_review,PROPOSED
+KW-000155,CAT-15,CAT-15-S0002,"['بنش تمارين', 'عقلة سحب', 'حبال مقاومة', 'نادي منزلي']","['የአካል ብቃት ቤንች', 'ፑል-አፕ ባር', 'የመለጠጥ ላስቲክ', 'የቤት ጂም']","['weight bench', 'pull up bar', 'resistance band', 'home gym equipment']",needs_native_review,PROPOSED
+KW-000156,CAT-15,CAT-15-C0002,"['دراجة تمرين ثابتة', 'أوربتراك', 'حبل قفز']","['የቤት ውስጥ ብስክሌት', 'ኤሊፕቲካል', 'የዝላይ ገመድ']","['exercise bike', 'spin bike', 'cross trainer', 'jump rope']",needs_native_review,PROPOSED
+KW-000157,CAT-15,CAT-15-C0003,"['بساط يوغا', 'مكعب يوغا', 'فرشة تمارين']","['የዮጋ ምንጣፍ', 'የስፖርት ምንጣፍ', 'የፒላቴስ ምንጣፍ']","['yoga mat', 'pilates mat', 'exercise mat', 'yoga block']",needs_native_review,PROPOSED
+KW-000158,CAT-15,CAT-15-C0004,"['كرة قدم', 'كرة سلة', 'كرة طائرة', 'شبكة مرمى', 'منفاخ كرات']","['እግር ኳስ', 'የቅርጫት ኳስ', 'የመረብ ኳስ', 'የኳስ ፓምፕ']","['football', 'soccer ball', 'basketball', 'volleyball', 'ball pump']",needs_native_review,PROPOSED
+KW-000159,CAT-15,CAT-15-C0005,"['مضرب تنس', 'مضرب ريشة', 'مضرب تنس طاولة']","['የቴኒስ ራኬት', 'የባድሚንተን ራኬት', 'የጠረጴዛ ቴኒስ']","['tennis racket', 'badminton racket', 'table tennis paddle']",needs_native_review,PROPOSED
+KW-000160,CAT-15,CAT-15-C0006,"['دراجة هوائية', 'دراجة جبلية', 'خوذة دراجة', 'منفاخ دراجة']","['ብስክሌት', 'የተራራ ብስክሌት', 'የብስክሌት ሄልሜት', 'የብስክሌት ፓምፕ']","['bicycle', 'mountain bike', 'road bike', 'cycling helmet', 'bike light']",needs_native_review,PROPOSED
+KW-000161,CAT-15,CAT-15-S0003,"['خيمة تخييم', 'خيمة رحلات أوتوماتيك', 'خيمة جبلية']","['የጉዞ ድንኳን', 'መስክ ድንኳን', 'የካምፒንግ ድንኳን']","['camping tent', 'automatic folding tent', 'hiking tent']",needs_native_review,PROPOSED
+KW-000162,CAT-15,CAT-15-S0003,"['كيس نوم للتخييم', 'حقيبة نوم شتوية', 'بساط تخييم']","['የመስክ መኝታ ከረጢት', 'የመኝታ ቦርሳ', 'የካምፒንግ ምንጣፍ']","['sleeping bag', 'waterproof sleeping bag', 'camping mat']",needs_native_review,PROPOSED
+KW-000163,CAT-15,CAT-15-S0004,"['عصا مشي جبلي', 'قارورة ماء رياضية', 'زمزمية']","['የእግር ጉዞ ዘንግ', 'የስፖርት ውሃ ጠርሙስ']","['trekking poles', 'hiking poles', 'sports water bottle', 'hydration bottle']",needs_native_review,PROPOSED
+KW-000164,CAT-15,CAT-15-C0004,"['أقماع تدريب', 'سلم رشاقة', 'تدريب لياقة كرة قدم']","['የስፖርት ኮኖች', 'የቅልጥፍና መሰላል', 'የእግር ኳስ ልምምድ']","['agility ladder', 'training cones', 'football training gear']",needs_native_review,PROPOSED
+KW-000165,CAT-06,CAT-06,أحذية,ጫማ,shoes,needs_native_review,PROPOSED
+KW-000166,CAT-06,PT-06-000001,سنيكرز كاجوال,ስኒከር ጫማ,sneakers,needs_native_review,PROPOSED
+KW-000167,CAT-06,PT-06-000002,أحذية جلدية رسمية,መደበኛ የቆዳ ጫማ,leather dress shoes,needs_native_review,PROPOSED
+KW-000168,CAT-06,CAT-06,أحذية أنبيسا الإثيوبية,አንበሳ ጫማ,Anbessa shoes,needs_native_review,PROPOSED
+KW-000169,CAT-06,CAT-06,أحذية تيكور أباي,ጥቁር አባይ ጫማ,Tikur Abay shoes,needs_native_review,PROPOSED
+KW-000170,CAT-06,CAT-06,أحذية سول ريبيلز,ሶል ሬብልስ ጫማ,SoleRebels shoes,needs_native_review,PROPOSED
+KW-000171,CAT-06,PT-06-000011,أحذية السلامة المهنية,የደህንነት ጫማ,safety boots,needs_native_review,PROPOSED
+KW-000172,CAT-06,PT-06-000004,أحذية كعب عالي,ባለ ተረከዝ ጫማ,high heels,needs_native_review,PROPOSED
+KW-000173,CAT-06,PT-06-000007,صنادل وشباشب,ሰንደል እና ስሊፐር,sandals and slides,needs_native_review,PROPOSED
+KW-000174,CAT-06,PT-06-000013,أحذية مدرسية للأطفال,የልጆች የትምህርት ቤት ጫማ,kids school shoes,needs_native_review,PROPOSED
+KW-000175,CAT-06,PT-06-000009,أحذية جري رياضية,የሩጫ ጫማ,running shoes,needs_native_review,PROPOSED
+KW-000176,CAT-06,PT-06-000003,أحذية لوفر بدون أربطة,ሎፈር ጫማ,loafers slip-on,needs_native_review,PROPOSED
+KW-000177,CAT-06,PT-06-000016,أغطية أحذية مقاومة للماء,የዝናብ የጫማ መሸፈኛ,waterproof shoe cover,needs_native_review,PROPOSED
+KW-000178,CAT-16,CAT-16-C0001,ألعاب أطفال,የልጆች መጫወቻ,kids toys,needs_native_review,PROPOSED
+KW-000179,CAT-16,PT-16-000009,لعبة جبيتا الإثيوبية,ገበጣ ጨዋታ,Gebeta mancala board game,needs_native_review,PROPOSED
+KW-000180,CAT-16,PT-16-000012,بلايستيشن 4 و 5,ፕሌይስቴሽን ኮንሶል,PlayStation console,needs_native_review,PROPOSED
+KW-000181,CAT-16,PT-16-000012,إكس بوكس سيريس إس,ኤክስቦክስ ኮንሶል,Xbox Series S console,needs_native_review,PROPOSED
+KW-000182,CAT-16,PT-16-000001,مكعبات بناء وتركيب,የግንባታ ብሎኮች,building blocks LEGO,needs_native_review,PROPOSED
+KW-000183,CAT-16,PT-16-000005,ألعاب تعليمية للأطفال,ትምህርታዊ መጫወቻ,educational STEM toys,needs_native_review,PROPOSED
+KW-000184,CAT-16,PT-16-000004,دمى قطنية ودباديب,ቴዲ ድብ እና የታሸጉ መጫወቻዎች,plush teddy bear,needs_native_review,PROPOSED
+KW-000185,CAT-16,PT-16-000006,سيارات تحكم عن بعد,በሪሞት የሚሰራ መኪና,RC remote control car,needs_native_review,PROPOSED
+KW-000186,CAT-16,PT-16-000008,دراجة ثلاثية وسكوتر للأطفال,የልጆች ትራይሲክል እና ስኩተር,kids tricycle scooter,needs_native_review,PROPOSED
+KW-000187,CAT-16,PT-16-000010,أحجية ومكعب روبيك,ፓዝል እና ሩቢክስ ኪዩብ,jigsaw puzzle Rubik cube,needs_native_review,PROPOSED
+KW-000188,CAT-16,PT-16-000016,آلة كرار الإثيوبية,ክራር,Ethiopian Krar lyre,needs_native_review,PROPOSED
+KW-000189,CAT-16,PT-16-000016,آلة ماسينكو الإثيوبية,ማሲንቆ,Ethiopian Masinko fiddle,needs_native_review,PROPOSED
+KW-000190,CAT-16,PT-16-000015,غيتار وكيبورد موسيقي,ጊታር እና ኪቦርድ,guitar and musical keyboard,needs_native_review,PROPOSED
+KW-000191,CAT-07,CAT-07-C0001,حقيبة سفر,የጉዞ ሻንጣ,suitcase,needs_native_review,PROPOSED
+KW-000192,CAT-07,PT-07-000001,حقيبة كابين صلبة,የካቢን ሻንጣ,carry-on cabin luggage,needs_native_review,PROPOSED
+KW-000193,CAT-07,PT-07-000003,شنطة شحن كبيرة,ትልቅ የጉዞ ሻንጣ,checked luggage 23kg,needs_native_review,PROPOSED
+KW-000194,CAT-07,PT-07-000005,طقم حقائب سفر,የሻንጣ ስብስብ,luggage set,needs_native_review,PROPOSED
+KW-000195,CAT-07,PT-07-000006,حقيبة ظهر للابتوب,የላፕቶፕ ቦርሳ,laptop backpack,needs_native_review,PROPOSED
+KW-000196,CAT-07,PT-07-000007,حقيبة ظهر للسفر,የጉዞ የጀርባ ቦርሳ,travel backpack,needs_native_review,PROPOSED
+KW-000197,CAT-07,PT-07-000008,حقيبة مدرسية,የትምህርት ቤት ቦርሳ,school backpack,needs_native_review,PROPOSED
+KW-000198,CAT-07,PT-07-000009,حقيبة يد جلد طبيعي,የቆዳ የእጅ ቦርሳ,leather handbag,needs_native_review,PROPOSED
+KW-000199,CAT-07,PT-07-000010,حقيبة توت,ቶት ቦርሳ,tote bag,needs_native_review,PROPOSED
+KW-000200,CAT-07,PT-07-000011,حقيبة كروس,ክሮስቦዲ ቦርሳ,crossbody sling bag,needs_native_review,PROPOSED
+KW-000201,CAT-07,PT-07-000012,حقيبة أعمال,የቢሮ ቦርሳ,briefcase,needs_native_review,PROPOSED
+KW-000202,CAT-07,PT-07-000013,حقيبة دافل قابلة للطي,ተጣጣፊ የጉዞ ቦርሳ,foldable duffle bag,needs_native_review,PROPOSED
+KW-000203,CAT-07,PT-07-000014,مكعبات تنظيم السفر,የጉዞ ማደራጃ ኪዩቦች,packing cubes,needs_native_review,PROPOSED
+KW-000204,CAT-07,PT-07-000016,قفل حقائب TSA,የTSA ሻንጣ መቆለፊያ,TSA luggage lock,needs_native_review,PROPOSED
+KW-000205,CAT-17,PT-17-000001,عربة أطفال,የህፃናት ጋሪ,baby stroller,needs_native_review,PROPOSED
+KW-000206,CAT-17,PT-17-000003,مقعد سيارة للأطفال,የህፃናት የመኪና ወንበር,baby car seat,needs_native_review,PROPOSED
+KW-000207,CAT-17,PT-17-000004,حمالة أطفال,የህፃናት ማዘያ,baby carrier,needs_native_review,PROPOSED
+KW-000208,CAT-17,PT-17-000005,حقيبة حفاضات,የህፃናት ዳይፐር ቦርሳ,diaper bag,needs_native_review,PROPOSED
+KW-000209,CAT-17,PT-17-000006,سرير أطفال,የህፃናት አልጋ,baby crib,needs_native_review,PROPOSED
+KW-000210,CAT-17,PT-17-000007,مهد رضيع محمول,ተጣጣፊ የህፃናት አልጋ,baby bassinet,needs_native_review,PROPOSED
+KW-000211,CAT-17,PT-17-000010,جهاز مراقبة الرضع,የህፃናት መቆጣጠሪያ,baby monitor,needs_native_review,PROPOSED
+KW-000212,CAT-17,PT-17-000011,رضاعة أطفال,የህፃናት ጡጦ,baby feeding bottle,needs_native_review,PROPOSED
+KW-000213,CAT-17,PT-17-000012,كرسي طعام للأطفال,የህፃናት መመገቢያ ወንበር,baby high chair,needs_native_review,PROPOSED
+KW-000214,CAT-17,PT-17-000013,معقم رضاعات,የህፃናት ጡጦ መቀቀያ,bottle sterilizer,needs_native_review,PROPOSED
+KW-000215,CAT-17,PT-17-000014,ملابس مواليد,የአራስ ህፃናት ልብስ,baby onesie layette,needs_native_review,PROPOSED
+KW-000216,CAT-17,PT-17-000015,ملابس حمل ورضاعة,የእርግዝና ልብስ,maternity nursing dress,needs_native_review,PROPOSED
+KW-000217,CAT-17,PT-17-000016,حوض استحمام للأطفال,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ,foldable baby bathtub,needs_native_review,PROPOSED
+KW-000218,CAT-17,PT-17-000017,بوابة أمان للأطفال,የህፃናት ደህንነት በር,baby safety gate,needs_native_review,PROPOSED
+KW-000219,CAT-08,CAT-08-C0001,ساعة يد رجالية ونسائية,የወንዶች እና የሴቶች የእጅ ሰዓት,men and women wristwatch,needs_native_review,PROPOSED
+KW-000220,CAT-08,PT-08-000003,ساعة كاسيو جي شوك مقاومة للصدمات,ካሲዮ ጂ-ሾክ ስፖርት ሰዓት,Casio G-Shock GA-2100 sport watch,needs_native_review,PROPOSED
+KW-000221,CAT-08,PT-08-000002,ساعة سيكو أوتوماتيك ميكانيكية,ሴይኮ አውቶማቲክ ሜካኒካል ሰዓት,Seiko 5 automatic mechanical watch,needs_native_review,PROPOSED
+KW-000222,CAT-08,PT-08-000004,ساعة تيسو كرونوغراف سويسرية,ቲሶት ክሮኖግራፍ ሰዓት,Tissot PRX chronograph watch,needs_native_review,PROPOSED
+KW-000223,CAT-08,PT-08-000005,حزام ساعة جلد أو ستيل بديل,ተለዋጭ የሰዓት ማሰሪያ,replacement watch strap 20mm 22mm,needs_native_review,PROPOSED
+KW-000224,CAT-08,PT-08-000006,صندوق حفظ الساعات وجهاز تدوير,የሰዓት ማስቀመጫ ሳጥን,watch storage box and winder,needs_native_review,PROPOSED
+KW-000225,CAT-08,PT-08-000007,خاتم ذهب عيار 18 و21 و24,18K 21K 24K የወርቅ ቀለበት,gold ring 18k 21k 24k,needs_native_review,PROPOSED
+KW-000226,CAT-08,PT-08-000007,دبلة زواج وخاتم خطوبة,የጋብቻ እና የእጮኝነት ቀለበት መራ,wedding band engagement mera ring,needs_native_review,PROPOSED
+KW-000227,CAT-08,PT-08-000008,سلسلة فضة إسترليني 925 وقلادة,925 ብር የአንገት ሐብል,sterling silver 925 necklace chain,needs_native_review,PROPOSED
+KW-000228,CAT-08,PT-08-000009,تعليقة صليب إثيوبي ودلاية,የኢትዮጵያ መስቀል ማንጠልጠያ,Ethiopian Meskel cross pendant,needs_native_review,PROPOSED
+KW-000229,CAT-08,PT-08-000010,سوار أساور بنجري ستانلس ستيل,የማይዝግ ብረት አምባር,stainless steel bracelet bangle,needs_native_review,PROPOSED
+KW-000230,CAT-08,PT-08-000011,أقراط أذن حلق ذهب وفضة,የጆሮ ጌጥ ጉትቻ,stud and hoop earrings,needs_native_review,PROPOSED
+KW-000231,CAT-08,PT-08-000013,طقم مجوهرات عروس وتراثي,የሰርግ እና የአሸንዳ ባህላዊ ጌጣጌጥ ስብስብ,bridal and Ashenda jewelry set,needs_native_review,PROPOSED
+KW-000232,CAT-18,CAT-18-C0001,كتب مطبوعة برقم ISBN,የታተሙ መጽሐፍት ISBN,printed books ISBN-13,needs_native_review,PROPOSED
+KW-000233,CAT-18,PT-18-000003,كتب مدرسية وجامعية إثيوبية,የትምህርት መማሪያ መጽሐፍት,Ethiopian school and university textbooks,needs_native_review,PROPOSED
+KW-000234,CAT-18,PT-18-000001,روايات أمهرية وأورومية وإنجليزية,የአማርኛ እና የኦሮምኛ ልብ ወለድ መጽሐፍት,Amharic Afaan Oromo English novels,needs_native_review,PROPOSED
+KW-000235,CAT-18,PT-18-000004,كتب دينية ومصاحف وأناجيل,ሃይማኖታዊ መጽሐፍት,religious scriptures and books,needs_native_review,PROPOSED
+KW-000236,CAT-18,PT-18-000006,قاموس أمهرية إنجليزية وعربي,የአማርኛ እንግሊዝኛ መዝገበ ቃላት,Amharic English Arabic dictionary,needs_native_review,PROPOSED
+KW-000237,CAT-18,PT-18-000007,دفتر مدرسي مسطر ومربعات,የትምህርት ቤት ደብተር,school exercise book notebook,needs_native_review,PROPOSED
+KW-000238,CAT-18,PT-18-000008,أجندة ومذكرة يومية,ዳየሪ እና የኢትዮጵያ ቀን መቁጠሪያ ማስታወሻ,daily diary and planner,needs_native_review,PROPOSED
+KW-000239,CAT-18,PT-18-000009,ورق تصوير وطباعة A4 وA3,A4 A3 የፎቶኮፒ እና ካኪ ወረቀት,A4 A3 copy printer paper 80gsm,needs_native_review,PROPOSED
+KW-000240,CAT-18,PT-18-000010,أقلام حبر جاف وجل,እስክሪብቶ ቦልፖይንት,ballpoint and gel pens pack,needs_native_review,PROPOSED
+KW-000241,CAT-18,PT-18-000012,أقلام سبورة وتحديد,የነጭ ሰሌዳ ማርከር እና ሃይላይተር,whiteboard markers and highlighters,needs_native_review,PROPOSED
+KW-000242,CAT-18,PT-18-000013,ملفات حفظ وبوكس فايل,ቦክስ ፋይል እና የሰነድ ማህደር,ring binder and lever arch file,needs_native_review,PROPOSED
+KW-000243,CAT-18,PT-18-000014,دباسة وخرامة ومقص وقاطعة ورق,ስቴፕለር፣ መበሻ እና የወረቀት መቁረጫ,stapler hole punch and paper cutter,needs_native_review,PROPOSED
+KW-000244,CAT-18,PT-18-000015,آلة حاسبة علمية وطقم هندسة,ሳይንቲፊክ ካልኩሌተር እና የጂኦሜትሪ ስብስብ,scientific calculator Casio fx-991 geometry set,needs_native_review,PROPOSED
+KW-000245,CAT-09,CAT-09,إكسسوارات شخصية,የግል መለዋወጫዎች,personal accessories,needs_native_review,PROPOSED
+KW-000246,CAT-09,PT-09-000001,نظارة شمسية UV400,የፀሐይ መነጽር UV400,UV400 sunglasses,needs_native_review,PROPOSED
+KW-000247,CAT-09,PT-09-000001,نظارة شمس مستقطبة,ፖላራይዝድ የፀሐይ መነጽር,polarized sunglasses,needs_native_review,PROPOSED
+KW-000248,CAT-09,PT-09-000002,إطار نظارة غير طبي,የመነጽር ክፈፍ,eyeglass frame,needs_native_review,PROPOSED
+KW-000249,CAT-09,PT-09-000003,نظارة حماية من الضوء الأزرق,ብሉ ከት መነጽር,blue light glasses,needs_native_review,PROPOSED
+KW-000250,CAT-09,PT-09-000004,حزام جلد طبيعي,የቆዳ ቀበቶ,leather belt,needs_native_review,PROPOSED
+KW-000251,CAT-09,PT-09-000004,حزام أوتوماتيكي,አውቶማቲክ ቀበቶ,automatic ratchet belt,needs_native_review,PROPOSED
+KW-000252,CAT-09,PT-09-000006,محفظة جيب رجالية,የኪስ ቦርሳ,pocket wallet,needs_native_review,PROPOSED
+KW-000253,CAT-09,PT-09-000007,حاملة بطاقات ذكية,የካርድ መያዣ,pop-up cardholder,needs_native_review,PROPOSED
+KW-000254,CAT-09,PT-09-000008,وشاح وشال,ሻርፕ እና ሻል,scarf and shawl,needs_native_review,PROPOSED
+KW-000255,CAT-09,PT-09-000009,ربطة عنق وفيونكة,ክራባት እና ቦውታይ,necktie and bowtie,needs_native_review,PROPOSED
+KW-000256,CAT-09,PT-09-000010,قبعة بيسبول وكاب,ኮፍያ እና ካፕ,baseball cap,needs_native_review,PROPOSED
+KW-000257,CAT-09,PT-09-000013,مظلة مطر وشمس,የዝናብ እና የፀሐይ ጃንጥላ,folding umbrella,needs_native_review,PROPOSED
+KW-000258,CAT-09,PT-09-000014,مشبك وربطة شعر,የፀጉር መያዣ,hair claw clip,needs_native_review,PROPOSED
+KW-000259,CAT-19,CAT-19,أدوات العناية الشخصية,የግል እንክብካቤ መሳሪያዎች,personal care tools,needs_native_review,PROPOSED
+KW-000260,CAT-19,PT-19-000001,مجفف شعر كهربائي,የፀጉር ማድረቂያ,hair dryer,needs_native_review,PROPOSED
+KW-000261,CAT-19,PT-19-000002,مكواة فرد الشعر,የፀጉር ማስተካከያ ፍላት አይረን,hair straightener,needs_native_review,PROPOSED
+KW-000262,CAT-19,PT-19-000003,مكواة تمويج الشعر,የፀጉር መጠምዘዣ,curling iron,needs_native_review,PROPOSED
+KW-000263,CAT-19,PT-19-000004,ماكينة قص الشعر,የፀጉር ቶንዶስ,hair clipper,needs_native_review,PROPOSED
+KW-000264,CAT-19,PT-19-000005,ماكينة تحديد اللحية,የፂም ማስተካከያ,beard trimmer,needs_native_review,PROPOSED
+KW-000265,CAT-19,PT-19-000006,ماكينة حلاقة كهربائية,የኤሌክትሪክ መላጫ,electric shaver,needs_native_review,PROPOSED
+KW-000266,CAT-19,PT-19-000007,موس حلاقة وشفرات,የእጅ መላጫ እና ምላጭ,safety razor blades,needs_native_review,PROPOSED
+KW-000267,CAT-19,PT-19-000008,جهاز إزالة الشعر,ኤፒሌተር,electric epilator,needs_native_review,PROPOSED
+KW-000268,CAT-19,PT-19-000009,مشط وفرشاة شعر,የፀጉር ብሩሽ እና ማበጠሪያ,hairbrush and comb,needs_native_review,PROPOSED
+KW-000269,CAT-19,PT-19-000010,مقص أظافر وطقم مانيكير,የጥፍር መቁረጫ,nail clipper manicure set,needs_native_review,PROPOSED
+KW-000270,CAT-19,PT-19-000012,فرشاة أسنان كهربائية,የኤሌክትሪክ የጥርስ ብሩሽ,electric toothbrush,needs_native_review,PROPOSED
+KW-000271,CAT-19,PT-19-000014,خيط أسنان مائي,የውሃ የጥርስ ማጽጃ,water flosser,needs_native_review,PROPOSED
+KW-000272,CAT-19,PT-19-000016,ميزان حمام رقمي,ዲጂታል የግል ሚዛን,digital bathroom scale,needs_native_review,PROPOSED

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mutaz Master Product Schema",
+  "type": "object",
+  "required": [
+    "master_product_id",
+    "department_id",
+    "category_id",
+    "product_type_id",
+    "brand_id",
+    "canonical_names",
+    "status",
+    "is_synthetic_example"
+  ],
+  "properties": {
+    "master_product_id": {
+      "type": "string"
+    },
+    "department_id": {
+      "type": "string"
+    },
+    "category_id": {
+      "type": "string"
+    },
+    "subcategory_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "product_type_id": {
+      "type": "string"
+    },
+    "brand_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "manufacturer_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "model_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "canonical_names": {
+      "type": "object",
+      "required": [
+        "ar",
+        "am",
+        "en"
+      ]
+    },
+    "attributes": {
+      "type": "object"
+    },
+    "status": {
+      "type": "string"
+    },
+    "is_synthetic_example": {
+      "type": "boolean"
+    }
+  }
+}

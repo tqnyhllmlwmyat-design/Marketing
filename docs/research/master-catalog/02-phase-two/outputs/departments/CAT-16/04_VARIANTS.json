@@ -1,0 +1,89 @@
+{
+  "department_id": "CAT-16",
+  "variant_rules": {
+    "master_product_identity_boundary": "A Master Product represents one distinct toy SKU/set, board game title, console model revision (e.g., PlayStation 4 Slim vs. PlayStation 4 Pro are SEPARATE Master Products), physical game title, or musical instrument model.",
+    "allowed_variant_axes": [
+      {
+        "axis": "primary_color",
+        "attribute_id": "ATTR-16-010",
+        "applicable_to": "Controllers, consoles, plush toys, ride-on cars, guitars, Krars"
+      },
+      {
+        "axis": "storage_capacity_gb",
+        "attribute_id": "ATTR-16-015",
+        "applicable_to": "Video game consoles and standalone VR headsets (e.g., 512GB vs 1TB)"
+      },
+      {
+        "axis": "console_platform",
+        "attribute_id": "ATTR-16-014",
+        "applicable_to": "Multi-platform physical video game discs (e.g., PS5 Disc vs Xbox Disc)"
+      },
+      {
+        "axis": "piece_count",
+        "attribute_id": "ATTR-16-006",
+        "applicable_to": "Same puzzle or block series sold in different piece counts (e.g., 500 pcs vs 1000 pcs)"
+      },
+      {
+        "axis": "language_edition",
+        "attribute_id": "ATTR-16-021",
+        "applicable_to": "Board/card games and educational sets with Amharic vs. English editions"
+      }
+    ],
+    "offer_layer_separation": [
+      "Selling price (ETB default or USD)",
+      "Condition (New or Used — approved baseline conditions only; crucial for PS4/Xbox/musical instruments)",
+      "Stock quantity, merchant warranty, and Ethiopian City/Region location"
+    ],
+    "approved_specialized_filters_only": [
+      {
+        "filter_id": "FILTER-SPEC-16-TYPE",
+        "label_ar": "النوع",
+        "label_en": "Type",
+        "mapped_attribute": "ATTR-16-001"
+      },
+      {
+        "filter_id": "FILTER-SPEC-16-AGE",
+        "label_ar": "العمر المناسب",
+        "label_en": "Recommended Age",
+        "mapped_attribute": "ATTR-16-002"
+      }
+    ],
+    "anti_cartesian_product_rule": "Instantiate only real manufacturer configurations (e.g., Xbox Series S 512GB White or 1TB Black — never generate non-existent combinations)."
+  },
+  "naming_rules": {
+    "master_product_pattern": "[Brand / Artisan] [Model / Title] [Product Type] - [Key Spec: Platform / Storage / Piece Count / Acoustic-Electric] ([Recommended Age if Toy/Game])",
+    "rules": [
+      "Preserve brand/platform/model codes verbatim in Latin script (PlayStation 5, Xbox Series S, LEGO, DualSense, 3x3).",
+      "Prohibit promotional/merchant spam ('Free Delivery', 'Best Price', 'Jailbreak', 'With 10 Pirated Games') in Master Product titles.",
+      "For Ethiopian traditional instruments and handcrafted Gebeta boards without a commercial brand, lead with the instrument/game name and craftsmanship/type (e.g., 'Electric Lead Krar 6-String Ethiopian Lyre')."
+    ],
+    "examples": [
+      {
+        "type": "Video Game Console (Observed on Jiji)",
+        "en": "Microsoft Xbox Series S Video Game Console - 512GB White",
+        "ar": "منصة ألعاب فيديو مايكروسوفت Xbox Series S - سعة 512GB أبيض",
+        "am": "ማይክሮሶፍት Xbox Series S የቪዲዮ ጌም ኮንሶል - 512GB ነጭ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Traditional Board Game",
+        "en": "Handcrafted Wooden Gebeta (Mancala) Board Game - 12 Holes with 48 Seeds (Ages 6+)",
+        "ar": "لعبة طاولة جبيتا (مانكالا) خشبية يدوية - 12 حفرة مع 48 حجر (6+ سنوات)",
+        "am": "በእጅ የተሰራ የእንጨት ገበጣ ጨዋታ - 12 ጉድጓድ ከ48 ጠጠር ጋር (6+ ዓመት)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Traditional Instrument (Observed on Jiji)",
+        "en": "Electric Nylon Krar Traditional Ethiopian Lyre - 6-String Lead",
+        "ar": "آلة كرار إثيوبية تقليدية كهربائية بأوتار نايلون - 6 أوتار",
+        "am": "ኤሌክትሪክ ናይሎን ክራር (ሊድ) - 6 ገመድ",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "source_ids": [
+      "SRC-16-11",
+      "SRC-16-13",
+      "SRC-16-15"
+    ]
+  }
+}

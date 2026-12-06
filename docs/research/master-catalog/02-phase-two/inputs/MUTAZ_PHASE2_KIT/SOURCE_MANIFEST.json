@@ -1,0 +1,346 @@
+{
+  "repository": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+  "verified_date": "2026-12-01",
+  "main_head": "86daa2e6192f9683beae770151e75e376547ae4e",
+  "develop_head": "8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c",
+  "snapshot_path": "GitHub_snapshot",
+  "file_count": 42,
+  "files": [
+    {
+      "path": ".github/pull_request_template.md",
+      "git_blob_sha1": "d37da53506aa4308c6b8092bf9d516e04a4cae72",
+      "sha256": "c6ff4c0b12f7f61ffb15b1fd169ca0c9dd5ec4adc3040441fbcf56f83a465f74",
+      "bytes": 1025,
+      "main_blob_sha1": "d37da53506aa4308c6b8092bf9d516e04a4cae72",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/.github/pull_request_template.md"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha1": "483b982c3d54529809f25e1813250884df08c9c9",
+      "sha256": "03e84d0eadcb8b45f9e10be474bb0a275cc0b2c8fb9a8b4c32acb8f011941247",
+      "bytes": 2328,
+      "main_blob_sha1": "1b71d1261d178d7841580da9ed69d8628d0bb1e2",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/AGENTS.md"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "git_blob_sha1": "c76e2173ae281d04d1f92e8fa041b60fdca61708",
+      "sha256": "3a4ae190db54fd18d39c11b21d684e9d0efc45708142fdcb0b6646e4773e595c",
+      "bytes": 6552,
+      "main_blob_sha1": "cc57aa836ece25136c5db66732d3813845ae4265",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/CHANGELOG.md"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "2c69be2ce65f058e9df76a4f13df49a76a4290ac",
+      "sha256": "f2719346919f342ff60056b74d6f7411210b071dc93806413141115c09546dd5",
+      "bytes": 4311,
+      "main_blob_sha1": "c458704e16053d7458f6253bdceb8d3173a18d93",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/README.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/README.md",
+      "git_blob_sha1": "fbe164056ee2cd872bcf8c88c1638fa6c01a8647",
+      "sha256": "19dd5b219e686faa68c9e99eab6e9e46d50a0542fb5d8ca6319ffebafb787aea",
+      "bytes": 9345,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/README.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md",
+      "git_blob_sha1": "326e4749f36a901f4b68db076cf204d42efe0f96",
+      "sha256": "e5caa5d8fbf4076f739060de9d874c378dfaebbcbc8818870cde6010f690c9fb",
+      "bytes": 3027,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md",
+      "git_blob_sha1": "42f0690de10f0037e6eb364b1ddf9007ae26d95d",
+      "sha256": "726dc93f4e7390715ca2d7767e3861c671a1fc64234ec192a5dfee3abf020f3f",
+      "bytes": 3659,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md",
+      "git_blob_sha1": "b682502a9ca608040ffab291b4a09c7eeb5541d3",
+      "sha256": "3352d4319c8035fa5628994f6cdb5ac9f0833be0e8ea6d3dc0f341d8ff74a84e",
+      "bytes": 4253,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md",
+      "git_blob_sha1": "afdb2feed6057c6872fbd94ea95651d95a224c0b",
+      "sha256": "c8118418983c35f350bf7a9c2b82783d42ae5955a295867cc9636a5d4a6cffc4",
+      "bytes": 1427,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md",
+      "git_blob_sha1": "ec13678e26495ab78218af81b244ffaf78e2dc67",
+      "sha256": "d2e5de58ade694c66977786996f2eb60255c395771f7f6ec888b794d0b2bbd54",
+      "bytes": 1705,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md"
+    },
+    {
+      "path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md",
+      "git_blob_sha1": "11cf2c6eb371bcba77d2800bae70194532021337",
+      "sha256": "0e36348858ab5f4d4b5640389763598e805f6353de1634dbc31ceb878102ec8c",
+      "bytes": 1484,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md"
+    },
+    {
+      "path": "docs/architecture/technologies/README.md",
+      "git_blob_sha1": "be79c6818407a31699fb24dbfa2a2eaa15227eb0",
+      "sha256": "2eb024cc2163b28d20aabc7b0b2b3f731cec7e2bc4ac573bdb21f92586f0a5fc",
+      "bytes": 1152,
+      "main_blob_sha1": "be79c6818407a31699fb24dbfa2a2eaa15227eb0",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/architecture/technologies/README.md"
+    },
+    {
+      "path": "docs/architecture/technologies/TECH-0001-sku-order-routing.md",
+      "git_blob_sha1": "718240799aa01d17e7ed125173a8baf05e294893",
+      "sha256": "c6e87d0b51fa8272570ff62ef0e8897ba3705567d680f5eec5b95ca7aaa210bd",
+      "bytes": 7509,
+      "main_blob_sha1": "718240799aa01d17e7ed125173a8baf05e294893",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/architecture/technologies/TECH-0001-sku-order-routing.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0001-initial-reference-baseline.md",
+      "git_blob_sha1": "6c27ea48b0910a24a402aa231f5c83f762692c07",
+      "sha256": "07862835e959e7426898b75e7318ba7668fb659a7aaad9d811ed7d0fc0a51ae4",
+      "bytes": 2924,
+      "main_blob_sha1": "6c27ea48b0910a24a402aa231f5c83f762692c07",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0001-initial-reference-baseline.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0002-product-classification.md",
+      "git_blob_sha1": "a426dfcc5ed3eb8e5f87b1c416562b7946ede709",
+      "sha256": "b2e77807e925a1d402c422f1a89e666d8a4b0faad58300c671ff8dfd15d9d8ac",
+      "bytes": 3695,
+      "main_blob_sha1": "a426dfcc5ed3eb8e5f87b1c416562b7946ede709",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0002-product-classification.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0003-search-filter-sort.md",
+      "git_blob_sha1": "ecb371421fff5546b203a79dc7a11e6fe6dd92f5",
+      "sha256": "ef964ac6c506734f6a4451b6f6734bfc72cb22c6a0234f6975b1cea420d0c2ec",
+      "bytes": 2825,
+      "main_blob_sha1": "ecb371421fff5546b203a79dc7a11e6fe6dd92f5",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0003-search-filter-sort.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0004-languages-currencies.md",
+      "git_blob_sha1": "151717171dabfc71735316202bd1e237dd7d7801",
+      "sha256": "f404b6f37cd51fea6adc1d0ac4076e411163c2553d63fa3c6ff3ac24bc91a667",
+      "bytes": 2644,
+      "main_blob_sha1": "151717171dabfc71735316202bd1e237dd7d7801",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0004-languages-currencies.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0005-accounts-users-permissions.md",
+      "git_blob_sha1": "cab6656b11a5a82c784153837f259e1f6350369a",
+      "sha256": "55978845be0c8e720d32d95c92cf000fdc075f07d3e144f5e632796fd99c0824",
+      "bytes": 2729,
+      "main_blob_sha1": "cab6656b11a5a82c784153837f259e1f6350369a",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0005-accounts-users-permissions.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0006-central-product-catalog-mdm.md",
+      "git_blob_sha1": "e9cac54043781986bf22fab8bf3d15bf9c9ac28a",
+      "sha256": "61c9194fbb4d2fb873fee58d6a0ca5dcef4c988466a73d3fa186653d20dab009",
+      "bytes": 2654,
+      "main_blob_sha1": "e9cac54043781986bf22fab8bf3d15bf9c9ac28a",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0006-central-product-catalog-mdm.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0007-two-permanent-branches.md",
+      "git_blob_sha1": "db9afadeac290b7ee6832f3d85536904427ade50",
+      "sha256": "8cb73236ed4dfd51abf297ed5345e05c6ce5bb2f1eed023d5bc6f0bc2dbe74a3",
+      "bytes": 4725,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0007-two-permanent-branches.md"
+    },
+    {
+      "path": "docs/decisions/ADR-0008-content-status-folders.md",
+      "git_blob_sha1": "6d246e5146564d237a02a4771d5c6d8b9ed56fe1",
+      "sha256": "f2f4b417539e90af811d286446a68a6037e9e9d837f4d7f352573103e44709e7",
+      "bytes": 2443,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/decisions/ADR-0008-content-status-folders.md"
+    },
+    {
+      "path": "docs/governance/COMMUNICATION_PROTOCOL.md",
+      "git_blob_sha1": "4d5ca817091c322f5bc4c65eca93798be8cbb10e",
+      "sha256": "10452011f353cbf82a65fb77f81856046cd17f1ab24dfde091797cc16b064b84",
+      "bytes": 21869,
+      "main_blob_sha1": "ba1efbd7be29fcde14bcceb5ad17176f7fd328e1",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/governance/COMMUNICATION_PROTOCOL.md"
+    },
+    {
+      "path": "docs/governance/CONTENT_STATUS_POLICY.md",
+      "git_blob_sha1": "334be7eaa20898325389dea73229f9ba086d645f",
+      "sha256": "d2c914546147a0ddd656e00ef5b7bf55215495b6b8e2384e01e90c42617cac47",
+      "bytes": 7223,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/governance/CONTENT_STATUS_POLICY.md"
+    },
+    {
+      "path": "docs/governance/DOCUMENTATION_POLICY.md",
+      "git_blob_sha1": "823a16fbb2853f953557986a638f3918fb5a23ec",
+      "sha256": "2586bdf2a8dffcb4358d51dc4349216038374eaafc77fa29eacb74af339b601c",
+      "bytes": 12207,
+      "main_blob_sha1": "90c635f9eae8ef562a655742d12efe63072a6ed6",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/governance/DOCUMENTATION_POLICY.md"
+    },
+    {
+      "path": "docs/reference/banks.md",
+      "git_blob_sha1": "f1bee8d407ef41972c5e1ea8343b052a01aeec33",
+      "sha256": "c3b3bba9503b94a860bde9fc7753b5dc15b9e457ba7d4c4a4b377d97c46efd56",
+      "bytes": 934,
+      "main_blob_sha1": "f1bee8d407ef41972c5e1ea8343b052a01aeec33",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/reference/banks.md"
+    },
+    {
+      "path": "docs/reference/geography.md",
+      "git_blob_sha1": "4161758b991f9af2451fe71d3049f46a41b69d54",
+      "sha256": "b7150cd83285834c4c60ce8f63c9f582c2e071bdbe948ad09de0ebbcb0c07d9a",
+      "bytes": 1350,
+      "main_blob_sha1": "4161758b991f9af2451fe71d3049f46a41b69d54",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/reference/geography.md"
+    },
+    {
+      "path": "docs/reference/logistics.md",
+      "git_blob_sha1": "0b06653c6680b1c0796a83c0c21cd2b68b44f417",
+      "sha256": "814fc07b2072a0082e142f78f430cebc5a6b5089cb7c112a037677b0aa3a5c7b",
+      "bytes": 1155,
+      "main_blob_sha1": "0b06653c6680b1c0796a83c0c21cd2b68b44f417",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/reference/logistics.md"
+    },
+    {
+      "path": "docs/reference/wallets.md",
+      "git_blob_sha1": "137372770ec26b8d851a798786f39c54ad63859c",
+      "sha256": "32b1eea8360e466e7f9fd3ac31b15c4409e4bec6d140551dcf8cfe9ec07982cf",
+      "bytes": 878,
+      "main_blob_sha1": "137372770ec26b8d851a798786f39c54ad63859c",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/reference/wallets.md"
+    },
+    {
+      "path": "docs/releases/DOC-0008.md",
+      "git_blob_sha1": "5296bd7571a44ada080fdd54468bbda714419c56",
+      "sha256": "4c0b707dec79541c77903eae7ab59ed844b0bd41aad70565c77600380af49d19",
+      "bytes": 2643,
+      "main_blob_sha1": "5296bd7571a44ada080fdd54468bbda714419c56",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/releases/DOC-0008.md"
+    },
+    {
+      "path": "docs/releases/DOC-0009.md",
+      "git_blob_sha1": "aefa23cb293b432674f7b7fdfc28412c9bda84d7",
+      "sha256": "577d6683e0e80434d70bd9c74cad8aaff8cbc42a8404f3e3d04c9b05e1b15e32",
+      "bytes": 2512,
+      "main_blob_sha1": "aefa23cb293b432674f7b7fdfc28412c9bda84d7",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/releases/DOC-0009.md"
+    },
+    {
+      "path": "docs/releases/DOC-0010.md",
+      "git_blob_sha1": "74731245301c32003fa966e507f5ec6012d7d059",
+      "sha256": "b534800a6a628e1ae8fd640f933b22b6898c37308ef0faed244e6bdc15584c4b",
+      "bytes": 2595,
+      "main_blob_sha1": "74731245301c32003fa966e507f5ec6012d7d059",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/releases/DOC-0010.md"
+    },
+    {
+      "path": "docs/releases/DOC-0011.md",
+      "git_blob_sha1": "18f2043303cee959940288d725d43f91402b6603",
+      "sha256": "a4f255e7770b55155df409fe0adfc9dfbdde7dfae0d98a017d8ecf3c9ffa239c",
+      "bytes": 2465,
+      "main_blob_sha1": "18f2043303cee959940288d725d43f91402b6603",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/releases/DOC-0011.md"
+    },
+    {
+      "path": "docs/requirements/accounts-users-permissions.md",
+      "git_blob_sha1": "5b3e4a7135b8fbdc76f494cb033eaeed0268aae5",
+      "sha256": "d89d703e162994b030096e4e53c6ac20b9c5531e365e0ef92c67e8df54ab08cf",
+      "bytes": 11038,
+      "main_blob_sha1": "5b3e4a7135b8fbdc76f494cb033eaeed0268aae5",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/requirements/accounts-users-permissions.md"
+    },
+    {
+      "path": "docs/requirements/central-product-catalog-mdm.md",
+      "git_blob_sha1": "ffb787dcc0b9a5644123be9e4aab7c1ff03e7ed3",
+      "sha256": "fb983b6c9f283b749abac66df5066427ce5398b96dbbbcaf8dbf248e41bb2df9",
+      "bytes": 7128,
+      "main_blob_sha1": "ffb787dcc0b9a5644123be9e4aab7c1ff03e7ed3",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/requirements/central-product-catalog-mdm.md"
+    },
+    {
+      "path": "docs/requirements/languages-currencies.md",
+      "git_blob_sha1": "5b4bfaac8ed20b928d0a1cd4f8afc36205ef35fa",
+      "sha256": "82157bd4df4fb3ce10870afe277290798427e8be08ffeb1a285c6decd417c2be",
+      "bytes": 4749,
+      "main_blob_sha1": "5b4bfaac8ed20b928d0a1cd4f8afc36205ef35fa",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/requirements/languages-currencies.md"
+    },
+    {
+      "path": "docs/requirements/product-classification.md",
+      "git_blob_sha1": "f97374923218bf0584b7e1a8d87cbfc3e61a5583",
+      "sha256": "0d77a901e88362768b0ef44aa66b399849a48084ff654cf2fea290249d1e4a47",
+      "bytes": 10757,
+      "main_blob_sha1": "f97374923218bf0584b7e1a8d87cbfc3e61a5583",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/requirements/product-classification.md"
+    },
+    {
+      "path": "docs/requirements/search-filter-sort.md",
+      "git_blob_sha1": "ff8c2afcf7a278e68cbbf26fdb0a0394af3ac391",
+      "sha256": "e2e881abef3ee5647c726f2cab6734689d3d0bca5d9faf2b90eedf821ff3737f",
+      "bytes": 16894,
+      "main_blob_sha1": "ff8c2afcf7a278e68cbbf26fdb0a0394af3ac391",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/requirements/search-filter-sort.md"
+    },
+    {
+      "path": "docs/research/ethiopia-provider-coverage-preliminary-2026-11-30.md",
+      "git_blob_sha1": "f7a44fcde65db1d3b90b26eee89872d90fa0dd55",
+      "sha256": "0205bef93a22b63e1a4d41f2a1faf59b677c837a50d58a745ed11299c472c519",
+      "bytes": 13999,
+      "main_blob_sha1": "f7a44fcde65db1d3b90b26eee89872d90fa0dd55",
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/docs/research/ethiopia-provider-coverage-preliminary-2026-11-30.md"
+    },
+    {
+      "path": "مؤجل/README.md",
+      "git_blob_sha1": "d331cfaa50d154a149483e0271ebbb4e148076bd",
+      "sha256": "d344b97761a2f06edb033d167aa2eb88f2ad996cf9ee4c0709540ea0dab8bde5",
+      "bytes": 3116,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/مؤجل/README.md"
+    },
+    {
+      "path": "مستبعد/README.md",
+      "git_blob_sha1": "d4c07f3b808e12abbb21d792a1cd387d6f4efaad",
+      "sha256": "442163f42bd85a0cb1fa4e2087946a3fe8900c32351b21905f1c91abf567f12e",
+      "bytes": 2718,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/مستبعد/README.md"
+    },
+    {
+      "path": "مستقبلي/README.md",
+      "git_blob_sha1": "d16bfecbbaf230ddb2f1672fb0d5dce3be73a239",
+      "sha256": "35bee6bbec80668aeb5043fe2b6d734a247bcdcb7a39bb68447051dc3bee1746",
+      "bytes": 2904,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/مستقبلي/README.md"
+    },
+    {
+      "path": "معتمد/README.md",
+      "git_blob_sha1": "c61860eecd27c75b5fc57b6b00c02f1036d3b424",
+      "sha256": "c5dcbfadd73b3a4fde161c01d638012a5aa4a611ed6cdd07f6c0c7c1b761f839",
+      "bytes": 3096,
+      "main_blob_sha1": null,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c/معتمد/README.md"
+    }
+  ]
+}

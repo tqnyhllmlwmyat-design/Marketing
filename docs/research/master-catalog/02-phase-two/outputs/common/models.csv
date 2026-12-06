@@ -1,0 +1,13 @@
+model_id,canonical_key,brand,manufacturer,product_family,mpn_or_model_code,regional_edition,department_id,status
+MDL-000001,samsung_galaxy_a55_5g,Samsung,Samsung Electronics,Galaxy A,SM-A556E/DS,Dual-SIM MEA/Global,CAT-01,VERIFIED_EVIDENCE
+MDL-000002,apple_iphone_16_plus,Apple,Apple Inc.,iPhone 16,A3290,Global Nano-SIM + eSIM,CAT-01,VERIFIED_EVIDENCE
+MDL-000003,tecno_camon_30,TECNO,Transsion Holdings,CAMON 30,CL6,Ethiopia/Africa Dual-SIM,CAT-01,VERIFIED_EVIDENCE
+MDL-000004,lenovo_thinkpad_x1_carbon_g13,Lenovo,Lenovo Group,ThinkPad X1,21NS,Global,CAT-02,VERIFIED_EVIDENCE
+MDL-000005,asus_tuf_gaming_f15,ASUS,ASUSTeK Computer,TUF Gaming,FX506LH,Global,CAT-02,VERIFIED_EVIDENCE
+MDL-000006,tplink_archer_ax55,TP-Link,TP-Link Technologies,Archer,Archer AX55,EU/Global 220V,CAT-02,VERIFIED_EVIDENCE
+MDL-000007,lg_oled_evo_c4_55,LG,LG Electronics,OLED evo C4,OLED55C46LA,East Africa 220V/50Hz,CAT-03,VERIFIED_EVIDENCE
+MDL-000008,sony_wh1000xm5,Sony,Sony Corporation,WH-1000X,WH-1000XM5,Global,CAT-03,VERIFIED_EVIDENCE
+MDL-000009,hisense_h399cfs,Hisense,Hisense Group,Chest Freezer,H399CFS,220-240V/50Hz Climate T,CAT-04,VERIFIED_EVIDENCE
+MDL-000010,casio_gshock_ga2100,Casio,Casio Computer Co.,G-SHOCK,GA-2100-1A,Global,CAT-08,VERIFIED_EVIDENCE
+MDL-000011,seiko_5_sports_srpd55,Seiko,Seiko Watch Corp.,5 Sports,SRPD55,Global,CAT-08,VERIFIED_EVIDENCE
+MDL-000012,samsonite_clite_55,Samsonite,Samsonite,C-Lite,CS2*006,Cabin 55x40x20cm,CAT-07,VERIFIED_EVIDENCE

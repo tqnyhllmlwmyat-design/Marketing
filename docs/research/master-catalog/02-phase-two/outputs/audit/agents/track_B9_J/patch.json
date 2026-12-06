@@ -1,0 +1,604 @@
+{
+  "track_id": "track_B9_J",
+  "scope": [
+    "CAT-09 (Personal Accessories)",
+    "CAT-19 (Personal Care Tools)",
+    "UI Contracts, CSV Formula-Injection Safety, JSON Schemas & Import Order"
+  ],
+  "ui_contract_enhancements": {
+    "csv_and_encoding_contracts": {
+      "encoding": "UTF-8 without BOM (RFC 4180 compliant); reject Windows-1256/CP1252 or UTF-16 uploads at Merchant CSV Import step 1.",
+      "line_endings": "LF (\\n) normalized on server ingest; accept CRLF (\\r\\n) on merchant upload.",
+      "nullability_representation": "Use empty string '' for NULL in CSV cells (never literal 'None', 'null', 'N/A', or '-'); in JSON use explicit JSON null.",
+      "list_serialization_rule": "Never serialize Python list literals (e.g., \"['a', 'b']\") inside CSV cells as observed in common/keywords.csv KW-000028..KW-000032; use pipe-delimited strings ('a | b') or one atomic term per row.",
+      "formula_injection_sanitization": {
+        "rule_id": "SEC-CSV-001",
+        "applies_to": "All CSV exports containing merchant-supplied or free-text fields (merchant_sku, external_name, offer_notes, proposed_brand_name, proposed_model_number, attribute_value, review_comment).",
+        "trigger_prefixes": ["=", "+", "-", "@", "\\t", "\\r"],
+        "sanitization_action": "On CSV export, prefix any cell whose trimmed or raw value starts with '=', '+', '-', '@', '\\t', or '\\r' with a single apostrophe (') before RFC 4180 quoting (e.g., '=CMD()' -> \"'=CMD()\"), except validated numeric columns (price, stock_quantity, min/max) which must be strictly numeric.",
+        "ingest_validation": "On CSV/API ingest, reject or quarantine merchant SKU/name strings starting with formula prefixes unless explicitly whitelisted as negative numeric measurement."
+      }
+    },
+    "json_schema_hardening": [
+      {
+        "schema_file": "schemas/JSON_schemas/master_product.schema.json",
+        "findings_and_fixes": [
+          "Add regex patterns: department_id -> '^CAT-(0[1-9]|1[0-9]|20)$', category_id -> '^CAT-(0[1-9]|1[0-9]|20)-C[0-9]{4}$', subcategory_id -> '^CAT-(0[1-9]|1[0-9]|20)-S[0-9]{4}$|null', product_type_id -> '^PT-(0[1-9]|1[0-9]|20)-[0-9]{6}$'.",
+          "Enforce status enum: ['APPROVED_BASELINE', 'VERIFIED_EVIDENCE', 'PROPOSED', 'NEEDS_VERIFICATION', 'FUTURE', 'DEFERRED', 'EXCLUDED'].",
+          "Set additionalProperties: false on canonical_names and require non-empty minLength: 1 on ar, am, en."
+        ]
+      },
+      {
+        "schema_file": "schemas/JSON_schemas/merchant_offer.schema.json",
+        "findings_and_fixes": [
+          "Define items schema for stock_locations (require region_id, city, warehouse_code, quantity >= 0, minItems: 1).",
+          "Enforce condition_id enum ['CND-01', 'CND-02'] AND add product_type policy gate: hygiene-critical CAT-19 types (PT-19-000006, PT-19-000007, PT-19-000008, PT-19-000010, PT-19-000012, PT-19-000013, PT-19-000014) MUST reject condition_id == 'CND-02' (Used).",
+          "Add decimal precision rule: price multipleOf 0.01, currency in ['ETB', 'USD']."
+        ]
+      },
+      {
+        "schema_file": "schemas/JSON_schemas/global_taxonomy.schema.json",
+        "findings_and_fixes": [
+          "Enforce category level <= 3 (no L4) and require unique canonical_key across siblings.",
+          "Require am_status enum ['verified_translation', 'needs_native_review', 'source_term_preserved'] on localized label objects."
+        ]
+      },
+      {
+        "schema_file": "schemas/JSON_schemas/variant_rules.schema.json",
+        "findings_and_fixes": [
+          "Require department_id pattern '^CAT-(0[1-9]|1[0-9]|20)$' and allowed_variant_axes array inside department_rules items."
+        ]
+      }
+    ],
+    "import_order_and_fk_gates": [
+      {
+        "stage": "Stage 1 -> Stage 2",
+        "gate": "Verify baseline/approved_scope.json loads first; validate all common/*.csv reference dictionaries (countries, measurement_units, selling_units, conditions, colors, materials, sizes) have unique PKs and zero duplicate canonical_keys."
+      },
+      {
+        "stage": "Stage 3 (Taxonomy)",
+        "gate": "Enforce FK department_id -> departments.csv, parent_id -> departments.csv | categories.csv (level 2 parent must be CAT-NN; level 3 parent must be CAT-NN-CXXXX; reject level >= 4), and product_types.parent_node_id -> categories.csv."
+      },
+      {
+        "stage": "Stage 4 (Attributes & Rules)",
+        "gate": "Enforce unit_id FK -> measurement_units.csv, product_type_id FK -> product_types.csv, and approved_filter_ref FK -> filter_definitions.csv before loading resolved_type_attributes.csv."
+      },
+      {
+        "stage": "Stage 5-6 (Discovery & Filters)",
+        "gate": "Enforce keywords.scope_id and synonyms.context_scope reference valid CAT-NN, CAT-NN-CXXXX, CAT-NN-SXXXX, or PT-NN-XXXXXX IDs; verify filter_definitions labels have distinct non-identical ar/am/en translations."
+      },
+      {
+        "stage": "Stage 7 (Examples)",
+        "gate": "Quarantine examples/*.json behind is_synthetic_example == true flag; block import into production catalog tables."
+      }
+    ],
+    "trilingual_error_messages": [
+      {
+        "error_code": "ERR-ID-001",
+        "trigger": "Invalid GTIN-8/12/13/14 check digit",
+        "field_state": "error",
+        "message_ar": "رمز GTIN غير صالح: فشل التحقق من خانة التدقيق (Check Digit). تأكد من الرقم أو اختر منتجًا بدون باركود للمراجعة.",
+        "message_am": "ልክ ያልሆነ GTIN ኮድ፡ የፍተሻ አሃዝ (Check Digit) አልተሳካም። ቁጥሩን ያረጋግጡ ወይም ያለ ባርኮድ ለግምገማ ያስገቡ።",
+        "message_en": "Invalid GTIN: check-digit verification failed. Verify the barcode or submit under the no-GTIN review workflow.",
+        "am_status": "needs_native_review"
+      },
+      {
+        "error_code": "ERR-UNIT-002",
+        "trigger": "Power vs Energy unit mismatch (W vs Wh) or invalid dimension",
+        "field_state": "error",
+        "message_ar": "وحدة القياس غير متوافقة مع الخاصية: استخدم الواط (W) للقدرة الكهربائية والواط-ساعة (Wh) لسعة الطاقة.",
+        "message_am": "የመለኪያ አሃድ አይዛመድም፡ ለኤሌክትሪክ ኃይል ዋት (W) እና ለባትሪ አቅም ዋት-ሰዓት (Wh) ይጠቀሙ።",
+        "message_en": "Unit mismatch: use Watts (W) for rated power and Watt-hours (Wh) for battery energy capacity.",
+        "am_status": "needs_native_review"
+      },
+      {
+        "error_code": "ERR-SCOPE-003",
+        "trigger": "Product matches one of the 13 excluded categories (EX-01..EX-13)",
+        "field_state": "error",
+        "message_ar": "هذا المنتج أو الحزمة يحتوي على صنف مستبعد من الإطلاق (مثل المستلزمات الطبية EX-10 أو مستحضرات التجميل EX-04) ولا يمكن إدراجه.",
+        "message_am": "ይህ ምርት ወይም ጥቅል ከተከለከሉ ምድቦች (ለምሳሌ የሕክምና መሳሪያዎች EX-10 ወይም መዋቢያዎች EX-04) አንዱን ስለያዘ መመዝገብ አይችልም።",
+        "message_en": "This product or bundle contains an excluded category item (e.g., EX-10 Medical Supplies or EX-04 Cosmetics/Perfumes) and cannot be listed.",
+        "am_status": "needs_native_review"
+      },
+      {
+        "error_code": "ERR-VOLT-004",
+        "trigger": "110-127V-only corded personal care appliance without 220-240V/50Hz support in Ethiopia",
+        "field_state": "error",
+        "message_ar": "الجهاز مخصص لجهد 110-127 فولت فقط ولا يتوافق مع شبكة الكهرباء في إثيوبيا (220-240 فولت / 50 هرتز).",
+        "message_am": "መሳሪያው ለ110-127V ብቻ የተሰራ ስለሆነ ከኢትዮጵያ የ220-240V / 50Hz ኤሌክትሪክ ጋር አይሰራም።",
+        "message_en": "Incompatible voltage: 110-127V-only appliances are not compatible with Ethiopia's 220-240V / 50Hz mains supply.",
+        "am_status": "needs_native_review"
+      },
+      {
+        "error_code": "ERR-HYG-005",
+        "trigger": "Merchant selects Used (CND-02) for hygiene-critical CAT-19 skin/oral tool",
+        "field_state": "error",
+        "message_ar": "أدوات العناية الشخصية الملامسة للجلد أو الفم (مثل ماكينات الحلاقة وفرش الأسنان) يُسمح ببيعها في حالة «جديد» فقط.",
+        "message_am": "ከቆዳ ወይም ከአፍ ጋር የሚገናኙ የግል እንክብካቤ መሳሪያዎች (መላጫዎች፣ የጥርስ ብሩሾች) በ«አዲስ» ሁኔታ ብቻ መሸጥ አለባቸው።",
+        "message_en": "Hygiene policy: skin- and oral-contact personal care tools may only be listed in New (CND-01) condition.",
+        "am_status": "needs_native_review"
+      },
+      {
+        "error_code": "ERR-CSV-006",
+        "trigger": "Merchant CSV cell contains unsanitized formula-injection prefix (=, +, -, @)",
+        "field_state": "error",
+        "message_ar": "تم رفض القيمة النصية لبدئها برمز معادلة غير مسموح (=، +، -، @). أدخل نصًا تجاريًا عاديًا.",
+        "message_am": "ጽሑፉ በተከለከለ የቀመር ምልክት (=፣ +፣ -፣ @) ስለሚጀምር ተቀባይነት አላገኘም። መደበኛ ጽሑፍ ያስገቡ።",
+        "message_en": "Text value rejected: merchant text fields cannot begin with spreadsheet formula characters (=, +, -, @).",
+        "am_status": "needs_native_review"
+      }
+    ]
+  },
+  "keywords": {
+    "CAT-09": [
+      {
+        "keyword_id": "KW-000033",
+        "department_id": "CAT-09",
+        "scope_id": "CAT-09",
+        "term_ar": "إكسسوارات شخصية",
+        "term_am": "የግል መለዋወጫዎች",
+        "term_en": "personal accessories",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000034",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000001",
+        "term_ar": "نظارة شمسية UV400",
+        "term_am": "የፀሐይ መነጽር UV400",
+        "term_en": "UV400 sunglasses",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000035",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000001",
+        "term_ar": "نظارة شمس مستقطبة",
+        "term_am": "ፖላራይዝድ የፀሐይ መነጽር",
+        "term_en": "polarized sunglasses",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000036",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000002",
+        "term_ar": "إطار نظارة غير طبي",
+        "term_am": "የመነጽር ክፈፍ",
+        "term_en": "eyeglass frame",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000037",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000003",
+        "term_ar": "نظارة حماية من الضوء الأزرق",
+        "term_am": "ብሉ ከት መነጽር",
+        "term_en": "blue light glasses",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000038",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000004",
+        "term_ar": "حزام جلد طبيعي",
+        "term_am": "የቆዳ ቀበቶ",
+        "term_en": "leather belt",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000039",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000004",
+        "term_ar": "حزام أوتوماتيكي",
+        "term_am": "አውቶማቲክ ቀበቶ",
+        "term_en": "automatic ratchet belt",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000040",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000006",
+        "term_ar": "محفظة جيب رجالية",
+        "term_am": "የኪስ ቦርሳ",
+        "term_en": "pocket wallet",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000041",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000007",
+        "term_ar": "حاملة بطاقات ذكية",
+        "term_am": "የካርድ መያዣ",
+        "term_en": "pop-up cardholder",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000042",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000008",
+        "term_ar": "وشاح وشال",
+        "term_am": "ሻርፕ እና ሻል",
+        "term_en": "scarf and shawl",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000043",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000009",
+        "term_ar": "ربطة عنق وفيونكة",
+        "term_am": "ክራባት እና ቦውታይ",
+        "term_en": "necktie and bowtie",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000044",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000010",
+        "term_ar": "قبعة بيسبول وكاب",
+        "term_am": "ኮፍያ እና ካፕ",
+        "term_en": "baseball cap",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000045",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000013",
+        "term_ar": "مظلة مطر وشمس",
+        "term_am": "የዝናብ እና የፀሐይ ጃንጥላ",
+        "term_en": "folding umbrella",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000046",
+        "department_id": "CAT-09",
+        "scope_id": "PT-09-000014",
+        "term_ar": "مشبك وربطة شعر",
+        "term_am": "የፀጉር መያዣ",
+        "term_en": "hair claw clip",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ],
+    "CAT-19": [
+      {
+        "keyword_id": "KW-000047",
+        "department_id": "CAT-19",
+        "scope_id": "CAT-19",
+        "term_ar": "أدوات العناية الشخصية",
+        "term_am": "የግል እንክብካቤ መሳሪያዎች",
+        "term_en": "personal care tools",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000048",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000001",
+        "term_ar": "مجفف شعر كهربائي",
+        "term_am": "የፀጉር ማድረቂያ",
+        "term_en": "hair dryer",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000049",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000002",
+        "term_ar": "مكواة فرد الشعر",
+        "term_am": "የፀጉር ማስተካከያ ፍላት አይረን",
+        "term_en": "hair straightener",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000050",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000003",
+        "term_ar": "مكواة تمويج الشعر",
+        "term_am": "የፀጉር መጠምዘዣ",
+        "term_en": "curling iron",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000051",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000004",
+        "term_ar": "ماكينة قص الشعر",
+        "term_am": "የፀጉር ቶንዶስ",
+        "term_en": "hair clipper",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000052",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000005",
+        "term_ar": "ماكينة تحديد اللحية",
+        "term_am": "የፂም ማስተካከያ",
+        "term_en": "beard trimmer",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000053",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000006",
+        "term_ar": "ماكينة حلاقة كهربائية",
+        "term_am": "የኤሌክትሪክ መላጫ",
+        "term_en": "electric shaver",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000054",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000007",
+        "term_ar": "موس حلاقة وشفرات",
+        "term_am": "የእጅ መላጫ እና ምላጭ",
+        "term_en": "safety razor blades",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000055",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000008",
+        "term_ar": "جهاز إزالة الشعر",
+        "term_am": "ኤፒሌተር",
+        "term_en": "electric epilator",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000056",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000009",
+        "term_ar": "مشط وفرشاة شعر",
+        "term_am": "የፀጉር ብሩሽ እና ማበጠሪያ",
+        "term_en": "hairbrush and comb",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000057",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000010",
+        "term_ar": "مقص أظافر وطقم مانيكير",
+        "term_am": "የጥፍር መቁረጫ",
+        "term_en": "nail clipper manicure set",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000058",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000012",
+        "term_ar": "فرشاة أسنان كهربائية",
+        "term_am": "የኤሌክትሪክ የጥርስ ብሩሽ",
+        "term_en": "electric toothbrush",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000059",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000014",
+        "term_ar": "خيط أسنان مائي",
+        "term_am": "የውሃ የጥርስ ማጽጃ",
+        "term_en": "water flosser",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "keyword_id": "KW-000060",
+        "department_id": "CAT-19",
+        "scope_id": "PT-19-000016",
+        "term_ar": "ميزان حمام رقمي",
+        "term_am": "ዲጂታል የግል ሚዛን",
+        "term_en": "digital bathroom scale",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ]
+  },
+  "synonyms": {
+    "CAT-09": [
+      {
+        "synonym_id": "SYN-0013",
+        "department_scope": "CAT-09",
+        "canonical_term": "sunglasses",
+        "variants_ar": "نظارة شمسية | نظارات شمس | نضارة شمسية | نظارة بولارايزد",
+        "variants_am": "የፀሐይ መነጽር | መነጽር | ዘናጭ መነፅር",
+        "variants_en": "sunglasses | shades | sun glasses | polarized glasses | UV400 glasses",
+        "context_scope": "CAT-09-S0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0014",
+        "department_scope": "CAT-09",
+        "canonical_term": "non_prescription_eyeglass_frame",
+        "variants_ar": "إطار نظارة | شنبر نظارة | نظارة زينة | نظارة بلو كت | نظارة حماية شاشة",
+        "variants_am": "የመነጽር ክፈፍ | ብሉ ከት መነጽር",
+        "variants_en": "eyeglass frame | fashion glasses | clear lens glasses | blue cut glasses | blue light glasses",
+        "context_scope": "CAT-09-S0002",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0015",
+        "department_scope": "CAT-09",
+        "canonical_term": "waist_belt",
+        "variants_ar": "حزام خصر | حزام جلد | قشاط | حزام أوتوماتيك",
+        "variants_am": "ቀበቶ | የቆዳ ቀበቶ | የጨርቅ ቀበቶ | kebeto",
+        "variants_en": "belt | waist belt | leather belt | ratchet belt | automatic belt",
+        "context_scope": "CAT-09-C0002",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0016",
+        "department_scope": "CAT-09",
+        "canonical_term": "wallet_and_cardholder",
+        "variants_ar": "محفظة | بوك | حاملة بطاقات | حافظة كروت | مشبك نقود",
+        "variants_am": "የኪስ ቦርሳ | ዋሌት | የካርድ መያዣ",
+        "variants_en": "wallet | bifold wallet | cardholder | pop-up card holder | money clip",
+        "context_scope": "CAT-09-C0003",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0017",
+        "department_scope": "CAT-09",
+        "canonical_term": "hat_cap_beanie",
+        "variants_ar": "قبعة | كاب | طاقية | بيني | قبعة شمسية",
+        "variants_am": "ኮፍያ | ካፕ | ቢኒ",
+        "variants_en": "hat | baseball cap | snapback | beanie | sun hat | fedora | docker cap",
+        "context_scope": "CAT-09-C0005",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0018",
+        "department_scope": "CAT-09",
+        "canonical_term": "scarf_shawl_necktie",
+        "variants_ar": "وشاح | شال | سكارف | ربطة عنق | كرافة | فيونكة",
+        "variants_am": "ሻርፕ | ሻል | ክራባት | ቦውታይ",
+        "variants_en": "scarf | shawl | pashmina | necktie | tie | bowtie | pocket square",
+        "context_scope": "CAT-09-C0004",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0019",
+        "department_scope": "CAT-09",
+        "canonical_term": "personal_umbrella",
+        "variants_ar": "مظلة | شمسية | مظلة مطر | مظلة قابلة للطي",
+        "variants_am": "ጃንጥላ | የዝናብ ጃንጥላ | የፀሐይ ጃንጥላ",
+        "variants_en": "umbrella | rain umbrella | folding umbrella | UV parasol | pocket umbrella",
+        "context_scope": "CAT-09-C0007",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ],
+    "CAT-19": [
+      {
+        "synonym_id": "SYN-0020",
+        "department_scope": "CAT-19",
+        "canonical_term": "hair_clipper_and_trimmer",
+        "variants_ar": "ماكينة حلاقة | ماكينة قص شعر | تريمر | ماكينة تحديد لحية",
+        "variants_am": "ቶንዶስ | የፀጉር ማሽን | የፀጉር መቁረጫ | የፂም ማስተካከያ",
+        "variants_en": "hair clipper | beard trimmer | tondos | barber machine | grooming kit",
+        "context_scope": "CAT-19-S0003",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0021",
+        "department_scope": "CAT-19",
+        "canonical_term": "electric_shaver",
+        "variants_ar": "ماكينة حلاقة كهربائية | ماكينة تنعيم | ماكينة دوارة",
+        "variants_am": "የኤሌክትሪክ መላጫ | መላጫ ማሽን",
+        "variants_en": "electric shaver | electric razor | rotary shaver | foil shaver",
+        "context_scope": "PT-19-000006",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0022",
+        "department_scope": "CAT-19",
+        "canonical_term": "hair_dryer_and_straightener",
+        "variants_ar": "سشوار | مجفف شعر | مكواة شعر | سيراميك شعر | فير",
+        "variants_am": "የፀጉር ማድረቂያ | የፀጉር ካውያ | ፍላት አይረን",
+        "variants_en": "hair dryer | blow dryer | flat iron | hair straightener | curling iron",
+        "context_scope": "CAT-19-C0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0023",
+        "department_scope": "CAT-19",
+        "canonical_term": "oral_care_hardware",
+        "variants_ar": "فرشاة أسنان كهربائية | خيط أسنان مائي | مضخة أسنان",
+        "variants_am": "የኤሌክትሪክ የጥርስ ብሩሽ | የውሃ የጥርስ ማጽጃ | ዎተር ፍሎሰር",
+        "variants_en": "electric toothbrush | sonic toothbrush | water flosser | oral irrigator",
+        "context_scope": "CAT-19-C0004",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0024",
+        "department_scope": "CAT-19",
+        "canonical_term": "nail_and_manicure_tools",
+        "variants_ar": "قصافة أظافر | مقص أظافر | طقم مانيكير | طقم باديكير",
+        "variants_am": "የጥፍር መቁረጫ | የማኒኪዩር ስብስብ",
+        "variants_en": "nail clipper | nail cutter | manicure set | pedicure kit | cuticle pusher",
+        "context_scope": "PT-19-000010",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "synonym_id": "SYN-0025",
+        "department_scope": "CAT-19",
+        "canonical_term": "personal_bathroom_scale",
+        "variants_ar": "ميزان حمام | ميزان شخصي | ميزان وزن رقمي",
+        "variants_am": "የግል ሚዛን | የሰውነት ክብደት ሚዛን | ዲጂታል ሚዛን",
+        "variants_en": "bathroom scale | body weight scale | personal digital scale",
+        "context_scope": "PT-19-000016",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ]
+  },
+  "cat09_cat19_findings": [
+    {
+      "finding_id": "FND-B9J-001",
+      "severity": "HIGH",
+      "target_file": "common/filter_definitions.csv",
+      "issue": "Specialized filters for CAT-09 (FLT-CAT-09-27..29) and CAT-19 (FLT-CAT-19-57..59) have Arabic strings copied verbatim into label_am and label_en ('النوع', 'اللون', 'الخامة', 'الاستخدام', 'مصدر الطاقة').",
+      "recommended_fix": "Replace label_en with ('Type', 'Color', 'Material') for CAT-09 and ('Type', 'Usage', 'Power Source') for CAT-19, and set localized Amharic drafts with am_status='needs_native_review'."
+    },
+    {
+      "finding_id": "FND-B9J-002",
+      "severity": "HIGH",
+      "target_file": "common/keywords.csv & common/synonyms.csv",
+      "issue": "Zero rows exist for CAT-09 and CAT-19 in both common/keywords.csv (stops at KW-000032) and common/synonyms.csv (stops at SYN-0012). Additionally, KW-000028..KW-000032 contain Python list string literals instead of scalar or pipe-delimited terms.",
+      "recommended_fix": "Append KW-000033..KW-000060 and SYN-0013..SYN-0025 from this patch and normalize KW-000028..KW-000032."
+    },
+    {
+      "finding_id": "FND-B9J-003",
+      "severity": "HIGH",
+      "target_file": "common/interface_contracts.md",
+      "issue": "Lacks explicit CSV formula-injection sanitization rules (=, +, -, @, \\t, \\r) for merchant-input exports and lacks concrete trilingual (AR/AM/EN) error message strings for GTIN, W/Wh, EX-04/EX-10, 220V Ethiopia voltage, and hygiene-condition violations.",
+      "recommended_fix": "Merge ui_contract_enhancements into common/interface_contracts.md and enforce SEC-CSV-001 in export pipelines."
+    },
+    {
+      "finding_id": "FND-B9J-004",
+      "severity": "MEDIUM",
+      "target_file": "schemas/JSON_schemas/*.json",
+      "issue": "master_product.schema.json and merchant_offer.schema.json lack regex ID patterns, status enums, stock_locations item schemas, and CAT-19 New-only condition enforcement.",
+      "recommended_fix": "Apply json_schema_hardening constraints while preserving draft-2020-12 compatibility."
+    },
+    {
+      "finding_id": "FND-B9J-005",
+      "severity": "MEDIUM",
+      "target_file": "CAT-09 & CAT-19 Boundary Governance",
+      "issue": "Jiji Ethiopia market evidence shows frequent cross-contamination: Bluetooth audio glasses, slimming/posture belts, industrial safety gloves, BP monitors, and crutches appear inside accessory/grooming buckets.",
+      "recommended_fix": "Enforce automated keyword/attribute gating to route Bluetooth eyewear to CAT-03, industrial gloves to CAT-13, slimming belts to CAT-15, and posture/BP/crutches/prescription optics to EX-10."
+    }
+  ]
+}

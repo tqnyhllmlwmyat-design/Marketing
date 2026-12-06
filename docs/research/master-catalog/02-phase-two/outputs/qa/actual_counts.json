@@ -1,0 +1,23 @@
+{
+  "departments": 20,
+  "categories_l2": 129,
+  "subcategories_l3": 159,
+  "product_types": 351,
+  "unique_attributes": 388,
+  "type_attribute_map_template_rows": 2527,
+  "resolved_type_attribute_bindings": 4977,
+  "brands": 181,
+  "tags": 130,
+  "collections": 81,
+  "keywords": 272,
+  "synonyms": 136,
+  "translations": 1562,
+  "unverified_amharic_translations": 1562,
+  "rbac_rules": 204,
+  "cross_department_pairs": 190,
+  "verified_sources": 256,
+  "functional_tests_passed": 15,
+  "functional_tests_total": 15,
+  "mutation_tests_caught": 10,
+  "mutation_tests_total": 10
+}

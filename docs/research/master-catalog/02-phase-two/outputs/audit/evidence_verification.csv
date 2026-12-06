@@ -1,0 +1,257 @@
+source_id,url,verification_status,checked_date,version_or_date,license,confidence,mapped_record_ids
+SRC-0001,https://github.com/tqnyhllmlwmyat-design/Marketing,APPROVED_BASELINE,2026-12-01,86daa2e6192f9683beae770151e75e376547ae4e,Private/Snapshot,high,ALL;CAT-03;CAT-04;CAT-13;CAT-14
+SRC-0002,https://developer-docs.amazon/sp-api/docs/product-type-definitions-api,VERIFIED_EVIDENCE,2026-12-01,v2020-09-01,Public Docs,high,ALL
+SRC-0003,https://developer.ebay.com/api-docs/buy/static/api-browse.html,VERIFIED_EVIDENCE,2026-12-01,Live,Public Docs,high,ALL
+SRC-0004,https://github.com/algolia/dynamic-faceting-instant-search-guide,VERIFIED_EVIDENCE,2026-12-01,Live,MIT / Docs,high,ALL
+SRC-0005,https://baymard.com/research/ecommerce-product-lists,VERIFIED_EVIDENCE,2026-12-01,2025 Benchmark,Public Research Summary,high,ALL
+SRC-0006,https://nbe.gov.et/wp-content/uploads/2024/07/FXD012024-FOREIGN-EXCHANGE-1-1.pdf,VERIFIED_EVIDENCE,2026-12-01,2024-07-29,Official Public Directive,high,ALL
+SRC-0007,https://motri.gov.et/en/service_category/commercial-registration/view,VERIFIED_EVIDENCE,2026-12-01,Live,Official Government Portal,high,ALL
+SRC-0008,https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf,VERIFIED_EVIDENCE,2026-12-01,2025-10 (Proc. 1343/2024),Official Catalogue,high,ALL;CAT-04
+SRC-0009,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,VERIFIED_EVIDENCE,2026-12-01,2021-09-21,Public Web / Standard Reference,high,CAT-01;CAT-02;CAT-03;CAT-06;CAT-08;CAT-09;CAT-10;CAT-11;CAT-12;CAT-16;CAT-18
+SRC-0010,https://support.google.com/merchants/answer/6324436?hl=en,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01;CAT-02;CAT-06;CAT-07;CAT-09;CAT-15;CAT-20
+SRC-0011,https://shopify.github.io/product-taxonomy/releases/2026-02/,VERIFIED_EVIDENCE,2026-12-01,2026-02,Public Web / Standard Reference,high,CAT-01;CAT-02;CAT-03;CAT-05;CAT-06;CAT-07;CAT-08;CAT-09;CAT-10;CAT-11;CAT-12;CAT-13;CAT-15;CAT-17;CAT-18;CAT-19
+SRC-0012,https://github.com/Shopify/product-taxonomy/releases,VERIFIED_EVIDENCE,2026-12-01,2025-12-02,Public Web / Standard Reference,high,CAT-01;CAT-09
+SRC-0013,https://shopify.engineering/product-taxonomy-at-scale,VERIFIED_EVIDENCE,2026-12-01,2025-10-09,Public Web / Standard Reference,high,CAT-01
+SRC-0014,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,VERIFIED_EVIDENCE,2026-12-01,2018-10,Public Web / Standard Reference,high,CAT-01;CAT-02;CAT-06;CAT-11;CAT-12;CAT-16
+SRC-0015,https://www.gs1my.com/member/r1/form/GPC_Listing.pdf,VERIFIED_EVIDENCE,2026-12-01,n.d.,Public Web / Standard Reference,high,CAT-01;CAT-09;CAT-19;CAT-20
+SRC-0016,https://www.gsmarena.com/compare.php3?idPhone1=12824&idPhone2=13316,VERIFIED_EVIDENCE,2026-12-01,2024-09,Public Web / Standard Reference,high,CAT-01
+SRC-0017,https://www.gsmarena.com/compare.php3?idPhone1=12848&idPhone2=12877,VERIFIED_EVIDENCE,2026-12-01,2024-03,Public Web / Standard Reference,high,CAT-01
+SRC-0018,https://support.apple.com/en-eg/121032,VERIFIED_EVIDENCE,2026-12-01,2024-09,Public Web / Standard Reference,high,CAT-01
+SRC-0019,https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzageub/,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0020,https://www.tecno-mobile.com/et-en/,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0021,https://transsion.com/en/news/old_svr_id_en_3b8c063f-3d0a-4dc4-a32e-a2868f70699c,VERIFIED_EVIDENCE,2026-12-01,n.d.,Public Web / Standard Reference,high,CAT-01
+SRC-0022,https://www.oraimo.com/en,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0023,https://jiji.com.et/mobile-phones,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0024,https://jiji.com.et/mobile-phones/tecno,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0025,https://jiji.com.et/tablets,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0026,https://jiji.com.et/cell-phones-tablets-accessories/cell-phone,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0027,https://jiji.com.et/11-power-bank,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-01
+SRC-0028,https://www.eca.et/wp-content/uploads/2022/10/2022-06-23T12-21-40.305ZCommunications-service-proclamation-1148-2019.pdf,VERIFIED_EVIDENCE,2026-12-01,2019-08-12,Public Web / Standard Reference,high,CAT-01
+SRC-0029,https://pip-assets.raspberrypi.com/categories/563-approvals/documents/RP-000173-CF-1-Ethiopia.pdf,VERIFIED_EVIDENCE,2026-12-01,2020-12-17,Public Web / Standard Reference,high,CAT-01
+SRC-0030,https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-01-01,Public Web / Standard Reference,high,CAT-01
+SRC-0031,https://github.com/Shopify/product-taxonomy/blob/main/CHANGELOG.md,VERIFIED_EVIDENCE,2026-12-01,main (2024-2026),MIT,high,CAT-02;CAT-07
+SRC-0032,https://gpc-browser.gs1.org/,VERIFIED_EVIDENCE,2026-12-01,v20261130 (November 2026),GS1 Standard,high,CAT-02;CAT-05;CAT-07;CAT-08;CAT-09;CAT-10;CAT-12;CAT-15;CAT-17
+SRC-0033,https://www.gs1.nl/media/sfpiaxye/gpc-in-a-nutshell_jun24-def.pdf,VERIFIED_EVIDENCE,2026-12-01,"Version 2.0, June 2024",Public GS1 guidance PDF,high,CAT-02
+SRC-0034,https://jiji.com.et/computers-and-laptops,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-02
+SRC-0035,https://jiji.com.et/computer-monitors,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-02
+SRC-0036,https://jiji.com.et/networking-products,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-02
+SRC-0037,https://jiji.com.et/printers-and-scanners,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-02
+SRC-0038,https://www.hp.com/us-en/shop/mlp/laptops/elitebook--zbook---probook,VERIFIED_EVIDENCE,2026-12-01,2026,Manufacturer technical specification,high,CAT-02
+SRC-0039,https://www.dell.com/en-nz/shop/laptop-computers/scr/laptop,VERIFIED_EVIDENCE,2026-12-01,2026,Manufacturer catalog,high,CAT-02
+SRC-0040,https://www.lenovo.com/au/en/p/laptops/thinkpad/thinkpadx1/thinkpad-x1-carbon-gen-13-aura-edition-14-inch-intel/21ns0160au?CID=au%3Aemail%3Axfi0rm&bc_pid=MjFOUzAxNjBBVQ%3D%3D&bvstate=pg:2/ct:r,VERIFIED_EVIDENCE,2026-12-01,2026,Manufacturer technical specification,high,CAT-02
+SRC-0041,https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f15/techspec/,VERIFIED_EVIDENCE,2026-12-01,Official techspec,Manufacturer technical specification,high,CAT-02
+SRC-0042,https://www.asus.com/me-en/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620m-plus-wifi/techspec/,VERIFIED_EVIDENCE,2026-12-01,Official techspec,Manufacturer technical specification,high,CAT-02
+SRC-0043,https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/,VERIFIED_EVIDENCE,2026-12-01,Official product page,Manufacturer technical specification,high,CAT-02
+SRC-0044,https://www.eca.et/services/,VERIFIED_EVIDENCE,2026-12-01,"Proclamation No. 1148/2019 (Articles 6(8), 22, 23)",Public government regulatory information,high,CAT-02
+SRC-0045,https://lawethiopiacomment.wordpress.com/wp-content/uploads/2024/10/1024-communications-service-license-and-regulatory-fees-directive-no.-1024-2024.pdf,VERIFIED_EVIDENCE,2026-12-01,September 2024 (Directive No. 1024/2024),Public legal directive,high,CAT-02
+SRC-0046,https://github.com/tqnyhllmlwmyat-design/Marketing/pull/5,APPROVED_BASELINE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03;CAT-13
+SRC-0047,https://www.gs1.org/standards/gpc-audio-visual-photography/jun-2018,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0048,https://www.eca.et/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0049,https://ib-lenhardt.com/type-approval/ethiopia,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0050,https://www.power-plugs-sockets.com/ethiopia/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03;CAT-13
+SRC-0051,https://www.hdmi.org/announce/detail/172,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0052,https://vesa.org/mounting-standard/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0053,https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm5/specifications,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0054,https://www.jbl.com/FLIP-6-.html,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0055,https://www.lg.com/eastafrica/tvs/lg-oled55c46la,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0056,https://www.samsung.com/africa_en/support/tv-audio-video/what-is-earc-and-how-to-set-on-samsung-smart-tv/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0057,https://en.canon-me.com/cameras/eos-r50/specifications/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0058,https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-i-s-/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0059,https://www.benq.com/en-us/business/projector/lu9245/specifications.html,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0060,https://jiji.com.et/arada/electronics,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0061,https://jiji.com.et/addis-ketema/tv-dvd-equipment/hisense,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0062,https://jiji.com.et/51-sound-bars,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0063,https://jiji.com.et/388-lenses/canon,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0064,https://jiji.com.et/arada/387-cctv-cameras/hikvision,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0065,https://jiji.com.et/lideta/accessories-and-supplies-for-electronics,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0066,https://jiji.com.et/17-projectors/benq,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-03
+SRC-0067,https://github.com/Shopify/product-taxonomy,VERIFIED_EVIDENCE,2026-12-01,2026-02,Public Web / Standard Reference,high,CAT-04;CAT-06;CAT-10;CAT-20
+SRC-0068,https://wisepim.com/guides/product-taxonomy/gpc/604-household-appliances,VERIFIED_EVIDENCE,2026-12-01,2021-09-21,Public Web / Standard Reference,high,CAT-04
+SRC-0069,https://product.okfn.org/gs1-product-classification/index.html,VERIFIED_EVIDENCE,2026-12-01,GPC / GDSN 3.1.7,Public Web / Standard Reference,high,CAT-04;CAT-14
+SRC-0070,https://www.lg.com/eastafrica/refrigerators,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0071,https://www.lg.com/ae/lg-story/helpful-guide/front-load-vs-top-load-washing-machines/,VERIFIED_EVIDENCE,2026-12-01,2026-06-17,Public Web / Standard Reference,high,CAT-04
+SRC-0072,https://www.samsung.com/za/refrigerators/all-refrigerators/,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0073,https://www.bosch-home.com/mt/en/mkt-category-page/dishwashers/builtindishwashers,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0074,https://hisense.co.za/products/hisense-h399cfs-297l-chest-freezer/,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0075,https://www.midea.com/africa/refrigerators,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0076,https://jiji.com.et/kitchen-appliances,VERIFIED_EVIDENCE,2026-12-01,Live marketplace observation 2026-12-01,Public Web / Standard Reference,high,CAT-04
+SRC-0077,https://jiji.com.et/bole/home-appliances,VERIFIED_EVIDENCE,2026-12-01,Live marketplace observation 2026-12-01,Public Web / Standard Reference,high,CAT-04
+SRC-0078,https://www.researchgate.net/publication/366238340_Design_and_development_of_Electromagnetic_Induction_Injera_Mitad,VERIFIED_EVIDENCE,2026-12-01,2019/2022,Public Web / Standard Reference,high,CAT-04
+SRC-0079,https://www.power-plugs-sockets.com/lr/ethiopia/,VERIFIED_EVIDENCE,2026-12-01,Live reference 2026,Public Web / Standard Reference,high,CAT-04
+SRC-0080,https://www.iecee.org/certification/iec-standards/iec-60335-12020,VERIFIED_EVIDENCE,2026-12-01,IEC 60335-1:2020 (Corrected 2025-08),Public Web / Standard Reference,high,CAT-04
+SRC-0081,https://help.shopify.com/en/manual/products/details/product-category,VERIFIED_EVIDENCE,2026-12-01,live,Proprietary Documentation,high,CAT-05
+SRC-0082,https://support.google.com/merchants/answer/7052112?hl=en,VERIFIED_EVIDENCE,2026-12-01,live,Proprietary Documentation,high,CAT-05;CAT-10
+SRC-0083,https://support.google.com/merchants/answer/7348545?hl=en,VERIFIED_EVIDENCE,2026-12-01,live,Proprietary Documentation,high,CAT-05
+SRC-0084,https://support.google.com/merchants/answer/6324479?hl=en,VERIFIED_EVIDENCE,2026-12-01,live,Proprietary Documentation,high,CAT-05
+SRC-0085,https://jiji.com.et/clothing/traditional,VERIFIED_EVIDENCE,2026-12-01,live,Public Marketplace Observation,high,CAT-05
+SRC-0086,https://jiji.com.et/clothing/ethiopia,VERIFIED_EVIDENCE,2026-12-01,live,Public Marketplace Observation,high,CAT-05
+SRC-0087,https://habeshadress.store/blogs/trends/ethiopian-traditional-dress-complete-guide,VERIFIED_EVIDENCE,2026-12-01,2026-05-18,Public Editorial Reference,high,CAT-05
+SRC-0088,https://www.trade.gov/country-commercial-guides/ethiopia-trade-standards,VERIFIED_EVIDENCE,2026-12-01,2024-01-18,Public Government Guide,high,CAT-05;CAT-15
+SRC-0089,https://www.sgs.com/en-es/news/2024/01/safeguards-17023-release-of-revised-textile-care-labeling-symbols-iso-3758-2023,VERIFIED_EVIDENCE,2026-12-01,ISO 3758:2023,International Standard Summary,high,CAT-05
+SRC-0090,https://standards.iteh.ai/catalog/standards/cen/10e10ff0-4f96-407a-b9c9-a0165d48a0c7/en-iso-8559-2-2025,VERIFIED_EVIDENCE,2026-12-01,2025 / 2018,International Standard Summary,high,CAT-05
+SRC-0091,https://wisepim.com/guides/product-taxonomy/gpc/187-shoes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0092,https://wisepim.com/guides/product-taxonomy/gs1-gpc,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0093,https://cdn.standards.iteh.ai/samples/71594/d598a540c28541a9b6035aee81bd965f/ISO-9407-2019.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0094,https://www.size.ly/size-chart/nike,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0095,https://academy.scene7.com/is/content/academy/ProductDocuments/sizechart/Nike_All_Footwear_sizechart,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0096,https://www.adidas.com/us/help/size_charts/men-shoes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0097,https://www.size.ly/size-chart/adidas,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0098,https://www.clarks.com/en-gb/fitguide,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0099,https://www.walshbrothersshoes.ie/pages/clarks-size-guide,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0100,https://jiji.com.et/mens-shoes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0101,https://jiji.com.et/shoes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0102,https://jiji.com.et/childrens-shoes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0103,https://jiji.com.et/addis-ketema/55-safety-boots,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0104,https://jiji.com.et/bole/shoes/anbessa-safety-shoes-Bw1zLNQjWyHym6N1964PyGO4.html,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0105,https://anbessashoesc.com/products,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0106,https://www.2merkato.com/directory/3345-tikur-abay-shoe-sc,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0107,https://en.wikipedia.org/wiki/SoleRebels,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0108,https://ecoescapetravel.com/eco_product/oliberte-shoes-gear-handmade-fairtrade/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0109,https://cdn.standards.iteh.ai/samples/73222/18e150f9beda42279b91e10cc4d0c564/ISO-20345-2021.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0110,https://ecqa.com/astm-f2413-safety-footwear-standard/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0111,https://www.ethiostandards.org/sites/default/files/2021-03/ES%201180-2021.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0112,https://www.ethiobiomedical.com/wp-content/uploads/2025/11/Guideline-for-Marketing-Authorization-of-Low-risk-Medical-devices_EFDA.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-06
+SRC-0113,https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md,APPROVED_BASELINE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07;CAT-10;CAT-17;CAT-20
+SRC-0114,https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/search-filter-sort.md,APPROVED_BASELINE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07;CAT-17
+SRC-0115,https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/central-product-catalog-mdm.md,APPROVED_BASELINE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07;CAT-17
+SRC-0116,https://gist.github.com/rvanbruggen/adaac7415eb42912e950,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07;CAT-17
+SRC-0117,https://traveltienda.es/en/blogs/viajes/guia-tallas-samsonite-c-lite-medidas-litros,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0118,https://americantourister.in/products/airconic-2-0-88g409106,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0119,https://premiershoes.co.za/product/american-tourister-soundbox-spinner-77cm/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0120,https://www.roncato.com/en-ie/blog/tsa-lock/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0121,https://www.ethiopianairlines.com/information/baggage-information/carry-on-baggage,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0122,https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/iata-guidance-on-smart-baggage-with-integrated-lithium-batteries-and-electronics.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0123,https://jiji.com.et/169-luggage,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0124,https://jiji.com.et/169-duffle-bags,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0125,https://zaafcollection.com/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-07
+SRC-0126,https://www.casio.com/us/watches/gshock/product.GA-2100-1A/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0127,https://www.seikowatches.com/us-en/products/5sports/srpd55,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0128,https://www.tissotwatches.com/en-se/T1374171104100.html,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0129,https://jiji.com.et/addis-ababa/mens-watches,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0130,https://jiji.com.et/addis-ababa/watches,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0131,https://jiji.com.et/addis-ababa/jewellery-and-watches,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0132,https://www.a-mla.org/sites/default/files/amla-import/A%20Proclamation%20on%20Transaction%20of%20Precious%20minerals_0.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0133,https://cdn.standards.iteh.ai/samples/57656/69028920936047a0966ed085102534c8/ISO-9202-2014.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0134,https://cdn.standards.iteh.ai/samples/66517/e437c422d9394ba6affe6e4c08512c07/ISO-6425-2018.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0135,https://cdn.standards.iteh.ai/samples/65408/3a0e7031aeea462e8e3157757e89edcf/ISO-8653-2016.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0136,https://4cs.gia.edu/en-us/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-08
+SRC-0137,https://wisepim.com/guides/product-taxonomy/gpc/166-apparel-accessories,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-09
+SRC-0138,https://www.ray-ban.com/usa/c/size-guide,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0139,https://www.framesdirect.com/knowledge-center/ray-ban-size-guide,VERIFIED_EVIDENCE,2026-12-01,2026-10-12,Public Web / Standard Reference,high,CAT-09
+SRC-0140,https://cdn.standards.iteh.ai/samples/77321/f2bad2e34f7a4f4aaee205c3fc560ebf/ISO-12312-1-2022.pdf,VERIFIED_EVIDENCE,2026-12-01,2022,Public Web / Standard Reference,high,CAT-09
+SRC-0141,https://www.lensmartonline.com/blog/glasses-lifestyle-guides/details/sunglass-safety-standards-ansi-ce,VERIFIED_EVIDENCE,2026-12-01,2025-12-14,Public Web / Standard Reference,high,CAT-09
+SRC-0142,https://pmc.ncbi.nlm.nih.gov/articles/PMC7797341/,VERIFIED_EVIDENCE,2026-12-01,2021-01-06,Public Web / Standard Reference,high,CAT-09
+SRC-0143,https://www.eris.efda.gov.et/guidelines,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09;CAT-19
+SRC-0144,https://jiji.com.et/56-sunglasses/all-brand,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0145,https://jiji.com.et/56-eyeglass-frames,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0146,https://jiji.com.et/addis-ababa/56-leather-belts,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0147,https://jiji.com.et/169-wallets,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0148,https://jiji.com.et/56-hats-and-caps,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0149,https://jiji.com.et/56-scarves,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0150,https://kohantextilejournal.com/top-leather-companies-ethiopia/,VERIFIED_EVIDENCE,2026-12-01,2026-08-12,Public Web / Standard Reference,high,CAT-09
+SRC-0151,https://zaafcollection.com/collections,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-09
+SRC-0152,https://wisepim.com/guides/product-taxonomy/gpc/436-furniture,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0153,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDSN_r3.1.35_Context_i1November2025.xlsx,VERIFIED_EVIDENCE,2026-12-01,r3.1.35,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0154,https://www.ikea.com/us/en/customer-service/knowledge/articles/29e2gf72-04c4-404c-8397-18084f4975ge.html,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0155,https://www.wayfair.ca/furniture/pdp/latitude-run-865-chenille-modular-sectional-sofa-with-storage-pockets-5-seat-u-shaped-couch-set-with-pillowsfree-combinationmodern-cloud-sofa-with-2-movable-ottoman-for-living-roomapartment-c115182984.html?piid=117263066,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0156,https://jiji.com.et/furniture,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0157,https://jiji.com.et/furniture/wooden,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0158,https://jiji.com.et/furniture/office,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0159,https://jiji.com.et/furniture/sofa-table,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,MEDIUM,CAT-10
+SRC-0160,https://3f.vercel.app/,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0161,https://wanza.midrocinvestmentgroup.com/,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0162,https://www.kestedamena.com/,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0163,https://www.sgs.com/en-et/service-groups/furniture,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0164,https://www.bifma.org/page/StandardsShortDesc,VERIFIED_EVIDENCE,2026-12-01,X5.1-2017(R2022) / EN 12520:2024,Public Web / Standard Reference,HIGH,CAT-10
+SRC-0165,https://jiji.com.et/53-duvets,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-11
+SRC-0166,https://jiji.com.et/53-rugs,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-11
+SRC-0167,https://jiji.com.et/53-curtains,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-11
+SRC-0168,https://jiji.com.et/53-towels,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-11
+SRC-0169,https://www.researchgate.net/profile/Alemu-Abate-3/publication/378699943_Cotton_Genetics_and_Breeding/links/66bcbeb88d00735592522a08/Cotton-Genetics-and-Breeding.pdf,VERIFIED_EVIDENCE,2026-12-01,2024,Public Web / Standard Reference,high,CAT-11
+SRC-0170,https://takeanap.com/pages/bedding-size-chart,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,high,CAT-11
+SRC-0171,https://www.ubuy.et/en/productde/IDLDU2RCO-extra-soft-cotton-blanket-four-seasons-multipurpose-bedspread-throw-for-bed-throw-sofa-throw-120-x-180-cm-sand-beige,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,medium,CAT-11
+SRC-0172,https://jiji.com.et/kitchen-and-dining,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-12
+SRC-0173,https://jiji.com.et/kitchen-and-dining/stainless-steel,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-12
+SRC-0174,https://jiji.com.et/gullele/kitchen-and-dining/rekebot-traditional-coffee-ceremony-rAbzv9LodPNZHDewwo4nprLQ.html,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-12
+SRC-0175,https://jiji.com.et/53-brooms,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-12
+SRC-0176,https://jiji.com.et/53-mops,VERIFIED_EVIDENCE,2026-12-01,Live marketplace snapshot (2026-12-01),Public web listing observation (facts only),high,CAT-12
+SRC-0177,https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-safety-imported-traditional-pottery-intended-use-food-and-use-term-lead-free,VERIFIED_EVIDENCE,2026-12-01,FDA CPG Sec. 545.450 guidance,Public U.S. government regulatory guidance,high,CAT-12
+SRC-0178,https://wisepim.com/guides/product-taxonomy/gpc/1167-tools,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0179,https://www.gs1.org/gpc/gpc-tools-equipment-hand/archive,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0180,https://blog.ansi.org/ansi/ansi-isea-z87-1-2025-safety-glasses-eye-protection/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0181,https://bbusafety.com/en/en-397-2025-safety-helmet-standard/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0182,https://pt-pro.resource.bosch.com/media/gsb-13-re-100009801-preview-pdf-51062.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0183,https://www.ingco.com/mx-en/products/cordless-tools,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0184,https://www.totalbusiness.com/iq-en/product/cordless-angle-grinder/TAGLI211542,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0185,https://jiji.com.et/kirkos/power-tools/bosch,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0186,https://jiji.com.et/kirkos/power-tools/ingco,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0187,https://jiji.com.et/safety-equipment,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-13
+SRC-0188,https://sellenvo.com/shopify-product-taxonomy/vehicle-parts-and-accessories/,VERIFIED_EVIDENCE,2026-12-01,2026-08 / 2026-11,Public Web / Standard Reference,high,CAT-14
+SRC-0189,https://wisepim.com/guides/product-taxonomy/gpc/888-vehicles-parts,VERIFIED_EVIDENCE,2026-12-01,2021-09-21,Public Web / Standard Reference,high,CAT-14
+SRC-0190,https://pages.ebay.com/motors/compatibility/bestPractices.html,VERIFIED_EVIDENCE,2026-12-01,Live reference 2026,Public Web / Standard Reference,high,CAT-14
+SRC-0191,https://www.moencoethiopia.com/parts/,VERIFIED_EVIDENCE,2026-12-01,Live catalog 2026,Public Web / Standard Reference,high,CAT-14
+SRC-0192,https://jiji.com.et/car-parts-and-accessories,VERIFIED_EVIDENCE,2026-12-01,Live marketplace observation 2026-12-01,Public Web / Standard Reference,high,CAT-14
+SRC-0193,https://jiji.com.et/car-parts-and-accessories/toyota,VERIFIED_EVIDENCE,2026-12-01,Live marketplace observation 2026-12-01,Public Web / Standard Reference,high,CAT-14
+SRC-0194,https://jiji.com.et/12-car-dash-camera,VERIFIED_EVIDENCE,2026-12-01,Live marketplace observation 2026-12-01,Public Web / Standard Reference,high,CAT-14
+SRC-0195,https://en.wikipedia.org/wiki/Tire_code,VERIFIED_EVIDENCE,2026-12-01,ISO 4000-1,Public Web / Standard Reference,high,CAT-14
+SRC-0196,https://www.sanyogconformity.com/blog/ethiopia-coc/,VERIFIED_EVIDENCE,2026-12-01,2025-2026,Public Web / Standard Reference,high,CAT-14
+SRC-0197,https://jiji.com.et/40-treadmills,VERIFIED_EVIDENCE,2026-12-01,live,Public Marketplace Observation,high,CAT-15
+SRC-0198,https://jiji.com.et/kolfe-keranio/40-gym-equipment,VERIFIED_EVIDENCE,2026-12-01,live,Public Marketplace Observation,high,CAT-15
+SRC-0199,https://jiji.com.et/camping-gear,VERIFIED_EVIDENCE,2026-12-01,live,Public Marketplace Observation,high,CAT-15
+SRC-0200,https://standards.iteh.ai/catalog/standards/iso/57a1de11-4b29-44fb-ab50-e52bbe17c2ef/iso-20957-6-2021,VERIFIED_EVIDENCE,2026-12-01,ISO 20957-1:2024 / 20957-6:2021 / 20957-4:2016,International Standard Summary,high,CAT-15
+SRC-0201,https://standards.iteh.ai/catalog/standards/cen/85e82d31-7c72-4b4a-b427-7d5c6a89713d/en-1078-2012a1-2012,VERIFIED_EVIDENCE,2026-12-01,EN 1078:2012+A1:2012 / 2025,International Standard Summary,high,CAT-15
+SRC-0202,https://norlif.com/shopify-taxonomy/toys-games-tg,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0203,https://sellenvo.com/shopify-product-taxonomy/action-and-toy-figures/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0204,https://productcategory.net/finder/arts-and-entertainment/hobbies-and-creative-arts/musical-instruments/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0205,https://ecqa.com/en71-toy-safety-guide/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0206,https://www.sentiaplaytoys.com/small-parts-and-choking-hazard-labeling-for-toys/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0207,https://jiji.com.et/toys,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0208,https://jiji.com.et/addis-ketema/toys,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0209,https://jiji.com.et/video-games-and-consoles/playstation-4,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0210,https://jiji.com.et/video-games-and-consoles/xbox-series-s,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0211,https://jiji.com.et/video-games-and-consoles/xbox-360,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0212,https://jiji.com.et/37-krar,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0213,https://jiji.com.et/addis-ababa/37-krar,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0214,https://ethiopiancalendar.app/tools/gebeta-game,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0215,https://en.wikipedia.org/wiki/Krar,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0216,https://ijsrm.net/index.php/ijsrm/article/view/2493/1969,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,VERIFIED_EVIDENCE,CAT-16
+SRC-0217,https://noordi.com/en-1888-pram-safety-standard/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0218,https://www.cybex-online.com/en/jp/safety-regulations.html,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0219,https://www.compliancegate.com/baby-feeding-bottle-standards-european-union/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0220,https://jiji.com.et/addis-ababa/249-baby-baths,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0221,https://jiji.com.et/addis-ketema/249-diaper-bags,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0222,https://jiji.com.et/addis-ababa/249-baby-bottle-sterilizers-and-warmers,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-17
+SRC-0223,https://cdn.standards.iteh.ai/samples/36563/9165030b96a143a49da0502ab462a292/ISO-2108-2005.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0224,https://en.wikipedia.org/wiki/International_standard_paper_sizes,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0225,https://chilot.files.wordpress.com/2023/02/c1d09-grade-11-physics-textbook.pdf,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0226,https://jiji.com.et/addis-ababa/36-education-textbooks,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0227,https://jiji.com.et/addis-ababa/36-novels,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0228,https://jiji.com.et/stationery,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0229,https://www.casio.com/intl/scientific-calculators/product.FX-991EX/,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0230,https://www.findel-international.com/product/fe00004277,VERIFIED_EVIDENCE,2026-12-01,2026-12-01,Public Web / Standard Reference,high,CAT-18
+SRC-0231,https://wisepim.com/guides/product-taxonomy/gpc/2915-personal-care,VERIFIED_EVIDENCE,2026-12-01,2026-10-11,Public Web / Standard Reference,high,CAT-19
+SRC-0232,https://wisepim.com/guides/product-categorization/beauty-personal-care,VERIFIED_EVIDENCE,2026-12-01,2026-03-03,Public Web / Standard Reference,high,CAT-19
+SRC-0233,https://www.myquantum.app/free-tools/gpc-finder/health-beauty/personal-care/hair-care,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0234,https://www.google.com/basepages/producttype/taxonomy.en-US.txt,VERIFIED_EVIDENCE,2026-12-01,live-en-US,Public Web / Standard Reference,high,CAT-19
+SRC-0235,https://www.220-electronics.com/collections/220-volt-hair-clippers-trimmers,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0236,https://www.philips.co.uk/c-m-pe/hair-clippers,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0237,https://m.joybuy.co.uk/blog/mens-hair-beard-trimmers-buying-tips/OD49N7Tj,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0238,https://www.philips.com/c-p/HX6211_04/sonic-electric-toothbrush,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0239,https://oralb.com/en-us/oral-b-vs-sonicare/,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0240,https://www.worldstandards.eu/electricity/plug-voltage-by-country/ethiopia/,VERIFIED_EVIDENCE,2026-12-01,2025-07-12,Public Web / Standard Reference,high,CAT-19
+SRC-0241,https://wise.com/gb/plug-types/ethiopia,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0242,https://jiji.com.et/254-hair-trimmer,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0243,https://jiji.com.et/254-hair-trimmer/kemei,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0244,https://jiji.com.et/254-electric-shavers,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0245,https://jiji.com.et/addis-ababa/tools-accessories/dental,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0246,https://jiji.com.et/22-bathroom-scales,VERIFIED_EVIDENCE,2026-12-01,live,Public Web / Standard Reference,high,CAT-19
+SRC-0247,https://norlif.com/shopify-taxonomy/party-celebration-ae-3,VERIFIED_EVIDENCE,2026-12-01,2026-11,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0248,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-GB.txt,VERIFIED_EVIDENCE,2026-12-01,2021-09-21,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0249,https://wisepim.com/guides/product-taxonomy/gpc/5709-party-celebration,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0250,https://jiji.com.et/addis-ababa/159-wedding-souvenirs,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0251,https://jiji.com.et/shop/signature-craft-dm,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0252,https://www.addisababatour.com/post/where-to-buy-ethiopian-souvenirs-in-addis-ababa-markets-crafts-and-shopping-tips,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,MEDIUM,CAT-20
+SRC-0253,https://letsgotoethiopia.com/ServiceDetail?id=6b00ee0857358f6ab8c1d7da,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,MEDIUM,CAT-20
+SRC-0254,https://www.rootsethiopia.org/ways-to-give/store/store.html,VERIFIED_EVIDENCE,2026-12-01,Live,Public Web / Standard Reference,MEDIUM,CAT-20
+SRC-0255,https://www.bapia.ie/news/blog-post-balloon-product-safety-l4yzs,VERIFIED_EVIDENCE,2026-12-01,2025,Public Web / Standard Reference,HIGH,CAT-20
+SRC-0256,https://bonzaballoons.co.uk/guides/balloon-safety,VERIFIED_EVIDENCE,2026-12-01,2026,Public Web / Standard Reference,HIGH,CAT-20

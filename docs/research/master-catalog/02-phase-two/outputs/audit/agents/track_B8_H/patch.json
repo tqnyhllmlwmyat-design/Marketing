@@ -1,0 +1,825 @@
+{
+  "track_id": "track_B8_H",
+  "scope": [
+    "CAT-08 (Watches & Jewelry)",
+    "CAT-18 (Books & Stationery)",
+    "Track H (RBAC, Tenant Isolation & Security Tests)"
+  ],
+  "generated_at": "2026-12-01T18:35:00+03:00",
+  "baseline_sources": [
+    "common/roles_permissions.csv",
+    "docs/requirements/accounts-users-permissions.md",
+    "common/keywords.csv",
+    "common/synonyms.csv",
+    "departments/CAT-08/02_PRODUCT_TYPES.csv",
+    "departments/CAT-08/13_GAPS_AND_REVIEW.md",
+    "departments/CAT-18/02_PRODUCT_TYPES.csv",
+    "departments/CAT-18/13_GAPS_AND_REVIEW.md"
+  ],
+  "rbac_test_cases": [
+    {
+      "test_id": "RBAC-SEC-001",
+      "category": "default_deny",
+      "title": "Default-deny for unmapped action or unknown role",
+      "baseline_ref": "ADR-0005 / DOC-0010",
+      "actor": {
+        "user_id": "USR-TEST-001",
+        "account_status": "Active",
+        "active_role": "Store_Auditor_Unregistered",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Auditor_Unregistered" }
+        ]
+      },
+      "request": {
+        "action": "export_full_customer_pii",
+        "resource": "catalog",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "CAT-08"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "DEFAULT_DENY_UNKNOWN_ROLE_OR_ACTION"
+      },
+      "rule_ref": "common/roles_permissions.csv (closed allow-list; any unlisted role/action defaults to DENY)"
+    },
+    {
+      "test_id": "RBAC-SEC-002",
+      "category": "default_deny_mfa_gate",
+      "title": "Merchant role without mandatory 2FA blocked from offer inventory mutation",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 11",
+      "actor": {
+        "user_id": "USR-TEST-002",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": false,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Owner" }
+        ]
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "OFFER-08-1001"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "MFA_2FA_REQUIRED_FOR_MERCHANT"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner edit_price_stock requires condition=verified_merchant_2fa"
+    },
+    {
+      "test_id": "RBAC-SEC-003",
+      "category": "idor_cross_store_isolation",
+      "title": "IDOR: Store_Owner of Store A attempts to edit offer price/stock of Store B",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 11",
+      "actor": {
+        "user_id": "USR-TEST-003",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Owner" }
+        ]
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-B",
+        "target_entity_id": "OFFER-18-2004",
+        "payload": { "price_etb": 1, "stock_qty": 999 }
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "TENANT_SCOPE_VIOLATION_OWN_STORE_ONLY"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner edit_price_stock tenant_scope=own_store_only"
+    },
+    {
+      "test_id": "RBAC-SEC-004",
+      "category": "idor_cross_store_offer_link",
+      "title": "IDOR: Store_Manager of Store A attempts to link a merchant offer under Store B",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 4-5",
+      "actor": {
+        "user_id": "USR-TEST-004",
+        "account_status": "Active",
+        "active_role": "Store_Manager",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Manager" }
+        ]
+      },
+      "request": {
+        "action": "link_merchant_offer",
+        "resource": "merchant_offer",
+        "target_store_id": "STORE-B",
+        "target_entity_id": "MP-08-CASIO-GA2100"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "TENANT_SCOPE_VIOLATION_ASSIGNED_STORE_ONLY"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Manager link_merchant_offer tenant_scope=assigned_store_only"
+    },
+    {
+      "test_id": "RBAC-SEC-005",
+      "category": "mdm_central_catalog_protection",
+      "title": "Merchant Store_Owner & Products_Officer blocked from editing Master Product without Admin approval",
+      "baseline_ref": "ADR-0005 / DOC-0010 & ADR-0006 / DOC-0011 Section 3",
+      "actor": {
+        "user_id": "USR-TEST-005",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Owner" }
+        ]
+      },
+      "request": {
+        "action": "create_edit_master_product",
+        "resource": "master_product",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "MP-08-SEIKO-SRPD55"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "CENTRAL_MDM_ADMIN_APPROVAL_REQUIRED"
+      },
+      "follow_up_positive_check": {
+        "propose_central_item_by_store_owner": "ALLOW (creates pending mdm_proposal)",
+        "approve_central_item_by_store_owner": "DENY",
+        "create_edit_master_product_by_Admin_Product_Mgmt_with_2fa": "ALLOW"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner propose_central_item=ALLOW, approve_central_item=DENY, create_edit_master_product=DENY; Admin_Product_Mgmt create_edit_master_product=ALLOW"
+    },
+    {
+      "test_id": "RBAC-SEC-006",
+      "category": "separation_of_duties_admin",
+      "title": "Admin_Product_Mgmt cannot mutate merchant offer prices or stock directly",
+      "baseline_ref": "ADR-0005 / DOC-0010 & ADR-0006 / DOC-0011 Section 2",
+      "actor": {
+        "user_id": "USR-ADMIN-001",
+        "account_status": "Active",
+        "active_role": "Admin_Product_Mgmt",
+        "mfa_verified": true,
+        "store_assignments": []
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "OFFER-08-1001"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "SEPARATION_OF_DUTIES_ADMIN_CANNOT_EDIT_MERCHANT_OFFER"
+      },
+      "rule_ref": "common/roles_permissions.csv: Admin_Product_Mgmt link_merchant_offer=DENY, edit_price_stock=DENY"
+    },
+    {
+      "test_id": "RBAC-SEC-007",
+      "category": "account_lifecycle_suspension",
+      "title": "Suspended user blocked from store operations and customer checkout",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 7",
+      "actor": {
+        "user_id": "USR-TEST-007",
+        "account_status": "Suspended",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Owner" }
+        ]
+      },
+      "requests": [
+        {
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-A",
+          "target_entity_id": "OFFER-18-3001",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ACCOUNT_STATUS_SUSPENDED"
+        },
+        {
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-7001",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ACCOUNT_STATUS_SUSPENDED"
+        }
+      ],
+      "rule_ref": "DOC-0010 Section 7: Account status Suspended overrides role-level ALLOW rules"
+    },
+    {
+      "test_id": "RBAC-SEC-008",
+      "category": "unverified_merchant_blocked",
+      "title": "Unverified merchant blocked from linking CAT-08 precious metal offers before KYB approval",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 8 & REG-08-001",
+      "actor": {
+        "user_id": "USR-TEST-008",
+        "account_status": "Unverified",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "kyb_verified": false,
+        "store_assignments": [
+          { "store_id": "STORE-UNVERIFIED-1", "role": "Store_Owner" }
+        ]
+      },
+      "request": {
+        "action": "link_merchant_offer",
+        "resource": "merchant_offer",
+        "target_store_id": "STORE-UNVERIFIED-1",
+        "target_entity_id": "MP-08-21K-MESKEL-PENDANT"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "MERCHANT_VERIFICATION_REQUIRED_BEFORE_SELLING"
+      },
+      "rule_ref": "common/roles_permissions.csv: condition=verified_merchant_2fa; DOC-0010 Section 8"
+    },
+    {
+      "test_id": "RBAC-SEC-009",
+      "category": "guest_cart_to_authenticated_checkout",
+      "title": "Guest can browse and add to cart; checkout blocked until login while preserving cart",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 10",
+      "steps": [
+        {
+          "step": 1,
+          "actor_role": "Guest",
+          "session_id": "GUEST-SESS-991",
+          "action": "add_to_cart",
+          "resource": "cart",
+          "payload": { "variant_id": "VAR-18-FX991EX-BLK", "qty": 2 },
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200,
+          "expected_state": { "cart_id": "CART-GUEST-991", "items_count": 1 }
+        },
+        {
+          "step": 2,
+          "actor_role": "Guest",
+          "session_id": "GUEST-SESS-991",
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-GUEST-991",
+          "expected_decision": "DENY",
+          "expected_http_status": 401,
+          "reason_code": "AUTHENTICATION_REQUIRED_FOR_CHECKOUT",
+          "expected_state": { "cart_preserved": true, "cart_id": "CART-GUEST-991", "items_count": 1 }
+        },
+        {
+          "step": 3,
+          "actor_role": "Customer",
+          "user_id": "USR-CUST-991",
+          "account_status": "Active",
+          "authenticated_from_guest_session": "GUEST-SESS-991",
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-GUEST-991",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200,
+          "expected_state": { "cart_preserved_and_converted_to_order": true }
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Guest add_to_cart=ALLOW, complete_checkout=DENY; Customer complete_checkout=ALLOW"
+    },
+    {
+      "test_id": "RBAC-SEC-010",
+      "category": "multi_store_role_isolation",
+      "title": "Unified user is Store_Owner at Store A and Inventory_Officer at Store B with strict per-store role isolation",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 4-5",
+      "actor": {
+        "user_id": "USR-MULTI-010",
+        "account_status": "Active",
+        "mfa_verified": true,
+        "store_assignments": [
+          { "store_id": "STORE-A", "role": "Store_Owner" },
+          { "store_id": "STORE-B", "role": "Inventory_Officer" }
+        ]
+      },
+      "assertions": [
+        {
+          "case": "A1_owner_link_offer_on_store_A",
+          "active_store_context": "STORE-A",
+          "action": "link_merchant_offer",
+          "resource": "merchant_offer",
+          "target_store_id": "STORE-A",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "case": "B1_inventory_officer_edit_stock_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-B",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "case": "B2_inventory_officer_denied_link_offer_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "link_merchant_offer",
+          "resource": "merchant_offer",
+          "target_store_id": "STORE-B",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ROLE_PERMISSION_DENIED_INVENTORY_OFFICER_CANNOT_LINK_OFFER"
+        },
+        {
+          "case": "B3_inventory_officer_denied_propose_central_item_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "propose_central_item",
+          "resource": "mdm_proposal",
+          "target_store_id": "STORE-B",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ROLE_PERMISSION_DENIED_INVENTORY_OFFICER_CANNOT_PROPOSE"
+        },
+        {
+          "case": "C1_cross_tenant_denied_on_unassigned_store_C",
+          "active_store_context": "STORE-A",
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-C",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "TENANT_SCOPE_VIOLATION_UNASSIGNED_STORE"
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Store_Owner vs Inventory_Officer per-store scope enforcement"
+    },
+    {
+      "test_id": "RBAC-SEC-011",
+      "category": "admin_role_boundary",
+      "title": "Admin_Merchant_Mgmt can suspend merchant but cannot approve central catalog items",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 6",
+      "actor": {
+        "user_id": "USR-ADMIN-002",
+        "account_status": "Active",
+        "active_role": "Admin_Merchant_Mgmt",
+        "mfa_verified": true
+      },
+      "assertions": [
+        {
+          "action": "suspend_disable_entity",
+          "resource": "account_or_listing",
+          "target_entity_id": "MERCHANT-FAKE-ROLEX",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "action": "approve_central_item",
+          "resource": "mdm_central",
+          "target_entity_id": "CAT-08-PROPOSAL-12",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ADMIN_DOMAIN_SCOPE_DENIED"
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Admin_Merchant_Mgmt suspend_disable_entity=ALLOW, approve_central_item=DENY"
+    }
+  ],
+  "keywords": [
+    {
+      "keyword_id": "KW-000033",
+      "department_id": "CAT-08",
+      "scope_id": "CAT-08-C0001",
+      "term_ar": "ساعة يد رجالية ونسائية",
+      "term_am": "የወንዶች እና የሴቶች የእጅ ሰዓት",
+      "term_en": "men and women wristwatch",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000034",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000003",
+      "term_ar": "ساعة كاسيو جي شوك مقاومة للصدمات",
+      "term_am": "ካሲዮ ጂ-ሾክ ስፖርት ሰዓት",
+      "term_en": "Casio G-Shock GA-2100 sport watch",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000035",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000002",
+      "term_ar": "ساعة سيكو أوتوماتيك ميكانيكية",
+      "term_am": "ሴይኮ አውቶማቲክ ሜካኒካል ሰዓት",
+      "term_en": "Seiko 5 automatic mechanical watch",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000036",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000004",
+      "term_ar": "ساعة تيسو كرونوغراف سويسرية",
+      "term_am": "ቲሶት ክሮኖግራፍ ሰዓት",
+      "term_en": "Tissot PRX chronograph watch",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000037",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000005",
+      "term_ar": "حزام ساعة جلد أو ستيل بديل",
+      "term_am": "ተለዋጭ የሰዓት ማሰሪያ",
+      "term_en": "replacement watch strap 20mm 22mm",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000038",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000006",
+      "term_ar": "صندوق حفظ الساعات وجهاز تدوير",
+      "term_am": "የሰዓት ማስቀመጫ ሳጥን",
+      "term_en": "watch storage box and winder",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000039",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000007",
+      "term_ar": "خاتم ذهب عيار 18 و21 و24",
+      "term_am": "18K 21K 24K የወርቅ ቀለበት",
+      "term_en": "gold ring 18k 21k 24k",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000040",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000007",
+      "term_ar": "دبلة زواج وخاتم خطوبة",
+      "term_am": "የጋብቻ እና የእጮኝነት ቀለበት መራ",
+      "term_en": "wedding band engagement mera ring",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000041",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000008",
+      "term_ar": "سلسلة فضة إسترليني 925 وقلادة",
+      "term_am": "925 ብር የአንገት ሐብል",
+      "term_en": "sterling silver 925 necklace chain",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000042",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000009",
+      "term_ar": "تعليقة صليب إثيوبي ودلاية",
+      "term_am": "የኢትዮጵያ መስቀል ማንጠልጠያ",
+      "term_en": "Ethiopian Meskel cross pendant",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000043",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000010",
+      "term_ar": "سوار أساور بنجري ستانلس ستيل",
+      "term_am": "የማይዝግ ብረት አምባር",
+      "term_en": "stainless steel bracelet bangle",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000044",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000011",
+      "term_ar": "أقراط أذن حلق ذهب وفضة",
+      "term_am": "የጆሮ ጌጥ ጉትቻ",
+      "term_en": "stud and hoop earrings",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000045",
+      "department_id": "CAT-08",
+      "scope_id": "PT-08-000013",
+      "term_ar": "طقم مجوهرات عروس وتراثي",
+      "term_am": "የሰርግ እና የአሸንዳ ባህላዊ ጌጣጌጥ ስብስብ",
+      "term_en": "bridal and Ashenda jewelry set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000046",
+      "department_id": "CAT-18",
+      "scope_id": "CAT-18-C0001",
+      "term_ar": "كتب مطبوعة برقم ISBN",
+      "term_am": "የታተሙ መጽሐፍት ISBN",
+      "term_en": "printed books ISBN-13",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000047",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000003",
+      "term_ar": "كتب مدرسية وجامعية إثيوبية",
+      "term_am": "የትምህርት መማሪያ መጽሐፍት",
+      "term_en": "Ethiopian school and university textbooks",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000048",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000001",
+      "term_ar": "روايات أمهرية وأورومية وإنجليزية",
+      "term_am": "የአማርኛ እና የኦሮምኛ ልብ ወለድ መጽሐፍት",
+      "term_en": "Amharic Afaan Oromo English novels",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000049",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000004",
+      "term_ar": "كتب دينية ومصاحف وأناجيل",
+      "term_am": "ሃይማኖታዊ መጽሐፍት",
+      "term_en": "religious scriptures and books",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000050",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000006",
+      "term_ar": "قاموس أمهرية إنجليزية وعربي",
+      "term_am": "የአማርኛ እንግሊዝኛ መዝገበ ቃላት",
+      "term_en": "Amharic English Arabic dictionary",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000051",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000007",
+      "term_ar": "دفتر مدرسي مسطر ومربعات",
+      "term_am": "የትምህርት ቤት ደብተር",
+      "term_en": "school exercise book notebook",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000052",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000008",
+      "term_ar": "أجندة ومذكرة يومية",
+      "term_am": "ዳየሪ እና የኢትዮጵያ ቀን መቁጠሪያ ማስታወሻ",
+      "term_en": "daily diary and planner",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000053",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000009",
+      "term_ar": "ورق تصوير وطباعة A4 وA3",
+      "term_am": "A4 A3 የፎቶኮፒ እና ካኪ ወረቀት",
+      "term_en": "A4 A3 copy printer paper 80gsm",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000054",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000010",
+      "term_ar": "أقلام حبر جاف وجل",
+      "term_am": "እስክሪብቶ ቦልፖይንት",
+      "term_en": "ballpoint and gel pens pack",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000055",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000012",
+      "term_ar": "أقلام سبورة وتحديد",
+      "term_am": "የነጭ ሰሌዳ ማርከር እና ሃይላይተር",
+      "term_en": "whiteboard markers and highlighters",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000056",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000013",
+      "term_ar": "ملفات حفظ وبوكس فايل",
+      "term_am": "ቦክስ ፋይል እና የሰነድ ማህደር",
+      "term_en": "ring binder and lever arch file",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000057",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000014",
+      "term_ar": "دباسة وخرامة ومقص وقاطعة ورق",
+      "term_am": "ስቴፕለር፣ መበሻ እና የወረቀት መቁረጫ",
+      "term_en": "stapler hole punch and paper cutter",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-000058",
+      "department_id": "CAT-18",
+      "scope_id": "PT-18-000015",
+      "term_ar": "آلة حاسبة علمية وطقم هندسة",
+      "term_am": "ሳይንቲፊክ ካልኩሌተር እና የጂኦሜትሪ ስብስብ",
+      "term_en": "scientific calculator Casio fx-991 geometry set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "synonyms": [
+    {
+      "synonym_id": "SYN-0013",
+      "department_scope": "CAT-08",
+      "canonical_term": "wristwatch",
+      "variants_ar": "ساعة يد | ساعه | ساعة معصم | ساعة رجالية | ساعة نسائية",
+      "variants_am": "የእጅ ሰዓት | ሰዓት | ሰአት",
+      "variants_en": "wristwatch | watch | timepiece | analog watch",
+      "context_scope": "CAT-08-C0001",
+      "disambiguation_rule": "Do NOT expand to smartwatch (CAT-01) or wall/alarm clock (CAT-03/CAT-12).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0014",
+      "department_scope": "CAT-08",
+      "canonical_term": "watch_strap",
+      "variants_ar": "حزام ساعة | سير ساعة | قشاط ساعة | سوار ساعة بديل",
+      "variants_am": "የሰዓት ማሰሪያ | የሰዓት ቀበቶ",
+      "variants_en": "watch strap | watch band | watch bracelet | replacement strap",
+      "context_scope": "CAT-08-C0002",
+      "disambiguation_rule": "Scoped to CAT-08-C0002 so it never collides with leather apparel belts (CAT-09).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0015",
+      "department_scope": "CAT-08",
+      "canonical_term": "sterling_silver_925",
+      "variants_ar": "فضة 925 | فضة إسترليني | فضة صافي",
+      "variants_am": "925 ብር | ኦሪጂናል ብር",
+      "variants_en": "sterling silver 925 | 925 silver | S925",
+      "context_scope": "CAT-08",
+      "disambiguation_rule": "Strictly 925/1000 silver fineness; never synonymize with silver color or silver-plated alloy.",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0016",
+      "department_scope": "CAT-08",
+      "canonical_term": "earrings",
+      "variants_ar": "أقراط | قرط | حلق | حلق أذن | تراكي",
+      "variants_am": "የጆሮ ጌጥ | ጉትቻ",
+      "variants_en": "earrings | ear studs | hoops | drop earrings",
+      "context_scope": "CAT-08-C0006",
+      "disambiguation_rule": "Scoped to CAT-08-C0006 to prevent Arabic 'حلق' colliding with shaving/grooming terms (CAT-19).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0017",
+      "department_scope": "CAT-08",
+      "canonical_term": "wedding_ring",
+      "variants_ar": "دبلة | دبلة زواج | خاتم زواج | محبس",
+      "variants_am": "የጋብቻ ቀለበት | መራ",
+      "variants_en": "wedding ring | wedding band | mera ring | promise ring",
+      "context_scope": "CAT-08-C0003",
+      "disambiguation_rule": "Scoped to CAT-08-C0003; excludes electronic smart rings (CAT-01).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0018",
+      "department_scope": "CAT-08",
+      "canonical_term": "stainless_steel_jewelry",
+      "variants_ar": "ستانلس ستيل | فولاذ مقاوم للصدأ | ستيل ضد الصدأ",
+      "variants_am": "አይዝጌ ብረት | የማይዝግ ብረት",
+      "variants_en": "stainless steel | 316L steel | steelness",
+      "context_scope": "CAT-08",
+      "disambiguation_rule": "Captures local Jiji Ethiopia spelling variant 'steelness' within CAT-08.",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0019",
+      "department_scope": "CAT-18",
+      "canonical_term": "exercise_book_notebook",
+      "variants_ar": "دفتر | كراسة | دفتر مدرسي | دفتر ملاحظات | نوت بوك ورقي",
+      "variants_am": "ደብተር | የትምህርት ደብተር | ማስታወሻ ደብተር",
+      "variants_en": "exercise book | notebook | copybook | ruled notebook",
+      "context_scope": "CAT-18-C0002",
+      "disambiguation_rule": "Scoped strictly to CAT-18-C0002 so 'notebook' never collides with laptop computers (CAT-02).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0020",
+      "department_scope": "CAT-18",
+      "canonical_term": "ballpoint_pen",
+      "variants_ar": "قلم جاف | قلم حبر | قلم أزرق | بيرو",
+      "variants_am": "እስክሪብቶ | ቦልፖይንት",
+      "variants_en": "ballpoint pen | biro | ball pen | writing pen",
+      "context_scope": "CAT-18-C0003",
+      "disambiguation_rule": "Scoped to CAT-18-C0003 so it does not match digital stylus pens (CAT-01/CAT-02).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0021",
+      "department_scope": "CAT-18",
+      "canonical_term": "a4_copy_paper",
+      "variants_ar": "ورق A4 | ورق طباعة | ورق تصوير | رزمة ورق",
+      "variants_am": "A4 ወረቀት | የፎቶኮፒ ወረቀት | የፕሪንተር ወረቀት",
+      "variants_en": "A4 paper | copy paper | printer paper | photocopy ream",
+      "context_scope": "CAT-18-C0002",
+      "disambiguation_rule": "Strictly ISO 216 210 x 297 mm physical paper reams.",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0022",
+      "department_scope": "CAT-18",
+      "canonical_term": "printed_textbook",
+      "variants_ar": "كتاب مدرسي | كتاب جامعي | مقرر دراسي | كتاب منهج",
+      "variants_am": "የትምህርት መማሪያ መጽሐፍ | የመማሪያ መጽሐፍ",
+      "variants_en": "textbook | school book | coursebook | student textbook",
+      "context_scope": "CAT-18-S0001",
+      "disambiguation_rule": "Physical printed books only; never expand to PDF or e-book (EX-11).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0023",
+      "department_scope": "CAT-18",
+      "canonical_term": "ring_binder_folder",
+      "variants_ar": "ملف | بوكس فايل | حافظة أوراق | دوسيه",
+      "variants_am": "ፋይል | ቦክስ ፋይል | የሰነድ ማህደር",
+      "variants_en": "ring binder | lever arch file | file folder | document organizer",
+      "context_scope": "CAT-18-C0004",
+      "disambiguation_rule": "Scoped to CAT-18-C0004 so 'file' never matches metal workshop files/rasps (CAT-13).",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0024",
+      "department_scope": "CAT-18",
+      "canonical_term": "scientific_calculator",
+      "variants_ar": "آلة حاسبة علمية | حاسبة | كالكوليتر",
+      "variants_am": "ካልኩሌተር | ሳይንቲፊክ ካልኩሌተር",
+      "variants_en": "scientific calculator | calculator | Casio fx-991",
+      "context_scope": "CAT-18-C0005",
+      "disambiguation_rule": "Scoped to CAT-18-C0005.",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat08_cat18_findings": [
+    {
+      "finding_id": "FND-B8-001",
+      "severity": "HIGH",
+      "target": "common/keywords.csv & common/synonyms.csv",
+      "description": "Both common/keywords.csv (32 rows) and common/synonyms.csv (12 rows) currently have zero entries for CAT-08 and CAT-18. This patch supplies 13 CAT-08 keywords (KW-000033..000045), 13 CAT-18 keywords (KW-000046..000058), 6 CAT-08 contextual synonyms (SYN-0013..0018), and 6 CAT-18 contextual synonyms (SYN-0019..0024)."
+    },
+    {
+      "finding_id": "FND-B8-002",
+      "severity": "MEDIUM",
+      "target": "departments/CAT-08/09_PERMISSIONS_AND_WORKFLOWS.md & departments/CAT-18/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "description": "Department-level 09_PERMISSIONS_AND_WORKFLOWS.md files are brief 2-line references to common/roles_permissions.csv without department-specific workflow gates (e.g., CAT-08 Ethiopian Proclamation 651/2009 precious-metal KYB/hallmark review gate and luxury watch counterfeit quarantine; CAT-18 ISO 2108 ISBN check-digit & copyright piracy review)."
+    },
+    {
+      "finding_id": "FND-B8-003",
+      "severity": "LOW",
+      "target": "CAT-08 & CAT-18 Amharic Localization",
+      "description": "All Amharic labels, keywords, and synonyms for CAT-08 and CAT-18 remain marked needs_native_review per ADR-0004 / DOC-0009."
+    },
+    {
+      "finding_id": "FND-H-001",
+      "severity": "INFO",
+      "target": "common/roles_permissions.csv",
+      "description": "204-row RBAC matrix covers all 17 actor roles (Guest, Customer, 7 Store roles, 8 Admin roles) x 12 actions cleanly with strict separation of duties (Admin_Product_Mgmt cannot edit merchant offers/stock; Store roles cannot edit central master_product) and mandatory 2FA conditions for merchants and admins. Executable security fixtures in rbac_test_cases verify default-deny, IDOR cross-store isolation, suspended/unverified account blocking, guest cart preservation across login, and multi-store per-role isolation."
+    }
+  ]
+}

@@ -1,0 +1,1799 @@
+{
+  "department_id": "CAT-04",
+  "sources": [
+    {
+      "source_id": "SRC-CAT04-001",
+      "title": "Shopify Standard Product Taxonomy (GitHub Repository & Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://github.com/Shopify/product-taxonomy",
+      "secondary_url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Global e-commerce category tree (Home & Garden > Household Appliances hg-9, Kitchen Appliances) and attribute modeling",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Provides open-source standardized product taxonomy across 25+ verticals including Home & Garden > Household Appliances (hg-9) and crosswalk mappings to Google Product Taxonomy."
+    },
+    {
+      "source_id": "SRC-CAT04-002",
+      "title": "Google Product Taxonomy: Household Appliances (ID 604) & Kitchen Appliances (ID 730)",
+      "publisher": "Google Merchant Center (via WISEPIM & Productcategory.net reference indexes)",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/604-household-appliances",
+      "secondary_url": "https://productcategory.net/finder/home-and-garden/kitchen-and-dining/kitchen-appliances/",
+      "access_date": "2026-12-01",
+      "version": "2021-09-21",
+      "scope": "Google Product Category IDs 604 (Household Appliances), 1626 (Climate Control), 2706 (Laundry Appliances), 619 (Vacuums), 621 (Water Heaters), 605 (Air Conditioners), 638 (Kitchen & Dining), 730 (Kitchen Appliances), and Shopify crosswalk",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents 39 categories under Household Appliances (604) and Kitchen Appliances (730) including Ovens (683), Breadmakers (732), plus Shopify hg-9 crosswalk."
+    },
+    {
+      "source_id": "SRC-CAT04-003",
+      "title": "GS1 Global Product Classification (GPC) Segments & Brick Mappings",
+      "publisher": "GS1 / Open Product Data",
+      "url": "https://product.okfn.org/gs1-product-classification/index.html",
+      "secondary_url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "access_date": "2026-12-01",
+      "version": "GPC / GDSN 3.1.7",
+      "scope": "GS1 GPC Segment 72000000 (Home Appliances), Segment 73000000 (Kitchen Merchandise boundary), Segment 79000000 (HVAC/Plumbing boundary)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes 4-level GS1 GPC hierarchy (Segment, Family, Class, Brick) separating 72000000 Home Appliances from 73000000 Kitchen Merchandise and 79000000 HVAC."
+    },
+    {
+      "source_id": "SRC-CAT04-004",
+      "title": "LG East Africa & Africa Official Refrigerators and Washing Machines Specifications",
+      "publisher": "LG Electronics",
+      "url": "https://www.lg.com/eastafrica/refrigerators",
+      "secondary_url": "https://www.lg.com/eastafrica/washing-machines",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "Large refrigeration (Top Freezer, Bottom Freezer, Side-by-Side, Multi-Door, Single Door, Chest Freezer; 221L-674L) and laundry (Front Load, Top Load, Twin Tub, Washer-Dryer; 7kg-17.5kg; 600-1600 RPM)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms East Africa regional refrigerator configurations, Inverter Linear / Smart Inverter compressors, IEC62552 energy testing, and laundry spin speed (600-1600 RPM) and water-per-cycle distinctions."
+    },
+    {
+      "source_id": "SRC-CAT04-005",
+      "title": "LG Front-Load vs Top-Load Washing Machines Technical Guide & Refrigerator Coretech",
+      "publisher": "LG Electronics",
+      "url": "https://www.lg.com/ae/lg-story/helpful-guide/front-load-vs-top-load-washing-machines/",
+      "secondary_url": "https://www.lg.com/africa/home-appliances/coretech/refrigerator",
+      "access_date": "2026-12-01",
+      "version": "2026-06-17",
+      "scope": "Laundry capacity sizing (7-8kg, 8-10kg, 10kg+), spin speeds (1400-1600 RPM vs 600-800 RPM), stackability, and refrigerator compressor standards",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Quantifies front-load vs top-load water usage (40-50L vs 80-150L), spin speeds, and drum capacity sizing in kg."
+    },
+    {
+      "source_id": "SRC-CAT04-006",
+      "title": "Samsung Africa Refrigerators, Buying Guide & 35L Convection Microwave Technical Specifications",
+      "publisher": "Samsung Electronics / Brands SA",
+      "url": "https://www.samsung.com/za/refrigerators/all-refrigerators/",
+      "secondary_url": "https://brandssa.co.za/product/samsung-bespoke-35l-convection-microwave-oven-with-hot-blast-grey/",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "Refrigerator layouts (One Door, Top Mount, Bottom Mount, Side-by-Side, French Door), No Frost, and microwave electrical specs (230V/50Hz, 900W output vs 1450W-2950W input, 35L cavity, WxHxD mm, net weight kg)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Demonstrates separation between microwave output power (900W) and input power consumption (1450W-2950W), plus 230V/50Hz regional power source and cavity vs exterior dimensions."
+    },
+    {
+      "source_id": "SRC-CAT04-007",
+      "title": "Bosch Built-In Dishwashers Specifications",
+      "publisher": "BSH Home Appliances (Bosch)",
+      "url": "https://www.bosch-home.com/mt/en/mkt-category-page/dishwashers/builtindishwashers",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "Dishwasher installation types (Fully Integrated, Semi-Integrated), widths (60 cm standard, 45 cm slimline), heights (81 cm standard, 86 cm tall), place settings capacity (10-14 place settings), noise level",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines canonical built-in dishwasher dimensions (45/60cm width, 81/86cm height) and place-setting capacity metrics."
+    },
+    {
+      "source_id": "SRC-CAT04-008",
+      "title": "Hisense Official Chest Freezer Technical Datasheets (H175CF 142L & H399CFS 297L)",
+      "publisher": "Hisense South Africa",
+      "url": "https://hisense.co.za/products/hisense-h399cfs-297l-chest-freezer/",
+      "secondary_url": "https://hisense.co.za/products/hisense-h175cf-chest-freezer-refrigerator/",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "220-240V/50Hz chest freezers, gross vs net capacity (L), freezing capacity (kg/24h), climate class (SN/N/ST/T), refrigerant R600a, annual energy consumption (kWh/year), noise level (40 dB(A)), power-failure storage time (h), dimensions (mm)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Provides granular technical attributes distinguishing volume (L), freezing rate (kg/24h), annual energy (kWh/year), current (A), and tropical climate class T (up to 43C)."
+    },
+    {
+      "source_id": "SRC-CAT04-009",
+      "title": "Midea Africa Refrigerators & Freestanding Combi Fridge-Freezer Specification Sheet",
+      "publisher": "Midea Group",
+      "url": "https://www.midea.com/africa/refrigerators",
+      "secondary_url": "https://triplea.mt/content/docs/products/42229/web/Specification%20Sheet.pdf",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "Midea Africa full appliance lineup (Split/Floor AC, Fans, Water Heaters, Water Dispensers, Refrigerators, Laundry, Dishwashers, Built-In Ovens, Hobs, Cookers, Small Kitchen Appliances) and exact spec sheet fields",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms African market appliance taxonomy and standardized datasheet fields (installation type, energy rating, kWh/year, dB(B), WxDxH cm, inverter compressor, No Frost)."
+    },
+    {
+      "source_id": "SRC-CAT04-010",
+      "title": "Jiji Ethiopia Kitchen Appliances & Blenders Marketplace Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kitchen-appliances",
+      "secondary_url": "https://jiji.com.et/279-blenders",
+      "access_date": "2026-12-01",
+      "version": "Live marketplace observation 2026-12-01",
+      "scope": "Ethiopian market demand, local brands (Saachi, Sokany, Sonifer, Midea, Hisense, LG, Hitachi, Sayona, Philips, Black+Decker, Silver Crest, Sanford, Ultra, Vegas), local terminology and edge cases (stove with cylinder)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed 29,476 kitchen appliance listings and 1,833 blender listings in Ethiopia including Amharic terms (ፍሪጅ, የእጅ ብሌንደር, የጁስ የቡና የቅመም መፍጫ) and risky bundled listings such as 'Stove With Cylinder'."
+    },
+    {
+      "source_id": "SRC-CAT04-011",
+      "title": "Jiji Ethiopia Home Appliances (Bole, Hisense, Geepas) & Electric Mitad Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/bole/home-appliances",
+      "secondary_url": "https://jiji.com.et/bole/kitchen-appliances/electric-mitad-injera-stove-A1fsnh3sUvXldfsKWyACCEt.html",
+      "access_date": "2026-12-01",
+      "version": "Live marketplace observation 2026-12-01",
+      "scope": "Ethiopian home comfort/cleaning appliances (washing machines, fans, irons, garment steamers, vacuums, room heaters, water heaters, air conditioners 9000-18000 BTU) and Electric Mitad [Injera Stove]",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms high-volume local listings for Electric Mitad, Hisense 10-20kg washers and 9000/18000 BTU split ACs (https://jiji.com.et/home-appliances/hisense), Geepas 2400W steam irons and 18L vacuums (https://jiji.com.et/home-appliances/geepas), and boundary-overlap listings like wall-mounted hair dryers and movable fridge bases."
+    },
+    {
+      "source_id": "SRC-CAT04-012",
+      "title": "Design and Development of Electromagnetic Induction Injera Mitad (Ethiopia Technical Study)",
+      "publisher": "IRJET / Adama Science and Technology University (via ResearchGate)",
+      "url": "https://www.researchgate.net/publication/366238340_Design_and_development_of_Electromagnetic_Induction_Injera_Mitad",
+      "access_date": "2026-12-01",
+      "version": "2019/2022",
+      "scope": "Ethiopian Electric Injera Mitad engineering specifications: conventional resistive Ni-Cr mitad (3.0-3.5 kW, 45-55% efficiency) vs induction mitad (1.2-1.5 kW, 220V/50Hz, 150-180C baking temp, ~440mm coil diameter)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Quantifies power draw (3000-3500W conventional vs 1200-1500W induction), supply voltage (220V/50Hz), and baking surface thermal requirements specific to Ethiopian households."
+    },
+    {
+      "source_id": "SRC-CAT04-013",
+      "title": "Ethiopia Electrical Grid, Voltage, Frequency & Plug/Socket Standards",
+      "publisher": "WorldStandards / Power-Plugs-Sockets",
+      "url": "https://www.power-plugs-sockets.com/lr/ethiopia/",
+      "access_date": "2026-12-01",
+      "version": "Live reference 2026",
+      "scope": "Ethiopia standard supply voltage (220V, 220-240V compatible), frequency (50 Hz), plug/socket types (C, E, F, L)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Ethiopia operates at 220V / 50Hz with Type C, E, F, and L sockets; 100-127V/60Hz appliances require step-down transformers and pose incompatibility risks."
+    },
+    {
+      "source_id": "SRC-CAT04-014",
+      "title": "Institute of Ethiopian Standards (IES) 2025 Compulsory Catalogue & Ethiopia CoC/PVoC Programme",
+      "publisher": "Institute of Ethiopian Standards (IES) / Sanyog Conformity",
+      "url": "https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf",
+      "secondary_url": "https://www.sanyogconformity.com/blog/ethiopia-coc/",
+      "access_date": "2026-12-01",
+      "version": "2025-2026",
+      "scope": "Ethiopian compulsory standards (Proclamation No. 1343/2024, ES / ES IEC) and Pre-Export Verification of Conformity (PVoC / CoC) for imported household electrical appliances",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms household electrical appliances (refrigerators, washing machines, microwaves, electric irons, electric water heaters, electric cooking ranges, electric fryers) are regulated under Ethiopia's mandatory CoC/PVoC conformity regime."
+    },
+    {
+      "source_id": "SRC-CAT04-015",
+      "title": "IEC 60335-1:2020 Household and Similar Electrical Appliances - Safety - Part 1",
+      "publisher": "IECEE / International Electrotechnical Commission",
+      "url": "https://www.iecee.org/certification/iec-standards/iec-60335-12020",
+      "access_date": "2026-12-01",
+      "version": "IEC 60335-1:2020 (Corrected 2025-08)",
+      "scope": "Global electrical safety baseline for household appliances up to 250V single-phase and 480V multi-phase",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes safety scope for household electrical appliances and explicitly excludes audio/video (IEC 60065 -> CAT-03), IT equipment (IEC 60950 -> CAT-02), medical equipment (IEC 60601 -> Excluded), and hand-held power tools (IEC 60745 -> CAT-13)."
+    },
+    {
+      "source_id": "SRC-CAT04-016",
+      "title": "Mutaz Marketplace Approved Baseline Requirements (ADR-0002 to ADR-0006)",
+      "publisher": "Mutaz Project Internal Governance (Attached Marketing_AI_Research_Kit.zip)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+      "access_date": "2026-12-01",
+      "version": "main commit 86daa2e6192f9683beae770151e75e376547ae4e",
+      "scope": "Approved 20 launch departments, 13 excluded groups, 2 primary levels + optional L3 (no L4), CAT-04 approved filters ONLY (Type, Capacity, Power), MDM 25 elements, AR/AM/EN languages, ETB/USD currencies",
+      "status": "APPROVED_BASELINE",
+      "evidence_summary": "Binding authority governing CAT-04 scope, filter limits, hybrid taxonomy structure, and exclusion rules."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-04",
+      "parent_id": null,
+      "level": 1,
+      "labels": {
+        "ar": "الأجهزة المنزلية",
+        "am": "የቤት ውስጥ መገልገያ ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Home Appliances"
+      },
+      "definition": "Physical electrical and electro-mechanical appliances for domestic refrigeration, laundry, cooking, food preparation, climate control, cleaning, garment care, and water dispensing.",
+      "inclusions": [
+        "Large domestic white goods (refrigerators, freezers, washing machines, dryers, cookers, ovens, hobs, dishwashers)",
+        "Small electrical kitchen appliances (blenders, kettles, microwaves, coffee makers, air fryers, electric injera mitads, electric hot plates)",
+        "Home climate, cleaning, and utility appliances (air conditioners, fans, air coolers, room heaters, electric water heaters, vacuum cleaners, irons, garment steamers, water dispensers)"
+      ],
+      "exclusions": [
+        "Non-electric cookware, utensils, tableware, and manual clay mitads (CAT-12)",
+        "Consumer audiovisual electronics such as TVs and speakers (CAT-03)",
+        "Personal grooming electrical tools such as hair dryers and shavers (CAT-19)",
+        "Chemical detergents, descalers, pressurized LPG/gas canisters, installation/repair services, and biological/chemical expiry water filter cartridges (Excluded groups)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_id": "hg-9",
+          "external_path": "Home & Garden > Household Appliances",
+          "match_type": "broader",
+          "rationale": "CAT-04 combines Shopify Household Appliances (hg-9) and electrical Kitchen Appliances while excluding non-electric kitchenware and services."
+        },
+        {
+          "system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_id": "604;730",
+          "external_path": "Home & Garden > Household Appliances (604) + Home & Garden > Kitchen & Dining > Kitchen Appliances (730)",
+          "match_type": "related",
+          "rationale": "Google splits household appliances (604) and kitchen appliances (730); Mutaz unifies electrical appliances under CAT-04."
+        },
+        {
+          "system": "GS1 GPC",
+          "version": "GDSN 3.1.7",
+          "external_id": "72000000",
+          "external_path": "Home Appliances",
+          "match_type": "exact",
+          "rationale": "Aligns with GS1 Segment 72000000 Home Appliances while separating 73000000 Kitchen Merchandise to CAT-12."
+        }
+      ],
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-003", "SRC-CAT04-016"]
+    },
+    {
+      "category_id": "CAT-04-C0001",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة التبريد والتجميد",
+        "am": "ማቀዝቀዣዎች እና ፍሪዘሮች",
+        "am_review_status": "needs_native_review",
+        "en": "Refrigeration & Freezers"
+      },
+      "definition": "Domestic compressor- or thermoelectric-based food and beverage cooling and deep-freezing appliances.",
+      "inclusions": ["Top-mount, bottom-mount, side-by-side, multi-door, single-door, and mini refrigerators", "Chest freezers and upright freezers"],
+      "exclusions": ["Non-electric insulated cooler boxes (CAT-12/CAT-15)", "Commercial supermarket walk-in cold rooms (Out of household scope)", "Replacement refrigerant gas cylinders (Excluded hazardous)"],
+      "external_mappings": [
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Refrigerators / Freezers", "match_type": "narrower", "rationale": "Grouped under refrigeration in CAT-04."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "category_id": "CAT-04-S0001",
+      "parent_id": "CAT-04-C0001",
+      "level": 3,
+      "labels": {
+        "ar": "الثلاجات",
+        "am": "ፍሪጆች (ማቀዝቀዣዎች)",
+        "am_review_status": "needs_native_review",
+        "en": "Refrigerators"
+      },
+      "definition": "Domestic refrigerators and fridge-freezer combinations across all door layouts.",
+      "inclusions": ["Single-door, top-freezer, bottom-freezer, side-by-side, French/multi-door, mini-bar fridges"],
+      "exclusions": ["Standalone deep freezers without fresh-food compartment"],
+      "external_mappings": [{"system": "GS1 GPC", "version": "GDSN 3.1.7", "external_id": "72000000", "external_path": "Home Appliances > Refrigeration", "match_type": "narrower", "rationale": "Optional L3 for high SKU volume in Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-S0002",
+      "parent_id": "CAT-04-C0001",
+      "level": 3,
+      "labels": {
+        "ar": "الفريزرات والمجمدات",
+        "am": "ዲፕ ፍሪዘሮች",
+        "am_review_status": "needs_native_review",
+        "en": "Freezers"
+      },
+      "definition": "Dedicated deep-freezing appliances including chest freezers and upright freezers.",
+      "inclusions": ["Chest freezers (including convertible fridge/freezer chest models)", "Upright vertical freezers"],
+      "exclusions": ["Standard two-door refrigerators"],
+      "external_mappings": [{"system": "GS1 GPC", "version": "GDSN 3.1.7", "external_id": "72000000", "external_path": "Home Appliances > Freezers", "match_type": "narrower", "rationale": "Distinct buying behavior and power-failure hold-time specs in Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-C0002",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة الغسيل والتجفيف",
+        "am": "የልብስ ማጠቢያ እና ማድረቂያ ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Laundry Appliances"
+      },
+      "definition": "Domestic electrical machines for washing, spinning, and drying garments and household textiles.",
+      "inclusions": ["Front-load, top-load, twin-tub semi-automatic washing machines", "Washer-dryer combos", "Vented, condenser, and heat-pump tumble dryers"],
+      "exclusions": ["Laundry detergents, fabric softeners, and stain removers (Excluded chemical detergents)", "Manual drying racks and laundry baskets (CAT-12)"],
+      "external_mappings": [
+        {"system": "Shopify Product Taxonomy", "version": "2026-02", "external_id": "hg-9-8", "external_path": "Home & Garden > Household Appliances > Laundry Appliances", "match_type": "exact", "rationale": "Direct match to Shopify hg-9-8 and Google 2706."},
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "2706", "external_path": "Home & Garden > Household Appliances > Laundry Appliances", "match_type": "exact", "rationale": "Direct match."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-004", "SRC-CAT04-005", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0003",
+      "parent_id": "CAT-04-C0002",
+      "level": 3,
+      "labels": {
+        "ar": "غسالات الملابس وغسالات مع مجفف",
+        "am": "የልብስ ማጠቢያ ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Washing Machines & Washer-Dryers"
+      },
+      "definition": "Automatic and semi-automatic domestic washing machines and combined washer-dryers.",
+      "inclusions": ["Front-load automatic", "Top-load automatic", "Twin-tub semi-automatic", "Front-load washer-dryer combos", "Compact/mini electric washers"],
+      "exclusions": ["Standalone tumble dryers without wash cycle"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "2706", "external_path": "Home & Garden > Household Appliances > Laundry Appliances", "match_type": "narrower", "rationale": "Separates washers from standalone dryers."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-005", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0004",
+      "parent_id": "CAT-04-C0002",
+      "level": 3,
+      "labels": {
+        "ar": "نشافات الملابس",
+        "am": "የልብስ ማድረቂያ ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Tumble Dryers"
+      },
+      "definition": "Standalone electric clothes tumble dryers.",
+      "inclusions": ["Heat-pump dryers", "Condenser dryers", "Vented tumble dryers"],
+      "exclusions": ["Garment steamers and irons (CAT-04-S0015)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "2706", "external_path": "Home & Garden > Household Appliances > Laundry Appliances", "match_type": "narrower", "rationale": "Distinct power/venting specs from washing machines."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-008"]
+    },
+    {
+      "category_id": "CAT-04-C0003",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة الطهي الكبيرة وغسالات الصحون",
+        "am": "ትላልቅ የማብሰያ እና የዕቃ ማጠቢያ ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Major Cooking & Dishwashing Appliances"
+      },
+      "definition": "Large freestanding and built-in domestic cooking ranges, ovens, hobs, and dishwashers.",
+      "inclusions": ["Freestanding electric/dual-fuel cookers (without gas cylinders)", "Built-in ovens", "Built-in electric/ceramic/induction/gas hobs (hardware only)", "Freestanding and built-in dishwashers"],
+      "exclusions": ["Pressurized LPG gas cylinders and regulators with fuel (Excluded hazardous)", "Dishwasher tablets, rinse aids, and salts (Excluded chemical detergents)", "Installation/plumbing services (Excluded services)"],
+      "external_mappings": [
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730;683", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Ovens / Dishwashers", "match_type": "narrower", "rationale": "Groups major installed kitchen appliances."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-007", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-S0005",
+      "parent_id": "CAT-04-C0003",
+      "level": 3,
+      "labels": {
+        "ar": "الأفران والمواقد الكبيرة",
+        "am": "ምድጃዎች እና ኦቨኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Cookers, Ovens & Hobs"
+      },
+      "definition": "Freestanding floor cookers, built-in wall ovens, and built-in cooktops/hobs.",
+      "inclusions": ["Freestanding electric or dual-fuel cookers", "Built-in electric ovens", "Built-in induction, ceramic, or gas hobs (unpressurized hardware only)"],
+      "exclusions": ["Countertop mini ovens and microwaves (CAT-04-S0010)", "Gas canisters or cylinders"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "683", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Ovens", "match_type": "broader", "rationale": "Includes floor cookers and built-in hobs alongside ovens."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-S0006",
+      "parent_id": "CAT-04-C0003",
+      "level": 3,
+      "labels": {
+        "ar": "غسالات الصحون",
+        "am": "የዕቃ ማጠቢያ ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Dishwashers"
+      },
+      "definition": "Freestanding, semi-integrated, fully-integrated, and countertop domestic dishwashers.",
+      "inclusions": ["60cm standard dishwashers", "45cm slimline dishwashers", "Countertop compact dishwashers"],
+      "exclusions": ["Dishwasher detergents, tablets, and rinse aids (Excluded)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Dishwashers", "match_type": "narrower", "rationale": "Distinct place-setting capacity and cabinet cutout dimensions."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-007", "SRC-CAT04-009"]
+    },
+    {
+      "category_id": "CAT-04-C0004",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة المطبخ الكهربائية الصغيرة",
+        "am": "አነስተኛ የኤሌክትሪክ ማእድ ቤት ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Small Kitchen Electrical Appliances"
+      },
+      "definition": "Countertop and portable electrical appliances for cooking, baking injera, blending, grinding, boiling, and brewing.",
+      "inclusions": ["Electric injera mitads", "Electric hot plates and portable induction cooktops", "Microwaves, air fryers, and countertop ovens", "Blenders, juicers, food processors, stand/hand mixers, electric spice/coffee grinders", "Electric kettles and coffee/espresso makers"],
+      "exclusions": ["Non-electric pots, pans, knives, manual clay mitads, jebenas, and manual grinders (CAT-12)", "Coffee beans, tea, spices, and consumables (Excluded Food & Beverages)"],
+      "external_mappings": [
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances", "match_type": "narrower", "rationale": "Covers countertop electrical kitchen appliances including Ethiopia-specific electric injera mitads."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-010", "SRC-CAT04-011", "SRC-CAT04-012"]
+    },
+    {
+      "category_id": "CAT-04-S0007",
+      "parent_id": "CAT-04-C0004",
+      "level": 3,
+      "labels": {
+        "ar": "ميتاد إينجيرا الكهربائي والسخانات المحمولة",
+        "am": "የኤሌክትሪክ ምጣድ እና ተንቀሳቃሽ ስቶቮች",
+        "am_review_status": "needs_native_review",
+        "en": "Electric Injera Mitads & Portable Electric Stoves"
+      },
+      "definition": "Electric injera baking plates (mitads), single/double electric hot plates, and portable induction cooktops.",
+      "inclusions": ["Resistive and electromagnetic induction electric injera mitads", "Single and double coil/ceramic hot plates", "Portable induction cooktops"],
+      "exclusions": ["Traditional wood/charcoal clay mitads (CAT-12)", "Charcoal stoves and gas-cylinder camping stoves (CAT-12/Excluded)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances", "match_type": "narrower", "rationale": "Ethiopia-essential subcategory not natively isolated in Western taxonomies."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-010", "SRC-CAT04-011", "SRC-CAT04-012"]
+    },
+    {
+      "category_id": "CAT-04-S0008",
+      "parent_id": "CAT-04-C0004",
+      "level": 3,
+      "labels": {
+        "ar": "الخلاطات ومحضرات الطعام",
+        "am": "ብሌንደሮች እና የምግብ መፍጫዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Blenders, Mixers & Food Processors"
+      },
+      "definition": "Motorized kitchen food-prep appliances for blending, juicing, chopping, grinding, and mixing.",
+      "inclusions": ["Countertop blenders", "Hand/immersion blenders", "Portable USB blenders (conditional battery review)", "Juicers", "Food processors", "Stand & hand mixers", "Electric coffee & spice grinders"],
+      "exclusions": ["Manual mortar & pestle, manual graters, and hand whisks (CAT-12)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Blenders / Food Processors", "match_type": "narrower", "rationale": "High-volume Ethiopian market segment observed on Jiji."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-S0009",
+      "parent_id": "CAT-04-C0004",
+      "level": 3,
+      "labels": {
+        "ar": "الغلايات وصانعات القهوة",
+        "am": "የኤሌክትሪክ ማንቆርቆሪያዎች እና የቡና ማሽኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Electric Kettles & Coffee Makers"
+      },
+      "definition": "Countertop electrical appliances for boiling water and brewing coffee or tea.",
+      "inclusions": ["Electric kettles", "Drip coffee makers", "Espresso machines", "Electric Turkish/Ethiopian coffee brewers"],
+      "exclusions": ["Stovetop kettles and traditional clay jebenas (CAT-12)", "Coffee capsules, beans, and ground coffee (Excluded)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Coffee Makers / Kettles", "match_type": "narrower", "rationale": "Distinct heating/brewing specs."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-S0010",
+      "parent_id": "CAT-04-C0004",
+      "level": 3,
+      "labels": {
+        "ar": "الميكروويف والقلايات الهوائية والأفران الصغيرة",
+        "am": "ማይክሮዌቭ፣ ኤር ፍራየር እና አነስተኛ ኦቨኖች",
+        "am_review_status": "needs_native_review",
+        "en": "Microwaves, Air Fryers & Countertop Ovens"
+      },
+      "definition": "Compact electrical countertop cooking and reheating appliances.",
+      "inclusions": ["Solo, grill, and convection microwaves", "Air fryers", "Countertop toaster/electric ovens", "Electric pressure cookers & multi-cookers"],
+      "exclusions": ["Full-size freestanding cookers and built-in wall ovens (CAT-04-S0005)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Microwave Ovens / Fryers", "match_type": "narrower", "rationale": "Countertop capacity (L) and wattage (W) filters."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "category_id": "CAT-04-C0005",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة التكييف والتدفئة والتهوية",
+        "am": "የአየር ማቀዝቀዣ፣ ማሞቂያ እና የአየር ማናፈሻ ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Air Conditioning, Heating & Ventilation"
+      },
+      "definition": "Domestic electrical climate control, air circulation, air quality, and water heating appliances.",
+      "inclusions": ["Split, window, floor-standing, and portable air conditioners", "Evaporative air coolers", "Standing, table, wall, and ceiling fans", "Air purifiers and humidifiers (hardware only)", "Electric room heaters", "Electric storage and tankless water heaters (boilers)"],
+      "exclusions": ["AC installation/maintenance services (Excluded services)", "Loose refrigerant canisters (Excluded hazardous)", "Essential oils/aroma liquids for humidifiers (Excluded cosmetics/chemicals)"],
+      "external_mappings": [
+        {"system": "Shopify Product Taxonomy", "version": "2026-02", "external_id": "hg-9-1;hg-9-12", "external_path": "Home & Garden > Household Appliances > Climate Control Appliances + Water Heaters", "match_type": "exact", "rationale": "Maps directly to Shopify hg-9-1 and hg-9-12."},
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "1626;605;606;621", "external_path": "Home & Garden > Household Appliances > Climate Control Appliances (1626) + Water Heaters (621)", "match_type": "exact", "rationale": "Direct match to Google climate and water heater branches."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0011",
+      "parent_id": "CAT-04-C0005",
+      "level": 3,
+      "labels": {
+        "ar": "مكيفات ومبردات الهواء",
+        "am": "ኤር ኮንዲሽነሮች እና የአየር ማቀዝቀዣዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Air Conditioners & Air Coolers"
+      },
+      "definition": "Compressor-based air conditioners (rated in BTU/h) and evaporative air coolers.",
+      "inclusions": ["Split-system ACs (indoor + outdoor unit)", "Portable/window ACs", "Evaporative water air coolers"],
+      "exclusions": ["Refrigerant refill cylinders and installation labor"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "605", "external_path": "Home & Garden > Household Appliances > Climate Control Appliances > Air Conditioners", "match_type": "broader", "rationale": "Includes evaporative air coolers commonly cross-shopped in Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0012",
+      "parent_id": "CAT-04-C0005",
+      "level": 3,
+      "labels": {
+        "ar": "المراوح ومنقيات الهواء",
+        "am": "ፋኖች እና የአየር ማጣሪያዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Fans, Air Purifiers & Humidifiers"
+      },
+      "definition": "Domestic electric fans, air purifiers, and humidifiers (hardware units without liquid consumables).",
+      "inclusions": ["Standing/pedestal, table, wall, ceiling, and rechargeable fans", "HEPA/mechanical air purifiers", "Ultrasonic/evaporative humidifiers"],
+      "exclusions": ["Aroma essential oils and liquid fragrances (Excluded)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "606", "external_path": "Home & Garden > Household Appliances > Climate Control Appliances > Air Purifiers / Fans", "match_type": "broader", "rationale": "Combines air-movement and air-treatment small climate devices."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0013",
+      "parent_id": "CAT-04-C0005",
+      "level": 3,
+      "labels": {
+        "ar": "الدفايات وسخانات المياه الكهربائية",
+        "am": "የክፍል ማሞቂያዎች እና የኤሌክትሪክ ውሃ ማሞቂያዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Room Heaters & Electric Water Heaters"
+      },
+      "definition": "Electric space/room heaters and electric storage or instant water heaters (boilers).",
+      "inclusions": ["Halogen, quartz, oil-filled radiator, fan, and ceramic room heaters", "Electric storage water heaters (boilers) and instant electric water heaters"],
+      "exclusions": ["Gas heaters sold with LPG cylinders (Excluded)", "Solar thermal roof collector installations requiring construction services"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "621", "external_path": "Home & Garden > Household Appliances > Water Heaters", "match_type": "broader", "rationale": "Groups domestic electric heating devices."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011", "SRC-CAT04-014"]
+    },
+    {
+      "category_id": "CAT-04-C0006",
+      "parent_id": "CAT-04",
+      "level": 2,
+      "labels": {
+        "ar": "أجهزة التنظيف والكي ومبردات المياه",
+        "am": "የጽዳት፣ የልብስ መተኮሻ እና የውሃ ማከፋፈያ ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Cleaning, Garment Care & Water Dispensers"
+      },
+      "definition": "Domestic electrical floor-cleaning appliances, garment ironing/steaming tools, and electric water dispensers.",
+      "inclusions": ["Canister, drum, upright, wet-dry, stick, handheld, and robot vacuum cleaners", "Dry irons, steam irons, steam generator stations, vertical garment steamers", "Standing and tabletop electric hot/cold water dispensers"],
+      "exclusions": ["Manual brooms, mops, buckets, ironing boards (CAT-12)", "Cleaning chemicals and carpet shampoos (Excluded)", "Biological/chemical expiry water filter cartridges (Excluded unless dry mechanical reviewed)"],
+      "external_mappings": [
+        {"system": "Shopify Product Taxonomy", "version": "2026-02", "external_id": "hg-9-10;hg-9-3", "external_path": "Home & Garden > Household Appliances > Vacuums + Floor & Steam Cleaners", "match_type": "broader", "rationale": "Consolidates domestic floor cleaning, garment ironing, and electric water dispensers."}
+      ],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0014",
+      "parent_id": "CAT-04-C0006",
+      "level": 3,
+      "labels": {
+        "ar": "المكانس الكهربائية",
+        "am": "ቫክዩም ክሊነሮች (የአቧራ ማጽጃዎች)",
+        "am_review_status": "needs_native_review",
+        "en": "Vacuum Cleaners"
+      },
+      "definition": "Electric dry, wet-and-dry, drum, stick, handheld, and robotic floor vacuum cleaners.",
+      "inclusions": ["Bagged and bagless canister vacuums", "Wet & dry drum vacuums (15L-30L)", "Cordless stick/handheld vacuums (conditional battery check)", "Robot vacuums"],
+      "exclusions": ["Industrial shop blowers/pressure washers (CAT-13)", "Liquid carpet detergents (Excluded)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "619", "external_path": "Home & Garden > Household Appliances > Vacuums", "match_type": "exact", "rationale": "Direct match to Google 619 and Shopify hg-9-10."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0015",
+      "parent_id": "CAT-04-C0006",
+      "level": 3,
+      "labels": {
+        "ar": "المكاوي وكاويات البخار",
+        "am": "የልብስ ካውያዎች እና የእንፋሎት መተኮሻዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Irons & Garment Steamers"
+      },
+      "definition": "Domestic electric dry irons, steam irons, steam stations, and upright/handheld garment steamers.",
+      "inclusions": ["Dry electric irons", "Steam irons", "Steam generator irons", "Standing and handheld garment steamers"],
+      "exclusions": ["Ironing boards and laundry sprays/starches (CAT-12 / Excluded chemicals)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "2706", "external_path": "Home & Garden > Household Appliances > Laundry Appliances > Irons", "match_type": "narrower", "rationale": "High local demand observed on Jiji Ethiopia (steam irons & vertical garment steamers)."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "category_id": "CAT-04-S0016",
+      "parent_id": "CAT-04-C0006",
+      "level": 3,
+      "labels": {
+        "ar": "مبردات وموزعات المياه الكهربائية",
+        "am": "የኤሌክትሪክ ውሃ ማቀዝቀዣ እና ማከፋፈያዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Water Dispensers"
+      },
+      "definition": "Electric compressor or electronic cooling/heating freestanding and tabletop water dispensers.",
+      "inclusions": ["Top-loading and bottom-loading freestanding dispensers", "Tabletop hot/cold dispensers", "Rechargeable electric bottle pumps (hardware only)"],
+      "exclusions": ["Bottled drinking water (Excluded Food & Beverages)", "Chemical/biological expiry filter cartridges (Excluded unless dry mechanical reviewed)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "730", "external_path": "Home & Garden > Kitchen & Dining > Kitchen Appliances > Water Coolers", "match_type": "narrower", "rationale": "Distinct cooling/heating electrical appliance."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010", "SRC-CAT04-011"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-04-000001",
+      "primary_category_id": "CAT-04-S0001",
+      "labels": {"ar": "ثلاجة منزلية", "am": "የቤት ፍሪጅ", "am_review_status": "needs_native_review", "en": "Refrigerator"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Single Door", "Top Mount Freezer", "Bottom Mount Freezer", "Side-by-Side", "Multi-Door / French Door", "Mini Fridge"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-016", "ATTR-04-017", "ATTR-04-018", "ATTR-04-019", "ATTR-04-028", "ATTR-04-029"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-009"]
+    },
+    {
+      "product_type_id": "PT-04-000002",
+      "primary_category_id": "CAT-04-S0002",
+      "labels": {"ar": "فريزر / مجمد عميق", "am": "ዲፕ ፍሪዘር", "am_review_status": "needs_native_review", "en": "Freezer"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Chest Freezer", "Upright Freezer", "Convertible Chest Freezer"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-016", "ATTR-04-017", "ATTR-04-018", "ATTR-04-019", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "product_type_id": "PT-04-000003",
+      "primary_category_id": "CAT-04-S0003",
+      "labels": {"ar": "غسالة ملابس", "am": "የልብስ ማጠቢያ ማሽን", "am_review_status": "needs_native_review", "en": "Washing Machine"},
+      "capacity_unit": "kg",
+      "power_unit": "W",
+      "typical_subtypes": ["Front Load Automatic", "Top Load Automatic", "Twin Tub Semi-Automatic", "Front Load Washer-Dryer Combo", "Mini Compact Washer"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-003", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-016", "ATTR-04-020", "ATTR-04-025", "ATTR-04-028", "ATTR-04-029"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-005", "SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000004",
+      "primary_category_id": "CAT-04-S0004",
+      "labels": {"ar": "نشافة ملابس", "am": "የልብስ ማድረቂያ ማሽን", "am_review_status": "needs_native_review", "en": "Tumble Dryer"},
+      "capacity_unit": "kg",
+      "power_unit": "W",
+      "typical_subtypes": ["Heat Pump Dryer", "Condenser Dryer", "Vented Dryer"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-003", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-016", "ATTR-04-025", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-008"]
+    },
+    {
+      "product_type_id": "PT-04-000005",
+      "primary_category_id": "CAT-04-S0005",
+      "labels": {"ar": "فرن وبوتاجاز منزلي", "am": "ምድጃ እና ኦቨን", "am_review_status": "needs_native_review", "en": "Freestanding Cooker & Built-In Oven"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Freestanding Electric Cooker", "Freestanding Dual-Fuel Cooker (No Gas Cylinder)", "Built-In Electric Oven"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-021", "ATTR-04-022", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-014"]
+    },
+    {
+      "product_type_id": "PT-04-000006",
+      "primary_category_id": "CAT-04-S0005",
+      "labels": {"ar": "موقد مسطح مدمج", "am": "አብሮገነብ ስቶቭ (ሆብ)", "am_review_status": "needs_native_review", "en": "Built-In Hob / Cooktop"},
+      "capacity_unit": "zones",
+      "power_unit": "W",
+      "typical_subtypes": ["Built-In Induction Hob", "Built-In Ceramic Electric Hob", "Built-In Gas Hob (Hardware Only)"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-021", "ATTR-04-022", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009"]
+    },
+    {
+      "product_type_id": "PT-04-000007",
+      "primary_category_id": "CAT-04-S0006",
+      "labels": {"ar": "غسالة صحون", "am": "የዕቃ ማጠቢያ ማሽን", "am_review_status": "needs_native_review", "en": "Dishwasher"},
+      "capacity_unit": "place_settings",
+      "power_unit": "W",
+      "typical_subtypes": ["Freestanding 60cm Dishwasher", "Built-In Fully Integrated Dishwasher", "Built-In Semi-Integrated Dishwasher", "Slimline 45cm Dishwasher", "Countertop Dishwasher"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-005", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-025", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-007", "SRC-CAT04-009"]
+    },
+    {
+      "product_type_id": "PT-04-000008",
+      "primary_category_id": "CAT-04-S0007",
+      "labels": {"ar": "ميتاد إينجيرا كهربائي", "am": "የኤሌክትሪክ እንጀራ ምጣድ", "am_review_status": "needs_native_review", "en": "Electric Injera Mitad"},
+      "capacity_unit": "cm",
+      "power_unit": "W",
+      "typical_subtypes": ["Conventional Resistive Electric Mitad (3000-3500W)", "Electromagnetic Induction Electric Mitad (1200-1800W)", "Ceramic/Clay-Top Electric Mitad", "Non-Stick Cast-Iron Electric Mitad"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-023", "ATTR-04-024", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028", "ATTR-04-030"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-011", "SRC-CAT04-012", "SRC-CAT04-013"]
+    },
+    {
+      "product_type_id": "PT-04-000009",
+      "primary_category_id": "CAT-04-S0007",
+      "labels": {"ar": "موقد كهربائي محمول", "am": "ተንቀሳቃሽ የኤሌክትሪክ ስቶቭ", "am_review_status": "needs_native_review", "en": "Electric Hot Plate & Portable Induction Stove"},
+      "capacity_unit": "zones",
+      "power_unit": "W",
+      "typical_subtypes": ["Single Hot Plate", "Double Hot Plate", "Portable Digital Induction Cooktop", "Infrared Ceramic Touch Stove"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-021", "ATTR-04-022", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-010", "SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000010",
+      "primary_category_id": "CAT-04-S0010",
+      "labels": {"ar": "فرن ميكروويف", "am": "ማይክሮዌቭ ኦቨን", "am_review_status": "needs_native_review", "en": "Microwave Oven"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Solo Microwave", "Grill Microwave", "Convection Microwave", "Built-In Microwave"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-010"]
+    },
+    {
+      "product_type_id": "PT-04-000011",
+      "primary_category_id": "CAT-04-S0010",
+      "labels": {"ar": "قلاية هوائية أو فرن طاولة كهربائي", "am": "ኤር ፍራየር / የጠረጴዛ ኦቨን", "am_review_status": "needs_native_review", "en": "Air Fryer & Countertop Electric Oven"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Basket Air Fryer", "Dual-Zone Air Fryer", "Countertop Electric Toaster Oven", "Electric Pressure / Multi-Cooker"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010", "SRC-CAT04-014"]
+    },
+    {
+      "product_type_id": "PT-04-000012",
+      "primary_category_id": "CAT-04-S0008",
+      "labels": {"ar": "خلاط أو عصارة أو محضر طعام كهربائي", "am": "ብሌንደር / ጁሰር / የምግብ መፍጫ", "am_review_status": "needs_native_review", "en": "Blender, Juicer & Food Processor"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Countertop Jar Blender", "2-in-1 / 3-in-1 Blender & Spice Grinder", "Hand / Immersion Blender", "Food Processor", "Stand Mixer", "Hand Mixer", "Electric Juicer", "Electric Coffee/Spice Grinder"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-012", "ATTR-04-013", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "product_type_id": "PT-04-000013",
+      "primary_category_id": "CAT-04-S0009",
+      "labels": {"ar": "غلاية مياه كهربائية", "am": "የኤሌክትሪክ ውሃ ማፍያ (ኬትል)", "am_review_status": "needs_native_review", "en": "Electric Kettle"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Stainless Steel Kettle", "Glass Kettle", "Double-Wall Cool-Touch Kettle", "Foldable Travel Electric Kettle"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-012", "ATTR-04-013", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "product_type_id": "PT-04-000014",
+      "primary_category_id": "CAT-04-S0009",
+      "labels": {"ar": "صانعة قهوة كهربائية", "am": "የኤሌክትሪክ ቡና ማፍያ ማሽን", "am_review_status": "needs_native_review", "en": "Electric Coffee Maker"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Drip Coffee Maker", "Espresso Machine", "Electric Turkish Coffee Maker", "Pod/Capsule Machine (Machine Only)"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-012", "ATTR-04-013", "ATTR-04-025", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "product_type_id": "PT-04-000015",
+      "primary_category_id": "CAT-04-S0011",
+      "labels": {"ar": "مكيف هواء", "am": "ኤር ኮንዲሽነር (ኤሲ)", "am_review_status": "needs_native_review", "en": "Air Conditioner"},
+      "capacity_unit": "BTU/h",
+      "power_unit": "W",
+      "typical_subtypes": ["Split Wall-Mounted AC", "Floor-Standing AC", "Window AC", "Portable AC"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-004", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-016", "ATTR-04-018", "ATTR-04-019", "ATTR-04-025", "ATTR-04-028", "ATTR-04-029"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000016",
+      "primary_category_id": "CAT-04-S0012",
+      "labels": {"ar": "مروحة أو مبرد هواء كهربائي", "am": "ፋን / የአየር ማቀዝቀዣ", "am_review_status": "needs_native_review", "en": "Electric Fan & Air Cooler"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Standing / Pedestal Fan", "Table Fan", "Wall-Mounted Fan", "Ceiling Fan", "Rechargeable Fan (Conditional Battery Check)", "Evaporative Air Cooler"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-025", "ATTR-04-027", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000017",
+      "primary_category_id": "CAT-04-S0013",
+      "labels": {"ar": "دفاية كهربائية منزلية", "am": "የኤሌክትሪክ ክፍል ማሞቂያ", "am_review_status": "needs_native_review", "en": "Electric Room Heater"},
+      "capacity_unit": "m2",
+      "power_unit": "W",
+      "typical_subtypes": ["Quartz / Halogen Heater", "Oil-Filled Radiator Heater", "Ceramic PTC Fan Heater", "Convector Heater"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-025", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000018",
+      "primary_category_id": "CAT-04-S0013",
+      "labels": {"ar": "سخان مياه كهربائي", "am": "የኤሌክትሪክ ውሃ ማሞቂያ (ቦይለር)", "am_review_status": "needs_native_review", "en": "Electric Water Heater (Boiler)"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Storage Tank Electric Water Heater (30L-100L)", "Instant Tankless Electric Water Heater"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-010", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-002", "SRC-CAT04-009", "SRC-CAT04-011", "SRC-CAT04-014"]
+    },
+    {
+      "product_type_id": "PT-04-000019",
+      "primary_category_id": "CAT-04-S0014",
+      "labels": {"ar": "مكنسة كهربائية", "am": "ቫክዩም ክሊነር", "am_review_status": "needs_native_review", "en": "Vacuum Cleaner"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Canister Dry Vacuum", "Wet & Dry Drum Vacuum", "Cordless Stick Vacuum (Conditional Battery)", "Handheld Vacuum", "Robot Vacuum"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-012", "ATTR-04-013", "ATTR-04-015", "ATTR-04-027", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-001", "SRC-CAT04-002", "SRC-CAT04-011"]
+    },
+    {
+      "product_type_id": "PT-04-000020",
+      "primary_category_id": "CAT-04-S0015",
+      "labels": {"ar": "مكواة ملابس أو كاوية بخار", "am": "የልብስ ካውያ / የእንፋሎት መተኮሻ", "am_review_status": "needs_native_review", "en": "Electric Iron & Garment Steamer"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Dry Iron", "Steam Iron", "Steam Generator Iron", "Standing Vertical Garment Steamer", "Handheld Garment Steamer"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-012", "ATTR-04-013", "ATTR-04-026", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-011", "SRC-CAT04-014"]
+    },
+    {
+      "product_type_id": "PT-04-000021",
+      "primary_category_id": "CAT-04-S0016",
+      "labels": {"ar": "مبرد وموزع مياه كهربائي", "am": "የኤሌክትሪክ ውሃ ማከፋፈያ", "am_review_status": "needs_native_review", "en": "Electric Water Dispenser"},
+      "capacity_unit": "L",
+      "power_unit": "W",
+      "typical_subtypes": ["Freestanding Top-Load Hot/Cold Dispenser", "Freestanding Bottom-Load Hot/Cold Dispenser", "Tabletop Water Dispenser", "USB Rechargeable Electric Water Pump"],
+      "key_attributes": ["ATTR-04-001", "ATTR-04-002", "ATTR-04-006", "ATTR-04-007", "ATTR-04-008", "ATTR-04-009", "ATTR-04-011", "ATTR-04-012", "ATTR-04-013", "ATTR-04-019", "ATTR-04-027", "ATTR-04-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010", "SRC-CAT04-011"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-04-001",
+      "canonical_key": "appliance_type",
+      "group": "classification_core",
+      "labels": {"ar": "النوع", "am": "ዓይነት", "am_review_status": "needs_native_review", "en": "Appliance Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-TYPE",
+      "example_values": ["Top Mount Refrigerator", "Front Load Washing Machine", "Split Air Conditioner", "Induction Electric Mitad", "Steam Iron"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-002",
+      "canonical_key": "volume_capacity_liters",
+      "group": "capacity",
+      "labels": {"ar": "السعة (لتر)", "am": "መጠን (ሊትር)", "am_review_status": "needs_native_review", "en": "Volume Capacity (L)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-L",
+      "allowed_unit_dimension": "volume",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-04-000001, PT-04-000002, PT-04-000005, PT-04-000010, PT-04-000011, PT-04-000012, PT-04-000013, PT-04-000014, PT-04-000018, PT-04-000019, PT-04-000020, PT-04-000021]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-CAPACITY",
+      "notes": "Strictly Liters (L) or mL converted to L; NEVER mix with laundry kg or AC BTU/h.",
+      "example_values": ["1.7 L", "25 L", "310 L", "635 L"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-008", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-003",
+      "canonical_key": "laundry_load_capacity_kg",
+      "group": "capacity",
+      "labels": {"ar": "سعة الغسيل/التجفيف (كجم)", "am": "የመሸከም አቅም (ኪ.ግ)", "am_review_status": "needs_native_review", "en": "Laundry Load Capacity (kg)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "allowed_unit_dimension": "mass",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-04-000003, PT-04-000004]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-CAPACITY",
+      "notes": "Strictly dry-laundry mass in kilograms (kg); separate from appliance net weight (ATTR-04-013) and Liters (ATTR-04-002).",
+      "example_values": ["7 kg", "8 kg", "10.5 kg", "14 kg"],
+      "source_ids": ["SRC-CAT04-005", "SRC-CAT04-011", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-004",
+      "canonical_key": "cooling_capacity_btu",
+      "group": "capacity",
+      "labels": {"ar": "سعة التبريد (BTU/h)", "am": "የማቀዝቀዝ አቅም (BTU/h)", "am_review_status": "needs_native_review", "en": "Cooling Capacity (BTU/h)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-BTU-H",
+      "allowed_unit_dimension": "thermal_power",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-04-000015",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-CAPACITY",
+      "example_values": ["9000 BTU/h", "12000 BTU/h", "18000 BTU/h", "24000 BTU/h"],
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-011", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-005",
+      "canonical_key": "dishwasher_place_settings",
+      "group": "capacity",
+      "labels": {"ar": "سعة الأطقم (Place Settings)", "am": "የዕቃ ብዛት አቅም", "am_review_status": "needs_native_review", "en": "Place Settings Capacity"},
+      "data_type": "integer",
+      "unit_id": "UNIT-PLACE-SETTINGS",
+      "allowed_unit_dimension": "count",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-04-000007",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-CAPACITY",
+      "example_values": [6, 10, 12, 14],
+      "source_ids": ["SRC-CAT04-007", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-006",
+      "canonical_key": "rated_power_watts",
+      "group": "electrical",
+      "labels": {"ar": "القدرة الكهربائية (واط)", "am": "የኤሌክትሪክ ኃይል (ዋት)", "am_review_status": "needs_native_review", "en": "Rated Electrical Power (W)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-W",
+      "allowed_unit_dimension": "electrical_power",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-04-POWER",
+      "notes": "Instantaneous electrical input power in Watts (W; 1 kW = 1000 W). Strictly separated from energy in Wh or kWh/year (ATTR-04-014, ATTR-04-027).",
+      "example_values": ["450 W", "1000 W", "2000 W", "2400 W", "3200 W"],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-011", "SRC-CAT04-012", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-007",
+      "canonical_key": "rated_voltage_v",
+      "group": "electrical",
+      "labels": {"ar": "الجهد الكهربائي (فولت)", "am": "ቮልቴጅ (V)", "am_review_status": "needs_native_review", "en": "Rated Voltage (V)"},
+      "data_type": "range",
+      "unit_id": "UNIT-V",
+      "allowed_unit_dimension": "voltage",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "notes": "Ethiopia grid baseline is 220V (220-240V AC). Non-220V units must be flagged as incompatible.",
+      "example_values": ["220-240V", "220V", "230V"],
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-013", "SRC-CAT04-015"]
+    },
+    {
+      "attribute_id": "ATTR-04-008",
+      "canonical_key": "rated_frequency_hz",
+      "group": "electrical",
+      "labels": {"ar": "التردد الكهربائي (هرتز)", "am": "ፍሪኩዌንሲ (Hz)", "am_review_status": "needs_native_review", "en": "Rated Frequency (Hz)"},
+      "data_type": "enum_open",
+      "unit_id": "UNIT-HZ",
+      "allowed_unit_dimension": "frequency",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["50 Hz", "50/60 Hz"],
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-013"]
+    },
+    {
+      "attribute_id": "ATTR-04-009",
+      "canonical_key": "plug_type",
+      "group": "electrical",
+      "labels": {"ar": "نوع القابس الكهربائي", "am": "የሶኬት ፕላግ ዓይነት", "am_review_status": "needs_native_review", "en": "Power Plug Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Ethiopia sockets use Type C, E, F, and L; UK Type G imports require adapter disclosure.",
+      "example_values": ["Type C (Europlug)", "Type F (Schuko)", "Type E", "Type L", "Hardwired (No Plug)"],
+      "source_ids": ["SRC-CAT04-013"]
+    },
+    {
+      "attribute_id": "ATTR-04-010",
+      "canonical_key": "energy_efficiency_rating",
+      "group": "efficiency",
+      "labels": {"ar": "تصنيف كفاءة الطاقة", "am": "የኃይል ቆጣቢነት ደረጃ", "am_review_status": "needs_native_review", "en": "Energy Efficiency Rating"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "notes": "Record standard alongside rating (e.g., EU A-G or legacy A+++/A+/A) without fabricated cross-conversion.",
+      "example_values": ["EU Class A", "EU Class E", "A+", "A++", "3-Star"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-011",
+      "canonical_key": "installation_type",
+      "group": "installation",
+      "labels": {"ar": "نوع التركيب", "am": "የመገጣጠሚያ ዓይነት", "am_review_status": "needs_native_review", "en": "Installation Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Freestanding", "Built-In (Fully Integrated)", "Built-In (Semi-Integrated)", "Countertop", "Wall-Mounted", "Ceiling-Mounted", "Portable"],
+      "source_ids": ["SRC-CAT04-007", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-012",
+      "canonical_key": "product_dimensions_mm",
+      "group": "physical",
+      "labels": {"ar": "الأبعاد (عرض × عمق × ارتفاع)", "am": "መጠን (ስፋት × ጥልቀት × ቁመት)", "am_review_status": "needs_native_review", "en": "Product Dimensions (W x D x H mm)"},
+      "data_type": "structured_object",
+      "unit_id": "UNIT-MM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [{"width_mm": 595, "depth_mm": 570, "height_mm": 1860}],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-013",
+      "canonical_key": "net_weight_kg",
+      "group": "physical",
+      "labels": {"ar": "الوزن الصافي (كجم)", "am": "የተጣራ ክብደት (ኪ.ግ)", "am_review_status": "needs_native_review", "en": "Net Weight (kg)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "allowed_unit_dimension": "mass",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Physical product mass for shipping/handling; strictly separate from laundry load capacity (ATTR-04-003).",
+      "example_values": ["27 kg", "34 kg", "55.5 kg"],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-014",
+      "canonical_key": "annual_energy_consumption_kwh",
+      "group": "efficiency",
+      "labels": {"ar": "استهلاك الطاقة السنوي (كيلوواط ساعة/سنة)", "am": "ዓመታዊ የኃይል ፍጆታ (kWh/ዓመት)", "am_review_status": "needs_native_review", "en": "Annual Energy Consumption (kWh/year)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-KWH-YR",
+      "allowed_unit_dimension": "energy_per_time",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Energy metric (kWh/year), strictly separate from instantaneous power in Watts (ATTR-04-006).",
+      "example_values": ["248 kWh/year", "251 kWh/year", "355 kWh/year"],
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-015",
+      "canonical_key": "noise_level_db",
+      "group": "performance",
+      "labels": {"ar": "مستوى الضجيج (ديسيبل)", "am": "የድምፅ መጠን (dB)", "am_review_status": "needs_native_review", "en": "Noise Level (dB(A))"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-DBA",
+      "allowed_unit_dimension": "acoustic_level",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["35 dB(A)", "40 dB(A)", "72 dB(A)"],
+      "source_ids": ["SRC-CAT04-007", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-016",
+      "canonical_key": "compressor_or_motor_technology",
+      "group": "performance",
+      "labels": {"ar": "تقنية الضاغط أو المحرك", "am": "የኮምፕረሰር / ሞተር ቴክኖሎጂ", "am_review_status": "needs_native_review", "en": "Compressor / Motor Technology"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Inverter Compressor", "Linear Inverter", "Direct Drive Inverter", "Fixed-Speed / Non-Inverter", "Brushless DC"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-017",
+      "canonical_key": "defrost_system",
+      "group": "refrigeration",
+      "labels": {"ar": "نظام إذابة الثلج", "am": "በረዶ ማቅለጫ ሲስተም", "am_review_status": "needs_native_review", "en": "Defrost System"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-04-000001, PT-04-000002]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Total No Frost", "Frost Free", "Manual Defrost", "Low Frost"],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-008", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-018",
+      "canonical_key": "climate_class",
+      "group": "refrigeration",
+      "labels": {"ar": "فئة المناخ التشغيلي", "am": "የአየር ንብረት ክላስ", "am_review_status": "needs_native_review", "en": "Climate Class"},
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Crucial for Ethiopian climate zones (highland N/SN vs lowland hot ST/T up to 43C).",
+      "example_values": ["SN", "N", "ST", "T"],
+      "source_ids": ["SRC-CAT04-008"]
+    },
+    {
+      "attribute_id": "ATTR-04-019",
+      "canonical_key": "refrigerant_type",
+      "group": "refrigeration",
+      "labels": {"ar": "نوع غاز التبريد (دائرة مغلقة)", "am": "የማቀዝቀዣ ጋዝ ዓይነት", "am_review_status": "needs_native_review", "en": "Factory-Sealed Refrigerant Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Metadata for sealed factory circuits only; standalone refrigerant canisters are strictly excluded.",
+      "example_values": ["R600a", "R32", "R410a", "R134a"],
+      "source_ids": ["SRC-CAT04-008"]
+    },
+    {
+      "attribute_id": "ATTR-04-020",
+      "canonical_key": "max_spin_speed_rpm",
+      "group": "laundry",
+      "labels": {"ar": "أقصى سرعة عصر (دورة/دقيقة)", "am": "ከፍተኛ የመጭመቂያ ፍጥነት (RPM)", "am_review_status": "needs_native_review", "en": "Maximum Spin Speed (RPM)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-RPM",
+      "allowed_unit_dimension": "rotational_speed",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-04-000003",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["700 RPM", "1000 RPM", "1200 RPM", "1400 RPM"],
+      "source_ids": ["SRC-CAT04-005"]
+    },
+    {
+      "attribute_id": "ATTR-04-021",
+      "canonical_key": "burner_or_cooking_zones_count",
+      "group": "cooking",
+      "labels": {"ar": "عدد الشعلات أو مناطق الطهي", "am": "የማብሰያ ዓይኖች ብዛት", "am_review_status": "needs_native_review", "en": "Number of Burners / Cooking Zones"},
+      "data_type": "integer",
+      "unit_id": "UNIT-COUNT",
+      "allowed_unit_dimension": "count",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-04-000005, PT-04-000006, PT-04-000009]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [1, 2, 4, 5],
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]
+    },
+    {
+      "attribute_id": "ATTR-04-022",
+      "canonical_key": "energy_source_type",
+      "group": "electrical",
+      "labels": {"ar": "مصدر الطاقة", "am": "የኃይል ምንጭ", "am_review_status": "needs_native_review", "en": "Energy / Fuel Source"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Electric (AC Mains)", "Dual Fuel (Gas + Electric, No Cylinder)", "Rechargeable Battery + AC", "USB 5V Rechargeable"],
+      "source_ids": ["SRC-CAT04-009", "SRC-CAT04-011"]
+    },
+    {
+      "attribute_id": "ATTR-04-023",
+      "canonical_key": "mitad_baking_surface_diameter_cm",
+      "group": "ethiopia_local_cooking",
+      "labels": {"ar": "قطر سطح خبز الميتاد (سم)", "am": "የምጣድ ስፋት ዲያሜትር (ሴ.ሜ)", "am_review_status": "needs_native_review", "en": "Mitad Baking Surface Diameter (cm)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-04-000008",
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["40 cm", "45 cm", "50 cm", "55 cm"],
+      "source_ids": ["SRC-CAT04-011", "SRC-CAT04-012"]
+    },
+    {
+      "attribute_id": "ATTR-04-024",
+      "canonical_key": "mitad_heating_technology",
+      "group": "ethiopia_local_cooking",
+      "labels": {"ar": "تقنية تسخين الميتاد", "am": "የምጣድ ማሞቂያ ቴክኖሎጂ", "am_review_status": "needs_native_review", "en": "Mitad Heating Technology"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-04-000008",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Resistive Ni-Cr Coil (Clay Plate)", "Electromagnetic Induction (Cast Iron)", "Ceramic Coated Electric Element"],
+      "source_ids": ["SRC-CAT04-012"]
+    },
+    {
+      "attribute_id": "ATTR-04-025",
+      "canonical_key": "control_interface_type",
+      "group": "usability",
+      "labels": {"ar": "نظام التحكم", "am": "መቆጣጠሪያ ዓይነት", "am_review_status": "needs_native_review", "en": "Control Interface Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Mechanical Dial", "Electronic Push-Button", "Digital Touch LED", "Smart Wi-Fi App Enabled"],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-008"]
+    },
+    {
+      "attribute_id": "ATTR-04-026",
+      "canonical_key": "primary_body_or_cavity_material",
+      "group": "physical",
+      "labels": {"ar": "خامة الهيكل أو الحوض الداخلي", "am": "የአካል / ውስጣዊ ቁሳቁስ", "am_review_status": "needs_native_review", "en": "Primary Body / Cavity Material"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Stainless Steel", "Ceramic Enamel", "Tempered Glass", "ABS Plastic", "Cast Iron", "Clay/Ceramic"],
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-011", "SRC-CAT04-012"]
+    },
+    {
+      "attribute_id": "ATTR-04-027",
+      "canonical_key": "battery_energy_capacity_wh",
+      "group": "electrical_battery",
+      "labels": {"ar": "سعة البطارية (واط-ساعة Wh)", "am": "የባትሪ ኃይል (Wh)", "am_review_status": "needs_native_review", "en": "Battery Energy Capacity (Wh)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-WH",
+      "allowed_unit_dimension": "energy",
+      "requiredness": "conditional",
+      "required_if": "energy_source_type in ['Rechargeable Battery + AC', 'USB 5V Rechargeable']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Strictly Watt-hour (Wh) energy for cordless/rechargeable appliances (vacuums, fans, pumps); NEVER confuse with power in Watts (ATTR-04-006). Triggers logistics battery review.",
+      "example_values": ["14.8 Wh", "45 Wh", "72 Wh"],
+      "source_ids": ["SRC-CAT04-011", "SRC-CAT04-016"]
+    },
+    {
+      "attribute_id": "ATTR-04-028",
+      "canonical_key": "color_finish",
+      "group": "appearance",
+      "labels": {"ar": "اللون / التشطيب", "am": "ቀለም", "am_review_status": "needs_native_review", "en": "Color / Finish"},
+      "data_type": "enum_reference",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["White", "Silver / Inox", "Matte Black", "Dark Grey", "Beige Glass"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-009"]
+    },
+    {
+      "attribute_id": "ATTR-04-029",
+      "canonical_key": "smart_connectivity",
+      "group": "features",
+      "labels": {"ar": "الاتصال الذكي", "am": "ስማርት ግንኙነት", "am_review_status": "needs_native_review", "en": "Smart Connectivity"},
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-006", "SRC-CAT04-007"]
+    },
+    {
+      "attribute_id": "ATTR-04-030",
+      "canonical_key": "rated_current_amperes",
+      "group": "electrical",
+      "labels": {"ar": "التيار الكهربائي المقنن (أمبير)", "am": "የኤሌክትሪክ ፍሰት (አምፔር)", "am_review_status": "needs_native_review", "en": "Rated Current (A)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-A",
+      "allowed_unit_dimension": "electric_current",
+      "requiredness": "conditional",
+      "required_if": "rated_power_watts >= 2000",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Essential safety check for high-draw appliances in Ethiopia (e.g., 3.2kW mitad draws ~14.5A at 220V requiring dedicated 16A/20A circuit).",
+      "example_values": ["1.2 A", "7.6 A", "14.5 A", "16 A"],
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-012"]
+    }
+  ],
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "color_finish",
+        "attribute_id": "ATTR-04-028",
+        "rule": "Allowed when the manufacturer produces the exact same model family/spec in multiple finishes (e.g., Silver vs Matte Black vs White)."
+      },
+      {
+        "axis": "plug_type",
+        "attribute_id": "ATTR-04-009",
+        "rule": "Allowed only when identical electrical 220-240V/50Hz hardware ships with different regional cord plugs (e.g., Type F vs Type C)."
+      },
+      {
+        "axis": "mitad_baking_surface_diameter_cm",
+        "attribute_id": "ATTR-04-023",
+        "rule": "Allowed for locally manufactured electric mitads offered in diameter tiers (e.g., 45cm vs 50cm) under the same model line, provided power (W) is bound accurately per variant."
+      }
+    ],
+    "separate_master_product_triggers": [
+      "Different manufacturer model number (MPN) or capacity tier for branded major appliances (e.g., Hisense 9000 BTU vs 18000 BTU AC, or LG 330L vs 423L refrigerator must be distinct Master Products, not variants).",
+      "Different loading/installation architecture (e.g., Front-Load vs Top-Load washer; Built-In vs Freestanding dishwasher).",
+      "Different voltage standard (110V vs 220-240V — 110V-only appliances are rejected/blocked for Ethiopia)."
+    ],
+    "forbidden_variant_axes": [
+      "Price, discount, stock quantity, merchant SKU, merchant location, warranty duration, and condition (New vs Used) — these belong strictly to the independent Merchant Offer layer per ADR-0006."
+    ],
+    "cartesian_guardrail": "Never auto-generate invalid color x diameter x plug combinations; only explicitly existing manufacturer or verified local SKUs may be instantiated."
+  },
+  "naming_rules": {
+    "canonical_patterns": {
+      "large_appliances": "[Brand] [Appliance Type] [Capacity (L/kg/BTU/Place Settings)] [Key Tech e.g. Inverter/No Frost] [Model Code] - [Color]",
+      "small_kitchen_appliances": "[Brand] [Appliance Type] [Capacity (L/cm)] [Power (W)] [Model Code] - [Color]",
+      "electric_mitad_ethiopia": "[Brand or Local Maker] Electric Injera Mitad [Heating Tech] [Diameter cm] [Power W] - [Finish]"
+    },
+    "governance_rules": [
+      "Preserve exact OEM model codes (MPN) verbatim across AR, AM, and EN (e.g., MDRT414FGF02, H399CFS, GN-B312PFJB).",
+      "Translate generic product type nouns into AR, AM (marked needs_native_review until native linguist sign-off), and EN while keeping unified internal IDs.",
+      "Prohibit merchant names, prices (ETB/USD), phone numbers, condition words ('Brand New', 'Used'), delivery promises, or promotional hype ('Best', 'Original Quality!', 'Super Offer') in the Master Product Name.",
+      "Normalize units in titles (L, kg, W, BTU/h, cm) and reject misspelled units observed in classifieds (e.g., '310.litter', '18.btu', 'Fun System')."
+    ],
+    "examples": [
+      {
+        "product_type_id": "PT-04-000002",
+        "en": "Hisense Chest Freezer 297L Convertible H399CFS - Grey",
+        "ar": "فريزر أفقي هايسنس 297 لتر قابل للتحويل H399CFS - رمادي",
+        "am": "ሃይሴንስ ዲፕ ፍሪዘር 297 ሊትር H399CFS - ግራጫ",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT04-008"
+      },
+      {
+        "product_type_id": "PT-04-000010",
+        "en": "Samsung Bespoke Convection Microwave Oven 35L 900W - Grey",
+        "ar": "فرن ميكروويف سامسونج بيسبوك بالحمل الحراري 35 لتر 900 واط - رمادي",
+        "am": "ሳምሰንግ ኮንቬክሽን ማይክሮዌቭ ኦቨን 35 ሊትር 900 ዋት - ግራጫ",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT04-006"
+      }
+    ]
+  },
+  "brands_observed": [
+    {"brand_name": "LG", "tier": "global_oem", "observed_categories": ["CAT-04-C0001", "CAT-04-C0002", "CAT-04-C0003", "CAT-04-C0004", "CAT-04-C0005"], "source_ids": ["SRC-CAT04-004", "SRC-CAT04-010"]},
+    {"brand_name": "Samsung", "tier": "global_oem", "observed_categories": ["CAT-04-C0001", "CAT-04-C0002", "CAT-04-C0004", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-006"]},
+    {"brand_name": "Bosch", "tier": "global_oem", "observed_categories": ["CAT-04-C0002", "CAT-04-C0003", "CAT-04-C0004"], "source_ids": ["SRC-CAT04-007"]},
+    {"brand_name": "Hisense", "tier": "global_oem", "observed_categories": ["CAT-04-C0001", "CAT-04-C0002", "CAT-04-C0004", "CAT-04-C0005", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-008", "SRC-CAT04-011"]},
+    {"brand_name": "Midea", "tier": "global_oem", "observed_categories": ["CAT-04-C0001", "CAT-04-C0002", "CAT-04-C0003", "CAT-04-C0004", "CAT-04-C0005", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-009", "SRC-CAT04-010"]},
+    {"brand_name": "Philips", "tier": "global_oem", "observed_categories": ["CAT-04-C0004", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-010", "SRC-CAT04-011"]},
+    {"brand_name": "Black+Decker", "tier": "global_oem", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Sharp", "tier": "global_oem", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Hitachi", "tier": "global_oem", "observed_categories": ["CAT-04-C0001"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Geepas", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0002", "CAT-04-C0004", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-011"]},
+    {"brand_name": "Sokany", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004", "CAT-04-C0006"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Saachi", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Sonifer", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Sayona", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Sanford", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Kumtel", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0005"], "source_ids": ["SRC-CAT04-011"]},
+    {"brand_name": "Silver Crest", "tier": "regional_value_brand", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Ultra", "tier": "ethiopia_market_observed", "observed_categories": ["CAT-04-C0001"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Vegas", "tier": "ethiopia_market_observed", "observed_categories": ["CAT-04-C0001"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Polaris", "tier": "ethiopia_market_observed", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]},
+    {"brand_name": "Boma", "tier": "ethiopia_market_observed", "observed_categories": ["CAT-04-C0004"], "source_ids": ["SRC-CAT04-010"]}
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-04-001",
+      "canonical_key": "ethiopia-220v-50hz-ready",
+      "labels": {"ar": "متوافق مع كهرباء إثيوبيا 220 فولت", "am": "ለኢትዮጵያ 220V 50Hz ተስማሚ", "am_review_status": "needs_native_review", "en": "Ethiopia 220V 50Hz Ready"},
+      "assignment_rule": "Auto-assigned when rated_voltage_v covers 220V and rated_frequency_hz includes 50 Hz.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-002",
+      "canonical_key": "ethiopian-kitchen-essential",
+      "labels": {"ar": "أساسيات المطبخ الإثيوبي", "am": "የኢትዮጵያ ማእድ ቤት አስፈላጊዎች", "am_review_status": "needs_native_review", "en": "Ethiopian Kitchen Essential"},
+      "assignment_rule": "Assigned to Electric Injera Mitads, electric coffee/spice grinders, and coffee brewers.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-003",
+      "canonical_key": "inverter-energy-saving",
+      "labels": {"ar": "موفر للطاقة إنفرتر", "am": "ኃይል ቆጣቢ ኢንቨርተር", "am_review_status": "needs_native_review", "en": "Inverter Energy Saving"},
+      "assignment_rule": "Assigned when compressor_or_motor_technology is Inverter / Linear Inverter / Direct Drive Inverter.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-004",
+      "canonical_key": "power-outage-resilient",
+      "labels": {"ar": "مقاوم لانقطاع الكهرباء", "am": "መብራት ሲጠፋ ቅዝቃዜ የሚይዝ", "am_review_status": "needs_native_review", "en": "Power-Outage Resilient"},
+      "assignment_rule": "Assigned to freezers with verified long hold-over time (e.g., 32h-160h) or rechargeable fans/pumps.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-005",
+      "canonical_key": "tropical-climate-rated",
+      "labels": {"ar": "مناسب للمناخ الحار (T/ST)", "am": "ለሞቃታማ አየር ንብረት ተስማሚ", "am_review_status": "needs_native_review", "en": "Tropical Climate Rated (ST/T)"},
+      "assignment_rule": "Assigned to refrigeration and AC units rated for ST (38C) or T (43C) ambient class.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-006",
+      "canonical_key": "built-in-kitchen-suite",
+      "labels": {"ar": "أجهزة مطبخ مدمجة", "am": "አብሮገነብ የማእድ ቤት ዕቃዎች", "am_review_status": "needs_native_review", "en": "Built-In Kitchen Suite"},
+      "assignment_rule": "Assigned when installation_type is Built-In (Fully or Semi-Integrated).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-007",
+      "canonical_key": "compact-apartment-friendly",
+      "labels": {"ar": "مناسب للشقق الصغيرة", "am": "ለአነስተኛ ቤቶች ተስማሚ", "am_review_status": "needs_native_review", "en": "Compact Apartment Friendly"},
+      "assignment_rule": "Assigned to mini fridges (<150L), slimline 45cm dishwashers, mini washers (<5kg), and tabletop dispensers.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-04-008",
+      "canonical_key": "heavy-duty-family-size",
+      "labels": {"ar": "حجم عائلي كبير", "am": "ለትልቅ ቤተሰብ ተስማሚ", "am_review_status": "needs_native_review", "en": "Large Family Size"},
+      "assignment_rule": "Assigned to fridges >=400L, washing machines >=10kg, or dishwashers >=12 place settings.",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-04-001",
+      "type": "automatic",
+      "labels": {"ar": "تجهيز المطبخ الإثيوبي الحديث", "am": "ዘመናዊ የኢትዮጵያ ማእድ ቤት ስብስብ", "am_review_status": "needs_native_review", "en": "Modern Ethiopian Kitchen Essentials"},
+      "rule": "product_type_id in [PT-04-000008, PT-04-000012, PT-04-000013, PT-04-000014] OR tag == TAG-04-002",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-04-002",
+      "type": "automatic",
+      "labels": {"ar": "أجهزة الإنفرتر الموفرة للكهرباء", "am": "ኃይል ቆጣቢ ኢንቨርተር ዕቃዎች", "am_review_status": "needs_native_review", "en": "Energy-Saving Inverter Appliances"},
+      "rule": "tag == TAG-04-003",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-04-003",
+      "type": "manual",
+      "labels": {"ar": "باقة تجهيز المنزل الجديد", "am": "የአዲስ ቤት አስፈላጊ ዕቃዎች", "am_review_status": "needs_native_review", "en": "New Home Appliance Starter"},
+      "rule": "Curated selection across Refrigerators, Washing Machines, Cookers, Microwaves, and Electric Mitads.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-04-004",
+      "type": "automatic",
+      "labels": {"ar": "التبريد وراحة الصيف", "am": "የሙቀት ወቅት ማቀዝቀዣዎች", "am_review_status": "needs_native_review", "en": "Cooling & Hot-Weather Comfort"},
+      "rule": "category_id in [CAT-04-S0011, CAT-04-S0012, CAT-04-S0016] OR tag == TAG-04-005",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-04-005",
+      "type": "automatic",
+      "labels": {"ar": "حلول الغسيل والعناية بالملابس", "am": "የልብስ ማጠቢያ እና መተኮሻ ስብስብ", "am_review_status": "needs_native_review", "en": "Laundry & Garment Care"},
+      "rule": "category_id in [CAT-04-C0002, CAT-04-S0015]",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": [
+    {
+      "group_id": "SYN-04-001",
+      "target_product_type_id": "PT-04-000001",
+      "ar": ["ثلاجة", "براد", "ثلاجة بابين", "ثلاجة نو فروست"],
+      "am": ["ፍሪጅ", "ማቀዝቀዣ", "ባለ ሁለት በር ፍሪጅ"],
+      "am_review_status": "needs_native_review",
+      "en": ["refrigerator", "fridge", "fridge freezer", "ferig", "double door fridge", "no frost fridge"],
+      "source_ids": ["SRC-CAT04-010", "SRC-CAT04-011"]
+    },
+    {
+      "group_id": "SYN-04-002",
+      "target_product_type_id": "PT-04-000002",
+      "ar": ["فريزر", "ديب فريزر", "مجمد أفقي", "مجمد عمودي"],
+      "am": ["ዲፕ ፍሪዘር", "ፍሪዘር"],
+      "am_review_status": "needs_native_review",
+      "en": ["freezer", "chest freezer", "deep freezer", "dip fridge", "upright freezer"],
+      "source_ids": ["SRC-CAT04-008", "SRC-CAT04-010"]
+    },
+    {
+      "group_id": "SYN-04-003",
+      "target_product_type_id": "PT-04-000008",
+      "ar": ["ميتاد كهربائي", "صاج إينجيرا كهربائي", "مخبز إينجيرا كهربائي"],
+      "am": ["የኤሌክትሪክ ምጣድ", "የእንጀራ ምጣድ", "ምጣድ"],
+      "am_review_status": "needs_native_review",
+      "en": ["electric mitad", "injera mitad", "injera stove", "injera maker", "induction mitad"],
+      "source_ids": ["SRC-CAT04-011", "SRC-CAT04-012"]
+    },
+    {
+      "group_id": "SYN-04-004",
+      "target_product_type_id": "PT-04-000003",
+      "ar": ["غسالة", "غسالة ملابس", "غسالة أوتوماتيك", "غسالة حوضين"],
+      "am": ["የልብስ ማጠቢያ ማሽን", "አውቶማቲክ ማጠቢያ"],
+      "am_review_status": "needs_native_review",
+      "en": ["washing machine", "washer", "front loader", "top loader", "twin tub", "washer dryer"],
+      "source_ids": ["SRC-CAT04-004", "SRC-CAT04-011"]
+    },
+    {
+      "group_id": "SYN-04-005",
+      "target_product_type_id": "PT-04-000015",
+      "ar": ["مكيف", "مكيف سبليت", "تكييف هواء"],
+      "am": ["ኤሲ", "ኤር ኮንዲሽነር", "የአየር ማቀዝቀዣ"],
+      "am_review_status": "needs_native_review",
+      "en": ["air conditioner", "AC", "split AC", "inverter AC", "BTU aircon"],
+      "source_ids": ["SRC-CAT04-011"]
+    },
+    {
+      "group_id": "SYN-04-006",
+      "target_product_type_id": "PT-04-000012",
+      "ar": ["خلاط", "عصارة", "مطحنة بهارات كهربائية", "محضر طعام"],
+      "am": ["ብሌንደር", "የጁስ መፍጫ", "የቅመም መፍጫ", "የምግብ መፍጫ"],
+      "am_review_status": "needs_native_review",
+      "en": ["blender", "juicer", "food processor", "hand blender", "spice grinder", "mixer"],
+      "source_ids": ["SRC-CAT04-010"]
+    },
+    {
+      "group_id": "SYN-04-007",
+      "target_product_type_id": "PT-04-000018",
+      "ar": ["سخان مياه", "بويلر كهربائي", "جيزر"],
+      "am": ["ቦይለር", "የውሃ ማሞቂያ"],
+      "am_review_status": "needs_native_review",
+      "en": ["water heater", "boiler", "geyser", "electric water heater"],
+      "source_ids": ["SRC-CAT04-011"]
+    },
+    {
+      "group_id": "SYN-04-008",
+      "target_product_type_id": "PT-04-000020",
+      "ar": ["مكواة", "مكواة بخار", "كاوية بخار عمودية"],
+      "am": ["ካውያ", "የእንፋሎት ካውያ", "የልብስ መተኮሻ"],
+      "am_review_status": "needs_native_review",
+      "en": ["iron", "steam iron", "dry iron", "garment steamer", "clothes steamer"],
+      "source_ids": ["SRC-CAT04-011"]
+    }
+  ],
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-04-001",
+      "title": "Ethiopia Mains Voltage & Frequency Compatibility",
+      "rule": "All AC-powered CAT-04 appliances sold on Mutaz Ethiopia must support 220V (or 220-240V) at 50 Hz. Appliances strictly rated 100-127V / 60 Hz are flagged incompatible and blocked from standard listing.",
+      "source_ids": ["SRC-CAT04-013", "SRC-CAT04-015"]
+    },
+    {
+      "rule_id": "COMP-04-002",
+      "title": "Plug & Grounding Compatibility (Types C, E, F, L)",
+      "rule": "High-power and metallic-chassis appliances (refrigerators, washers, cookers, electric mitads, water heaters) require grounded plugs (Type E/F/L) or proper earthing terminals; Type G (UK) imports must disclose plug type in ATTR-04-009.",
+      "source_ids": ["SRC-CAT04-013"]
+    },
+    {
+      "rule_id": "COMP-04-003",
+      "title": "High-Draw Circuit Capacity for Electric Mitads & Cookers",
+      "rule": "Conventional resistive electric injera mitads (3000-3500W) draw ~13.6-16A at 220V and require dedicated 16A/20A wiring, whereas induction mitads (1200-1500W) operate safely on standard domestic circuits. Display rated_current_amperes (ATTR-04-030) for all appliances >=2000W.",
+      "source_ids": ["SRC-CAT04-012"]
+    },
+    {
+      "rule_id": "COMP-04-004",
+      "title": "Built-In Cabinet & Cutout Fitment",
+      "rule": "Built-in dishwashers (45cm slimline vs 60cm standard; 81cm vs 86cm height), built-in ovens, and built-in hobs must publish exact exterior and cabinet-niche dimensions in mm (ATTR-04-012).",
+      "source_ids": ["SRC-CAT04-007"]
+    },
+    {
+      "rule_id": "COMP-04-005",
+      "title": "Unit & Dimension Non-Interchangeability",
+      "rule": "Enforce strict unit separation: Power (W) vs Energy (Wh, kWh/year); Volume Capacity (L) vs Laundry Load Mass (kg) vs Net Product Weight (kg) vs Cooling Capacity (BTU/h) vs Dishwasher Place Settings.",
+      "source_ids": ["SRC-CAT04-006", "SRC-CAT04-008", "SRC-CAT04-016"]
+    }
+  ],
+  "regulatory_and_safety": {
+    "mandatory_standards": [
+      {
+        "standard": "Ethiopia Pre-Export Verification of Conformity (PVoC) / Certificate of Conformity (CoC) & IES Compulsory Standards (Proclamation No. 1343/2024)",
+        "applies_to": "Imported household electrical appliances including refrigerators, washing machines, microwave ovens, electric irons, electric water heaters, electric cooking ranges, and electric fryers.",
+        "requirement": "Merchants importing regulated appliances must hold valid conformity documentation (ES / ES IEC / CoC); Mutaz must not fabricate or assume certification.",
+        "source_ids": ["SRC-CAT04-014"]
+      },
+      {
+        "standard": "IEC 60335-1:2020 (Household and Similar Electrical Appliances - Safety)",
+        "applies_to": "Single-phase household electrical appliances up to 250V.",
+        "requirement": "Baseline safety reference for electrical insulation, thermal protection, and earthing.",
+        "source_ids": ["SRC-CAT04-015"]
+      }
+    ],
+    "strictly_excluded_items": [
+      "Chemical detergents, dishwasher tablets, descalers, rinse aids, fabric softeners, and carpet shampoos (Excluded Group 06: Chemical Detergents).",
+      "Pressurized LPG gas cylinders, butane canisters, and loose refrigerant gas tanks (Excluded Group 13: Hazardous/Prohibited Materials).",
+      "Appliance installation, plumbing, AC gas refilling, and maintenance/repair labor services (Excluded Group 12: Services & Subscriptions).",
+      "Water filter cartridges containing biological/chemical expiry media or resin/activated-carbon shelf-life consumables unless verified as dry mechanical mesh/sediment hardware."
+    ],
+    "conditional_review_items": [
+      {
+        "item": "Cordless vacuum cleaners, rechargeable fans, and USB electric water pumps/blenders with lithium-ion batteries",
+        "condition": "Must declare battery_energy_capacity_wh (ATTR-04-027) and pass carrier/logistics battery shipping rules."
+      },
+      {
+        "item": "Refrigerators, freezers, air conditioners, and compressor water dispensers",
+        "condition": "Permitted ONLY as factory-sealed closed refrigeration circuits (e.g., R600a/R32/R410a) with upright handling/shipping constraints; never loose refrigerant."
+      },
+      {
+        "item": "Dual-fuel cookers and built-in gas hobs",
+        "condition": "Permitted strictly as dry, unpressurized appliance hardware with NO gas cylinder, canister, or fuel included."
+      }
+    ]
+  },
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-12",
+      "other_department_name": "Home & Kitchen (الأدوات المنزلية والمطبخ)",
+      "boundary_rule": "CAT-04 owns electrical/motorized/heated appliances; CAT-12 owns all non-electric cookware, bakeware, knives, tableware, storage containers, manual brooms/mops, ironing boards, manual clay mitads, and traditional clay jebenas.",
+      "examples_cat04": ["Electric Injera Mitad", "Electric Kettle", "Electric Blender", "Electric Coffee Maker"],
+      "examples_other": ["Traditional Charcoal Clay Mitad", "Stovetop Whistling Kettle", "Manual Mortar & Pestle", "Clay Jebena"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "Electronics (الإلكترونيات)",
+      "boundary_rule": "CAT-04 owns domestic white goods, kitchen electricals, climate, and cleaning appliances; CAT-03 owns TVs, home theater, audio, cameras, and consumer AV electronics.",
+      "examples_cat04": ["Smart Wi-Fi Refrigerator", "Robot Vacuum Cleaner"],
+      "examples_other": ["Smart TV", "Soundbar", "Home Security Camera"]
+    },
+    {
+      "other_department_id": "CAT-19",
+      "other_department_name": "Personal Care Tools (أدوات العناية الشخصية)",
+      "boundary_rule": "CAT-04 owns household/home-environment appliances; CAT-19 owns personal grooming and body-care electrical tools (even if wall-mounted or plug-in).",
+      "examples_cat04": ["Garment Steamer", "Electric Iron", "Room Humidifier (Home Comfort)"],
+      "examples_other": ["Wall-Mounted Hair Dryer", "Electric Shaver", "Hair Straightener", "Electric Toothbrush"]
+    },
+    {
+      "other_department_id": "CAT-10",
+      "other_department_name": "Furniture (الأثاث)",
+      "boundary_rule": "CAT-04 owns the appliance itself; CAT-10 owns standalone furniture such as microwave carts, kitchen cabinets, and appliance stands.",
+      "examples_cat04": ["Built-In Oven", "Freestanding Refrigerator"],
+      "examples_other": ["Microwave Stand Cabinet", "Movable Washing Machine/Fridge Base Stand"]
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "Tools & Equipment (الأدوات والمعدات)",
+      "boundary_rule": "CAT-04 owns domestic household appliances; CAT-13 owns power tools, electrical hardware (voltage stabilizers, circuit breakers, extension cords), pressure washers, and industrial/workshop blowers.",
+      "examples_cat04": ["Domestic Wet & Dry Vacuum Cleaner", "Electric Water Heater"],
+      "examples_other": ["Automatic Voltage Stabilizer (AVR)", "High-Pressure Washer", "Industrial Induction Motor"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-04-001",
+      "observed_example": "Stove With Cylinder (observed on Jiji Ethiopia)",
+      "disposition": "EXCLUDE_OR_SPLIT",
+      "rationale": "Pressurized LPG gas cylinders are strictly excluded under Hazardous Materials (Excluded Group 13). Only the unpressurized stove/cooker hardware may be listed in CAT-04.",
+      "source_id": "SRC-CAT04-010"
+    },
+    {
+      "case_id": "EDGE-04-002",
+      "observed_example": "Geepas Wall Mounted Hair Dryer listed under Home Appliances on Jiji Ethiopia",
+      "disposition": "REASSIGN_TO_CAT-19",
+      "rationale": "Function is personal grooming, not household utility; belongs strictly in CAT-19 (Personal Care Tools).",
+      "source_id": "SRC-CAT04-011"
+    },
+    {
+      "case_id": "EDGE-04-003",
+      "observed_example": "Multifunctional Movable Type Base for Washing Machine and Refrigerator (observed on Jiji Ethiopia)",
+      "disposition": "REASSIGN_TO_CAT-10_OR_CAT-12",
+      "rationale": "Non-electrical mechanical rolling stand/base is furniture/household hardware, not an electrical appliance.",
+      "source_id": "SRC-CAT04-011"
+    },
+    {
+      "case_id": "EDGE-04-004",
+      "observed_example": "Water Dispenser bundled with replaceable activated-carbon / UV / RO biological filter cartridges",
+      "disposition": "CONDITIONAL_REVIEW",
+      "rationale": "The electric water dispenser hardware is allowed in CAT-04-S0016, but filter cartridges with biological/chemical expiry are excluded unless verified as dry mechanical mesh/sediment hardware without expiry.",
+      "source_id": "SRC-CAT04-016"
+    },
+    {
+      "case_id": "EDGE-04-005",
+      "observed_example": "Dishwasher or Washing Machine bundled with free chemical detergent pods or descaler",
+      "disposition": "EXCLUDE_BUNDLE_COMPONENT",
+      "rationale": "Mixed bundles cannot re-introduce Excluded Group 06 (Chemical Detergents); merchant must sell the appliance alone.",
+      "source_id": "SRC-CAT04-016"
+    },
+    {
+      "case_id": "EDGE-04-006",
+      "observed_example": "Aroma Humidifier bundled with essential oils (observed on Jiji Ethiopia)",
+      "disposition": "EXCLUDE_CONSUMABLE_COMPONENT",
+      "rationale": "Ultrasonic humidifier hardware is allowed in CAT-04-S0012, but essential/aroma oils fall under Excluded Group 04 (Perfumes/Cosmetics/Liquids) and must be excluded.",
+      "source_id": "SRC-CAT04-011"
+    },
+    {
+      "case_id": "EDGE-04-007",
+      "observed_example": "Split Air Conditioner listing advertising 'Free Installation Included'",
+      "disposition": "STRIP_SERVICE_FROM_MASTER",
+      "rationale": "Installation services are Excluded Group 12. The Master Product represents only the physical indoor + outdoor AC hardware; installation cannot be sold as a marketplace service SKU.",
+      "source_id": "SRC-CAT04-016"
+    },
+    {
+      "case_id": "EDGE-04-008",
+      "observed_example": "Portable USB Juice Blender / Cordless Stick Vacuum / Rechargeable Fan",
+      "disposition": "CONDITIONAL_REVIEW",
+      "rationale": "Allowed in CAT-04 only after verifying lithium-ion battery energy in Watt-hours (ATTR-04-027, distinct from motor Watts ATTR-04-006) and logistics compliance.",
+      "source_id": "SRC-CAT04-010"
+    },
+    {
+      "case_id": "EDGE-04-009",
+      "observed_example": "Hisense 12/8kg Front Load Washer-Dryer Combo (observed on Jiji Ethiopia)",
+      "disposition": "ALLOW_WITH_DUAL_CAPACITY_RULE",
+      "rationale": "Map to PT-04-000003 (Washing Machine, subtype Front Load Washer-Dryer Combo); store primary wash capacity (12 kg) in ATTR-04-003 and document drying load (8 kg) in structured spec notes without merging into a non-numeric string.",
+      "source_id": "SRC-CAT04-011"
+    },
+    {
+      "case_id": "EDGE-04-010",
+      "observed_example": "Traditional non-electric clay Injera Mitad vs Electric Injera Mitad",
+      "disposition": "SPLIT_BY_POWER_SOURCE",
+      "rationale": "Electric resistive and induction Injera Mitads belong in CAT-04 (PT-04-000008); non-electric firewood/charcoal clay mitads belong in CAT-12 (Home & Kitchen).",
+      "source_id": "SRC-CAT04-012"
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "version": "2.0.0-draft",
+  "source": "track_B2_E",
+  "rules": [
+    {
+      "validation_rule_id": "VR-0001",
+      "name": "Controlled Brand Reference",
+      "applies_to_attributes": [
+        "ATTR-0001"
+      ],
+      "rule_type": "dictionary_lookup",
+      "parameters": {
+        "dictionary_ref": "common/brands.csv",
+        "allow_unbranded_or_artisan": true,
+        "unbranded_keys": [
+          "generic_unbranded",
+          "artisan_traditional"
+        ]
+      },
+      "executable_check": "value in brands_dict or (value in ['generic_unbranded', 'artisan_traditional'] and brand_exempt_allowed(product_type_id))",
+      "error_message_en": "Brand must reference an approved central brand_id or an eligible unbranded/artisan key.",
+      "error_message_ar": "يجب أن ترتبط العلامة التجارية بمعرف مركزي معتمد أو بوضع غير موثق/حرفي مسموح به.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0002",
+      "name": "Approved Condition Enum",
+      "applies_to_attributes": [
+        "ATTR-0002"
+      ],
+      "rule_type": "enum_strict",
+      "parameters": {
+        "allowed_values": [
+          "new",
+          "used"
+        ],
+        "quarantine_values": [
+          "refurbished",
+          "open_box"
+        ]
+      },
+      "executable_check": "value in ['new', 'used'] (if 'refurbished', route to compliance quarantine; never auto-publish)",
+      "error_message_en": "Condition must be 'new' or 'used'. Refurbished items require governance review.",
+      "error_message_ar": "يجب أن تكون حالة المنتج 'جديد' أو 'مستعمل' فقط.",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "validation_rule_id": "VR-0003",
+      "name": "Central Color Dictionary",
+      "applies_to_attributes": [
+        "ATTR-0003"
+      ],
+      "rule_type": "dictionary_lookup",
+      "parameters": {
+        "dictionary_ref": "common/colors.csv"
+      },
+      "executable_check": "value in colors_dict.canonical_key",
+      "error_message_en": "Color must map to a canonical_key in common/colors.csv.",
+      "error_message_ar": "يجب اختيار اللون من قاموس الألوان المركزي.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0004",
+      "name": "Central Material Multi-Reference",
+      "applies_to_attributes": [
+        "ATTR-0004"
+      ],
+      "rule_type": "dictionary_multi_lookup",
+      "parameters": {
+        "dictionary_ref": "common/materials.csv",
+        "min_items": 1,
+        "max_items": 5
+      },
+      "executable_check": "all(v in materials_dict.canonical_key for v in values) and 1 <= len(values) <= 5",
+      "error_message_en": "Each material must map to common/materials.csv (1 to 5 values).",
+      "error_message_ar": "يجب أن ترتبط الخامات بقاموس الخامات المركزي (من 1 إلى 5 قيم).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0005",
+      "name": "ISO Country of Origin",
+      "applies_to_attributes": [
+        "ATTR-0005"
+      ],
+      "rule_type": "dictionary_lookup",
+      "parameters": {
+        "dictionary_ref": "common/countries.csv",
+        "format": "ISO-3166-1 alpha-2"
+      },
+      "executable_check": "value in countries_dict.iso_code",
+      "error_message_en": "Country of Origin must be a valid ISO-3166-1 code from common/countries.csv.",
+      "error_message_ar": "يجب أن تكون دولة المنشأ رمز دولة معتمداً في قاموس الدول.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0006",
+      "name": "GS1 GTIN Check Digit (GTIN-8/12/13/14)",
+      "applies_to_attributes": [
+        "ATTR-0006"
+      ],
+      "rule_type": "regex_and_checksum",
+      "parameters": {
+        "regex": "^(\\d{8}|\\d{12}|\\d{13}|\\d{14})$",
+        "algorithm": "GS1_MOD10_CHECK_DIGIT",
+        "exempt_if_artisan_or_no_gtin": true
+      },
+      "executable_check": "len(digits) in (8,12,13,14) and ((sum(d * (3 if i % 2 == 0 else 1) for i, d in enumerate(reversed(digits[:-1]))) + digits[-1]) % 10 == 0)",
+      "error_message_en": "GTIN must be 8, 12, 13, or 14 digits with a valid GS1 Mod-10 check digit.",
+      "error_message_ar": "يجب أن يتكون رمز GTIN من 8 أو 12 أو 13 أو 14 رقماً مع رقم تحقق GS1 صحيح.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0007",
+      "name": "Manufacturer Part Number (MPN) Format",
+      "applies_to_attributes": [
+        "ATTR-0007"
+      ],
+      "rule_type": "regex_and_denylist",
+      "parameters": {
+        "regex": "^[A-Za-z0-9][A-Za-z0-9._\\-/]{1,63}$",
+        "forbid_merchant_sku_prefix": true,
+        "preserve_case": true
+      },
+      "executable_check": "regex_match(value) and not equals_merchant_sku(value)",
+      "error_message_en": "MPN must be 2-64 alphanumeric/separator characters and must not duplicate a merchant-internal SKU.",
+      "error_message_ar": "يجب أن يكون الرقم المصنعي MPN صالحاً وألا يخلط برمز التاجر الداخلي.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0008",
+      "name": "ISBN-13 Check Digit (GS1 Bookland)",
+      "applies_to_attributes": [
+        "ATTR-0347"
+      ],
+      "rule_type": "regex_and_checksum",
+      "parameters": {
+        "regex": "^(978|979)\\d{10}$",
+        "algorithm": "ISBN13_MOD10_CHECK_DIGIT"
+      },
+      "executable_check": "digits = normalize_digits(value); len(digits)==13 and digits[:3] in ('978','979') and (sum(int(d)*(1 if i%2==0 else 3) for i,d in enumerate(digits[:12])) + int(digits[12])) % 10 == 0",
+      "error_message_en": "ISBN-13 must start with 978 or 979, have 13 digits, and pass the Mod-10 check digit.",
+      "error_message_ar": "يجب أن يبدأ رقم ISBN-13 بـ 978 أو 979 ويتكون من 13 رقماً برقم تحقق صحيح.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0009",
+      "name": "ISBN-10 Legacy Check Digit",
+      "applies_to_attributes": [
+        "ATTR-0348"
+      ],
+      "rule_type": "regex_and_checksum",
+      "parameters": {
+        "regex": "^\\d{9}[\\dX]$",
+        "algorithm": "ISBN10_MOD11_CHECK_DIGIT"
+      },
+      "executable_check": "sum((10-i)*(10 if c=='X' else int(c)) for i,c in enumerate(chars)) % 11 == 0",
+      "error_message_en": "Legacy ISBN-10 must be 9 digits plus a Mod-11 check character (0-9 or X).",
+      "error_message_ar": "يجب أن يتوافق رقم ISBN-10 مع معادلة التحقق Mod-11.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0010",
+      "name": "Positive Numeric Range (General Measurements)",
+      "applies_to_attributes": [
+        "ATTR-0072",
+        "ATTR-0073",
+        "ATTR-0074",
+        "ATTR-0082",
+        "ATTR-0150",
+        "ATTR-0155",
+        "ATTR-0187",
+        "ATTR-0191"
+      ],
+      "rule_type": "numeric_bounds",
+      "parameters": {
+        "min_exclusive": 0.0,
+        "max_inclusive": 100000.0,
+        "precision": 3,
+        "reject_negative_or_zero": true
+      },
+      "executable_check": "isinstance(val, (int, float)) and 0 < val <= 100000",
+      "error_message_en": "Measurement value must be strictly greater than zero (> 0).",
+      "error_message_ar": "يجب أن تكون قيمة القياس رقماً موجباً أكبر من الصفر.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0011",
+      "name": "Power (W) vs Energy (Wh / mAh) Strict Unit Separation",
+      "applies_to_attributes": [
+        "ATTR-0026",
+        "ATTR-0027",
+        "ATTR-0028",
+        "ATTR-0076",
+        "ATTR-0096"
+      ],
+      "rule_type": "unit_dimension_guard",
+      "parameters": {
+        "power_unit_id": "UOM-003",
+        "energy_unit_id": "UOM-004",
+        "charge_unit_id": "UOM-005",
+        "forbidden_cross_units": {
+          "UOM-003": [
+            "Wh",
+            "mAh"
+          ],
+          "UOM-004": [
+            "W",
+            "mAh"
+          ]
+        },
+        "iata_laptop_battery_max_wh": 100.0
+      },
+      "executable_check": "power_attrs use UOM-003 (W) only; battery energy attrs use UOM-004 (Wh) only; if laptop battery Wh > 100 trigger hazmat review",
+      "error_message_en": "Do not mix electrical power (W) with battery energy (Wh) or charge (mAh).",
+      "error_message_ar": "يُمنع خلط وحدة القدرة الكهربائية (W) مع وحدة الطاقة (Wh) أو السعة (mAh).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0012",
+      "name": "Decimal GB vs Binary GiB Storage/Memory Separation",
+      "applies_to_attributes": [
+        "ATTR-0008",
+        "ATTR-0009"
+      ],
+      "rule_type": "unit_dimension_guard",
+      "parameters": {
+        "decimal_unit_id": "UOM-001",
+        "binary_unit_id": "UOM-002",
+        "forbid_implicit_conversion": true,
+        "min_gb": 1,
+        "max_gb": 64000
+      },
+      "executable_check": "unit_id == 'UOM-001' (GB) or 'UOM-002' (GiB); never silently equate 1 GiB == 1 GB",
+      "error_message_en": "Storage/RAM must explicitly use UOM-001 (GB decimal) or UOM-002 (GiB binary) without mixing.",
+      "error_message_ar": "يجب التمييز الصريح بين الجيجابايت العشرية (GB) والجيبي بايت الثنائية (GiB).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0013",
+      "name": "Ethiopia AC Mains Grid Compatibility (220-240V / 50Hz)",
+      "applies_to_attributes": [
+        "ATTR-0067",
+        "ATTR-0077"
+      ],
+      "rule_type": "electrical_mains_check",
+      "parameters": {
+        "target_voltage_min_v": 220,
+        "target_voltage_max_v": 240,
+        "target_freq_hz": 50,
+        "unit_v": "UOM-006",
+        "unit_hz": "UOM-007"
+      },
+      "executable_check": "(v_min <= 220 and v_max >= 240) and (50 in supported_hz) — block 110V-only / 60Hz-only AC hardware",
+      "error_message_en": "AC-powered hardware must support Ethiopia's 220-240V / 50Hz electrical grid.",
+      "error_message_ar": "يجب أن يدعم الجهاز الكهربائي جهد التشغيل الإثيوبي (220-240 فولت / 50 هرتز).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0014",
+      "name": "Positive 3D Dimensions (L x W x H > 0)",
+      "applies_to_attributes": [
+        "ATTR-0081"
+      ],
+      "rule_type": "structured_numeric_bounds",
+      "parameters": {
+        "required_keys": [
+          "length",
+          "width",
+          "height"
+        ],
+        "min_exclusive": 0.0,
+        "allowed_unit_ids": [
+          "UOM-008",
+          "UOM-009",
+          "UOM-010"
+        ]
+      },
+      "executable_check": "all(obj[k] > 0 for k in ('length','width','height')) and obj['unit_id'] in ('UOM-008','UOM-009','UOM-010')",
+      "error_message_en": "All physical dimensions (length, width, height) must be strictly > 0 with a valid length unit.",
+      "error_message_ar": "يجب أن تكون جميع الأبعاد (الطول والعرض والارتفاع) أكبر من الصفر مع وحدة طول معتمدة.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0015",
+      "name": "No Cartesian Variant Bloat Guard",
+      "applies_to_attributes": [
+        "*"
+      ],
+      "rule_type": "variant_matrix_integrity",
+      "parameters": {
+        "forbid_full_cartesian_auto_generation": true,
+        "require_verified_sku_per_variant": true,
+        "max_unverified_combinations": 0
+      },
+      "executable_check": "len(variants) <= len(verified_merchant_or_oem_skus) and all(v.has_offer_or_mpn for v in variants)",
+      "error_message_en": "Variants cannot be auto-generated as a full Cartesian product; each variant must represent a real buyable configuration.",
+      "error_message_ar": "يُمنع توليد حاصل ضرب ديكارتي غير فعلي للمتغيرات؛ يجب أن يمثل كل متغير خيار شراء حقيقياً.",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "validation_rule_id": "VR-0016",
+      "name": "CPU / GPU / Motherboard Compatibility Key Format",
+      "applies_to_attributes": [
+        "ATTR-0041"
+      ],
+      "rule_type": "normalized_spec_string",
+      "parameters": {
+        "canonical_key_fix": "processor_cpu",
+        "require_brand_series_model": true,
+        "forbid_impossible_brand_cpu_mix": true
+      },
+      "executable_check": "not empty(value) and validate_cpu_family_consistency(brand, value)",
+      "error_message_en": "Processor specification must include valid CPU family and model consistent with the device brand.",
+      "error_message_ar": "يجب أن تتضمن مواصفة المعالج العائلة والموديل الصحيحين المتوافقين مع العلامة التجارية.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0017",
+      "name": "ECA Type Approval Gate (RF & Telecom Hardware)",
+      "applies_to_attributes": [
+        "ATTR-02-023"
+      ],
+      "rule_type": "regulatory_gate",
+      "parameters": {
+        "authority": "Ethiopian Communications Authority (ECA)",
+        "legal_basis": "Proclamation No. 1148/2019",
+        "allowed_publish_states": [
+          "ECA_APPROVED_VERIFIED",
+          "ECA_NOT_APPLICABLE_PASSIVE"
+        ]
+      },
+      "executable_check": "if has_rf_or_telecom_interface: value == 'ECA_APPROVED_VERIFIED'",
+      "error_message_en": "Wireless routers, LTE/5G modems, and access points require ECA Type Approval verification before publishing.",
+      "error_message_ar": "تتطلب أجهزة الشبكات اللاسلكية وأجهزة المودم التحقق من اعتماد النوع من هيئة الاتصالات الإثيوبية (ECA).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0018",
+      "name": "Food-Contact Safety Declaration (CAT-12)",
+      "applies_to_attributes": [
+        "ATTR-12-004"
+      ],
+      "rule_type": "regulatory_gate",
+      "parameters": {
+        "allowed_food_safe_values": [
+          "FOOD_SAFE_VERIFIED",
+          "LEAD_FREE_CERAMIC_CLAIMED",
+          "BPA_FREE_PLASTIC"
+        ],
+        "ornamental_value": "ORNAMENTAL_NOT_FOR_FOOD"
+      },
+      "executable_check": "if category in ['CAT-12-C0001','CAT-12-C0002','CAT-12-C0003','CAT-12-C0004']: value != 'ORNAMENTAL_NOT_FOR_FOOD'",
+      "error_message_en": "Cookware, storage, and tableware must declare food-contact safety; ornamental items belong in Decor (CAT-12-C0007).",
+      "error_message_ar": "يجب التصريح بسلامة ملامسة الغذاء لأواني الطهي والتخزين والمائدة.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0019",
+      "name": "Positive Integer Count (Pieces / Ports / Tiers / Cups)",
+      "applies_to_attributes": [
+        "ATTR-0075",
+        "ATTR-0195",
+        "ATTR-12-008",
+        "ATTR-12-009",
+        "ATTR-12-017"
+      ],
+      "rule_type": "integer_bounds",
+      "parameters": {
+        "min_inclusive": 1,
+        "max_inclusive": 1000
+      },
+      "executable_check": "isinstance(val, int) and 1 <= val <= 1000",
+      "error_message_en": "Count attributes (pieces, ports, tiers, cups) must be a positive integer >= 1.",
+      "error_message_ar": "يجب أن يكون العدد رقماً صحيحاً موجباً (1 فأكثر).",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-0020",
+      "name": "Refresh Rate & Frequency Bounds (Hz)",
+      "applies_to_attributes": [
+        "ATTR-0020",
+        "ATTR-0047"
+      ],
+      "rule_type": "numeric_bounds",
+      "parameters": {
+        "unit_id": "UOM-007",
+        "min_inclusive": 24,
+        "max_inclusive": 600
+      },
+      "executable_check": "unit_id == 'UOM-007' and 24 <= val <= 600",
+      "error_message_en": "Display refresh rate must be between 24 Hz and 600 Hz using UOM-007.",
+      "error_message_ar": "يجب أن يكون معدل تحديث الشاشة بين 24 و600 هرتز.",
+      "status": "PROPOSED"
+    },
+    {
+      "validation_rule_id": "VR-GEN-01",
+      "name": "Legacy Generic Fallback (Deprecated)",
+      "applies_to_attributes": [
+        "380 legacy rows in attribute_definitions.csv"
+      ],
+      "rule_type": "non_empty_type_check_deprecated",
+      "parameters": {
+        "deprecation_target": "Replace with VR-0008..VR-0020+ by data_type and domain"
+      },
+      "executable_check": "value is not None and str(value).strip() != ''",
+      "error_message_en": "Generic non-empty fallback; replace with specific VR-XXXX rule.",
+      "error_message_ar": "قاعدة تحقق عامة مؤقتة؛ يجب استبدالها بقاعدة متخصصة.",
+      "status": "NEEDS_VERIFICATION"
+    }
+  ]
+}

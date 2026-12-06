@@ -1,0 +1,1319 @@
+{
+  "department_id": "CAT-14",
+  "sources": [
+    {
+      "source_id": "SRC-CAT14-001",
+      "title": "Shopify Standard Product Taxonomy: Vehicles & Parts (vp / vp-1)",
+      "publisher": "Shopify (via GitHub, Sellenvo & Norlif Taxonomy Indexes)",
+      "url": "https://sellenvo.com/shopify-product-taxonomy/vehicle-parts-and-accessories/",
+      "secondary_url": "https://norlif.com/shopify-taxonomy/vehicles-parts-vp",
+      "access_date": "2026-12-01",
+      "version": "2026-08 / 2026-11",
+      "scope": "Shopify Vehicle Parts & Accessories (vp-1): Motor Vehicle Parts, Motor Vehicle Electronics, Vehicle Maintenance/Care/Decor, Vehicle Safety & Security, Vehicle Storage & Cargo, EV Parts & Accessories; Manufacturer Type (Genuine, OEM, Aftermarket), Vehicle Type, Application Area",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines core automotive parts & accessories sub-branches and canonical part provenance values (Genuine, OEM, Aftermarket, Third-party)."
+    },
+    {
+      "source_id": "SRC-CAT14-002",
+      "title": "Google Product Taxonomy: Vehicles & Parts (ID 888) & Vehicle Parts & Accessories (ID 5613)",
+      "publisher": "Google Merchant Center (via WISEPIM & GitHub Gist Taxonomy Dump)",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/888-vehicles-parts",
+      "secondary_url": "https://gist.github.com/rvanbruggen/adaac7415eb42912e950",
+      "access_date": "2026-12-01",
+      "version": "2021-09-21",
+      "scope": "Google IDs 888 (Vehicles & Parts), 5613 (Vehicle Parts & Accessories), 899 (Motor Vehicle Parts), 8526 (Motor Vehicle Electronics), 913 (Vehicle Maintenance, Care & Decor), 8301 (Vehicle Safety & Security), 8237 (Vehicle Storage & Cargo), 6090 (Automotive Rims & Wheels), 6088 (Motorcycle Rims & Wheels)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Maps 229 automotive taxonomy nodes separating Motor Vehicle Parts (899), Motor Vehicle Electronics (8526), Safety & Security (8301), and Storage & Cargo (8237)."
+    },
+    {
+      "source_id": "SRC-CAT14-003",
+      "title": "GS1 Global Product Classification (GPC) Segment 77000000 (Automotive)",
+      "publisher": "GS1 / Open Product Data",
+      "url": "https://product.okfn.org/gs1-product-classification/index.html",
+      "access_date": "2026-12-01",
+      "version": "GPC",
+      "scope": "GS1 Segment 77000000 (Automotive) separated from 87000000 (Fuels) and 88000000 (Lubricants)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms structural separation of Automotive hardware (77000000) from Fuels (87000000) and Lubricants (88000000), aligning with Mutaz EX-05 and EX-13 exclusions."
+    },
+    {
+      "source_id": "SRC-CAT14-004",
+      "title": "eBay Motors Parts Compatibility & Fitment Best Practices",
+      "publisher": "eBay Motors",
+      "url": "https://pages.ebay.com/motors/compatibility/bestPractices.html",
+      "secondary_url": "https://pages.ebay.com/motors/compatibility/SellerTools/eBaySellerTools.html",
+      "access_date": "2026-12-01",
+      "version": "Live reference 2026",
+      "scope": "Year/Make/Model/Engine/Trim structured fitment tables, single-product-to-multi-vehicle compatibility mapping (up to 3,000 compatible vehicles per listing), Car & Truck vs Motorcycle fitment",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes industry-standard vehicle fitment modeling: one Master Part linked to a structured list of compatible Year/Make/Model/Trim/Engine records rather than duplicating listings per vehicle."
+    },
+    {
+      "source_id": "SRC-CAT14-005",
+      "title": "MOENCO Ethiopia Official Genuine Toyota & Suzuki Parts Catalog & Fitment Process",
+      "publisher": "MOENCO Ethiopia (Motor & Engineering Company of Ethiopia)",
+      "url": "https://www.moencoethiopia.com/parts/",
+      "access_date": "2026-12-01",
+      "version": "Live catalog 2026",
+      "scope": "Ethiopia's authorized Toyota and Suzuki parts network (Addis Ababa Mexico/Gofa + 17 regional dealers); chassis/VIN + model-based genuine part number lookup",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Toyota and Suzuki dominance in Ethiopia and highlights VIN/chassis-number + OEM part number verification as the gold standard for preventing wrong-part returns."
+    },
+    {
+      "source_id": "SRC-CAT14-006",
+      "title": "Jiji Ethiopia Vehicle Parts & Accessories (General, Bole, Toyota, Suzuki)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/car-parts-and-accessories",
+      "secondary_url": "https://jiji.com.et/bole/car-parts-and-accessories",
+      "access_date": "2026-12-01",
+      "version": "Live marketplace observation 2026-12-01",
+      "scope": "3,178+ Ethiopian listings covering tires (195/60R15 Triangle), OBD-II scanners (ELM327, Thinkdiag Thinkcar), Android multimedia stereos, tire inflators, seat covers, steering wheel covers, waterproof car covers, window shades, GPS trackers, BYD EV chargers, plus excluded oils/coolants/wipes/airbags",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Captures real Ethiopian automotive SKU demand, local Amharic terms, and recurring policy hazards (airbags, transmission fluids, coolants, free installation offers)."
+    },
+    {
+      "source_id": "SRC-CAT14-007",
+      "title": "Jiji Ethiopia Toyota & Suzuki Spare Parts Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/car-parts-and-accessories/toyota",
+      "secondary_url": "https://jiji.com.et/car-parts-and-accessories/suzuki",
+      "access_date": "2026-12-01",
+      "version": "Live marketplace observation 2026-12-01",
+      "scope": "High-demand Ethiopian vehicle models: Toyota (Corolla, Vitz/Yaris, Hilux/Revo, Land Cruiser/V8, RAV4, HiAce, bZ4X, Carina, Starlet, DX), Suzuki (Dzire, Swift, Every, Eeco, Vitara), Hyundai (i10), BYD (E2), Changan; real OEM part numbers (e.g., 13753-54260) and Amharic part names",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Verifies top vehicle makes/models in Ethiopia and authentic local Amharic spare-part vocabulary (የፊት መብራት, የፊት ኮፈን, የፊት ፓራወልት, ፈረፋንጎ, ራድአተር, ፍርስሆን ሸራ)."
+    },
+    {
+      "source_id": "SRC-CAT14-008",
+      "title": "Jiji Ethiopia Car Dash Cameras & Motorcycle Helmets Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/12-car-dash-camera",
+      "secondary_url": "https://jiji.com.et/12-motorcycle-helmets",
+      "access_date": "2026-12-01",
+      "version": "Live marketplace observation 2026-12-01",
+      "scope": "Dashcam brands/types (70mai M310, Pelsee, Calus dual/3-lens 1296p DVR) and motorcycle helmets in Addis Ababa/Ethiopia",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms active dashcam and motorcycle helmet segments in Ethiopia."
+    },
+    {
+      "source_id": "SRC-CAT14-009",
+      "title": "ISO 4000-1 Metric Tire Size Designation Standard",
+      "publisher": "ISO / Wikipedia Tire Code Reference",
+      "url": "https://en.wikipedia.org/wiki/Tire_code",
+      "secondary_url": "https://cdn.standards.iteh.ai/samples/9670/b81444fa220a4462b4204f27f82fdcbd/ISO-4000-1-1994.pdf",
+      "access_date": "2026-12-01",
+      "version": "ISO 4000-1",
+      "scope": "Standardized tire specification structure: vehicle class (P/LT/C/M/C), section width (mm), aspect ratio (%), construction (R/B/D), rim diameter (inches), load index (LI), and speed rating symbol",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines exact dimensional and load/speed notation required to prevent tire fitment errors."
+    },
+    {
+      "source_id": "SRC-CAT14-010",
+      "title": "Ethiopia CoC / PVoC Mandatory Conformity for Automotive Products & IES 2025 Catalogue",
+      "publisher": "Institute of Ethiopian Standards (IES) / Sanyog Conformity",
+      "url": "https://www.sanyogconformity.com/blog/ethiopia-coc/",
+      "secondary_url": "https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf",
+      "access_date": "2026-12-01",
+      "version": "2025-2026",
+      "scope": "Mandatory Ethiopia CoC / PVoC for imported vehicle tyres and high-wear brake linings (safety-critical road components)",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms vehicle tyres and brake linings are regulated under Ethiopia's mandatory CoC/PVoC programme for road safety."
+    },
+    {
+      "source_id": "SRC-CAT14-011",
+      "title": "Mutaz Marketplace Approved Baseline Requirements (ADR-0002 to ADR-0006)",
+      "publisher": "Mutaz Project Internal Governance (Attached Marketing_AI_Research_Kit.zip)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+      "access_date": "2026-12-01",
+      "version": "main commit 86daa2e6192f9683beae770151e75e376547ae4e",
+      "scope": "CAT-14 approved filters ONLY (Car Make, Model, Model Year); strict exclusions EX-05, EX-06, EX-09, EX-12, EX-13; 2 primary levels + optional L3 (no L4); AR/AM/EN; ETB/USD",
+      "status": "APPROVED_BASELINE",
+      "evidence_summary": "Binding governance baseline for CAT-14 scope, filters, and exclusions."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-14",
+      "parent_id": null,
+      "level": 1,
+      "labels": {
+        "ar": "السيارات وملحقاتها",
+        "am": "የመኪና መለዋወጫዎች እና ተጨማሪ ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Automotive"
+      },
+      "definition": "Physical mechanical, electrical, lighting, wheel/tire, interior, exterior, and motorcycle spare parts and accessories for passenger cars, SUVs, light commercial vehicles, EVs, and motorcycles.",
+      "inclusions": [
+        "Dry mechanical & electrical spare parts (brake pads, rotors, dry air/oil/cabin filters, spark plugs, belts, headlights/bulbs, wipers, mirrors, body panels)",
+        "Tires and wheel rims (car, SUV, light truck, motorcycle)",
+        "Car electronics & diagnostic tools (car stereos/head units, dashcams, backup cameras, OBD-II scanners, 12V tire inflators, GPS trackers hardware only)",
+        "Interior & exterior accessories (seat covers, floor mats, sunshades, car covers, roof racks, cargo nets)",
+        "Motorcycle spare parts and protective riding helmets"
+      ],
+      "exclusions": [
+        "Motor oils, transmission fluids, brake fluids, coolants, and antifreeze (EX-05)",
+        "Car wash shampoos, chemical waxes, polishes, dashboard chemical wipes, and liquid air fresheners (EX-06)",
+        "Automotive paints, primers, spray cans, glues, and adhesives (EX-09)",
+        "Auto repair, installation, GPS fitting, and tire mounting services (EX-12)",
+        "Loose acid car starter batteries, pyrotechnic airbag modules, pressurized aerosol cans, and fuel canisters (EX-13)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify Product Taxonomy", "version": "2026-08", "external_id": "vp-1", "external_path": "Vehicles & Parts > Vehicle Parts & Accessories", "match_type": "narrower", "rationale": "Excludes whole vehicles (vp-2), liquids, chemicals, and hazardous batteries/airbags."},
+        {"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "5613", "external_path": "Vehicles & Parts > Vehicle Parts & Accessories", "match_type": "narrower", "rationale": "Focuses on compliant dry physical parts and accessories."},
+        {"system": "GS1 GPC", "version": "GPC", "external_id": "77000000", "external_path": "Automotive", "match_type": "exact", "rationale": "Matches GS1 Automotive hardware while excluding Fuels (87000000) and Lubricants (88000000)."}
+      ],
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-002", "SRC-CAT14-003", "SRC-CAT14-011"]
+    },
+    {
+      "category_id": "CAT-14-C0001",
+      "parent_id": "CAT-14",
+      "level": 2,
+      "labels": {
+        "ar": "قطع غيار السيارات",
+        "am": "የመኪና መለዋወጫ ዕቃዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Vehicle Spare Parts"
+      },
+      "definition": "Dry mechanical, braking, filtration, ignition, lighting, wiper, mirror, and exterior body replacement parts for vehicles.",
+      "inclusions": ["Brake pads, shoes & discs", "Dry air, oil, fuel & cabin filters", "Spark plugs & ignition coils", "Drive/timing belts & hoses", "Headlights, tail lights & bulbs", "Wiper blades, side mirrors & body panels"],
+      "exclusions": ["Liquid brake fluid, engine oil, and coolants (EX-05)", "Pyrotechnic airbags and loose lead-acid starter batteries (EX-13)", "Car paints and body-filler adhesives (EX-09)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts", "match_type": "narrower", "rationale": "Excludes hazardous/liquid maintenance components."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-002", "SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "category_id": "CAT-14-S0001",
+      "parent_id": "CAT-14-C0001",
+      "level": 3,
+      "labels": {"ar": "أنظمة الفرامل", "am": "የፍሬን መለዋወጫዎች", "am_review_status": "needs_native_review", "en": "Brakes & Friction Parts"},
+      "definition": "Brake pads, brake shoes, and brake discs/rotors.",
+      "inclusions": ["Front and rear brake pad sets", "Brake shoes", "Brake rotors/discs"],
+      "exclusions": ["Brake fluid (EX-05)", "Pressurized brake cleaner sprays (EX-06/EX-13)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Motor Vehicle Parts > Motor Vehicle Braking", "match_type": "narrower", "rationale": "Safety-critical CoC-regulated segment in Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-010"]
+    },
+    {
+      "category_id": "CAT-14-S0002",
+      "parent_id": "CAT-14-C0001",
+      "level": 3,
+      "labels": {"ar": "الفلاتر الجافة وشمعات الإشعال والسيور", "am": "ፊልተሮች፣ ስፓርክ ፕላጎች እና ቤልቶች", "am_review_status": "needs_native_review", "en": "Filters, Ignition & Belts"},
+      "definition": "Dry engine air filters, spin-on/cartridge oil filters, cabin air filters, spark plugs, ignition coils, and serpentine/timing belts.",
+      "inclusions": ["Dry air, oil, fuel, and cabin filters", "Spark plugs and ignition coils", "Serpentine, alternator, and timing belts"],
+      "exclusions": ["Pre-oiled liquid filter oil kits (EX-05)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Motor Vehicle Parts > Motor Vehicle Engine Parts", "match_type": "narrower", "rationale": "High-frequency routine maintenance dry parts."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "category_id": "CAT-14-S0003",
+      "parent_id": "CAT-14-C0001",
+      "level": 3,
+      "labels": {"ar": "المصابيح والإنارة والمساحات", "am": "የመኪና መብራቶች እና የመስታወት መጥረጊያዎች", "am_review_status": "needs_native_review", "en": "Lighting, Bulbs & Wipers"},
+      "definition": "Headlight assemblies, tail lamps, fog lights, automotive LED/halogen bulbs, and windshield wiper blades.",
+      "inclusions": ["Headlights and tail lamps", "H4/H7/H11 LED and halogen bulbs", "Windshield and rear wiper blades"],
+      "exclusions": ["Windshield washer fluid (EX-05/EX-06)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Motor Vehicle Parts > Motor Vehicle Lighting", "match_type": "narrower", "rationale": "Top-volume Jiji Ethiopia category."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-007"]
+    },
+    {
+      "category_id": "CAT-14-S0004",
+      "parent_id": "CAT-14-C0001",
+      "level": 3,
+      "labels": {"ar": "قطع الهيكل والمرايا", "am": "የመኪና አካል እና መስታወቶች", "am_review_status": "needs_native_review", "en": "Body Parts & Mirrors"},
+      "definition": "Side mirrors, bumpers, fenders, hoods, grilles, door handles, and dry cooling/clutch mechanical hardware.",
+      "inclusions": ["Side-view mirrors", "Front/rear bumpers, fenders, hoods, grilles", "Radiators (dry hardware) and clutch kits"],
+      "exclusions": ["Car paint, primers, and body-filler adhesives (EX-09)", "Airbag modules (EX-13)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Motor Vehicle Parts > Motor Vehicle Frame & Body Parts", "match_type": "narrower", "rationale": "Major replacement segment for Toyota/Suzuki in Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "category_id": "CAT-14-C0002",
+      "parent_id": "CAT-14",
+      "level": 2,
+      "labels": {
+        "ar": "الإطارات والجنوط",
+        "am": "ጎማዎች እና ሪሞች",
+        "am_review_status": "needs_native_review",
+        "en": "Tires & Wheels"
+      },
+      "definition": "Pneumatic vehicle tires and steel/alloy wheel rims.",
+      "inclusions": ["Passenger car, SUV, 4x4, light truck, and motorcycle tires", "Alloy and steel wheel rims", "Wheel lug nuts and hubcaps"],
+      "exclusions": ["Pressurized aerosol tire-sealant/fix-a-flat cans (EX-13)", "Tire mounting, alignment, and balancing services (EX-12)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "6090;6088", "external_path": "Motor Vehicle Parts > Motor Vehicle Wheel Systems", "match_type": "exact", "rationale": "Maps directly to Google Wheel Systems."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-006", "SRC-CAT14-009", "SRC-CAT14-010"]
+    },
+    {
+      "category_id": "CAT-14-S0005",
+      "parent_id": "CAT-14-C0002",
+      "level": 3,
+      "labels": {"ar": "إطارات السيارات والدراجات", "am": "የመኪና እና ሞተርሳይክል ጎማዎች", "am_review_status": "needs_native_review", "en": "Vehicle & Motorcycle Tires"},
+      "definition": "ISO-metric sized tires specified by width, aspect ratio, rim diameter, load index, and speed rating.",
+      "inclusions": ["Highway/all-season, all-terrain (A/T), mud-terrain (M/T), commercial C-rated, and motorcycle tires"],
+      "exclusions": ["Aerosol tire sealants (EX-13)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899", "external_path": "Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Tires", "match_type": "exact", "rationale": "Regulated under Ethiopia CoC."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-009", "SRC-CAT14-010"]
+    },
+    {
+      "category_id": "CAT-14-S0006",
+      "parent_id": "CAT-14-C0002",
+      "level": 3,
+      "labels": {"ar": "الجنوط والويلات", "am": "ሪሞች (Alloy & Steel Wheels)", "am_review_status": "needs_native_review", "en": "Wheel Rims"},
+      "definition": "Aluminum alloy and steel wheel rims specified by diameter, width, PCD bolt pattern, center bore, and offset (ET).",
+      "inclusions": ["Alloy rims", "Steel rims", "Wheel center caps and lug nuts"],
+      "exclusions": ["Wheel balancing services (EX-12)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "6090", "external_path": "Motor Vehicle Wheel Systems > Motor Vehicle Rims & Wheels", "match_type": "exact", "rationale": "Direct match."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-C0003",
+      "parent_id": "CAT-14",
+      "level": 2,
+      "labels": {
+        "ar": "إلكترونيات السيارات وأجهزة التشخيص",
+        "am": "የመኪና ኤሌክትሮኒክስ እና መመርመሪያዎች",
+        "am_review_status": "needs_native_review",
+        "en": "Car Electronics & Diagnostics"
+      },
+      "definition": "In-vehicle 12V/24V electronic entertainment, safety camera, diagnostic, GPS hardware, and tire-inflation devices.",
+      "inclusions": ["Android/DIN car stereos and multimedia head units", "Dashcams and backup/reverse cameras", "OBD-II Bluetooth/wired diagnostic scanners", "12V portable electric tire inflators/compressors", "GPS tracker hardware (hardware only, no subscription/installation)"],
+      "exclusions": ["SIM/GPS recurring tracking subscriptions and installation labor (EX-12)", "Loose lead-acid car batteries (EX-13)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "8526", "external_path": "Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Electronics", "match_type": "exact", "rationale": "Direct match to Google 8526."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-002", "SRC-CAT14-006", "SRC-CAT14-008"]
+    },
+    {
+      "category_id": "CAT-14-S0007",
+      "parent_id": "CAT-14-C0003",
+      "level": 3,
+      "labels": {"ar": "شاشات ومسجلات السيارات", "am": "የመኪና ኦዲዮ እና ስክሪኖች", "am_review_status": "needs_native_review", "en": "Car Stereos & Multimedia Players"},
+      "definition": "Single-DIN, Double-DIN, and vehicle-specific Android/CarPlay head units and car speakers.",
+      "inclusions": ["Android car multimedia players", "Single/Double DIN receivers", "Car speakers and FM transmitters"],
+      "exclusions": ["Home audio/soundbars (CAT-03)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "8526", "external_path": "Motor Vehicle Electronics > Car Audio", "match_type": "narrower", "rationale": "Distinct 12V DIN fitment."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-S0008",
+      "parent_id": "CAT-14-C0003",
+      "level": 3,
+      "labels": {"ar": "كاميرات السيارات (داش كام والرجوع للخلف)", "am": "የመኪና ዳሽ ካም እና የኋላ ካሜራዎች", "am_review_status": "needs_native_review", "en": "Dashcams & Backup Cameras"},
+      "definition": "Front, dual, and 3-channel dashboard DVR cameras and rear-view parking cameras.",
+      "inclusions": ["1080p/2K/4K dashcams", "Backup/reverse parking cameras", "Parking sensor kits (hardware only)"],
+      "exclusions": ["Home CCTV and action cameras (CAT-03)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "8526", "external_path": "Motor Vehicle Electronics > Vehicle Video", "match_type": "narrower", "rationale": "Active Jiji Ethiopia category."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-008"]
+    },
+    {
+      "category_id": "CAT-14-S0009",
+      "parent_id": "CAT-14-C0003",
+      "level": 3,
+      "labels": {"ar": "أجهزة فحص الأعطال ومنفاخ الإطارات", "am": "OBD-II መመርመሪያዎች እና የጎማ ንፋስ መሙያዎች", "am_review_status": "needs_native_review", "en": "OBD-II Scanners, Tire Inflators & EV/Car Chargers"},
+      "definition": "OBD-II diagnostic code readers, 12V portable air compressors/tire inflators, and portable EV/12V vehicle chargers (hardware only).",
+      "inclusions": ["ELM327 and pro OBD-II scanners", "12V portable tire inflators with gauge", "Portable EV charging cables/chargers (e.g., Type 2/GB/T for Ethiopia EVs)"],
+      "exclusions": ["Paid diagnostic software subscriptions (EX-12)", "Workshop heavy-duty hydraulic lifts (CAT-13)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "8526", "external_path": "Motor Vehicle Electronics", "match_type": "narrower", "rationale": "Covers diagnostics, inflators, and EV charging hardware observed on Jiji Ethiopia."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-C0004",
+      "parent_id": "CAT-14",
+      "level": 2,
+      "labels": {
+        "ar": "ملحقات السيارة الداخلية والخارجية",
+        "am": "የመኪና ውስጣዊ እና ውጫዊ ጌጦች",
+        "am_review_status": "needs_native_review",
+        "en": "Interior & Exterior Accessories"
+      },
+      "definition": "Non-chemical interior protection, comfort, exterior protection, and roof/cargo carrying accessories.",
+      "inclusions": ["Seat covers, floor mats, steering wheel covers, windshield sunshades, phone mounts", "Waterproof car body covers, roof racks, crossbars, cargo straps, mud flaps"],
+      "exclusions": ["Liquid/spray air fresheners, waxes, polishes, and chemical cleaning wipes (EX-06)", "Touch-up paints and stickers with hazardous solvents (EX-09)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "913;8237", "external_path": "Vehicle Maintenance, Care & Decor (913) + Vehicle Storage & Cargo (8237)", "match_type": "narrower", "rationale": "Strictly physical dry accessories only."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-002", "SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-S0010",
+      "parent_id": "CAT-14-C0004",
+      "level": 3,
+      "labels": {"ar": "الملحقات الداخلية", "am": "የመኪና ውስጣዊ መለዋወጫዎች", "am_review_status": "needs_native_review", "en": "Interior Accessories"},
+      "definition": "Vehicle-specific and universal seat covers, rubber/3D floor mats, steering wheel covers, sunshades, and seat organizers.",
+      "inclusions": ["Seat covers", "Floor and trunk mats", "Steering wheel covers", "Windshield/window sunshades", "Headrest cushions"],
+      "exclusions": ["Chemical air fresheners and dashboard protectant wipes (EX-06)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "913", "external_path": "Vehicle Maintenance, Care & Decor", "match_type": "narrower", "rationale": "High-volume Ethiopian interior accessories."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-S0011",
+      "parent_id": "CAT-14-C0004",
+      "level": 3,
+      "labels": {"ar": "الملحقات الخارجية وحوامل الأمتعة", "am": "የመኪና ውጫዊ ሽፋኖች እና የጣሪያ መሸከሚያዎች", "am_review_status": "needs_native_review", "en": "Exterior Accessories & Roof Cargo"},
+      "definition": "Waterproof anti-UV car covers, roof racks, crossbars, mud flaps, and cargo tie-down belts.",
+      "inclusions": ["Waterproof car body covers", "Roof racks and crossbars", "Cargo ratchet straps/belts", "Window rain visors"],
+      "exclusions": ["Liquid car wash soaps and chemical waxes (EX-06)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "8237", "external_path": "Vehicle Storage & Cargo", "match_type": "broader", "rationale": "Includes car covers and exterior protection."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-006"]
+    },
+    {
+      "category_id": "CAT-14-C0005",
+      "parent_id": "CAT-14",
+      "level": 2,
+      "labels": {
+        "ar": "قطع غيار الدراجات النارية وخوذات القيادة",
+        "am": "የሞተርሳይክል መለዋወጫዎች እና ሄልሜቶች",
+        "am_review_status": "needs_native_review",
+        "en": "Motorcycle Parts & Helmets"
+      },
+      "definition": "Dry mechanical spare parts for motorcycles/three-wheelers (Bajaj/TVS) and DOT/ECE-certified motorcycle riding helmets.",
+      "inclusions": ["Motorcycle brake shoes/pads, chains, sprockets, spark plugs, mirrors, headlights", "Full-face, modular, and open-face motorcycle helmets"],
+      "exclusions": ["2T/4T engine oils and chain lubricant sprays (EX-05/EX-13)", "Motorcycle acid batteries (EX-13)", "Bicycle helmets (CAT-15)"],
+      "external_mappings": [{"system": "Google Product Taxonomy", "version": "2021-09-21", "external_id": "899;8301", "external_path": "Motor Vehicle Parts + Vehicle Safety & Security", "match_type": "narrower", "rationale": "Dedicated branch for Ethiopia's motorcycle/Bajaj rider segment."}],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-004", "SRC-CAT14-008"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-14-000001",
+      "primary_category_id": "CAT-14-S0001",
+      "labels": {"ar": "فحمات وأقراص فرامل", "am": "የፍሬን ፓድ እና ዲስክ", "am_review_status": "needs_native_review", "en": "Brake Pads, Shoes & Rotors"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-009", "ATTR-14-010", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-010"]
+    },
+    {
+      "product_type_id": "PT-14-000002",
+      "primary_category_id": "CAT-14-S0002",
+      "labels": {"ar": "فلتر سيارة جاف (هواء/زيت/مقصورة)", "am": "ደረቅ የመኪና ፊልተር", "am_review_status": "needs_native_review", "en": "Dry Automotive Filter (Air / Oil / Cabin / Fuel)"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-010", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000003",
+      "primary_category_id": "CAT-14-S0002",
+      "labels": {"ar": "شمعة إشعال أو كويل", "am": "ስፓርክ ፕላግ / ኢግኒሽን ኮይል", "am_review_status": "needs_native_review", "en": "Spark Plug & Ignition Coil"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-010", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000004",
+      "primary_category_id": "CAT-14-S0002",
+      "labels": {"ar": "سير محرك أو سير تايمنج", "am": "የሞተር ቤልት (Serpentine/Timing)", "am_review_status": "needs_native_review", "en": "Drive Belt & Timing Belt"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-010", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-005"]
+    },
+    {
+      "product_type_id": "PT-14-000005",
+      "primary_category_id": "CAT-14-S0003",
+      "labels": {"ar": "مصباح أو لمبة سيارة", "am": "የመኪና መብራት / አምፖል", "am_review_status": "needs_native_review", "en": "Headlight, Tail Light & Automotive Bulb"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-009", "ATTR-14-018", "ATTR-14-019", "ATTR-14-020"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000006",
+      "primary_category_id": "CAT-14-S0003",
+      "labels": {"ar": "مساحات زجاج السيارة", "am": "የመስታወት መጥረጊያ (Wiper Blade)", "am_review_status": "needs_native_review", "en": "Windshield Wiper Blade"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-009", "ATTR-14-021", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000007",
+      "primary_category_id": "CAT-14-S0004",
+      "labels": {"ar": "مرآة جانبية أو قطعة هيكل سيارة", "am": "የመኪና ጎን መስታወት / የአካል ክፍል", "am_review_status": "needs_native_review", "en": "Side Mirror & Exterior Body Part"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-009", "ATTR-14-024", "ATTR-14-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000008",
+      "primary_category_id": "CAT-14-S0004",
+      "labels": {"ar": "قطع ميكانيكية للمحرك والتبريد والكلتش", "am": "የሞተር፣ ራድአተር እና ክላች መለዋወጫ", "am_review_status": "needs_native_review", "en": "Dry Engine, Cooling & Drivetrain Part"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-005", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-010"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000009",
+      "primary_category_id": "CAT-14-S0005",
+      "labels": {"ar": "إطار مركبة", "am": "የመኪና ጎማ", "am_review_status": "needs_native_review", "en": "Automotive / Motorcycle Tire"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-011", "ATTR-14-012", "ATTR-14-013", "ATTR-14-014", "ATTR-14-015", "ATTR-14-016", "ATTR-14-026"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-009", "SRC-CAT14-010"]
+    },
+    {
+      "product_type_id": "PT-14-000010",
+      "primary_category_id": "CAT-14-S0006",
+      "labels": {"ar": "جنط سيارة (ألمنيوم/حديد)", "am": "የመኪና ሪም", "am_review_status": "needs_native_review", "en": "Automotive Wheel Rim"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-013", "ATTR-14-017", "ATTR-14-024", "ATTR-14-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-002", "SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000011",
+      "primary_category_id": "CAT-14-S0007",
+      "labels": {"ar": "مسجل أو شاشة وسائط للسيارة", "am": "የመኪና ስቴሪዮ / አንድሮይድ ስክሪን", "am_review_status": "needs_native_review", "en": "Car Stereo & Android Head Unit"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-010", "ATTR-14-019", "ATTR-14-022", "ATTR-14-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000012",
+      "primary_category_id": "CAT-14-S0008",
+      "labels": {"ar": "كاميرا سيارة (داش كام / رجوع للخلف)", "am": "የመኪና ዳሽ ካም / የኋላ ካሜራ", "am_review_status": "needs_native_review", "en": "Car Dashcam & Backup Camera"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-010", "ATTR-14-019", "ATTR-14-022", "ATTR-14-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-008"]
+    },
+    {
+      "product_type_id": "PT-14-000013",
+      "primary_category_id": "CAT-14-S0009",
+      "labels": {"ar": "جهاز فحص أعطال OBD-II", "am": "OBD-II የመኪና መመርመሪያ", "am_review_status": "needs_native_review", "en": "OBD-II Diagnostic Scanner"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-006", "ATTR-14-010", "ATTR-14-019", "ATTR-14-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000014",
+      "primary_category_id": "CAT-14-S0009",
+      "labels": {"ar": "منفاخ إطارات كهربائي 12 فولت", "am": "የመኪና ጎማ ንፋስ መሙያ", "am_review_status": "needs_native_review", "en": "12V Portable Tire Inflator / Compressor"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-006", "ATTR-14-010", "ATTR-14-019", "ATTR-14-020", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000015",
+      "primary_category_id": "CAT-14-S0010",
+      "labels": {"ar": "تلبيسة مقاعد أو دواسات أرضية للسيارة", "am": "የመኪና ወንበር ልብስ እና የወለል ምንጣፍ", "am_review_status": "needs_native_review", "en": "Car Seat Cover & Floor Mat Set"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-010", "ATTR-14-024", "ATTR-14-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "product_type_id": "PT-14-000016",
+      "primary_category_id": "CAT-14-S0011",
+      "labels": {"ar": "غطاء سيارة أو مظلة شمس أو حامل سقف", "am": "የመኪና ሽፋን / የፀሐይ መከላከያ / የጣሪያ መሸከሚያ", "am_review_status": "needs_native_review", "en": "Car Body Cover, Sunshade & Roof Rack"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-006", "ATTR-14-010", "ATTR-14-024", "ATTR-14-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-007"]
+    },
+    {
+      "product_type_id": "PT-14-000017",
+      "primary_category_id": "CAT-14-C0005",
+      "labels": {"ar": "قطعة غيار دراجة نارية", "am": "የሞተርሳይክል መለዋወጫ", "am_review_status": "needs_native_review", "en": "Motorcycle Spare Part"},
+      "fitment_required": true,
+      "key_attributes": ["ATTR-14-001", "ATTR-14-002", "ATTR-14-003", "ATTR-14-004", "ATTR-14-006", "ATTR-14-007", "ATTR-14-008", "ATTR-14-010", "ATTR-14-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-004"]
+    },
+    {
+      "product_type_id": "PT-14-000018",
+      "primary_category_id": "CAT-14-C0005",
+      "labels": {"ar": "خوذة دراجة نارية", "am": "የሞተርሳይክል ሄልሜት", "am_review_status": "needs_native_review", "en": "Motorcycle Helmet"},
+      "fitment_required": false,
+      "key_attributes": ["ATTR-14-006", "ATTR-14-024", "ATTR-14-025", "ATTR-14-027", "ATTR-14-028"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT14-008"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-14-001",
+      "canonical_key": "compatible_vehicle_make",
+      "group": "fitment",
+      "labels": {"ar": "ماركة السيارة", "am": "የመኪና ብራንድ", "am_review_status": "needs_native_review", "en": "Car / Vehicle Make"},
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "fitment_type != 'Universal'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-14-MAKE",
+      "example_values": ["Toyota", "Suzuki", "Hyundai", "BYD", "Isuzu", "Nissan", "Mitsubishi", "Volkswagen", "Bajaj", "TVS"],
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-005", "SRC-CAT14-007", "SRC-CAT14-011"]
+    },
+    {
+      "attribute_id": "ATTR-14-002",
+      "canonical_key": "compatible_vehicle_model",
+      "group": "fitment",
+      "labels": {"ar": "الموديل", "am": "የመኪና ሞዴል", "am_review_status": "needs_native_review", "en": "Vehicle Model"},
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "fitment_type != 'Universal'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-14-MODEL",
+      "notes": "Dependent filter under compatible_vehicle_make (ATTR-14-001).",
+      "example_values": ["Corolla", "Vitz / Yaris", "Hilux / Revo", "Land Cruiser", "RAV4", "HiAce", "bZ4X", "Dzire", "Swift", "Every", "Tucson", "i10", "E2"],
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-007", "SRC-CAT14-011"]
+    },
+    {
+      "attribute_id": "ATTR-14-003",
+      "canonical_key": "compatible_model_year_range",
+      "group": "fitment",
+      "labels": {"ar": "سنة الصنع", "am": "የተመረተበት ዓመት", "am_review_status": "needs_native_review", "en": "Model Year"},
+      "data_type": "range",
+      "unit_id": "UNIT-YEAR",
+      "requiredness": "conditional",
+      "required_if": "fitment_type != 'Universal'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-14-YEAR",
+      "notes": "Stored as Gregorian year range (start_year..end_year) for exact fitment lookup.",
+      "example_values": ["2005-2019", "2018-2021", "2022-2025"],
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-007", "SRC-CAT14-011"]
+    },
+    {
+      "attribute_id": "ATTR-14-004",
+      "canonical_key": "compatible_engine_or_trim",
+      "group": "fitment",
+      "labels": {"ar": "المحرك / الفئة", "am": "ሞተር / ትሪም", "am_review_status": "needs_native_review", "en": "Engine / Trim Specification"},
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1.3L 2NZ-FE", "1.2L K12M", "2.4L 2GD-FTV D-4D", "EV Electric"],
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-007"]
+    },
+    {
+      "attribute_id": "ATTR-14-005",
+      "canonical_key": "chassis_or_vin_code_prefix",
+      "group": "fitment",
+      "labels": {"ar": "رمز الشاصي / الكود المرجعي", "am": "የቻሲስ ኮድ", "am_review_status": "needs_native_review", "en": "Chassis / Platform Code"},
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["NZE121", "NCP90", "GUN125", "VDJ200"],
+      "source_ids": ["SRC-CAT14-005"]
+    },
+    {
+      "attribute_id": "ATTR-14-006",
+      "canonical_key": "vehicle_category_type",
+      "group": "fitment",
+      "labels": {"ar": "فئة المركبة", "am": "የተሽከርካሪ ዓይነት", "am_review_status": "needs_native_review", "en": "Vehicle Category Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Passenger Car", "SUV / 4x4", "Pickup / Light Truck", "Minibus / Van", "Electric Vehicle (EV)", "Motorcycle / Three-Wheeler"],
+      "source_ids": ["SRC-CAT14-001"]
+    },
+    {
+      "attribute_id": "ATTR-14-007",
+      "canonical_key": "part_provenance_grade",
+      "group": "identification",
+      "labels": {"ar": "فئة القطعة (أصلي/بديل)", "am": "የመለዋወጫ ደረጃ (ኦሪጅናል / አፍተርማርኬት)", "am_review_status": "needs_native_review", "en": "Part Provenance / Grade"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Genuine OE", "OEM", "Aftermarket Direct-Fit", "Performance Upgrade"],
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-005"]
+    },
+    {
+      "attribute_id": "ATTR-14-008",
+      "canonical_key": "oem_or_interchange_part_number",
+      "group": "identification",
+      "labels": {"ar": "رقم القطعة الأصلي (OEM / MPN)", "am": "የኦሪጅናል ክፍል ቁጥር (OEM)", "am_review_status": "needs_native_review", "en": "OEM / Interchange Part Number"},
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-14-000001..PT-14-000008, PT-14-000017]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "notes": "Distinct from merchant SKU; supports cross-reference lookup.",
+      "example_values": ["13753-54260", "04465-02220", "90915-YZZD2"],
+      "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "attribute_id": "ATTR-14-009",
+      "canonical_key": "placement_on_vehicle",
+      "group": "fitment",
+      "labels": {"ar": "موضع التركيب في المركبة", "am": "የሚገጠምበት ቦታ", "am_review_status": "needs_native_review", "en": "Placement on Vehicle"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-14-000001, PT-14-000005, PT-14-000006, PT-14-000007]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Front", "Rear", "Front Left (Driver)", "Front Right (Passenger)", "Left & Right Pair"],
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-007"]
+    },
+    {
+      "attribute_id": "ATTR-14-010",
+      "canonical_key": "fitment_type",
+      "group": "fitment",
+      "labels": {"ar": "نوع التوافق", "am": "የተስማሚነት ዓይነት", "am_review_status": "needs_native_review", "en": "Fitment Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Direct Vehicle-Specific Fit", "Universal Fit", "Semi-Universal (Trim-to-Fit)"],
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-004"]
+    },
+    {
+      "attribute_id": "ATTR-14-011",
+      "canonical_key": "tire_section_width_mm",
+      "group": "tires_wheels",
+      "labels": {"ar": "عرض الإطار (مم)", "am": "የጎማ ስፋት (ሚ.ሜ)", "am_review_status": "needs_native_review", "en": "Tire Section Width (mm)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["185 mm", "195 mm", "205 mm", "265 mm"],
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-012",
+      "canonical_key": "tire_aspect_ratio_pct",
+      "group": "tires_wheels",
+      "labels": {"ar": "نسبة ارتفاع جانب الإطار (%)", "am": "የጎማ ጎን ቁመት (%)", "am_review_status": "needs_native_review", "en": "Tire Aspect Ratio (%)"},
+      "data_type": "integer",
+      "unit_id": "UNIT-PERCENT",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [55, 60, 65, 70],
+      "source_ids": ["SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-013",
+      "canonical_key": "rim_diameter_inches",
+      "group": "tires_wheels",
+      "labels": {"ar": "قطر الجنط (بوصة)", "am": "የሪም ዲያሜትር (ኢንች)", "am_review_status": "needs_native_review", "en": "Rim Diameter (inches)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-INCH",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-14-000009, PT-14-000010]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["14 in", "15 in", "16 in", "17 in", "18 in"],
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-014",
+      "canonical_key": "tire_load_index",
+      "group": "tires_wheels",
+      "labels": {"ar": "مؤشر الحمولة", "am": "የጎማ ጭነት መለኪያ (Load Index)", "am_review_status": "needs_native_review", "en": "Tire Load Index (LI)"},
+      "data_type": "integer",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [88, 91, 95, 112],
+      "source_ids": ["SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-015",
+      "canonical_key": "tire_speed_rating",
+      "group": "tires_wheels",
+      "labels": {"ar": "رمز السرعة للإطار", "am": "የጎማ ፍጥነት ምልክት", "am_review_status": "needs_native_review", "en": "Tire Speed Rating"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["S", "T", "H", "V", "W"],
+      "source_ids": ["SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-016",
+      "canonical_key": "tire_construction_and_tread_type",
+      "group": "tires_wheels",
+      "labels": {"ar": "نوع بناء ونقشة الإطار", "am": "የጎማ ዓይነት (Radial/AT/MT)", "am_review_status": "needs_native_review", "en": "Tire Construction & Tread Type"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Radial All-Season (H/T)", "Radial All-Terrain (A/T)", "Radial Mud-Terrain (M/T)", "Commercial C-Rated"],
+      "source_ids": ["SRC-CAT14-009"]
+    },
+    {
+      "attribute_id": "ATTR-14-017",
+      "canonical_key": "wheel_pcd_bolt_pattern",
+      "group": "tires_wheels",
+      "labels": {"ar": "نمط مسامير الجنط (PCD)", "am": "የሪም ቦልት ፓተርን (PCD)", "am_review_status": "needs_native_review", "en": "Wheel Bolt Pattern (PCD)"},
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000010",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["4x100", "5x100", "5x114.3", "6x139.7"],
+      "source_ids": ["SRC-CAT14-002"]
+    },
+    {
+      "attribute_id": "ATTR-14-018",
+      "canonical_key": "bulb_socket_base_code",
+      "group": "lighting",
+      "labels": {"ar": "مقاس قاعدة اللمبة", "am": "የአምፖል ሶኬት ኮድ", "am_review_status": "needs_native_review", "en": "Bulb Socket Base Code"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000005",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["H4", "H7", "H11", "9005 / HB3", "T10 / W5W"],
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "attribute_id": "ATTR-14-019",
+      "canonical_key": "operating_dc_voltage_v",
+      "group": "electronics",
+      "labels": {"ar": "جهد التشغيل (فولت DC)", "am": "የሚሰራበት ቮልቴጅ (DC)", "am_review_status": "needs_native_review", "en": "Operating Voltage (V DC)"},
+      "data_type": "enum_open",
+      "unit_id": "UNIT-V",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-14-000005, PT-14-000011, PT-14-000012, PT-14-000013, PT-14-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["12V DC", "24V DC (Truck/Bus)", "12V/24V Dual"],
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "attribute_id": "ATTR-14-020",
+      "canonical_key": "rated_power_watts",
+      "group": "electronics",
+      "labels": {"ar": "القدرة الكهربائية (واط)", "am": "የኤሌክትሪክ ኃይል (ዋት)", "am_review_status": "needs_native_review", "en": "Rated Power (W)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-W",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["35 W", "55 W", "120 W"],
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "attribute_id": "ATTR-14-021",
+      "canonical_key": "wiper_blade_length_in",
+      "group": "wipers",
+      "labels": {"ar": "طول المساحة (بوصة)", "am": "የመጥረጊያ ርዝመት (ኢንች)", "am_review_status": "needs_native_review", "en": "Wiper Blade Length (in)"},
+      "data_type": "measurement",
+      "unit_id": "UNIT-INCH",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000006",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["16 in", "18 in", "22 in", "24 in"],
+      "source_ids": ["SRC-CAT14-002"]
+    },
+    {
+      "attribute_id": "ATTR-14-022",
+      "canonical_key": "screen_or_video_resolution",
+      "group": "electronics",
+      "labels": {"ar": "دقة الشاشة أو التسجيل", "am": "የቪዲዮ / ስክሪን ጥራት", "am_review_status": "needs_native_review", "en": "Display / Recording Resolution"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-14-000011, PT-14-000012]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1080p Full HD", "1296p Super HD", "2K QHD", "4K UHD"],
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-008"]
+    },
+    {
+      "attribute_id": "ATTR-14-023",
+      "canonical_key": "connectivity_interface",
+      "group": "electronics",
+      "labels": {"ar": "منافذ واتصال الجهاز", "am": "የግንኙነት ዓይነት", "am_review_status": "needs_native_review", "en": "Connectivity Interface"},
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Bluetooth", "Wi-Fi", "OBD-II 16-Pin", "USB", "Android Auto / Apple CarPlay"],
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "attribute_id": "ATTR-14-024",
+      "canonical_key": "primary_material",
+      "group": "physical",
+      "labels": {"ar": "الخامة الأساسية", "am": "ዋና ቁሳቁስ", "am_review_status": "needs_native_review", "en": "Primary Material"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ceramic Friction", "Aluminum Alloy", "Steel", "TPE Rubber", "PU Leather", "ABS Polycarbonate"],
+      "source_ids": ["SRC-CAT14-001", "SRC-CAT14-006"]
+    },
+    {
+      "attribute_id": "ATTR-14-025",
+      "canonical_key": "color_finish",
+      "group": "appearance",
+      "labels": {"ar": "اللون", "am": "ቀለም", "am_review_status": "needs_native_review", "en": "Color / Finish"},
+      "data_type": "enum_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Black", "Beige", "Silver", "Matte Black", "Unpainted Primer"],
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-008"]
+    },
+    {
+      "attribute_id": "ATTR-14-026",
+      "canonical_key": "dot_manufacture_year",
+      "group": "tires_wheels",
+      "labels": {"ar": "سنة تصنيع الإطار (DOT)", "am": "የጎማ የተመረተበት ዓመት (DOT)", "am_review_status": "needs_native_review", "en": "Tire Manufacture Year (DOT)"},
+      "data_type": "integer",
+      "unit_id": "UNIT-YEAR",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000009",
+      "layer": "offer",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "notes": "Offer/batch-level safety disclosure to prevent sale of aged brittle tires.",
+      "example_values": [2024, 2025, 2026],
+      "source_ids": ["SRC-CAT14-009", "SRC-CAT14-010"]
+    },
+    {
+      "attribute_id": "ATTR-14-027",
+      "canonical_key": "helmet_size",
+      "group": "motorcycle_safety",
+      "labels": {"ar": "مقاس الخوذة", "am": "የሄልሜት መጠን", "am_review_status": "needs_native_review", "en": "Helmet Size"},
+      "data_type": "enum_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000018",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["S (55-56 cm)", "M (57-58 cm)", "L (59-60 cm)", "XL (61-62 cm)"],
+      "source_ids": ["SRC-CAT14-008"]
+    },
+    {
+      "attribute_id": "ATTR-14-028",
+      "canonical_key": "helmet_safety_certification",
+      "group": "motorcycle_safety",
+      "labels": {"ar": "شهادة سلامة الخوذة", "am": "የሄልሜት የደህንነት ሰርተፊኬት", "am_review_status": "needs_native_review", "en": "Helmet Safety Standard"},
+      "data_type": "enum_open",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-14-000018",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["ECE 22.06", "ECE 22.05", "DOT FMVSS 218", "Unverified / Not Stated"],
+      "source_ids": ["SRC-CAT14-008"]
+    }
+  ],
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {"axis": "placement_on_vehicle", "attribute_id": "ATTR-14-009", "rule": "Allowed for Left vs Right mirrors/headlights or Front vs Rear brake pads of the same vehicle model family when clearly differentiated by MPN."},
+      {"axis": "bulb_socket_base_code", "attribute_id": "ATTR-14-018", "rule": "Allowed for the same LED/halogen bulb series offered across H4, H7, H11 socket bases."},
+      {"axis": "wiper_blade_length_in", "attribute_id": "ATTR-14-021", "rule": "Allowed for universal wiper blade product lines across inch lengths (16-26 in)."},
+      {"axis": "color_finish", "attribute_id": "ATTR-14-025", "rule": "Allowed for seat covers, floor mats, steering covers, and motorcycle helmets."},
+      {"axis": "helmet_size", "attribute_id": "ATTR-14-027", "rule": "Allowed for motorcycle helmets (S/M/L/XL) within the same helmet shell model."}
+    ],
+    "separate_master_product_triggers": [
+      "Different tire size (e.g., 195/60R15 vs 205/55R16) or different OEM part number (MPN) must be distinct Master Products.",
+      "Genuine OE vs Aftermarket parts for the same vehicle must NEVER be merged under one Master Product."
+    ],
+    "forbidden_variant_axes": [
+      "Price, stock, condition (New/Used), DOT batch year (offer-level), merchant warranty, or free-installation promises."
+    ]
+  },
+  "naming_rules": {
+    "canonical_patterns": {
+      "spare_parts": "[Brand] [Part Name] for [Make] [Model] [Year Range] [Placement] ([OEM/MPN])",
+      "tires": "[Brand] [Model Line] Tire [Width]/[Aspect]R[Rim] [LoadIndex][SpeedRating] [Tread Type]",
+      "accessories_electronics": "[Brand] [Product Type] [Key Spec e.g. 1296p Dual / 12V / Universal or Make-Model] - [Color]"
+    },
+    "governance_rules": [
+      "Always preserve OEM/MPN numbers and ISO tire designations (e.g., 195/60R15) verbatim across AR, AM, and EN.",
+      "Do not include merchant shop names (e.g., 'Ashe Auto Spare Parts'), discount tags ('20% Discount'), phone numbers, or installation promises ('በነፃ መጥተን እንገጥማለን') in the Master Name.",
+      "Translate generic part names cleanly into AR, AM (marked needs_native_review), and EN while keeping exact model names (Corolla, Dzire, Hilux, bZ4X) intact."
+    ],
+    "examples": [
+      {
+        "product_type_id": "PT-14-000009",
+        "en": "Triangle Tire 195/60R15 All-Season Radial",
+        "ar": "إطار تريانجل 195/60R15 لجميع الفصول",
+        "am": "ትራያንግል የመኪና ጎማ 195/60R15",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT14-006"
+      },
+      {
+        "product_type_id": "PT-14-000005",
+        "en": "Suzuki Swift Headlight Assembly (2018-2021) - Front Left",
+        "ar": "مصباح أمامي يسار سوزوكي سويفت (2018-2021)",
+        "am": "የሱዙኪ ስዊፍት የፊት ግራ መብራት (2018-2021)",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT14-007"
+      }
+    ]
+  },
+  "brands_observed": [
+    {"brand_name": "Toyota Genuine Parts", "tier": "oem_vehicle_brand", "observed_categories": ["CAT-14-C0001", "CAT-14-C0003"], "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]},
+    {"brand_name": "Suzuki Genuine Parts", "tier": "oem_vehicle_brand", "observed_categories": ["CAT-14-C0001", "CAT-14-C0004"], "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]},
+    {"brand_name": "Hyundai Genuine / Mobis", "tier": "oem_vehicle_brand", "observed_categories": ["CAT-14-C0001"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "BYD", "tier": "oem_ev_brand", "observed_categories": ["CAT-14-C0001", "CAT-14-C0003"], "source_ids": ["SRC-CAT14-006", "SRC-CAT14-007"]},
+    {"brand_name": "Volkswagen Genuine Parts", "tier": "oem_vehicle_brand", "observed_categories": ["CAT-14-C0001"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "Triangle", "tier": "tire_brand", "observed_categories": ["CAT-14-C0002"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "70mai", "tier": "car_electronics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-008"]},
+    {"brand_name": "Thinkcar / Thinkdiag", "tier": "diagnostics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "Coban", "tier": "gps_hardware_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "Pelsee", "tier": "car_electronics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-008"]},
+    {"brand_name": "Calus", "tier": "car_electronics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-008"]},
+    {"brand_name": "LDNIO", "tier": "car_electronics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-006"]},
+    {"brand_name": "Ruggas", "tier": "car_electronics_brand", "observed_categories": ["CAT-14-C0003"], "source_ids": ["SRC-CAT14-006"]}
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-14-001",
+      "canonical_key": "genuine-oe-verified",
+      "labels": {"ar": "قطعة أصلية معتمدة", "am": "ኦሪጅናል መለዋወጫ", "am_review_status": "needs_native_review", "en": "Genuine OE Part"},
+      "assignment_rule": "Assigned when part_provenance_grade == 'Genuine OE' and valid OEM part number is supplied.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-14-002",
+      "canonical_key": "ev-compatible-ethiopia",
+      "labels": {"ar": "متوافق مع السيارات الكهربائية", "am": "ለኤሌክትሪክ መኪናዎች ተስማሚ", "am_review_status": "needs_native_review", "en": "EV Compatible"},
+      "assignment_rule": "Assigned to EV parts/chargers compatible with BYD, Toyota bZ4X, VW ID, and Changan EVs in Ethiopia.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-14-003",
+      "canonical_key": "heavy-duty-4x4-offroad",
+      "labels": {"ar": "للدفع الرباعي والطرق الوعرة", "am": "ለ4x4 እና አስቸጋሪ መንገዶች", "am_review_status": "needs_native_review", "en": "4x4 & Off-Road Ready"},
+      "assignment_rule": "Assigned to A/T or M/T tires and Hilux/Land Cruiser heavy-duty parts.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-14-004",
+      "canonical_key": "universal-fit-accessory",
+      "labels": {"ar": "مقاس عالمي لجميع السيارات", "am": "ለሁሉም መኪናዎች የሚሆን", "am_review_status": "needs_native_review", "en": "Universal Fit"},
+      "assignment_rule": "Assigned when fitment_type == 'Universal Fit' (e.g., OBD-II scanners, dashcams, tire inflators).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-14-005",
+      "canonical_key": "road-safety-essential",
+      "labels": {"ar": "أساسيات السلامة على الطريق", "am": "የመንገድ ደህንነት አስፈላጊዎች", "am_review_status": "needs_native_review", "en": "Road Safety Essential"},
+      "assignment_rule": "Assigned to dashcams, backup cameras, tire inflators, headlights, and certified motorcycle helmets.",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-14-001",
+      "type": "automatic",
+      "labels": {"ar": "قطع غيار تويوتا الأكثر طلبًا في إثيوبيا", "am": "የቶዮታ መለዋወጫዎች ስብስብ", "am_review_status": "needs_native_review", "en": "Toyota Ethiopia Parts Hub"},
+      "rule": "compatible_vehicle_make includes 'Toyota'",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-14-002",
+      "type": "automatic",
+      "labels": {"ar": "قطع غيار سوزوكي ديزاير وسويفت", "am": "የሱዙኪ ዲዛየር እና ስዊፍት መለዋወጫዎች", "am_review_status": "needs_native_review", "en": "Suzuki Dzire & Swift Parts"},
+      "rule": "compatible_vehicle_make includes 'Suzuki'",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-14-003",
+      "type": "automatic",
+      "labels": {"ar": "ملحقات السيارات الكهربائية في إثيوبيا", "am": "የኤሌክትሪክ መኪና መለዋወጫዎች", "am_review_status": "needs_native_review", "en": "Ethiopia EV Parts & Chargers"},
+      "rule": "tag == TAG-14-002",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-14-004",
+      "type": "automatic",
+      "labels": {"ar": "إلكترونيات السيارة والسلامة الذكية", "am": "የመኪና ኤሌክትሮኒክስ እና ዳሽ ካም", "am_review_status": "needs_native_review", "en": "Smart Car Electronics & Dashcams"},
+      "rule": "category_id == CAT-14-C0003",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": [
+    {
+      "group_id": "SYN-14-001",
+      "target_product_type_id": "PT-14-000001",
+      "ar": ["فحمات فرامل", "تيل فرامل", "اقراص فرامل", "بريك باد"],
+      "am": ["የፍሬን ፓድ", "የፍሬን ሸራ", "ፍሬን"],
+      "am_review_status": "needs_native_review",
+      "en": ["brake pads", "brake shoes", "brake discs", "brake rotors"],
+      "source_ids": ["SRC-CAT14-010"]
+    },
+    {
+      "group_id": "SYN-14-002",
+      "target_product_type_id": "PT-14-000005",
+      "ar": ["شمعات امامية", "اسطب خلفي", "كشاف سيارة", "لمبات ليد"],
+      "am": ["የፊት መብራት", "የዋላ ማብራት", "የመኪና አምፖል"],
+      "am_review_status": "needs_native_review",
+      "en": ["headlight", "headlamp", "tail light", "tail lamp", "car bulb"],
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "group_id": "SYN-14-003",
+      "target_product_type_id": "PT-14-000007",
+      "ar": ["صدام امامي", "رفرف", "كبوت", "مراية جانبية"],
+      "am": ["የፊት ፓራወልት", "ፈረፋንጎ", "የፊት ኮፈን", "የጎን መስታወት"],
+      "am_review_status": "needs_native_review",
+      "en": ["bumper", "fender", "hood", "bonnet", "side mirror", "wing mirror"],
+      "source_ids": ["SRC-CAT14-007"]
+    },
+    {
+      "group_id": "SYN-14-004",
+      "target_product_type_id": "PT-14-000012",
+      "ar": ["داش كام", "كاميرا سيارة", "كاميرا خلفية"],
+      "am": ["ዳሽ ካም", "የመኪና ካሜራ", "የኋላ ካሜራ"],
+      "am_review_status": "needs_native_review",
+      "en": ["dashcam", "dash cam", "car DVR", "blackbox camera", "backup camera", "reverse camera"],
+      "source_ids": ["SRC-CAT14-008"]
+    },
+    {
+      "group_id": "SYN-14-005",
+      "target_product_type_id": "PT-14-000013",
+      "ar": ["جهاز فحص اعطال السيارات", "او بي دي", "فحص كمبيوتر سيارة"],
+      "am": ["OBD2 መመርመሪያ", "የመኪና ኮድ አንባቢ"],
+      "am_review_status": "needs_native_review",
+      "en": ["OBD2 scanner", "OBD-II", "ELM327", "car diagnostic tool", "code reader"],
+      "source_ids": ["SRC-CAT14-006"]
+    },
+    {
+      "group_id": "SYN-14-006",
+      "target_product_type_id": "PT-14-000016",
+      "ar": ["طربال سيارة", "غطاء سيارة مقاوم للماء", "شماسية سيارة"],
+      "am": ["የመኪና ልብስ", "የመኪና ሽፋን", "የፀሐይ መከላከያ"],
+      "am_review_status": "needs_native_review",
+      "en": ["car cover", "waterproof car cover", "sunshade", "windshield shade", "roof rack"],
+      "source_ids": ["SRC-CAT14-006", "SRC-CAT14-007"]
+    }
+  ],
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-14-001",
+      "title": "Structured Year-Make-Model-Engine Fitment Matrix",
+      "rule": "Vehicle-specific parts (PT-14-000001..000008, PT-14-000010, PT-14-000017) must store structured (Make, Model, Year Range, optional Engine/Chassis) records so one Master Part serves multiple compatible trims without duplicate listings.",
+      "source_ids": ["SRC-CAT14-004", "SRC-CAT14-005"]
+    },
+    {
+      "rule_id": "COMP-14-002",
+      "title": "OEM Part Number & Chassis Cross-Check",
+      "rule": "Require OEM/interchange part number (ATTR-14-008) on mechanical/braking/body parts to disambiguate identical model years with different regional builds (e.g., Japan-spec Vitz vs GCC/Africa-spec Yaris).",
+      "source_ids": ["SRC-CAT14-005", "SRC-CAT14-007"]
+    },
+    {
+      "rule_id": "COMP-14-003",
+      "title": "Strict ISO Tire & Rim Dimensional Matching",
+      "rule": "Tires must match rim diameter (in) and meet or exceed vehicle OEM load index and speed rating; rims must match PCD bolt pattern (ATTR-14-017) and diameter (ATTR-14-013).",
+      "source_ids": ["SRC-CAT14-009"]
+    },
+    {
+      "rule_id": "COMP-14-004",
+      "title": "12V Passenger vs 24V Commercial Electrical Isolation",
+      "rule": "All car electronics, bulbs, and tire inflators must explicitly declare 12V DC vs 24V DC (ATTR-14-019) to prevent electrical damage in commercial Isuzu/truck fleets vs passenger cars.",
+      "source_ids": ["SRC-CAT14-006"]
+    }
+  ],
+  "regulatory_and_safety": {
+    "mandatory_standards": [
+      {
+        "standard": "Ethiopia Pre-Export Verification of Conformity (PVoC) / Certificate of Conformity (CoC) for Automotive Products",
+        "applies_to": "Imported vehicle tyres and high-wear brake linings.",
+        "requirement": "Importers/merchants must comply with IES compulsory standards and hold CoC documentation for regulated tires and brake friction parts.",
+        "source_ids": ["SRC-CAT14-010"]
+      },
+      {
+        "standard": "ISO 4000-1 Tire Designation & DOT Manufacture Date Disclosure",
+        "applies_to": "All passenger, SUV, light-truck, and motorcycle tires.",
+        "requirement": "Publish exact ISO metric size, load index, speed rating, and offer-level DOT manufacture year.",
+        "source_ids": ["SRC-CAT14-009"]
+      }
+    ],
+    "strictly_excluded_items": [
+      "EX-05 (Oils & Industrial Liquids): Engine oils, gear/transmission oils (ATF/DCTF/CVT), brake fluids, hydraulic/AHC suspension fluids, and antifreeze/coolants.",
+      "EX-06 (Chemical Detergents): Car wash shampoos, chemical waxes, polishes, dashboard chemical wipes, tire-shine liquids, and liquid/gel air fresheners.",
+      "EX-09 (Adhesives & Paints): Automotive touch-up paints, spray paints, primers, clear coats, body-filler resins, and gasket silicones/adhesives.",
+      "EX-12 (Services & Subscriptions): Auto repair labor, on-site GPS installation, tire mounting/balancing services, and recurring GPS/diagnostic subscriptions.",
+      "EX-13 (Hazardous & Prohibited Materials): Loose lead-acid/wet-cell car or motorcycle starter batteries, pyrotechnic airbag modules/inflators, pressurized aerosol cans, and fuel canisters."
+    ],
+    "conditional_review_items": [
+      {
+        "item": "Portable EV chargers and 12V lithium jump-starter / tire-inflator combos",
+        "condition": "EV chargers must be Ethiopia 220-240V/50Hz compatible; cordless inflators with lithium batteries require Wh disclosure and logistics review (lead-acid jump starters remain excluded)."
+      },
+      {
+        "item": "GPS Car Trackers (e.g., Coban TK303)",
+        "condition": "Permitted strictly as standalone physical hardware without SIM/subscription bundle or installation service; subject to Ethiopian Communications Authority (ECA) telecom equipment type-approval compliance."
+      }
+    ]
+  },
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "Tools & Equipment (الأدوات والمعدات)",
+      "boundary_rule": "CAT-14 owns vehicle-dedicated onboard electronics/diagnostics (OBD-II scanners, 12V tire inflators) and vehicle parts; CAT-13 owns general workshop tools (wrenches, socket sets, hydraulic floor jacks, cordless car polishers/buffers, pressure washers).",
+      "examples_cat14": ["OBD-II Bluetooth Scanner", "12V Car Tire Inflator"],
+      "examples_other": ["Cordless Car Waxing & Polishing Machine", "Torque Wrench Set", "Hydraulic Floor Jack"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "Electronics (الإلكترونيات)",
+      "boundary_rule": "CAT-14 owns 12V/24V vehicle-mounted electronics (car stereos, dashcams, backup cameras); CAT-03 owns general consumer electronics (action cameras, home speakers, portable Bluetooth speakers).",
+      "examples_cat14": ["70mai Car Dashcam", "Double-DIN Android Car Stereo"],
+      "examples_other": ["GoPro Action Camera", "Home CCTV Camera"]
+    },
+    {
+      "other_department_id": "CAT-01",
+      "other_department_name": "Mobiles & Tablets (الهواتف والأجهزة اللوحية)",
+      "boundary_rule": "Generic USB-C cables and universal power banks belong in CAT-01; vehicle-specific dashboard mounts and 12V cigarette-lighter FM/car chargers may be cross-discovered via tags while keeping primary ownership clear (12V FM transmitters/dedicated car mounts in CAT-14, general mobile chargers in CAT-01).",
+      "examples_cat14": ["12V Car FM Transmitter & Dual Charger"],
+      "examples_other": ["Wall USB-C Charger", "Portable Power Bank"]
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness (الرياضة واللياقة البدنية)",
+      "boundary_rule": "CAT-14 owns motorized motorcycle/scooter helmets (DOT/ECE); CAT-15 owns bicycle, skateboarding, and sports helmets.",
+      "examples_cat14": ["Full-Face DOT/ECE Motorcycle Helmet"],
+      "examples_other": ["Cycling Bicycle Helmet"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-14-001",
+      "observed_example": "Suzuki Dzire Swift Air Bag & BYD E2 Driver Airbag (observed on Jiji Ethiopia)",
+      "disposition": "EXCLUDE",
+      "rationale": "Airbags contain pyrotechnic explosive inflators and are strictly excluded under EX-13 (Hazardous & Prohibited Materials).",
+      "source_id": "SRC-CAT14-007"
+    },
+    {
+      "case_id": "EDGE-14-002",
+      "observed_example": "DCTF Dual Clutch Transmission Fluid, Toyota Suspension Fluid AHC, EV Antifreeze Coolant (observed on Jiji Ethiopia)",
+      "disposition": "EXCLUDE",
+      "rationale": "Strictly excluded under EX-05 (Oils & Industrial Liquids).",
+      "source_id": "SRC-CAT14-006"
+    },
+    {
+      "case_id": "EDGE-14-003",
+      "observed_example": "Car Interior Protectant & Cleaning Wipes / Solar Rotating Car Air Freshener (observed on Jiji Ethiopia)",
+      "disposition": "EXCLUDE",
+      "rationale": "Chemical cleaning wipes and fragrance/air-freshener consumables are excluded under EX-06 (Chemical Detergents) and EX-04 (Perfumes/Cosmetics).",
+      "source_id": "SRC-CAT14-006"
+    },
+    {
+      "case_id": "EDGE-14-004",
+      "observed_example": "GPS Car Tracker advertising 'በነፃ መጥተን እንገጥማለን' (Free on-site installation) on Jiji Ethiopia",
+      "disposition": "STRIP_SERVICE_AND_CONDITIONAL_REVIEW",
+      "rationale": "Strip installation labor (EX-12) and recurring tracking subscription (EX-12); list physical tracker hardware only subject to ECA telecom compliance.",
+      "source_id": "SRC-CAT14-006"
+    },
+    {
+      "case_id": "EDGE-14-005",
+      "observed_example": "Car Battery (loose lead-acid 12V starter battery observed on Jiji Bole)",
+      "disposition": "EXCLUDE",
+      "rationale": "Loose acid starter batteries are corrosive/hazardous and strictly excluded under EX-13.",
+      "source_id": "SRC-CAT14-006"
+    },
+    {
+      "case_id": "EDGE-14-006",
+      "observed_example": "Cordless Car Waxing and Polishing Machine (observed on Jiji Ethiopia)",
+      "disposition": "REASSIGN_TO_CAT-13",
+      "rationale": "Power rotary polisher is a workshop/detailing power tool belonging in CAT-13 (Tools & Equipment); exclude any bundled liquid wax (EX-06).",
+      "source_id": "SRC-CAT14-006"
+    },
+    {
+      "case_id": "EDGE-14-007",
+      "observed_example": "Fuel and Diesel Tank / Portable Jerry Can (observed on Jiji Ethiopia)",
+      "disposition": "CONDITIONAL_REVIEW",
+      "rationale": "Empty dry replacement vehicle fuel tanks (hardware) may be reviewed for CAT-14-S0004; filled fuel containers or non-compliant portable fuel cans are excluded under EX-13.",
+      "source_id": "SRC-CAT14-006"
+    }
+  ]
+}

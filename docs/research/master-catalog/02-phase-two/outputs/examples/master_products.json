@@ -1,0 +1,46 @@
+[
+  {
+    "master_product_id": "MP-EX-000001",
+    "department_id": "CAT-01",
+    "category_id": "CAT-01-C0001",
+    "subcategory_id": null,
+    "product_type_id": "PT-01-000001",
+    "brand_id": "BRD-0001",
+    "manufacturer_id": null,
+    "model_id": "MDL-000001",
+    "canonical_names": {
+      "ar": "سامسونج جالاكسي A55 5G",
+      "am": "ሳምሰንግ ጋላክሲ A55 5G",
+      "en": "Samsung Galaxy A55 5G"
+    },
+    "attributes": {
+      "os": "Android 14",
+      "model_code": "SM-A556E/DS",
+      "sim_config": "Dual Nano-SIM + eSIM"
+    },
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "master_product_id": "MP-EX-000002",
+    "department_id": "CAT-04",
+    "category_id": "CAT-04-C0001",
+    "subcategory_id": null,
+    "product_type_id": "PT-04-000001",
+    "brand_id": "BRD-0002",
+    "manufacturer_id": null,
+    "model_id": "MDL-000009",
+    "canonical_names": {
+      "ar": "فريزر أفقي هايسنس 297 لتر",
+      "am": "ሃይሴንስ 297 ሊትር ዲፕ ፍሪዘር",
+      "en": "Hisense H399CFS 297L Chest Freezer"
+    },
+    "attributes": {
+      "capacity_l": 297,
+      "voltage_v": "220-240",
+      "frequency_hz": 50
+    },
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  }
+]

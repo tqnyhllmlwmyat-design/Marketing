@@ -1,0 +1,197 @@
+{
+  "package": {
+    "exit_code": 0,
+    "stdout": "Verified 403 files; errors=0\n",
+    "stderr": ""
+  },
+  "snapshot": {
+    "exit_code": 0,
+    "stdout": "Snapshot: 8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c; files: 42; expected: 42\nPASS\n",
+    "stderr": ""
+  },
+  "phase2_tests": {
+    "exit_code": 0,
+    "stdout": "Phase 2 Tests: functional=15/15 PASS | mutations=10/10 CAUGHT | overall=PASS\n",
+    "stderr": ""
+  },
+  "rerun_results": {
+    "executed_at": "2026-12-06T20:44:13.290510+00:00",
+    "total_functional_tests": 15,
+    "passed_functional_tests": 15,
+    "total_mutation_tests": 10,
+    "caught_mutations": 10,
+    "overall_status": "PASS",
+    "functional_tests": [
+      {
+        "test_id": "CHK-DEPTS-20",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "depts=20"
+      },
+      {
+        "test_id": "CHK-CAT-INTEGRITY",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "dups=0, bad_lvl=0, orphans=0"
+      },
+      {
+        "test_id": "CHK-PT-FK",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "pts=351, orphans=0"
+      },
+      {
+        "test_id": "CHK-PRE07-SEPARATION",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "type_attribute_map.csv != resolved_type_attributes.csv"
+      },
+      {
+        "test_id": "CHK-PRE08-EXTMAP",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "blank_ext=0"
+      },
+      {
+        "test_id": "CHK-KW-20DEPTS",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "kw_depts=20"
+      },
+      {
+        "test_id": "CHK-SYN-20DEPTS",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "syn_depts=20"
+      },
+      {
+        "test_id": "CHK-RBAC-GUEST",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "Guest cannot checkout"
+      },
+      {
+        "test_id": "CHK-RBAC-MERCHANT",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "Store_Owner cannot approve central item"
+      },
+      {
+        "test_id": "CHK-OVERLAP-190",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "pairs=190"
+      },
+      {
+        "test_id": "CHK-UOM-W-WH",
+        "layer": "catalog_data",
+        "status": "PASS",
+        "details": "W=Electrical Power, Wh=Battery Energy"
+      },
+      {
+        "test_id": "TST-ID-GTIN",
+        "layer": "identifier",
+        "status": "PASS",
+        "details": "GTIN-13 valid & invalid check"
+      },
+      {
+        "test_id": "TST-ID-ISBN13",
+        "layer": "identifier",
+        "status": "PASS",
+        "details": "ISBN-13 valid & invalid check"
+      },
+      {
+        "test_id": "TST-CSV-INJ",
+        "layer": "security",
+        "status": "PASS",
+        "details": "CSV formula injection sanitized"
+      },
+      {
+        "test_id": "TST-SYNC-IDEM-STALE",
+        "layer": "integration_contract",
+        "status": "PASS",
+        "details": "Duplicate & stale sync events rejected (PROPOSED_DESIGN_TEST)"
+      }
+    ],
+    "mutation_tests": [
+      {
+        "mutation_id": "MUT-01-DUP-CAT",
+        "expected_fail_check": "CHK-CAT-INTEGRITY",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-02-L4-CAT",
+        "expected_fail_check": "CHK-CAT-INTEGRITY",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-03-ORPHAN-PT",
+        "expected_fail_check": "CHK-PT-FK",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-04-BLANK-EXT",
+        "expected_fail_check": "CHK-PRE08-EXTMAP",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-05-DROP-KW",
+        "expected_fail_check": "CHK-KW-20DEPTS",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-06-DROP-SYN",
+        "expected_fail_check": "CHK-SYN-20DEPTS",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-07-GUEST-CHK",
+        "expected_fail_check": "CHK-RBAC-GUEST",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-08-MERCH-APR",
+        "expected_fail_check": "CHK-RBAC-MERCHANT",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-09-OV-189",
+        "expected_fail_check": "CHK-OVERLAP-190",
+        "caught": true,
+        "status": "PASS"
+      },
+      {
+        "mutation_id": "MUT-10-W-WH-MIX",
+        "expected_fail_check": "CHK-UOM-W-WH",
+        "caught": true,
+        "status": "PASS"
+      }
+    ]
+  },
+  "phase_comparison": {
+    "phase1": 357,
+    "phase2": 404,
+    "shared_paths": 357,
+    "unchanged": 296,
+    "changed": 61,
+    "added": 47,
+    "removed": 0,
+    "removed_paths": []
+  },
+  "source_scan": {
+    "method": "UTF-8 text, regex patterns for email, selected access tokens/private keys, credential assignments, local user paths, Yemen/Ethiopia international phone patterns; manual review of 4 false positives URL fragment sk-Medical-devices_EFDA",
+    "matching_credential_patterns": 0,
+    "limits": "Not proof of absence of all PII or rights restrictions; no external rights or evidence revalidation."
+  },
+  "originals_unchanged": true,
+  "snapshot_files_verified": 42,
+  "output_manifest_files_verified": 403
+}

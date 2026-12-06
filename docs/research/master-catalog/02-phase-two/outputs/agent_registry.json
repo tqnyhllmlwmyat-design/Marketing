@@ -1,0 +1,177 @@
+{
+  "platform_parallel_cap": 10,
+  "actual_subagent_conversations": 10,
+  "department_tracks_completed": 20,
+  "registry": [
+    {
+      "track_id": "CAT-01 & CAT-11",
+      "actual_agent": "Subagent (CAT-01 Mobiles Researcher -> Batch 2 CAT-11)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-01.json",
+        "subagent_outputs/CAT-11.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-02 & CAT-12",
+      "actual_agent": "Subagent (CAT-02 Computers Researcher -> Batch 2 CAT-12)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-02.json",
+        "subagent_outputs/CAT-12.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-03 & CAT-13",
+      "actual_agent": "Subagent (CAT-03 Electronics Researcher -> Batch 2 CAT-13)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-03.json",
+        "subagent_outputs/CAT-13.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-04 & CAT-14",
+      "actual_agent": "Subagent (CAT-04 Appliances Researcher -> Batch 2 CAT-14)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-04.json",
+        "subagent_outputs/CAT-14.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-05 & CAT-15",
+      "actual_agent": "Subagent (CAT-05 Fashion Researcher -> Batch 2 CAT-15)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-05.json",
+        "subagent_outputs/CAT-15.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-06 & CAT-16",
+      "actual_agent": "Subagent (CAT-06 Footwear Researcher -> Batch 2 CAT-16)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-06.json",
+        "subagent_outputs/CAT-16.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-07 & CAT-17",
+      "actual_agent": "Subagent (CAT-07 Bags Researcher -> Batch 2 CAT-17)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-07.json",
+        "subagent_outputs/CAT-17.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-08 & CAT-18",
+      "actual_agent": "Subagent (CAT-08 Watches Researcher -> Batch 2 CAT-18)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-08.json",
+        "subagent_outputs/CAT-18.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-09 & CAT-19",
+      "actual_agent": "Subagent (CAT-09 Accessories Researcher -> Batch 2 CAT-19)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-09.json",
+        "subagent_outputs/CAT-19.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "CAT-10 & CAT-20",
+      "actual_agent": "Subagent (CAT-10 Furniture Researcher -> Batch 2 CAT-20)",
+      "execution_mode": "actual_subagent_parallel",
+      "tools_used": [
+        "google:search",
+        "write_to_file",
+        "execute_bash"
+      ],
+      "output_files": [
+        "subagent_outputs/CAT-10.json",
+        "subagent_outputs/CAT-20.json"
+      ],
+      "status": "completed"
+    },
+    {
+      "track_id": "XC-01..XC-06 (Orchestrator)",
+      "actual_agent": "Main Orchestrator Agent (Standards, Ethiopia Regulatory, Consolidation, RBAC, QA)",
+      "execution_mode": "sequential_orchestrator",
+      "tools_used": [
+        "google:search",
+        "google:browse",
+        "execute_bash",
+        "write_to_file"
+      ],
+      "output_files": [
+        "baseline/*",
+        "common/*",
+        "research/*",
+        "examples/*",
+        "qa/*",
+        "delivery/*"
+      ],
+      "status": "completed"
+    }
+  ]
+}

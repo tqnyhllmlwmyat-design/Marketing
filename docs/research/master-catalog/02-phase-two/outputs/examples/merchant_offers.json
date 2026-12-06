@@ -1,0 +1,82 @@
+[
+  {
+    "offer_id": "OFR-EX-000001",
+    "merchant_id": "MRC-SYN-01",
+    "store_id": "STR-SYN-01",
+    "master_product_id": "MP-EX-000001",
+    "variant_id": "VAR-EX-000001",
+    "merchant_sku": "ADDIS-MOB-101",
+    "condition_id": "CND-01",
+    "price": 42000,
+    "currency": "ETB",
+    "stock_locations": [
+      {
+        "region": "Addis Ababa",
+        "city": "Bole",
+        "qty": 5
+      }
+    ],
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "offer_id": "OFR-EX-000002",
+    "merchant_id": "MRC-SYN-02",
+    "store_id": "STR-SYN-02",
+    "master_product_id": "MP-EX-000001",
+    "variant_id": "VAR-EX-000001",
+    "merchant_sku": "ADAMA-TECH-88",
+    "condition_id": "CND-01",
+    "price": 44500,
+    "currency": "ETB",
+    "stock_locations": [
+      {
+        "region": "Oromia",
+        "city": "Adama",
+        "qty": 3
+      }
+    ],
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "offer_id": "OFR-EX-000003",
+    "merchant_id": "MRC-SYN-03",
+    "store_id": "STR-SYN-03",
+    "master_product_id": "MP-EX-000001",
+    "variant_id": "VAR-EX-000002",
+    "merchant_sku": "HAW-PHN-09",
+    "condition_id": "CND-02",
+    "price": 29000,
+    "currency": "ETB",
+    "stock_locations": [
+      {
+        "region": "Sidama",
+        "city": "Hawassa",
+        "qty": 1
+      }
+    ],
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  },
+  {
+    "offer_id": "OFR-EX-000004",
+    "merchant_id": "MRC-SYN-04",
+    "store_id": "STR-SYN-04",
+    "master_product_id": "MP-EX-000001",
+    "variant_id": "VAR-EX-000003",
+    "merchant_sku": "DDW-USD-04",
+    "condition_id": "CND-01",
+    "price": 350,
+    "currency": "USD",
+    "stock_locations": [
+      {
+        "region": "Dire Dawa",
+        "city": "Dire Dawa",
+        "qty": 2
+      }
+    ],
+    "status": "PROPOSED",
+    "is_synthetic_example": true
+  }
+]

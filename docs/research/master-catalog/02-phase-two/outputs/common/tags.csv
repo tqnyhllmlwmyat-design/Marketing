@@ -1,0 +1,131 @@
+tag_id,canonical_key,department_scope,label_ar,label_am,label_en,am_status,assignment_rule,status
+TAG-0001,5g_ready,CAT-01,يدعم 5G,5G የሚደግፍ,5G Ready,needs_native_review,"Auto-assign when network_generation == '5G' across PT-01-000001, PT-01-000002, or PT-01-000004.",PROPOSED
+TAG-0002,dual_sim,CAT-01,شريحتي اتصال,ባለሁለት ሲም,Dual SIM,needs_native_review,"Auto-assign when sim_configuration supports two active SIM profiles (Dual Nano-SIM, Nano-SIM + eSIM, or Dual eSIM).",PROPOSED
+TAG-0003,esim_supported,CAT-01,يدعم eSIM,eSIM የሚደግፍ,eSIM Supported,needs_native_review,Auto-assign when sim_configuration includes eSIM hardware capability (physical device only; never digital SIM plans).,PROPOSED
+TAG-0004,esim_only_warning,CAT-01,eSIM فقط (بدون شريحة فعلية),eSIM ብቻ (ፊዚካል ሲም የለውም),eSIM Only (No Physical SIM),needs_native_review,Auto-assign when sim_configuration == 'Dual eSIM Only (No Physical SIM)' to alert Ethiopian buyers checking physical SIM compatibility.,PROPOSED
+TAG-0005,fast_charging,CAT-01,شحن سريع,ፈጣን ቻርጅ,Fast Charging,needs_native_review,"Auto-assign when charging_power_w >= 18 W on phones, tablets, chargers, power banks, or cables.",PROPOSED
+TAG-0006,magsafe_ready,CAT-01,متوافق مع MagSafe,ከ MagSafe ጋር ተኳሃኝ,MagSafe Ready,needs_native_review,Auto-assign when magsafe_compatible == true.,PROPOSED
+TAG-0007,gan_charger,CAT-01,تقنية GaN,GaN ቴክኖሎጂ,GaN Technology,needs_native_review,Auto-assign when fast_charging_protocol includes 'GaN' on wall_charger_adapter.,PROPOSED
+TAG-0008,ethiopia_plug_ready,CAT-01,قابس متوافق مع إثيوبيا,ለኢትዮጵያ ሶኬት ተስማሚ,Ethiopia Socket Ready (Type C/F),needs_native_review,"Auto-assign when plug_type IN ('Type C (EU 2-Pin)', 'Type F (Schuko)').",PROPOSED
+TAG-0009,airline_safe_power_bank,CAT-01,مسموح في حقيبة اليد للطيران (≤100Wh),ለበረራ የተፈቀደ (≤100Wh),Flight-Safe Power Bank (<=100Wh),needs_native_review,Auto-assign on power_bank when battery_energy_wh <= 100 Wh.,PROPOSED
+TAG-0010,gaming_ready,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0011,business_enterprise,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0012,student_friendly,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0013,creator_workstation,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0014,wifi_6_plus,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0015,eca_type_approved,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0016,pos_retail_ready,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0017,soldered_ram_warning,CAT-02,,,,needs_native_review,,PROPOSED
+TAG-0018,tag_0018,CAT-03,,,,needs_native_review,Auto-assign when ATT-03-026 supports 220V/50Hz and ATT-03-027 is Type C/E/F/L.,PROPOSED
+TAG-0019,tag_0019,CAT-03,,,,needs_native_review,Assign only after compliance verification of ECA Type Approval for RF/wireless SKUs.,PROPOSED
+TAG-0020,tag_0020,CAT-03,,,,needs_native_review,"Assign to wireless lavalier mics, mirrorless vlog cameras, gimbals, and LED ring/video lights.",PROPOSED
+TAG-0021,tag_0021,CAT-03,,,,needs_native_review,"Assign to 55""+ 4K TVs, Dolby Atmos/eARC soundbars, and 1080p/4K home projectors.",PROPOSED
+TAG-0022,tag_0022,CAT-03,,,,needs_native_review,Assign to outdoor CCTV cameras powered by integrated solar panels (popular for off-grid Ethiopian sites).,PROPOSED
+TAG-0023,tag_0023,CAT-03,,,,needs_native_review,"Assign when ATT-03-019 is IP65, IP66, or IP67.",PROPOSED
+TAG-0024,tag_0024,CAT-03,,,,needs_native_review,Assign when ATT-03-017 = Active Noise Cancellation (ANC).,PROPOSED
+TAG-0025,tag_0025,CAT-03,,,,needs_native_review,"Assign to AVRs, voltage stabilizers, and surge-protected power strips.",PROPOSED
+TAG-0026,ethiopia-220v-50hz-ready,CAT-04,,,,needs_native_review,Auto-assigned when rated_voltage_v covers 220V and rated_frequency_hz includes 50 Hz.,PROPOSED
+TAG-0027,ethiopian-kitchen-essential,CAT-04,,,,needs_native_review,"Assigned to Electric Injera Mitads, electric coffee/spice grinders, and coffee brewers.",PROPOSED
+TAG-0028,inverter-energy-saving,CAT-04,,,,needs_native_review,Assigned when compressor_or_motor_technology is Inverter / Linear Inverter / Direct Drive Inverter.,PROPOSED
+TAG-0029,power-outage-resilient,CAT-04,,,,needs_native_review,"Assigned to freezers with verified long hold-over time (e.g., 32h-160h) or rechargeable fans/pumps.",PROPOSED
+TAG-0030,tropical-climate-rated,CAT-04,,,,needs_native_review,Assigned to refrigeration and AC units rated for ST (38C) or T (43C) ambient class.,PROPOSED
+TAG-0031,built-in-kitchen-suite,CAT-04,,,,needs_native_review,Assigned when installation_type is Built-In (Fully or Semi-Integrated).,PROPOSED
+TAG-0032,compact-apartment-friendly,CAT-04,,,,needs_native_review,"Assigned to mini fridges (<150L), slimline 45cm dishwashers, mini washers (<5kg), and tabletop dispensers.",PROPOSED
+TAG-0033,heavy-duty-family-size,CAT-04,,,,needs_native_review,"Assigned to fridges >=400L, washing machines >=10kg, or dishwashers >=12 place settings.",PROPOSED
+TAG-0034,made_in_ethiopia,CAT-05,,,,needs_native_review,Assign when country_of_manufacture == 'Ethiopia' (local textile mills or handwoven workshops).,PROPOSED
+TAG-0035,handwoven_shemma,CAT-05,,,,needs_native_review,"Assign when primary_fabric_material in ['shemma_handwoven_cotton', 'fetel_handspun_cotton'].",PROPOSED
+TAG-0036,custom_tailoring_available,CAT-05,,,,needs_native_review,Assign when custom_tailoring_required == true or merchant supports made-to-measure cm orders.,PROPOSED
+TAG-0037,wedding_and_ceremony,CAT-05,,,,needs_native_review,"Assign to bridal/groom Habesha Kemis, Kaba, formal suits, and evening dresses without duplicating into CAT-20.",PROPOSED
+TAG-0038,holiday_timkat_meskel_genna,CAT-05,,,,needs_native_review,"Assign to white/tibeb Habesha Kemis, Netela, Gabi, and Habesha Libs suitable for Ethiopian cultural holidays.",PROPOSED
+TAG-0039,rainy_season_kiremt,CAT-05,,,,needs_native_review,"Assign to rainwear, heavy coats, wool sweaters, hoodies, and 4-layer Gabi wraps.",PROPOSED
+TAG-0040,modest_coverage,CAT-05,,,,needs_native_review,"Assign to Abayas, Kaftans, Jalabiyas, and full-length long-sleeve modest dresses.",PROPOSED
+TAG-0041,made_in_ethiopia_leather,CAT-06,,,,needs_native_review,country_of_manufacture == Ethiopia AND upper_material includes Leather/Suede,PROPOSED
+TAG-0042,rainy_season_waterproof,CAT-06,,,,needs_native_review,water_resistance == Waterproof OR product_type_id == PT-06-000016 (rain covers),PROPOSED
+TAG-0043,school_uniform_ready,CAT-06,,,,needs_native_review,product_type_id == PT-06-000013,PROPOSED
+TAG-0044,certified_safety_toe,CAT-06,,,,needs_native_review,protective_toe_cap != None AND safety_standard_rating matches EN ISO 20345 or ASTM F2413,PROPOSED
+TAG-0045,slip_on_easy_wear,CAT-06,,,,needs_native_review,"closure_type in [Slip-On, Hook-and-Loop (Velcro), Elastic Gore]",PROPOSED
+TAG-0046,wide_fit_available,CAT-06,,,,needs_native_review,"shoe_width in [Wide (E/2E/H), Extra Wide (EE/4E)]",PROPOSED
+TAG-0047,anti_slip_kids,CAT-06,,,,needs_native_review,"age_group in [Infant, Toddler, Little Kids] AND slip_resistance != Standard Grip",PROPOSED
+TAG-0048,ethiopian_airlines_cabin_ready,CAT-07,,,,needs_native_review,height_cm <= 55 AND width_cm <= 40 AND depth_cm <= 23,PROPOSED
+TAG-0049,tsa_lock_equipped,CAT-07,,,,needs_native_review,lock_type contains 'TSA',PROPOSED
+TAG-0050,anti_theft,CAT-07,,,,needs_native_review,closure_type == 'Anti-Theft Hidden Zipper' OR lock_type != 'No Lock',PROPOSED
+TAG-0051,foldable_packable,CAT-07,,,,needs_native_review,is_foldable == true,PROPOSED
+TAG-0052,ethiopian_handcrafted_leather,CAT-07,,,,needs_native_review,outer_material == 'Genuine Ethiopian Leather' AND verified Ethiopian artisan origin,PROPOSED
+TAG-0053,ultralight_luggage,CAT-07,,,,needs_native_review,(PT-07-000001/02 AND empty_weight_kg <= 2.3) OR (PT-07-000003/04 AND empty_weight_kg <= 3.2),PROPOSED
+TAG-0054,water_resistant_gear,CAT-07,,,,needs_native_review,"water_resistance_level in ['Water-Resistant', 'Waterproof']",PROPOSED
+TAG-0055,tag_0055,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0056,tag_0056,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0057,tag_0057,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0058,tag_0058,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0059,tag_0059,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0060,tag_0060,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0061,tag_0061,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0062,tag_0062,CAT-08,,,,needs_native_review,,PROPOSED
+TAG-0063,tag_0063,CAT-09,,,,needs_native_review,Assign only when ATTR-09-008 == 'UV400 (100% UVA/UVB)' or umbrella has verified UV-blocking canopy coating.,PROPOSED
+TAG-0064,tag_0064,CAT-09,,,,needs_native_review,Assign when product_type_id == 'PT-09-000001' and ATTR-09-010 == true.,PROPOSED
+TAG-0065,tag_0065,CAT-09,,,,needs_native_review,Assign to PT-09-000003 plano computer glasses.,PROPOSED
+TAG-0066,tag_0066,CAT-09,,,,needs_native_review,Assign to PT-09-000006 or PT-09-000007 when ATTR-09-017 == true.,PROPOSED
+TAG-0067,tag_0067,CAT-09,,,,needs_native_review,"Assign to verified Ethiopian-origin leather belts, wallets, cardholders, or keychains.",PROPOSED
+TAG-0068,tag_0068,CAT-09,,,,needs_native_review,Assign to windproof personal umbrellas (PT-09-000013) and water-resistant headwear.,PROPOSED
+TAG-0069,tag_0069,CAT-09,,,,needs_native_review,"Assign to dress belts, neckties/bowties, pocket squares, cufflinks, and tie clips.",PROPOSED
+TAG-0070,tag_0070,CAT-09,,,,needs_native_review,"Assign to boxed personal accessories or CAT-09 combo sets (e.g., Belt + Wallet) without duplicating into CAT-20.",PROPOSED
+TAG-0071,tag_0071,CAT-10,,,,needs_native_review,"Applies to foldable, stackable, bunk beds, nesting tables, and under-bed storage furniture suitable for Addis Ababa condominiums.",PROPOSED
+TAG-0072,tag_0072,CAT-10,,,,needs_native_review,Applies when ATTR-10-024 specifies verified Ethiopian Wanza (Cordia africana) solid timber.,PROPOSED
+TAG-0073,tag_0073,CAT-10,,,,needs_native_review,Applies to compact desks (<=140cm) and ergonomic chairs suitable for residential study/work.,PROPOSED
+TAG-0074,tag_0074,CAT-10,,,,needs_native_review,Applies when ATTR-10-012 == 'No (Ready Assembled)'.,PROPOSED
+TAG-0075,tag_0075,CAT-10,,,,needs_native_review,Applies when ATTR-10-026.flat_pack == true.,PROPOSED
+TAG-0076,tag_0076,CAT-10,,,,needs_native_review,"Applies to commercial-grade dining chairs, bar stools, and stackable patio sets.",PROPOSED
+TAG-0077,tag_0077,CAT-10,,,,needs_native_review,"Applies to beds with drawers/hydraulic lift, storage benches, and lift-top coffee tables.",PROPOSED
+TAG-0078,ethiopian_handwoven,CAT-11,منسوج يدويًا في إثيوبيا,በእጅ የተሸመነ (ኢትዮጵያ),Ethiopian Handwoven,needs_native_review,Assign when weave_construction == 'Handwoven (Shemma)' and country_of_origin == 'Ethiopia'.,PROPOSED
+TAG-0079,blackout_curtain,CAT-11,تعتيم كامل (Blackout),ሙሉ ብርሃን ከልካይ (Blackout),Blackout,needs_native_review,Auto-assign on window_curtain_drape when curtain_light_filtering == 'Blackout (90–100%)'.,PROPOSED
+TAG-0080,waterproof_protection,CAT-11,مقاوم للماء,ውሃ የማያሳልፍ,Waterproof,needs_native_review,Auto-assign when waterproof_resistant == true.,PROPOSED
+TAG-0081,heavy_winter_warmth,CAT-11,دفء شتوي ثقيل,ወፍራም የክረምት ብርድ ልብስ,Heavy Winter Warmth,needs_native_review,Auto-assign on blanket_throw / duvet_comforter_set when product_weight_kg >= 4.0 kg or fabric_gsm >= 500 g/m2.,PROPOSED
+TAG-0082,turkish_home_textiles,CAT-11,منسوجات تركية,የቱርክ ምርት,Turkish Textiles,needs_native_review,"Auto-assign when country_of_origin == 'Turkey' (high-demand discovery cue in Ethiopia for carpets, curtains, and bedding).",PROPOSED
+TAG-0083,ethiopian_coffee_ceremony,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0084,induction_compatible,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0085,food_grade_verified,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0086,handcrafted_ethiopian,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0087,space_saving_kitchen,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0088,fragile_glass_clay,CAT-12,,,,needs_native_review,,PROPOSED
+TAG-0089,tag_0089,CAT-13,,,,needs_native_review,Assign when corded tool or charger supports 220-240V/50Hz with Type C/E/F/L plug.,PROPOSED
+TAG-0090,tag_0090,CAT-13,,,,needs_native_review,Assign when ATT-13-007 = Brushless.,PROPOSED
+TAG-0091,tag_0091,CAT-13,,,,needs_native_review,Mandatory transparency tag when cordless SKU excludes battery and charger.,PROPOSED
+TAG-0092,tag_0092,CAT-13,,,,needs_native_review,"Assign when ATT-13-023 lists EN 397, ANSI Z87.1, EN 166, or EN 388.",PROPOSED
+TAG-0093,tag_0093,CAT-13,,,,needs_native_review,Assign when ATT-13-027 = Heavy-Duty Industrial.,PROPOSED
+TAG-0094,genuine-oe-verified,CAT-14,,,,needs_native_review,Assigned when part_provenance_grade == 'Genuine OE' and valid OEM part number is supplied.,PROPOSED
+TAG-0095,ev-compatible-ethiopia,CAT-14,,,,needs_native_review,"Assigned to EV parts/chargers compatible with BYD, Toyota bZ4X, VW ID, and Changan EVs in Ethiopia.",PROPOSED
+TAG-0096,heavy-duty-4x4-offroad,CAT-14,,,,needs_native_review,Assigned to A/T or M/T tires and Hilux/Land Cruiser heavy-duty parts.,PROPOSED
+TAG-0097,universal-fit-accessory,CAT-14,,,,needs_native_review,"Assigned when fitment_type == 'Universal Fit' (e.g., OBD-II scanners, dashcams, tire inflators).",PROPOSED
+TAG-0098,road-safety-essential,CAT-14,,,,needs_native_review,"Assigned to dashcams, backup cameras, tire inflators, headlights, and certified motorcycle helmets.",PROPOSED
+TAG-0099,foldable_space_saving,CAT-15,,,,needs_native_review,"Assign when foldable_or_collapsible == true (treadmills, weight benches, automatic tents, trekking poles).",PROPOSED
+TAG-0100,heavy_duty_commercial_grade,CAT-15,,,,needs_native_review,Assign when usage includes commercial_gym AND safety_standard includes ISO 20957 Class S.,PROPOSED
+TAG-0101,waterproof_outdoor,CAT-15,,,,needs_native_review,Assign to camping tents and sleeping bags with verified waterproof rating.,PROPOSED
+TAG-0102,heavy_freight_delivery,CAT-15,,,,needs_native_review,"Assign when product_net_weight_kg >= 25 kg (treadmills, multi-gyms, heavy weight sets, bicycles).",PROPOSED
+TAG-0103,ethiopian_cultural_heritage,CAT-16,,,,needs_native_review,product_type_id == PT-16-000016 OR Gebeta board games under PT-16-000009,PROPOSED
+TAG-0104,stem_educational_play,CAT-16,,,,needs_native_review,"product_type_id in [PT-16-000001, PT-16-000005, PT-16-000010]",PROPOSED
+TAG-0105,family_multiplayer_game,CAT-16,,,,needs_native_review,player_count_range supports 2+ players,PROPOSED
+TAG-0106,screen_free_play,CAT-16,,,,needs_native_review,"category_id in [CAT-16-C0001, CAT-16-C0002, CAT-16-C0004] AND power_source == Non-Powered / Manual",PROPOSED
+TAG-0107,small_parts_3plus_only,CAT-16,,,,needs_native_review,choking_hazard_small_parts == true,PROPOSED
+TAG-0108,bpa_free_certified,CAT-17,,,,needs_native_review,bpa_phthalate_free == true,PROPOSED
+TAG-0109,isofix_r129,CAT-17,,,,needs_native_review,isofix_installation contains 'ISOFIX' AND safety_certification contains 'UN R129',PROPOSED
+TAG-0110,foldable_space_saving,CAT-17,,,,needs_native_review,is_foldable == true,PROPOSED
+TAG-0111,newborn_ready_0m,CAT-17,,,,needs_native_review,recommended_age_range starts with '0',PROPOSED
+TAG-0112,ethiopia_220v_ready,CAT-17,,,,needs_native_review,power_supply_voltage contains '220',PROPOSED
+TAG-0113,tag_0113,CAT-18,,,,needs_native_review,,PROPOSED
+TAG-0114,tag_0114,CAT-18,,,,needs_native_review,,PROPOSED
+TAG-0115,tag_0115,CAT-18,,,,needs_native_review,,PROPOSED
+TAG-0116,tag_0116,CAT-18,,,,needs_native_review,,PROPOSED
+TAG-0117,tag_0117,CAT-18,,,,needs_native_review,,PROPOSED
+TAG-0118,tag_0118,CAT-19,,,,needs_native_review,"Assign when ATTR-19-004 includes 220-240V/50Hz, 100-240V dual voltage, or 5V USB charging.",PROPOSED
+TAG-0119,tag_0119,CAT-19,,,,needs_native_review,Assign when ATTR-19-009 == 'IPX7 Fully Waterproof (Wet & Dry)'.,PROPOSED
+TAG-0120,tag_0120,CAT-19,,,,needs_native_review,"Assign to professional-duty clippers (e.g., Wahl 5-Star, high-RPM metal-body clippers) and AC-motor 2000W+ hair dryers.",PROPOSED
+TAG-0121,tag_0121,CAT-19,,,,needs_native_review,Assign when ATTR-19-005 == 'USB-C Cable Only' or USB-charging cordless tool (ideal during power outages in Ethiopia).,PROPOSED
+TAG-0122,tag_0122,CAT-19,,,,needs_native_review,Assign to water flossers (PT-19-000014) and sonic toothbrushes with gentle/orthodontic nozzles.,PROPOSED
+TAG-0123,tag_0123,CAT-19,,,,needs_native_review,Assign when ATTR-19-003 == 'Manual (Non-Electric)'.,PROPOSED
+TAG-0124,tag_0124,CAT-20,,,,needs_native_review,Cross-department discovery tag usable on CAT-20 items AND giftable standalone items in CAT-04/08/11/12 without duplicating them into CAT-20.,PROPOSED
+TAG-0125,tag_0125,CAT-20,,,,needs_native_review,"Applies to greeting cards, wrapping, decor, and compliant gift sets for Enkutatash (Meskerem 1).",PROPOSED
+TAG-0126,tag_0126,CAT-20,,,,needs_native_review,"Applies to Eid al-Fitr and Eid al-Adha cards, garlands, gift boxes, and non-food gift sets.",PROPOSED
+TAG-0127,tag_0127,CAT-20,,,,needs_native_review,"Applies to Ethiopian Orthodox holiday greeting cards, keepsakes, and celebration decor.",PROPOSED
+TAG-0128,tag_0128,CAT-20,,,,needs_native_review,"Applies to graduation plaques, frames, cards, banners, and cross-department giftable items.",PROPOSED
+TAG-0129,tag_0129,CAT-20,,,,needs_native_review,Applies to PT-20-000013 items with handmade_craft_indicator == true.,PROPOSED
+TAG-0130,tag_0130,CAT-20,,,,needs_native_review,"Applies to appreciation plaques, executive gift boxes, and bulk-pack awards.",PROPOSED
