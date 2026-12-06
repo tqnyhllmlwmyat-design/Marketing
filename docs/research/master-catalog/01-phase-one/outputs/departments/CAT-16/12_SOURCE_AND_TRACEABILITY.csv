@@ -1,0 +1,18 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-16,Shopify Standard Product Taxonomy — Toys & Games (ID tg),Norlif (indexing Shopify Product Taxonomy),https://norlif.com/shopify-taxonomy/toys-games-tg,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Shopify Taxonomy: Action & Toy Figures (tg-5-8-1),Sellenvo (Shopify Product Taxonomy Reference),https://sellenvo.com/shopify-product-taxonomy/action-and-toy-figures/,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Google Product Category: Musical Instruments (ID 54),Productcategory.net,https://productcategory.net/finder/arts-and-entertainment/hobbies-and-creative-arts/musical-instruments/,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,GS1 GPC Bricks Mapping To GDS (Segment 86000000 Toys/Games),GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,EN71 Standard: Toy Safety Requirements & Testing (EN71 vs ASTM F963 vs ISO 8124),ECQA,https://ecqa.com/en71-toy-safety-guide/,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Small Parts and Choking Hazard Labeling for Toys,SentiaPlay,https://www.sentiaplaytoys.com/small-parts-and-choking-hazard-labeling-for-toys/,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Toys & Games in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/toys,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Toys & Games in Addis Ketema for Sale,Jiji Ethiopia,https://jiji.com.et/addis-ketema/toys,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Sony PlayStation 4 in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/video-games-and-consoles/playstation-4,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Xbox Series S in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/video-games-and-consoles/xbox-series-s,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Xbox 360 in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/video-games-and-consoles/xbox-360,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Krar (Kirar) & Musical Instruments in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/37-krar,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Krar (Kirar) in Addis Ababa — Musical Instruments & Gear,Jiji Ethiopia,https://jiji.com.et/addis-ababa/37-krar,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Ethiopian Gebeta (ገበጣ) Traditional Mancala Board Game Guide,Ethiopian Calendar,https://ethiopiancalendar.app/tools/gebeta-game,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,Krar — Ethiopian & Eritrean Traditional Lyre,Wikipedia,https://en.wikipedia.org/wiki/Krar,2026-12-01,VERIFIED_EVIDENCE
+CAT-16,"Analysis of Ethiopian Traditional Musical Instruments (Krar, Masinko, Begena, Kebero, Washint)",IJSRM,https://ijsrm.net/index.php/ijsrm/article/view/2493/1969,2026-12-01,VERIFIED_EVIDENCE

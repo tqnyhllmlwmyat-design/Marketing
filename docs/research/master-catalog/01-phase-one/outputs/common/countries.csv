@@ -1,0 +1,11 @@
+country_id,iso2,label_ar,label_am,label_en,role_separation_note,status
+CTR-ET,ET,إثيوبيا,ኢትዮጵያ,Ethiopia,Local manufacturing & marketplace country,APPROVED_BASELINE
+CTR-CN,CN,الصين,ቻይና,China,Major electronics/apparel/tools manufacturing origin,VERIFIED_EVIDENCE
+CTR-US,US,الولايات المتحدة,አሜሪካ,United States,Brand headquarters / US regional editions,VERIFIED_EVIDENCE
+CTR-KR,KR,كوريا الجنوبية,ደቡብ ኮሪያ,South Korea,Samsung/LG brand origin,VERIFIED_EVIDENCE
+CTR-JP,JP,اليابان,ጃፓን,Japan,Sony/Canon/Casio/Seiko/Toyota origin,VERIFIED_EVIDENCE
+CTR-DE,DE,ألمانيا,ጀርመን,Germany,Bosch/adidas origin,VERIFIED_EVIDENCE
+CTR-VN,VN,فيتنام,ቬትናም,Vietnam,Samsung smartphones/footwear manufacturing hub,VERIFIED_EVIDENCE
+CTR-IN,IN,الهند,ህንድ,India,Textiles/electronics/pharma-excluded,VERIFIED_EVIDENCE
+CTR-TR,TR,تركيا,ቱርክ,Turkey,Apparel/leather/home textiles imported to Ethiopia,VERIFIED_EVIDENCE
+CTR-AE,AE,الإمارات العربية المتحدة,የተባበሩት አረብ ኤምሬትስ,United Arab Emirates,Regional MEA distribution hub,VERIFIED_EVIDENCE

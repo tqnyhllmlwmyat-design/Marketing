@@ -1,0 +1,121 @@
+{
+  "department_id": "CAT-08",
+  "variant_rules": {
+    "mdm_separation": "One Master Product represents a single watch model family or jewelry design. Variants represent buyable customer-selectable options. Merchant offers (ETB/USD price, stock, condition New/Used, merchant SKU, warranty, hallmark proof) attach to specific variants without duplicating the master product.",
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Wristwatches (PT-08-000001..000004)",
+        "valid_axes": [
+          "primary_dial_or_metal_color",
+          "strap_material",
+          "case_diameter_mm"
+        ],
+        "requires_separate_master_product_when": [
+          "Movement changes (e.g., Tissot PRX Quartz vs Tissot PRX Powermatic 80 Automatic vs PRX Chronograph)",
+          "Distinct manufacturer reference/MPN with different complication set (e.g., Casio GA-2100 battery vs GA-B2100 Tough Solar/Bluetooth)"
+        ]
+      },
+      {
+        "family": "Watch Straps (PT-08-000005)",
+        "valid_axes": [
+          "lug_width_mm",
+          "primary_dial_or_metal_color",
+          "strap_material"
+        ],
+        "requires_separate_master_product_when": [
+          "Lug interface changes (standard straight spring-bar vs proprietary curved/integrated Tissot PRX quick-release)"
+        ]
+      },
+      {
+        "family": "Rings (PT-08-000007)",
+        "valid_axes": [
+          "ring_size",
+          "primary_dial_or_metal_color",
+          "precious_metal_fineness",
+          "gemstone_carat_weight"
+        ],
+        "requires_separate_master_product_when": [
+          "Setting design or base metal class changes fundamentally (e.g., Solid 18K Gold vs Fashion Gold-Plated Stainless Steel must never share one master product)"
+        ]
+      },
+      {
+        "family": "Necklaces, Bracelets & Anklets (PT-08-000008, 000010, 000012)",
+        "valid_axes": [
+          "chain_bracelet_length_cm",
+          "primary_dial_or_metal_color",
+          "precious_metal_fineness"
+        ],
+        "requires_separate_master_product_when": [
+          "Chain weave/style or solid-vs-plated material class changes"
+        ]
+      },
+      {
+        "family": "Jewelry Sets & Storage Boxes (PT-08-000006, 000013, 000015)",
+        "valid_axes": [
+          "primary_dial_or_metal_color",
+          "piece_or_slot_count"
+        ],
+        "requires_separate_master_product_when": [
+          "Manual watch box vs motorized automatic watch winder"
+        ]
+      }
+    ],
+    "invalid_cartesian_prevention": "Only explicitly existing manufacturer/merchant combinations may be instantiated; never auto-generate all Color x Ring Size x Karat combinations. Faceted search must match all selected variant attributes within the SAME variant and price/condition/location within the SAME merchant offer.",
+    "source_ids": [
+      "SRC-08-004",
+      "SRC-08-006",
+      "SRC-08-013"
+    ]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Preserve official brand names and alphanumeric model/MPN codes verbatim (never translate model codes like GA-2100-1A, SRPD55, T1374171104100).",
+      "Forbid merchant names, prices, ETB/USD amounts, promotional claims ('Best Price', 'Original 100%'), or stock counts in master product titles.",
+      "Clearly distinguish Solid Precious Metal (with karat/fineness) vs Gold-Plated / Stainless Steel in the title to prevent buyer deception.",
+      "Support AR (RTL), AM (LTR, default), and EN (LTR) with unified invariant master_product_id."
+    ],
+    "templates": [
+      {
+        "applies_to": [
+          "PT-08-000001",
+          "PT-08-000002",
+          "PT-08-000003",
+          "PT-08-000004"
+        ],
+        "pattern_en": "{Brand} {Collection/Model} {MPN} {Gender} {Movement} {Display/Type} Watch - {CaseDiameter}, {DialColor} Dial, {StrapMaterial}",
+        "pattern_ar": "ساعة {Brand} {Collection/Model} {MPN} {Gender} {Movement} - مقاس {CaseDiameter}، ميناء {DialColor}، سوار {StrapMaterial}",
+        "pattern_am_draft": "{Brand} {Collection/Model} {MPN} {Gender} {Movement} የእጅ ሰዓት - {CaseDiameter}፣ {DialColor}፣ {StrapMaterial}",
+        "am_status": "needs_native_review",
+        "verified_example_en": "Seiko 5 Sports SRPD55K1 Men's Automatic Watch - 42.5 mm, Black Dial, Stainless Steel Bracelet",
+        "verified_example_source": "SRC-08-005"
+      },
+      {
+        "applies_to": [
+          "PT-08-000005"
+        ],
+        "pattern_en": "{Brand/Unbranded} {LugWidth} {StrapMaterial} Watch Strap - {Color}, {ClaspType}, {InterfaceType}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] 22 mm Genuine Leather Watch Strap - Dark Brown, Pin Buckle, Quick-Release Straight Lug"
+      },
+      {
+        "applies_to": [
+          "PT-08-000007",
+          "PT-08-000008",
+          "PT-08-000009",
+          "PT-08-000010",
+          "PT-08-000011",
+          "PT-08-000012"
+        ],
+        "pattern_en": "{Brand/Artisan} {Material+Fineness_or_Plating} {Gemstone_if_any} {Style} {ProductType} - {Gender}, {Size/Length}, {Color}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] Artisan 21K (875) Solid Gold Traditional Meskel Cross Pendant - Women's, 4.2 g, Yellow Gold"
+      },
+      {
+        "applies_to": [
+          "PT-08-000013"
+        ],
+        "pattern_en": "{Brand/Artisan} {PieceCount}-Piece {Material/Plating} {Style} Jewelry Set ({IncludedComponents}) - {Gender}, {Color}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] 3-Piece 18K Gold-Plated Bridal Jewelry Set (Necklace, Earrings, Ring) - Women's, Gold"
+      }
+    ],
+    "no_brand_and_artisan_rule": "Unbranded Ethiopian artisan jewelry (e.g., Ashenda sets, Mera rings, handmade silver Meskel crosses) uses canonical brand value 'Unbranded / Artisan' (no fabricated GTIN; requires high-resolution hallmark or craft description)."
+  }
+}

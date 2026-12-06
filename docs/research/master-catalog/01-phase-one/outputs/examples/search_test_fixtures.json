@@ -1,0 +1,58 @@
+{
+  "is_synthetic_example": true,
+  "synthetic_test_exchange_rate_note": "TEST_ONLY_RATE_1_USD_EQ_120_ETB (not a live NBE rate)",
+  "test_cases": [
+    {
+      "id": "FIX-OR-AND-01",
+      "query": {
+        "color": [
+          "CLR-008"
+        ],
+        "storage_gb": [
+          128
+        ]
+      },
+      "expected_matching_variants": [],
+      "expected_master_count": 0,
+      "rule_tested": "Red 64GB + Blue 128GB must NOT match Red AND 128GB"
+    },
+    {
+      "id": "FIX-OFFER-01",
+      "query": {
+        "max_price_etb": 30000,
+        "city": "Bole"
+      },
+      "expected_matching_offers": [],
+      "rule_tested": "Cheap offer in Hawassa + expensive offer in Bole must NOT match Price<=30000 AND City=Bole"
+    },
+    {
+      "id": "FIX-DEDUP-01",
+      "query": {
+        "color": [
+          "CLR-007"
+        ],
+        "storage_gb": [
+          128
+        ]
+      },
+      "expected_master_count": 1,
+      "expected_offer_count": 2,
+      "rule_tested": "Single Master Product returned once even with 2 matching merchant offers"
+    },
+    {
+      "id": "FIX-CURR-01",
+      "query": {
+        "sort": "price_asc",
+        "compare_currency": "ETB",
+        "test_rate_usd_to_etb": 120
+      },
+      "expected_order": [
+        "OFR-EX-000003 (29000 ETB)",
+        "OFR-EX-000001 (42000 ETB)",
+        "OFR-EX-000004 (350 USD = 42000 ETB)",
+        "OFR-EX-000002 (44500 ETB)"
+      ],
+      "rule_tested": "Unified comparison currency sorting with synthetic test rate"
+    }
+  ]
+}

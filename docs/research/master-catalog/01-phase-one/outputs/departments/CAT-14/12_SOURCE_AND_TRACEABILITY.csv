@@ -1,0 +1,12 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-14,Shopify Standard Product Taxonomy: Vehicles & Parts (vp / vp-1),"Shopify (via GitHub, Sellenvo & Norlif Taxonomy Indexes)",https://sellenvo.com/shopify-product-taxonomy/vehicle-parts-and-accessories/,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,Google Product Taxonomy: Vehicles & Parts (ID 888) & Vehicle Parts & Accessories (ID 5613),Google Merchant Center (via WISEPIM & GitHub Gist Taxonomy Dump),https://wisepim.com/guides/product-taxonomy/gpc/888-vehicles-parts,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,GS1 Global Product Classification (GPC) Segment 77000000 (Automotive),GS1 / Open Product Data,https://product.okfn.org/gs1-product-classification/index.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,eBay Motors Parts Compatibility & Fitment Best Practices,eBay Motors,https://pages.ebay.com/motors/compatibility/bestPractices.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,MOENCO Ethiopia Official Genuine Toyota & Suzuki Parts Catalog & Fitment Process,MOENCO Ethiopia (Motor & Engineering Company of Ethiopia),https://www.moencoethiopia.com/parts/,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,"Jiji Ethiopia Vehicle Parts & Accessories (General, Bole, Toyota, Suzuki)",Jiji Ethiopia,https://jiji.com.et/car-parts-and-accessories,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,Jiji Ethiopia Toyota & Suzuki Spare Parts Listings,Jiji Ethiopia,https://jiji.com.et/car-parts-and-accessories/toyota,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,Jiji Ethiopia Car Dash Cameras & Motorcycle Helmets Listings,Jiji Ethiopia,https://jiji.com.et/12-car-dash-camera,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,ISO 4000-1 Metric Tire Size Designation Standard,ISO / Wikipedia Tire Code Reference,https://en.wikipedia.org/wiki/Tire_code,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,Ethiopia CoC / PVoC Mandatory Conformity for Automotive Products & IES 2025 Catalogue,Institute of Ethiopian Standards (IES) / Sanyog Conformity,https://www.sanyogconformity.com/blog/ethiopia-coc/,2026-12-01,VERIFIED_EVIDENCE
+CAT-14,Mutaz Marketplace Approved Baseline Requirements (ADR-0002 to ADR-0006),Mutaz Project Internal Governance (Attached Marketing_AI_Research_Kit.zip),https://github.com/tqnyhllmlwmyat-design/Marketing,2026-12-01,APPROVED_BASELINE

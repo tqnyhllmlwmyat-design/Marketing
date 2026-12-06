@@ -1,0 +1,25 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-03,01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md),"Mutaz Marketplace Baseline (ADR-0002, DOC-0005/0007)",https://github.com/tqnyhllmlwmyat-design/Marketing/pull/5,2026-12-01,APPROVED_BASELINE
+CAT-03,02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md),"Mutaz Marketplace Baseline (ADR-0003, DOC-0008)",https://github.com/tqnyhllmlwmyat-design/Marketing,2026-12-01,APPROVED_BASELINE
+CAT-03,Shopify Standard Product Taxonomy (Releases 2025-12 / 2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Google Product Taxonomy with IDs (en-US) & Merchant Center Guidance,Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,GS1 Global Product Classification (GPC) — Audio Visual/Photography Segment,GS1,https://www.gs1.org/standards/gpc-audio-visual-photography/jun-2018,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Ethiopian Communications Authority (ECA) Official Portal,Ethiopian Communications Authority (ECA),https://www.eca.et/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Ethiopia Type Approval: ECA Certification for Wireless Products,IB-Lenhardt AG,https://ib-lenhardt.com/type-approval/ethiopia,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Ethiopia Power Plugs & Sockets — Voltage and Frequency Standard,Power Plugs & Sockets,https://www.power-plugs-sockets.com/ethiopia/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,HDMI 2.1 / 2.2 Specification & Ultra High Speed HDMI Cable Overview,"HDMI Licensing Administrator, Inc.",https://www.hdmi.org/announce/detail/172,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,VESA Flat Display Mounting Interface (FDMI) Standard,Video Electronics Standards Association (VESA),https://vesa.org/mounting-standard/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Sony WH-1000XM5 Wireless Noise Cancelling Headphones Specifications,Sony,https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm5/specifications,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,JBL Flip 6 Portable Waterproof Speaker Specifications,JBL / Harman,https://www.jbl.com/FLIP-6-.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,LG 55 Inch OLED evo C4 4K Smart TV Specifications (East Africa),LG Electronics East Africa,https://www.lg.com/eastafrica/tvs/lg-oled55c46la,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Samsung QLED 4K Smart TV & eARC Support Specifications (Africa),Samsung Electronics Africa,https://www.samsung.com/africa_en/support/tv-audio-video/what-is-earc-and-how-to-set-on-samsung-smart-tv/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Canon EOS R50 Camera Specifications (Middle East / Africa),Canon,https://en.canon-me.com/cameras/eos-r50/specifications/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Hikvision DS-2CD2143G2-I(S) 4 MP AcuSense Fixed Dome Network Camera,Hikvision,https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-i-s-/,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Epson & BenQ Projector Specifications,Epson Europe / BenQ,https://www.benq.com/en-us/business/projector/lu9245/specifications.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Electronics & Audio Listings (Arada),Jiji Ethiopia,https://jiji.com.et/arada/electronics,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Hisense & Smart TV Listings (Addis Ketema / Bole),Jiji Ethiopia,https://jiji.com.et/addis-ketema/tv-dvd-equipment/hisense,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Sound Bars & Microphones Listings,Jiji Ethiopia,https://jiji.com.et/51-sound-bars,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Canon & Sony Cameras and Lenses Listings,Jiji Ethiopia,https://jiji.com.et/388-lenses/canon,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Hikvision CCTV Cameras & Surveillance Kits,Jiji Ethiopia,https://jiji.com.et/arada/387-cctv-cameras/hikvision,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,"Jiji Ethiopia — Electronics Accessories, TV Mounts, AVRs & Cables (Lideta)",Jiji Ethiopia,https://jiji.com.et/lideta/accessories-and-supplies-for-electronics,2026-12-01,VERIFIED_EVIDENCE
+CAT-03,Jiji Ethiopia — Projectors (BenQ & Epson),Jiji Ethiopia,https://jiji.com.et/17-projectors/benq,2026-12-01,VERIFIED_EVIDENCE

@@ -1,0 +1,56 @@
+{
+  "department_id": "CAT-11",
+  "variant_rules": {
+    "purchasable_axes": [
+      "size (bed size / cm dimensions / apparel size for bathrobes)",
+      "color (commercial color)",
+      "piece_count (e.g. 2-pack vs 4-pack towels or cushion covers)",
+      "product_weight_kg (for heavy winter blankets sold in distinct weight tiers like 4kg vs 6kg vs 12kg)",
+      "pillow_firmness (Soft vs Medium vs Firm for identical sleeping pillow model)"
+    ],
+    "non_variant_specs": [
+      "material",
+      "thread_count",
+      "fabric_gsm",
+      "weave_construction",
+      "curtain_light_filtering",
+      "curtain_header_style",
+      "care_instructions",
+      "country_of_origin",
+      "merchant_price / stock_quantity / condition (Offer layer only)"
+    ],
+    "model_vs_variant_rule": "Different textile construction, weave, material family, or blackout rating MUST be separate Master Products (e.g., 100% Cotton Percale Sheet Set vs Microfiber Sheet Set; Sheer Curtain vs Blackout Curtain). Identical design/material offered in different bed sizes (90x190, 120x190, 150x190, 180x200 cm), colors, or pack counts are Variants under the same Master Product.",
+    "invalid_combination_prevention": "Only create explicitly stocked Size × Color × Piece Count combinations. Never cross-match filters across different Variants (e.g., a sheet set with White King and Beige Queen must NOT match White + Queen)."
+  },
+  "naming_rules": [
+    {
+      "product_type_group": "Bedding & Blankets (PT-11-000001..PT-11-000007)",
+      "pattern": "[Brand or Origin/Style] [Product Type] [Material] [Thread Count / GSM / Weight if key] - [Size + cm] - [Piece Count if set] - [Color]",
+      "example_ar": "طقم ملايات سرير قطن 100% (4 قطع) - مقاس 150×190 سم (كوين) - أبيض",
+      "example_en": "100% Cotton 4-Piece Bed Sheet Set - Queen (150x190 cm) - White",
+      "rules": [
+        "Always pair Western size labels (Twin/Queen/King) with explicit cm dimensions matching Ethiopian beds (90x190, 120x190, 150x190, 180x200 cm) to prevent returns.",
+        "Preserve authentic local terms like Gabi (ጋቢ) and Buluko (ቡሉኮ) in bilingual titles without misleadingly translating them as generic synthetic blankets.",
+        "Do not embed merchant name, price, or 'Free Delivery' inside the central Master Product title."
+      ]
+    },
+    {
+      "product_type_group": "Curtains & Carpets (PT-11-000009..PT-11-000012)",
+      "pattern": "[Brand/Origin] [Function/Style] [Product Type] [Material] - [Width x Length cm] - [Header/Feature] - [Color]",
+      "example_ar": "ستارة تعتيم تركية جاهزة (قطعتان) - 140×260 سم - حلقات معدنية - رمادي",
+      "example_en": "Turkish Blackout Ready-Made Curtain Set (2 Panels) - 140x260 cm - Eyelet - Gray",
+      "rules": [
+        "Specify exact Width × Length in cm and whether price/unit is per single panel or pair (2 panels)."
+      ]
+    },
+    {
+      "product_type_group": "Bath, Table & Kitchen Linens (PT-11-000013..PT-11-000016)",
+      "pattern": "[Brand] [Material] [GSM if towel/robe] [Product Type] - [Size / Dimensions] - [Piece Count] - [Color]",
+      "example_ar": "طقم مناشف استحمام قطن 600 GSM (4 قطع) - 70×140 سم - بيج",
+      "example_en": "100% Cotton 600 GSM Bath Towel Set (4 Pieces) - 70x140 cm - Beige",
+      "rules": [
+        "State GSM on bath towels and bathrobes when provided by the manufacturer; never fabricate GSM."
+      ]
+    }
+  ]
+}

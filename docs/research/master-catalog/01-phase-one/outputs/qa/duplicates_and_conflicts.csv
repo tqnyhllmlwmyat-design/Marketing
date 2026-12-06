@@ -1,0 +1,2 @@
+issue_type,entity_id,details,resolution_status
+none,N/A,Zero duplicate IDs or canonical keys detected by validation_script.py,RESOLVED

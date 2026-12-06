@@ -1,0 +1,16 @@
+unit_id,canonical_key,symbol,label_ar,dimension,precision_and_rule,status
+UOM-001,gb_decimal,GB,جيجابايت (عشري 10^9),Storage / RAM,Decimal SI (distinct from GiB 2^30),VERIFIED_EVIDENCE
+UOM-002,gib_binary,GiB,جيبي بايت (ثنائي 2^30),Memory / OS Reporting,Binary IEC (never mix with GB),VERIFIED_EVIDENCE
+UOM-003,watt,W,واط (القدرة الكهربائية),Electrical Power,Power rate (distinct from energy Wh),VERIFIED_EVIDENCE
+UOM-004,watt_hour,Wh,واط-ساعة (الطاقة),Battery Energy,IATA battery threshold (e.g. <=100 Wh),VERIFIED_EVIDENCE
+UOM-005,mah,mAh,مللي أمبير-ساعة,Battery Charge Capacity,Must pair with nominal voltage (V) to derive Wh,VERIFIED_EVIDENCE
+UOM-006,volt,V,فولت,Voltage,Ethiopia mains 220-240V,VERIFIED_EVIDENCE
+UOM-007,hertz,Hz,هرتز,Frequency,Ethiopia mains 50Hz / Display refresh Hz,VERIFIED_EVIDENCE
+UOM-008,centimeter,cm,سنتيمتر,Length / Dimensions,1 m = 100 cm = 1000 mm,APPROVED_BASELINE
+UOM-009,millimeter,mm,مليمتر,Precision Length,"Watch lugs, eyewear, paper, fasteners",APPROVED_BASELINE
+UOM-010,inch,in,بوصة,Screen / Luggage / Rim Size,1 in = 2.54 cm,APPROVED_BASELINE
+UOM-011,kilogram,kg,كيلوجرام,Mass / Weight / Load Capacity,Separate item_weight_kg from max_load_kg,APPROVED_BASELINE
+UOM-012,gram,g,جرام,Small Mass / GSM,"Devices, jewelry, paper GSM (g/m2)",APPROVED_BASELINE
+UOM-013,liter,L,لتر,Volume / Liquid Capacity,"Fridges, backpacks, cookware (distinct from kg)",APPROVED_BASELINE
+UOM-014,btu_per_hour,BTU/h,وحدة حرارية/ساعة,Cooling Capacity,Air conditioners (9000/12000/18000 BTU/h),VERIFIED_EVIDENCE
+UOM-015,rpm,RPM,دورة/دقيقة,Rotational Speed,Washing machine spin / HDD / Power tools,VERIFIED_EVIDENCE

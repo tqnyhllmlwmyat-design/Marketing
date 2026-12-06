@@ -1,0 +1,151 @@
+translation_id,entity_id,entity_type,ar,am,en,am_status
+TR-00001,TAG-0001,tag,يدعم 5G,5G የሚደግፍ,5G Ready,needs_native_review
+TR-00002,TAG-0002,tag,شريحتي اتصال,ባለሁለት ሲም,Dual SIM,needs_native_review
+TR-00003,TAG-0003,tag,يدعم eSIM,eSIM የሚደግፍ,eSIM Supported,needs_native_review
+TR-00004,TAG-0004,tag,eSIM فقط (بدون شريحة فعلية),eSIM ብቻ (ፊዚካል ሲም የለውም),eSIM Only (No Physical SIM),needs_native_review
+TR-00005,TAG-0005,tag,شحن سريع,ፈጣን ቻርጅ,Fast Charging,needs_native_review
+TR-00006,TAG-0006,tag,متوافق مع MagSafe,ከ MagSafe ጋር ተኳሃኝ,MagSafe Ready,needs_native_review
+TR-00007,TAG-0007,tag,تقنية GaN,GaN ቴክኖሎጂ,GaN Technology,needs_native_review
+TR-00008,TAG-0008,tag,قابس متوافق مع إثيوبيا,ለኢትዮጵያ ሶኬት ተስማሚ,Ethiopia Socket Ready (Type C/F),needs_native_review
+TR-00009,TAG-0009,tag,مسموح في حقيبة اليد للطيران (≤100Wh),ለበረራ የተፈቀደ (≤100Wh),Flight-Safe Power Bank (<=100Wh),needs_native_review
+TR-00010,TAG-0010,tag,,,,needs_native_review
+TR-00011,TAG-0011,tag,,,,needs_native_review
+TR-00012,TAG-0012,tag,,,,needs_native_review
+TR-00013,TAG-0013,tag,,,,needs_native_review
+TR-00014,TAG-0014,tag,,,,needs_native_review
+TR-00015,TAG-0015,tag,,,,needs_native_review
+TR-00016,TAG-0016,tag,,,,needs_native_review
+TR-00017,TAG-0017,tag,,,,needs_native_review
+TR-00018,TAG-0018,tag,,,,needs_native_review
+TR-00019,TAG-0019,tag,,,,needs_native_review
+TR-00020,TAG-0020,tag,,,,needs_native_review
+TR-00021,TAG-0021,tag,,,,needs_native_review
+TR-00022,TAG-0022,tag,,,,needs_native_review
+TR-00023,TAG-0023,tag,,,,needs_native_review
+TR-00024,TAG-0024,tag,,,,needs_native_review
+TR-00025,TAG-0025,tag,,,,needs_native_review
+TR-00026,TAG-0026,tag,,,,needs_native_review
+TR-00027,TAG-0027,tag,,,,needs_native_review
+TR-00028,TAG-0028,tag,,,,needs_native_review
+TR-00029,TAG-0029,tag,,,,needs_native_review
+TR-00030,TAG-0030,tag,,,,needs_native_review
+TR-00031,TAG-0031,tag,,,,needs_native_review
+TR-00032,TAG-0032,tag,,,,needs_native_review
+TR-00033,TAG-0033,tag,,,,needs_native_review
+TR-00034,TAG-0034,tag,,,,needs_native_review
+TR-00035,TAG-0035,tag,,,,needs_native_review
+TR-00036,TAG-0036,tag,,,,needs_native_review
+TR-00037,TAG-0037,tag,,,,needs_native_review
+TR-00038,TAG-0038,tag,,,,needs_native_review
+TR-00039,TAG-0039,tag,,,,needs_native_review
+TR-00040,TAG-0040,tag,,,,needs_native_review
+TR-00041,TAG-0041,tag,,,,needs_native_review
+TR-00042,TAG-0042,tag,,,,needs_native_review
+TR-00043,TAG-0043,tag,,,,needs_native_review
+TR-00044,TAG-0044,tag,,,,needs_native_review
+TR-00045,TAG-0045,tag,,,,needs_native_review
+TR-00046,TAG-0046,tag,,,,needs_native_review
+TR-00047,TAG-0047,tag,,,,needs_native_review
+TR-00048,TAG-0048,tag,,,,needs_native_review
+TR-00049,TAG-0049,tag,,,,needs_native_review
+TR-00050,TAG-0050,tag,,,,needs_native_review
+TR-00051,TAG-0051,tag,,,,needs_native_review
+TR-00052,TAG-0052,tag,,,,needs_native_review
+TR-00053,TAG-0053,tag,,,,needs_native_review
+TR-00054,TAG-0054,tag,,,,needs_native_review
+TR-00055,TAG-0055,tag,,,,needs_native_review
+TR-00056,TAG-0056,tag,,,,needs_native_review
+TR-00057,TAG-0057,tag,,,,needs_native_review
+TR-00058,TAG-0058,tag,,,,needs_native_review
+TR-00059,TAG-0059,tag,,,,needs_native_review
+TR-00060,TAG-0060,tag,,,,needs_native_review
+TR-00061,TAG-0061,tag,,,,needs_native_review
+TR-00062,TAG-0062,tag,,,,needs_native_review
+TR-00063,TAG-0063,tag,,,,needs_native_review
+TR-00064,TAG-0064,tag,,,,needs_native_review
+TR-00065,TAG-0065,tag,,,,needs_native_review
+TR-00066,TAG-0066,tag,,,,needs_native_review
+TR-00067,TAG-0067,tag,,,,needs_native_review
+TR-00068,TAG-0068,tag,,,,needs_native_review
+TR-00069,TAG-0069,tag,,,,needs_native_review
+TR-00070,TAG-0070,tag,,,,needs_native_review
+TR-00071,TAG-0071,tag,,,,needs_native_review
+TR-00072,TAG-0072,tag,,,,needs_native_review
+TR-00073,TAG-0073,tag,,,,needs_native_review
+TR-00074,TAG-0074,tag,,,,needs_native_review
+TR-00075,TAG-0075,tag,,,,needs_native_review
+TR-00076,TAG-0076,tag,,,,needs_native_review
+TR-00077,TAG-0077,tag,,,,needs_native_review
+TR-00078,TAG-0078,tag,منسوج يدويًا في إثيوبيا,በእጅ የተሸመነ (ኢትዮጵያ),Ethiopian Handwoven,needs_native_review
+TR-00079,TAG-0079,tag,تعتيم كامل (Blackout),ሙሉ ብርሃን ከልካይ (Blackout),Blackout,needs_native_review
+TR-00080,TAG-0080,tag,مقاوم للماء,ውሃ የማያሳልፍ,Waterproof,needs_native_review
+TR-00081,TAG-0081,tag,دفء شتوي ثقيل,ወፍራም የክረምት ብርድ ልብስ,Heavy Winter Warmth,needs_native_review
+TR-00082,TAG-0082,tag,منسوجات تركية,የቱርክ ምርት,Turkish Textiles,needs_native_review
+TR-00083,TAG-0083,tag,,,,needs_native_review
+TR-00084,TAG-0084,tag,,,,needs_native_review
+TR-00085,TAG-0085,tag,,,,needs_native_review
+TR-00086,TAG-0086,tag,,,,needs_native_review
+TR-00087,TAG-0087,tag,,,,needs_native_review
+TR-00088,TAG-0088,tag,,,,needs_native_review
+TR-00089,TAG-0089,tag,,,,needs_native_review
+TR-00090,TAG-0090,tag,,,,needs_native_review
+TR-00091,TAG-0091,tag,,,,needs_native_review
+TR-00092,TAG-0092,tag,,,,needs_native_review
+TR-00093,TAG-0093,tag,,,,needs_native_review
+TR-00094,TAG-0094,tag,,,,needs_native_review
+TR-00095,TAG-0095,tag,,,,needs_native_review
+TR-00096,TAG-0096,tag,,,,needs_native_review
+TR-00097,TAG-0097,tag,,,,needs_native_review
+TR-00098,TAG-0098,tag,,,,needs_native_review
+TR-00099,TAG-0099,tag,,,,needs_native_review
+TR-00100,TAG-0100,tag,,,,needs_native_review
+TR-00101,TAG-0101,tag,,,,needs_native_review
+TR-00102,TAG-0102,tag,,,,needs_native_review
+TR-00103,TAG-0103,tag,,,,needs_native_review
+TR-00104,TAG-0104,tag,,,,needs_native_review
+TR-00105,TAG-0105,tag,,,,needs_native_review
+TR-00106,TAG-0106,tag,,,,needs_native_review
+TR-00107,TAG-0107,tag,,,,needs_native_review
+TR-00108,TAG-0108,tag,,,,needs_native_review
+TR-00109,TAG-0109,tag,,,,needs_native_review
+TR-00110,TAG-0110,tag,,,,needs_native_review
+TR-00111,TAG-0111,tag,,,,needs_native_review
+TR-00112,TAG-0112,tag,,,,needs_native_review
+TR-00113,TAG-0113,tag,,,,needs_native_review
+TR-00114,TAG-0114,tag,,,,needs_native_review
+TR-00115,TAG-0115,tag,,,,needs_native_review
+TR-00116,TAG-0116,tag,,,,needs_native_review
+TR-00117,TAG-0117,tag,,,,needs_native_review
+TR-00118,TAG-0118,tag,,,,needs_native_review
+TR-00119,TAG-0119,tag,,,,needs_native_review
+TR-00120,TAG-0120,tag,,,,needs_native_review
+TR-00121,TAG-0121,tag,,,,needs_native_review
+TR-00122,TAG-0122,tag,,,,needs_native_review
+TR-00123,TAG-0123,tag,,,,needs_native_review
+TR-00124,TAG-0124,tag,,,,needs_native_review
+TR-00125,TAG-0125,tag,,,,needs_native_review
+TR-00126,TAG-0126,tag,,,,needs_native_review
+TR-00127,TAG-0127,tag,,,,needs_native_review
+TR-00128,TAG-0128,tag,,,,needs_native_review
+TR-00129,TAG-0129,tag,,,,needs_native_review
+TR-00130,TAG-0130,tag,,,,needs_native_review
+TR-00131,CAT-01,department,الهواتف والأجهزة اللوحية,ሞባይል ስልኮች እና ታብሌቶች,Mobiles & Tablets,needs_native_review
+TR-00132,CAT-02,department,الحواسيب وتقنية المعلومات,ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ,Computers & IT,needs_native_review
+TR-00133,CAT-03,department,الإلكترونيات,ኤሌክትሮኒክስ,Electronics,needs_native_review
+TR-00134,CAT-04,department,الأجهزة المنزلية,የቤት ዕቃዎች (ኤሌክትሪክ),Home Appliances,needs_native_review
+TR-00135,CAT-05,department,الملابس والأزياء,ልብሶች እና ፋሽን,Fashion,needs_native_review
+TR-00136,CAT-06,department,الأحذية,ጫማዎች,Footwear,needs_native_review
+TR-00137,CAT-07,department,الحقائب ومستلزمات السفر,ቦርሳዎች እና የጉዞ ዕቃዎች,Bags & Luggage,needs_native_review
+TR-00138,CAT-08,department,الساعات والمجوهرات,ሰዓቶች እና ጌጣጌጦች,Watches & Jewelry,needs_native_review
+TR-00139,CAT-09,department,الإكسسوارات الشخصية,የግል መለዋወጫዎች,Personal Accessories,needs_native_review
+TR-00140,CAT-10,department,الأثاث,የቤት ዕቃዎች (ፈርኒቸር),Furniture,needs_native_review
+TR-00141,CAT-11,department,المفروشات والمنسوجات المنزلية,የቤት ጨርቃጨርቅ እና ምንጣፎች,Home Textiles,needs_native_review
+TR-00142,CAT-12,department,الأدوات المنزلية والمطبخ,የቤት እና የኩሽና ዕቃዎች,Home & Kitchen,needs_native_review
+TR-00143,CAT-13,department,الأدوات والمعدات,መሳሪያዎች እና መገልገያዎች,Tools & Equipment,needs_native_review
+TR-00144,CAT-14,department,السيارات وملحقاتها,መኪኖች እና መለዋወጫዎች,Automotive,needs_native_review
+TR-00145,CAT-15,department,الرياضة واللياقة البدنية,ስፖርት እና የአካል ብቃት,Sports & Fitness,needs_native_review
+TR-00146,CAT-16,department,الألعاب والترفيه,መጫወቻዎች እና መዝናኛ,Toys & Entertainment,needs_native_review
+TR-00147,CAT-17,department,الأمومة والطفولة,እናቶች እና ሕፃናት,Mother & Baby,needs_native_review
+TR-00148,CAT-18,department,الكتب والقرطاسية,መጻሕፍት እና የጽሕፈት መሳሪያዎች,Books & Stationery,needs_native_review
+TR-00149,CAT-19,department,أدوات العناية الشخصية,የግል እንክብካቤ መሳሪያዎች,Personal Care Tools,needs_native_review
+TR-00150,CAT-20,department,الهدايا والمناسبات,ስጦታዎች እና አጋጣሚዎች,Gifts & Occasions,needs_native_review

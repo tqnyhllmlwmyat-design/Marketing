@@ -1,0 +1,115 @@
+{
+  "department_id": "CAT-02",
+  "variant_rules": {
+    "principles": [
+      "Only real, buyable configuration options within the same master model/chassis generation become variant axes.",
+      "Never auto-generate Cartesian products of all RAM x Storage x Color options; only valid OEM/merchant-verified SKUs are instantiated.",
+      "Faceted search MUST evaluate variant-level attributes within the exact same variant (e.g., 16GB/512GB + 32GB/1TB must NOT match a filter for 16GB + 1TB).",
+      "Offer-level attributes (price, currency ETB/USD, stock, condition New/Used, merchant city) live on merchant offers, NEVER on master variants."
+    ],
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Laptops & Desktops (PT-02-000001..000005)",
+        "axes": [
+          "ATTR-02-001 (CPU tier within same model chassis)",
+          "ATTR-02-002 (RAM Capacity)",
+          "ATTR-02-003 (Storage Capacity)",
+          "ATTR-02-004 (GPU tier within same chassis)",
+          "ATTR-02-012 (Display Resolution)",
+          "ATTR-02-020 (Keyboard Layout)",
+          "ATTR-02-027 (Color)"
+        ]
+      },
+      {
+        "family": "Storage & RAM Components (PT-02-000011, 000014, 000015)",
+        "axes": [
+          "ATTR-02-002 (RAM Capacity)",
+          "ATTR-02-003 (Storage Capacity)",
+          "ATTR-02-027 (Color for external drives)"
+        ]
+      },
+      {
+        "family": "Networking Switches & Cables (PT-02-000017)",
+        "axes": [
+          "ATTR-02-022 (Ethernet Port Count)",
+          "cable_length_m"
+        ]
+      },
+      {
+        "family": "Monitors & Peripherals (PT-02-000007, 000020)",
+        "axes": [
+          "ATTR-02-027 (Color)",
+          "ATTR-02-020 (Keyboard Layout)"
+        ]
+      }
+    ],
+    "separate_master_product_triggers": [
+      "Different laptop chassis generation (e.g., ThinkPad X1 Carbon Gen 12 vs Gen 13) or different screen size (14-inch vs 16-inch).",
+      "Different CPU socket or chipset on motherboards (e.g., A620 vs B650).",
+      "Different monitor screen size or panel architecture (e.g., 27-inch IPS vs 34-inch Curved Ultrawide).",
+      "Different printer base model series (e.g., HP LaserJet 107a vs HP Laser MFP 136w)."
+    ]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Canonical master title format: [Brand] [Series/Model] [Key Differentiators: Screen/CPU/RAM/Storage/GPU or Port/Tech] — strictly NO price, NO stock count, NO merchant name, NO 'With Vat', NO 'Brand New/Used', NO phone numbers.",
+      "Preserve OEM model codes, MPNs, and technical tokens (e.g., EliteBook 1040 G8, ThinkPad X1 Carbon Gen 13, Archer AX55, EcoTank L3250) verbatim across AR, AM, and EN.",
+      "Translate only generic product type nouns into AR/AM/EN while keeping technical model identifiers in LTR Latin script."
+    ],
+    "templates_by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-02-000001",
+          "PT-02-000002"
+        ],
+        "pattern_en": "{Brand} {Model_Series} {Screen_Size} Laptop - {CPU}, {RAM}, {Storage}, {GPU}",
+        "pattern_ar": "لابتوب {Brand} {Model_Series} شاشة {Screen_Size} - {CPU}، {RAM}، {Storage}، {GPU}",
+        "pattern_am": "{Brand} {Model_Series} {Screen_Size} ላፕቶፕ - {CPU}፣ {RAM}፣ {Storage}፣ {GPU}",
+        "amharic_status": "needs_native_review",
+        "example_en": "ASUS TUF Gaming F15 (FX506LH) 15.6\" Laptop - Intel Core i5-10300H, 8GB DDR4, 512GB NVMe SSD, GTX 1650 4GB",
+        "source_ids": [
+          "SRC-15"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-02-000010"
+        ],
+        "pattern_en": "{Brand} {Model} {Form_Factor} Motherboard ({Socket}, {Chipset}, {RAM_Gen})",
+        "pattern_ar": "لوحة أم {Brand} {Model} ({Socket}، {Chipset}، {RAM_Gen})",
+        "pattern_am": "{Brand} {Model} ማዘርቦርድ ({Socket}፣ {Chipset}፣ {RAM_Gen})",
+        "amharic_status": "needs_native_review",
+        "example_en": "ASUS TUF GAMING A620M-PLUS WIFI Micro-ATX Motherboard (AMD AM5, A620, DDR5)",
+        "source_ids": [
+          "SRC-16"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-02-000016"
+        ],
+        "pattern_en": "{Brand} {Model} {Wireless_Class} {WiFi_Standard} Router",
+        "pattern_ar": "راوتر {Brand} {Model} {Wireless_Class} {WiFi_Standard}",
+        "pattern_am": "{Brand} {Model} {Wireless_Class} {WiFi_Standard} ራውተር",
+        "amharic_status": "needs_native_review",
+        "example_en": "TP-Link Archer AX55 AX3000 Dual-Band Gigabit Wi-Fi 6 Router",
+        "source_ids": [
+          "SRC-17"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-02-000018"
+        ],
+        "pattern_en": "{Brand} {Model} {Print_Tech} {Function_Class} Printer",
+        "pattern_ar": "طابعة {Brand} {Model} {Print_Tech}",
+        "pattern_am": "{Brand} {Model} {Print_Tech} ፕሪንተር",
+        "amharic_status": "needs_native_review",
+        "example_en": "HP LaserJet Pro 4003dn Monochrome Laser Printer",
+        "source_ids": [
+          "SRC-11"
+        ]
+      }
+    ]
+  }
+}

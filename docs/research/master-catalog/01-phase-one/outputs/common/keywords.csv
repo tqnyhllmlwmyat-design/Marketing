@@ -1,0 +1,33 @@
+keyword_id,department_id,scope_id,term_ar,term_am,term_en,am_status,status
+KW-000001,CAT-01,CAT-01-C0001,موبايل,ሞባይል,mobile phone,needs_native_review,PROPOSED
+KW-000002,CAT-01,PT-01-000001,جوال ذكي,ስማርት ስልክ,smartphone,needs_native_review,PROPOSED
+KW-000003,CAT-01,PT-01-000002,هاتف قابل للطي,የሚታጠፍ ስልክ,foldable phone,needs_native_review,PROPOSED
+KW-000004,CAT-01,PT-01-000003,جوال أزرار,ባለቁልፍ ስልክ,keypad phone,needs_native_review,PROPOSED
+KW-000005,CAT-01,PT-01-000004,تابلت,ታብሌት,tablet,needs_native_review,PROPOSED
+KW-000006,CAT-01,PT-01-000009,باور بانك,ፓወር ባንክ,power bank,needs_native_review,PROPOSED
+KW-000007,CAT-01,PT-01-000006,شاحن سريع,ፈጣን ቻርጀር,fast charger,needs_native_review,PROPOSED
+KW-000008,CAT-01,PT-01-000011,كفر جوال,የስልክ ኬስ,phone cover,needs_native_review,PROPOSED
+KW-000009,CAT-01,PT-01-000013,لصقة حماية,የስክሪን ፕሮቴክተር,tempered glass,needs_native_review,PROPOSED
+KW-000010,CAT-01,PT-01-000019,شاشة هاتف بديلة,የስልክ ስክሪን መለዋወጫ,phone screen replacement,needs_native_review,PROPOSED
+KW-000011,CAT-04,CAT-04,"['ثلاجة', 'براد', 'ثلاجة بابين', 'ثلاجة نو فروست']","['ፍሪጅ', 'ማቀዝቀዣ', 'ባለ ሁለት በር ፍሪጅ']","['refrigerator', 'fridge', 'fridge freezer', 'ferig', 'double door fridge', 'no frost fridge']",needs_native_review,PROPOSED
+KW-000012,CAT-04,CAT-04,"['فريزر', 'ديب فريزر', 'مجمد أفقي', 'مجمد عمودي']","['ዲፕ ፍሪዘር', 'ፍሪዘር']","['freezer', 'chest freezer', 'deep freezer', 'dip fridge', 'upright freezer']",needs_native_review,PROPOSED
+KW-000013,CAT-04,CAT-04,"['ميتاد كهربائي', 'صاج إينجيرا كهربائي', 'مخبز إينجيرا كهربائي']","['የኤሌክትሪክ ምጣድ', 'የእንጀራ ምጣድ', 'ምጣድ']","['electric mitad', 'injera mitad', 'injera stove', 'injera maker', 'induction mitad']",needs_native_review,PROPOSED
+KW-000014,CAT-04,CAT-04,"['غسالة', 'غسالة ملابس', 'غسالة أوتوماتيك', 'غسالة حوضين']","['የልብስ ማጠቢያ ማሽን', 'አውቶማቲክ ማጠቢያ']","['washing machine', 'washer', 'front loader', 'top loader', 'twin tub', 'washer dryer']",needs_native_review,PROPOSED
+KW-000015,CAT-04,CAT-04,"['مكيف', 'مكيف سبليت', 'تكييف هواء']","['ኤሲ', 'ኤር ኮንዲሽነር', 'የአየር ማቀዝቀዣ']","['air conditioner', 'AC', 'split AC', 'inverter AC', 'BTU aircon']",needs_native_review,PROPOSED
+KW-000016,CAT-04,CAT-04,"['خلاط', 'عصارة', 'مطحنة بهارات كهربائية', 'محضر طعام']","['ብሌንደር', 'የጁስ መፍጫ', 'የቅመም መፍጫ', 'የምግብ መፍጫ']","['blender', 'juicer', 'food processor', 'hand blender', 'spice grinder', 'mixer']",needs_native_review,PROPOSED
+KW-000017,CAT-04,CAT-04,"['سخان مياه', 'بويلر كهربائي', 'جيزر']","['ቦይለር', 'የውሃ ማሞቂያ']","['water heater', 'boiler', 'geyser', 'electric water heater']",needs_native_review,PROPOSED
+KW-000018,CAT-04,CAT-04,"['مكواة', 'مكواة بخار', 'كاوية بخار عمودية']","['ካውያ', 'የእንፋሎት ካውያ', 'የልብስ መተኮሻ']","['iron', 'steam iron', 'dry iron', 'garment steamer', 'clothes steamer']",needs_native_review,PROPOSED
+KW-000019,CAT-11,CAT-11-C0001,مفرش سرير,የአልጋ ልብስ,bedding set,needs_native_review,PROPOSED
+KW-000020,CAT-11,PT-11-000006,بطانية,ብርድ ልብስ,blanket,needs_native_review,PROPOSED
+KW-000021,CAT-11,PT-11-000007,غابي,ጋቢ,gabi blanket,needs_native_review,PROPOSED
+KW-000022,CAT-11,PT-11-000003,تلبيسة لحاف,የኮንፈርት መክተቻ,duvet cover,needs_native_review,PROPOSED
+KW-000023,CAT-11,PT-11-000002,ملاية سرير,አንሶላ,bed sheet,needs_native_review,PROPOSED
+KW-000024,CAT-11,CAT-11-C0002,ستارة,መጋረጃ,curtain,needs_native_review,PROPOSED
+KW-000025,CAT-11,CAT-11-C0003,سجادة,ምንጣፍ,carpet rug,needs_native_review,PROPOSED
+KW-000026,CAT-11,CAT-11-C0004,منشفة,ፎጣ,towel,needs_native_review,PROPOSED
+KW-000027,CAT-14,CAT-14,"['فحمات فرامل', 'تيل فرامل', 'اقراص فرامل', 'بريك باد']","['የፍሬን ፓድ', 'የፍሬን ሸራ', 'ፍሬን']","['brake pads', 'brake shoes', 'brake discs', 'brake rotors']",needs_native_review,PROPOSED
+KW-000028,CAT-14,CAT-14,"['شمعات امامية', 'اسطب خلفي', 'كشاف سيارة', 'لمبات ليد']","['የፊት መብራት', 'የዋላ ማብራት', 'የመኪና አምፖል']","['headlight', 'headlamp', 'tail light', 'tail lamp', 'car bulb']",needs_native_review,PROPOSED
+KW-000029,CAT-14,CAT-14,"['صدام امامي', 'رفرف', 'كبوت', 'مراية جانبية']","['የፊት ፓራወልት', 'ፈረፋንጎ', 'የፊት ኮፈን', 'የጎን መስታወት']","['bumper', 'fender', 'hood', 'bonnet', 'side mirror', 'wing mirror']",needs_native_review,PROPOSED
+KW-000030,CAT-14,CAT-14,"['داش كام', 'كاميرا سيارة', 'كاميرا خلفية']","['ዳሽ ካም', 'የመኪና ካሜራ', 'የኋላ ካሜራ']","['dashcam', 'dash cam', 'car DVR', 'blackbox camera', 'backup camera', 'reverse camera']",needs_native_review,PROPOSED
+KW-000031,CAT-14,CAT-14,"['جهاز فحص اعطال السيارات', 'او بي دي', 'فحص كمبيوتر سيارة']","['OBD2 መመርመሪያ', 'የመኪና ኮድ አንባቢ']","['OBD2 scanner', 'OBD-II', 'ELM327', 'car diagnostic tool', 'code reader']",needs_native_review,PROPOSED
+KW-000032,CAT-14,CAT-14,"['طربال سيارة', 'غطاء سيارة مقاوم للماء', 'شماسية سيارة']","['የመኪና ልብስ', 'የመኪና ሽፋን', 'የፀሐይ መከላከያ']","['car cover', 'waterproof car cover', 'sunshade', 'windshield shade', 'roof rack']",needs_native_review,PROPOSED
