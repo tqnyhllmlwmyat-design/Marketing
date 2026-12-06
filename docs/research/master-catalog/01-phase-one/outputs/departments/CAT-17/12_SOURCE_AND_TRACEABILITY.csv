@@ -1,0 +1,13 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-17,01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md,2026-12-01,APPROVED_BASELINE
+CAT-17,02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/search-filter-sort.md,2026-12-01,APPROVED_BASELINE
+CAT-17,05 | القاموس التجاري المركزي وتوحيد المنتجات (central-product-catalog-mdm.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/central-product-catalog-mdm.md,2026-12-01,APPROVED_BASELINE
+CAT-17,Shopify Standard Product Taxonomy (Release 2026-02) — Baby & Toddler,Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,Google Product Taxonomy — Baby & Toddler (ID 537) & Subcategories,Google / GitHub Gist Mirror,https://gist.github.com/rvanbruggen/adaac7415eb42912e950,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,GS1 GPC Browser & GPC Bricks Mapping (Baby Transport & Cribs),GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,EN 1888 Pram & Stroller Safety Standard Guide (EN 1888-1/2/3),Noordi / Lionelo,https://noordi.com/en-1888-pram-safety-standard/,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,UN R129 (i-Size) Child Car Seat Safety Regulations & ISOFIX Compatibility,CYBEX Safety Center,https://www.cybex-online.com/en/jp/safety-regulations.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,EN 14350:2020+A1:2023 Baby Feeding Bottles & Drinking Equipment Safety Standards,Compliance Gate & Lola&Lykke,https://www.compliancegate.com/baby-feeding-bottle-standards-european-union/,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,Jiji Ethiopia — Baby Bath Tubs & Bath Supports in Addis Ababa,Jiji Ethiopia,https://jiji.com.et/addis-ababa/249-baby-baths,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,"Jiji Ethiopia — Diaper Bags, Maternity Bags & Changing Mats",Jiji Ethiopia,https://jiji.com.et/addis-ketema/249-diaper-bags,2026-12-01,VERIFIED_EVIDENCE
+CAT-17,"Jiji Ethiopia — Baby Bottle Sterilizers, Warmers & High Chairs",Jiji Ethiopia,https://jiji.com.et/addis-ababa/249-baby-bottle-sterilizers-and-warmers,2026-12-01,VERIFIED_EVIDENCE

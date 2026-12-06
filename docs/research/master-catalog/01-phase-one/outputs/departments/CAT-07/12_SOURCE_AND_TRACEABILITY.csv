@@ -1,0 +1,18 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-07,01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md,2026-12-01,APPROVED_BASELINE
+CAT-07,02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/search-filter-sort.md,2026-12-01,APPROVED_BASELINE
+CAT-07,05 | القاموس التجاري المركزي وتوحيد المنتجات (central-product-catalog-mdm.md),Mutaz Marketplace Baseline (GitHub Snapshot main@86daa2e),https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/central-product-catalog-mdm.md,2026-12-01,APPROVED_BASELINE
+CAT-07,Shopify Standard Product Taxonomy (Release 2026-02) & CHANGELOG,Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,Shopify Product Taxonomy Changelog (Luggage & Bags),Shopify (GitHub),https://github.com/Shopify/product-taxonomy/blob/main/CHANGELOG.md,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,Google Merchant Center — Google Product Category [google_product_category],Google,https://support.google.com/merchants/answer/6324436?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,Google Product Taxonomy with IDs (Luggage & Bags ID 5181),Google / GitHub Gist Mirror,https://gist.github.com/rvanbruggen/adaac7415eb42912e950,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,GS1 Global Product Classification (GPC) Browser & GPC Code List,GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,"Samsonite C-Lite Size Guide: Dimensions, Liters & Weights",Travel Tienda (Samsonite Authorized Retailer Guide),https://traveltienda.es/en/blogs/viajes/guia-tallas-samsonite-c-lite-medidas-litros,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,American Tourister Airconic 2.0 Cabin Spinner Official Specifications,American Tourister (Samsonite South Asia),https://americantourister.in/products/airconic-2-0-88g409106,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,American Tourister Soundbox Spinner 77cm Specifications,Premier Shoes (Retailer Spec Sheet),https://premiershoes.co.za/product/american-tourister-soundbox-spinner-77cm/,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,TSA Lock Technical Guide (Travel Sentry TSA001 / TSA002 / TSA007),RV Roncato,https://www.roncato.com/en-ie/blog/tsa-lock/,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,Ethiopian Airlines Carry-On Baggage Allowance & Dimensions,Ethiopian Airlines,https://www.ethiopianairlines.com/information/baggage-information/carry-on-baggage,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,IATA Guidance on Smart Baggage with Integrated Lithium Batteries and Electronics,International Air Transport Association (IATA),https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/iata-guidance-on-smart-baggage-with-integrated-lithium-batteries-and-electronics.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,"Jiji Ethiopia — Luggage, Suitcases & Travel Bags Market Listings",Jiji Ethiopia,https://jiji.com.et/169-luggage,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,"Jiji Ethiopia — Duffle Bags, Backpacks, Crossbody & Tote Bags Listings",Jiji Ethiopia,https://jiji.com.et/169-duffle-bags,2026-12-01,VERIFIED_EVIDENCE
+CAT-07,Ethiopian Handcrafted Leather Bag Brands (ZAAF & Meron Addis Ababa),ZAAF Collection & Meron Addis Ababa,https://zaafcollection.com/,2026-12-01,VERIFIED_EVIDENCE

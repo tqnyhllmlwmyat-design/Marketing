@@ -1,0 +1,15 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-20,Shopify Standard Product Taxonomy — Party & Celebration (ae-3),Shopify / Norlif Taxonomy Reference,https://norlif.com/shopify-taxonomy/party-celebration-ae-3,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Shopify Standard Product Taxonomy Repository,Shopify,https://github.com/Shopify/product-taxonomy,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Google Product Taxonomy with IDs (en-GB / en-US),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-GB.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Party & Celebration Google Product Category ID 5709 Reference,WISEPIM,https://wisepim.com/guides/product-taxonomy/gpc/5709-party-celebration,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Google Merchant Center — Google Product Category Policy (Bundles & Gift Cards),Google,https://support.google.com/merchants/answer/6324436?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,GS1 GPC Code List — Segment 62000000 / Family 62050000 (Greeting Cards/Gift Wrap/Occasion Supplies),GS1,https://www.gs1my.com/member/r1/form/GPC_Listing.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Jiji Ethiopia — Wedding Souvenirs & Gift Packages (Addis Ababa),Jiji Ethiopia,https://jiji.com.et/addis-ababa/159-wedding-souvenirs,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,"Jiji Ethiopia — Signature Craft Addis Ketema (Custom Gifts, Wooden Gift Boxes & Trophies)",Jiji Ethiopia,https://jiji.com.et/shop/signature-craft-dm,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Where to Buy Ethiopian Souvenirs in Addis Ababa (Shiro Meda & Merkato),Addis Ababa Tour,https://www.addisababatour.com/post/where-to-buy-ethiopian-souvenirs-in-addis-ababa-markets-crafts-and-shopping-tips,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Ethiop Gift Shop & Addis Ababa Craft/Souvenir Directory,LetsGoToEthiopia,https://letsgotoethiopia.com/ServiceDetail?id=6b00ee0857358f6ab8c1d7da,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Roots Ethiopia — Ethiopian Handmade Goods & Gifts,Roots Ethiopia,https://www.rootsethiopia.org/ways-to-give/store/store.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,"Balloon Product Safety (EN 71-1/2/3/12, Choking Hazard & Foil Balloon Rules)",BAPIA Ireland,https://www.bapia.ie/news/blog-post-balloon-product-safety-l4yzs,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Helium Cylinder & Latex Balloon Safety Guidelines,Bonza Balloons / Balloons.co.za,https://bonzaballoons.co.uk/guides/balloon-safety,2026-12-01,VERIFIED_EVIDENCE
+CAT-20,Mutaz Approved Baseline — Product Classification (DOC-0007 / ADR-0002) & Search/Filter/Sort (DOC-0008 / ADR-0003),Mutaz Marketplace Project,https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md,2026-12-01,APPROVED_BASELINE

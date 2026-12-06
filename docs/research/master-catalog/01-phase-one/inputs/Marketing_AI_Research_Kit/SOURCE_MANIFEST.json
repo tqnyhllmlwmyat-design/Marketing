@@ -1,0 +1,48 @@
+{
+  "repository": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+  "snapshot_branch": "main",
+  "commit": "86daa2e6192f9683beae770151e75e376547ae4e",
+  "verified_date": "2026-12-01",
+  "files": [
+    {
+      "path": "docs/requirements/product-classification.md",
+      "git_blob_sha1": "f97374923218bf0584b7e1a8d87cbfc3e61a5583",
+      "sha256": "0d77a901e88362768b0ef44aa66b399849a48084ff654cf2fea290249d1e4a47",
+      "bytes": 10757,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md",
+      "raw_url": "https://raw.githubusercontent.com/tqnyhllmlwmyat-design/Marketing/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md"
+    },
+    {
+      "path": "docs/requirements/search-filter-sort.md",
+      "git_blob_sha1": "ff8c2afcf7a278e68cbbf26fdb0a0394af3ac391",
+      "sha256": "e2e881abef3ee5647c726f2cab6734689d3d0bca5d9faf2b90eedf821ff3737f",
+      "bytes": 16894,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/search-filter-sort.md",
+      "raw_url": "https://raw.githubusercontent.com/tqnyhllmlwmyat-design/Marketing/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/search-filter-sort.md"
+    },
+    {
+      "path": "docs/requirements/languages-currencies.md",
+      "git_blob_sha1": "5b4bfaac8ed20b928d0a1cd4f8afc36205ef35fa",
+      "sha256": "82157bd4df4fb3ce10870afe277290798427e8be08ffeb1a285c6decd417c2be",
+      "bytes": 4749,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/languages-currencies.md",
+      "raw_url": "https://raw.githubusercontent.com/tqnyhllmlwmyat-design/Marketing/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/languages-currencies.md"
+    },
+    {
+      "path": "docs/requirements/accounts-users-permissions.md",
+      "git_blob_sha1": "5b3e4a7135b8fbdc76f494cb033eaeed0268aae5",
+      "sha256": "d89d703e162994b030096e4e53c6ac20b9c5531e365e0ef92c67e8df54ab08cf",
+      "bytes": 11038,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/accounts-users-permissions.md",
+      "raw_url": "https://raw.githubusercontent.com/tqnyhllmlwmyat-design/Marketing/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/accounts-users-permissions.md"
+    },
+    {
+      "path": "docs/requirements/central-product-catalog-mdm.md",
+      "git_blob_sha1": "ffb787dcc0b9a5644123be9e4aab7c1ff03e7ed3",
+      "sha256": "fb983b6c9f283b749abac66df5066427ce5398b96dbbbcaf8dbf248e41bb2df9",
+      "bytes": 7128,
+      "source_url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/central-product-catalog-mdm.md",
+      "raw_url": "https://raw.githubusercontent.com/tqnyhllmlwmyat-design/Marketing/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/central-product-catalog-mdm.md"
+    }
+  ]
+}

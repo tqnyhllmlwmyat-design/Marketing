@@ -1,0 +1,1046 @@
+{
+  "version": "1.0.0-draft",
+  "global_principles": [
+    "Variants represent ONLY purchasable buyer-selectable options (e.g., color, size, storage/RAM, capacity).",
+    "Technical specifications that do not change within a single SKU (e.g., screen refresh rate, CPU model, voltage) remain at master/model level or split into a separate Master Product.",
+    "Zero blind Cartesian products: only explicitly existing or merchant-offered variant combinations are valid.",
+    "Each merchant offer binds to a specific variant_id (not just master_product_id) so OR/AND filters match inside the exact same variant and offer."
+  ],
+  "department_rules": [
+    {
+      "department_id": "CAT-01",
+      "variant_rules": {
+        "purchasable_axes": [
+          "storage_capacity (e.g. 128 GB vs 256 GB vs 512 GB)",
+          "ram_capacity (e.g. 6 GB vs 8 GB vs 12 GB when paired with storage on Android devices)",
+          "color (commercial color selectable at checkout)",
+          "regional_version / sim_configuration (when materially altering hardware: e.g. Wi-Fi Only vs Wi-Fi + Cellular on tablets, or US eSIM-only vs Global Nano-SIM+eSIM)",
+          "cable_length (for charging_data_cable)",
+          "plug_type (for wall_charger_adapter: EU Type C/F vs UK Type G)",
+          "compatible_device_models (when a case/screen protector line is sold as variants per device model)",
+          "spare_part_grade (Original Service Pack vs Aftermarket for identical model spare parts)"
+        ],
+        "non_variant_specs": [
+          "chipset_soc",
+          "display_panel_type",
+          "refresh_rate",
+          "rear_camera_mp",
+          "ip_rating",
+          "operating_system",
+          "eca_type_approval_code",
+          "merchant_price / stock_quantity / condition / warranty_provider_type (belong to Offer layer, NEVER Variant layer)"
+        ],
+        "model_vs_variant_rule": "Different generation, screen size, chipset family, or form factor MUST be separate Master Products (e.g., iPhone 16 vs iPhone 16 Plus vs iPhone 16 Pro Max; Tecno Spark 40 vs Spark 40C; Samsung Galaxy A55 4G vs 5G if chipset/chassis differs). Identical Master Product chassis with different RAM/Storage, Color, Wi-Fi vs Cellular, or Regional SIM hardware SKU are Variants under the same Master Product. Different merchant prices, new vs used condition, stock locations, and warranties are independent Offers linked to the exact matching Variant.",
+        "invalid_combination_prevention": "Never generate a blind Cartesian product of all RAM × Storage × Color × Regional Version values. Only instantiate manufacturer-verified or explicitly submitted combinations (e.g., if Tecno Camon 30 ships in 256GB/8GB and 256GB/12GB only, block 128GB/12GB). Faceted search MUST evaluate multi-attribute filters within the exact same Variant and Offer (e.g., a product with Red 64GB and Blue 128GB variants MUST NOT match a query for Red + 128GB)."
+      }
+    },
+    {
+      "department_id": "CAT-02",
+      "variant_rules": {
+        "principles": [
+          "Only real, buyable configuration options within the same master model/chassis generation become variant axes.",
+          "Never auto-generate Cartesian products of all RAM x Storage x Color options; only valid OEM/merchant-verified SKUs are instantiated.",
+          "Faceted search MUST evaluate variant-level attributes within the exact same variant (e.g., 16GB/512GB + 32GB/1TB must NOT match a filter for 16GB + 1TB).",
+          "Offer-level attributes (price, currency ETB/USD, stock, condition New/Used, merchant city) live on merchant offers, NEVER on master variants."
+        ],
+        "allowed_variant_axes_by_family": [
+          {
+            "family": "Laptops & Desktops (PT-02-000001..000005)",
+            "axes": [
+              "ATTR-02-001 (CPU tier within same model chassis)",
+              "ATTR-02-002 (RAM Capacity)",
+              "ATTR-02-003 (Storage Capacity)",
+              "ATTR-02-004 (GPU tier within same chassis)",
+              "ATTR-02-012 (Display Resolution)",
+              "ATTR-02-020 (Keyboard Layout)",
+              "ATTR-02-027 (Color)"
+            ]
+          },
+          {
+            "family": "Storage & RAM Components (PT-02-000011, 000014, 000015)",
+            "axes": [
+              "ATTR-02-002 (RAM Capacity)",
+              "ATTR-02-003 (Storage Capacity)",
+              "ATTR-02-027 (Color for external drives)"
+            ]
+          },
+          {
+            "family": "Networking Switches & Cables (PT-02-000017)",
+            "axes": [
+              "ATTR-02-022 (Ethernet Port Count)",
+              "cable_length_m"
+            ]
+          },
+          {
+            "family": "Monitors & Peripherals (PT-02-000007, 000020)",
+            "axes": [
+              "ATTR-02-027 (Color)",
+              "ATTR-02-020 (Keyboard Layout)"
+            ]
+          }
+        ],
+        "separate_master_product_triggers": [
+          "Different laptop chassis generation (e.g., ThinkPad X1 Carbon Gen 12 vs Gen 13) or different screen size (14-inch vs 16-inch).",
+          "Different CPU socket or chipset on motherboards (e.g., A620 vs B650).",
+          "Different monitor screen size or panel architecture (e.g., 27-inch IPS vs 34-inch Curved Ultrawide).",
+          "Different printer base model series (e.g., HP LaserJet 107a vs HP Laser MFP 136w)."
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-03",
+      "variant_rules": {
+        "principles": [
+          "Only purchasable buyer-selectable options of the SAME master product model form variants; differences in chipset, sensor, panel technology, resolution tier, lens mount, or mains voltage architecture (110V-only vs 220V) MUST be separate Master Products.",
+          "Never generate invalid Cartesian products of color x size; only verified manufacturer SKU combinations are allowed.",
+          "Merchant-specific condition (New vs Used), price (ETB/USD), warranty, and stock live strictly on the Offer layer, never as Master Product variants."
+        ],
+        "by_product_type": [
+          {
+            "product_type_ids": [
+              "PT-03-000001"
+            ],
+            "allowed_variant_axes": [
+              "screen_or_physical_size (32\", 43\", 50\", 55\", 65\", 75\", 85\", 100\")"
+            ],
+            "separate_master_triggers": [
+              "Different panel tech (LED vs QLED vs OLED)",
+              "Different resolution (FHD vs 4K vs 8K)",
+              "Different model year/series (e.g., LG C3 vs C4)"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000008",
+              "PT-03-000009",
+              "PT-03-000010"
+            ],
+            "allowed_variant_axes": [
+              "color"
+            ],
+            "separate_master_triggers": [
+              "Wired vs Wireless edition",
+              "ANC vs Non-ANC model"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000015"
+            ],
+            "allowed_variant_axes": [
+              "camera_kit_configuration (Body Only vs Kit Lens)",
+              "color"
+            ],
+            "separate_master_triggers": [
+              "Different lens mount",
+              "Different mark/generation (e.g., Sony A7 III vs A7 IV)"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000016"
+            ],
+            "allowed_variant_axes": [
+              "lens_mount (only when identical third-party lens model such as Sigma 24-70mm f/2.8 is manufactured in distinct mounts — must carry distinct MPN/GTIN per variant)"
+            ],
+            "separate_master_triggers": [
+              "Different focal length or aperture"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000019"
+            ],
+            "allowed_variant_axes": [
+              "cctv_channel_count (4ch, 8ch, 16ch)",
+              "included_camera_count"
+            ],
+            "separate_master_triggers": [
+              "Analog Turbo HD vs IP PoE architecture",
+              "Different resolution tier (2MP vs 4MP vs 8MP)"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000020"
+            ],
+            "allowed_variant_axes": [
+              "avr_capacity_va_and_outlets",
+              "cord_length"
+            ],
+            "separate_master_triggers": [
+              "Passive power strip vs Active AVR Stabilizer"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-03-000021"
+            ],
+            "allowed_variant_axes": [
+              "screen_or_physical_size (cable length: 1m, 2m, 3m, 5m, 10m, 20m)",
+              "color"
+            ],
+            "separate_master_triggers": [
+              "Different HDMI version (HDMI 2.0 vs HDMI 2.1 48Gbps)",
+              "Different connector pair"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-04",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "axis": "color_finish",
+            "attribute_id": "ATTR-04-028",
+            "rule": "Allowed when the manufacturer produces the exact same model family/spec in multiple finishes (e.g., Silver vs Matte Black vs White)."
+          },
+          {
+            "axis": "plug_type",
+            "attribute_id": "ATTR-04-009",
+            "rule": "Allowed only when identical electrical 220-240V/50Hz hardware ships with different regional cord plugs (e.g., Type F vs Type C)."
+          },
+          {
+            "axis": "mitad_baking_surface_diameter_cm",
+            "attribute_id": "ATTR-04-023",
+            "rule": "Allowed for locally manufactured electric mitads offered in diameter tiers (e.g., 45cm vs 50cm) under the same model line, provided power (W) is bound accurately per variant."
+          }
+        ],
+        "separate_master_product_triggers": [
+          "Different manufacturer model number (MPN) or capacity tier for branded major appliances (e.g., Hisense 9000 BTU vs 18000 BTU AC, or LG 330L vs 423L refrigerator must be distinct Master Products, not variants).",
+          "Different loading/installation architecture (e.g., Front-Load vs Top-Load washer; Built-In vs Freestanding dishwasher).",
+          "Different voltage standard (110V vs 220-240V — 110V-only appliances are rejected/blocked for Ethiopia)."
+        ],
+        "forbidden_variant_axes": [
+          "Price, discount, stock quantity, merchant SKU, merchant location, warranty duration, and condition (New vs Used) — these belong strictly to the independent Merchant Offer layer per ADR-0006."
+        ],
+        "cartesian_guardrail": "Never auto-generate invalid color x diameter x plug combinations; only explicitly existing manufacturer or verified local SKUs may be instantiated."
+      }
+    },
+    {
+      "department_id": "CAT-05",
+      "variant_rules": {
+        "purchasable_variant_axes": [
+          {
+            "axis": "purchasable_color_variant",
+            "attribute_id": "ATTR-05-005",
+            "rule": "Use only when buyers select among distinct physical colorways of the same style/model. Map each purchasable_color_variant to one or more normalized color_family values (ATTR-05-003) for the approved اللون filter, and attach a localized display_color_name (ATTR-05-004) for PDP display."
+          },
+          {
+            "axis": "size_value",
+            "attribute_id": "ATTR-05-002",
+            "rule": "Must be scoped by master size_system (ATTR-05-006), gender (ATTR-05-001), and age_group (ATTR-05-008). Never mix EU and US labels inside the same product's size axis."
+          },
+          {
+            "axis": "inseam_cm",
+            "attribute_id": "ATTR-05-012",
+            "rule": "Optional secondary size axis strictly for Jeans (PT-05-000005) and Trousers (PT-05-000006) sold in distinct waist × length combinations (e.g., W32/L30 vs W32/L32)."
+          }
+        ],
+        "display_color_vs_purchasable_color_policy": {
+          "separation_rule": "display_color_name (e.g., 'White with Emerald & Gold Tibeb') is descriptive PDP text; purchasable_color_variant (e.g., 'WHT-EMR-TIBEB') is the SKU option key; color_family (['white', 'green', 'gold']) powers the approved اللون filter.",
+          "prohibition": "Do not split two identical colorways into separate variants merely because two merchants typed different marketing adjectives ('Off-White' vs 'Ivory Cream')."
+        },
+        "anti_cartesian_product_enforcement": {
+          "rule": "STRICTLY FORBIDDEN to auto-generate full Color × Size Cartesian products.",
+          "implementation": "Catalog MDM and Merchant Offer APIs must accept an explicit sparse array of valid variant tuples `[(purchasable_color_variant, size_value, optional_inseam)]` with per-tuple existence validation. Inactive or unmanufactured combinations (e.g., XXL in a limited-run emerald colorway) must never be instantiated as zero-stock phantom SKUs."
+        },
+        "separate_master_product_triggers": [
+          "Different gender (Men's vs Women's cut of a similar T-shirt -> separate master products).",
+          "Different age_group (Adult vs Kids 2–14Y -> separate master products).",
+          "Different primary_fabric_material or weave construction (Handwoven Shemma Kemis vs Chiffon Shifon Kemis -> separate master products).",
+          "Different silhouette, sleeve length, or embroidery motif family (Gonder dense tibeb vs Tigrinya Zuria panel -> separate master products).",
+          "Different piece_count_in_set (Standalone Habesha Kemis vs 2-Piece Kemis + Matching Netela -> separate master products)."
+        ],
+        "source_ids": [
+          "SRC-05-002",
+          "SRC-05-004",
+          "SRC-05-005"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-06",
+      "variant_rules": {
+        "master_product_identity_boundary": "A Master Product represents a single Brand + Model/Style + Upper Material + Construction + Gender/Age Line (e.g., Nike Air Force 1 '07 Low Leather Men's). Different models, mid vs. low collar heights, or leather vs. Gore-Tex waterproof editions are separate Master Products.",
+        "allowed_variant_axes": [
+          {
+            "axis": "primary_color",
+            "attribute_id": "ATTR-06-007",
+            "required": true,
+            "notes": "Represents purchasable colorway (distinct colorway codes / secondary accents belong to the color variant)."
+          },
+          {
+            "axis": "size_value",
+            "attribute_id": "ATTR-06-003",
+            "required": true,
+            "co_required_fields": [
+              "ATTR-06-004 (size_system)",
+              "ATTR-06-001 (gender)",
+              "ATTR-06-005 (foot_length_cm when known)"
+            ],
+            "notes": "No universal EU-to-US auto-conversion is permitted; each variant stores its native size_system, gender, and brand-verified foot_length_cm."
+          },
+          {
+            "axis": "shoe_width",
+            "attribute_id": "ATTR-06-006",
+            "required": false,
+            "condition": "Enabled only when the brand/model explicitly manufactures multiple width fittings (e.g., Clarks D/E/EE or F/G/H; Nike Wide/Extra Wide)."
+          }
+        ],
+        "offer_layer_separation": [
+          "Merchant selling price (ETB default or USD)",
+          "Available stock quantity per variant",
+          "Condition (New or Used — approved baseline conditions only)",
+          "Merchant stock location (Ethiopian Region & City)",
+          "Merchant external SKU, warranty, and handling time"
+        ],
+        "anti_cartesian_product_rule": "Never auto-generate full Color x Size x Width matrices. Only instantiate variants that actually exist for the model and have valid manufacturer/merchant specifications.",
+        "strict_variant_filter_matching": "Multi-facet queries (e.g., Color = Black AND Size = EU 42) must match on the SAME purchasable variant with active in-stock offer. A Master Product having Black EU 44 and White EU 42 must NOT match Black + EU 42.",
+        "unisex_dual_sizing_rule": "For unisex models (e.g., Nike Air Force 1, Converse Chuck Taylor), store canonical size_system + dual display label (e.g., 'US M 9 / W 10.5 | EU 42.5 | 26.2 cm') linked to exact foot_length_cm so both Men and Women shoppers filter accurately.",
+        "approved_specialized_filters_only": [
+          {
+            "filter_id": "FILTER-SPEC-06-GENDER",
+            "label_ar": "الجنس",
+            "label_en": "Gender",
+            "mapped_attribute": "ATTR-06-001"
+          },
+          {
+            "filter_id": "FILTER-SPEC-06-SIZE",
+            "label_ar": "المقاس",
+            "label_en": "Size",
+            "mapped_attribute": "ATTR-06-003"
+          },
+          {
+            "filter_id": "FILTER-SPEC-06-COLOR",
+            "label_ar": "اللون",
+            "label_en": "Color",
+            "mapped_attribute": "ATTR-06-007"
+          }
+        ],
+        "source_ids": [
+          "SRC-06-08",
+          "SRC-06-09",
+          "SRC-06-11",
+          "SRC-06-13",
+          "SRC-06-14"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-07",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "attribute_id": "ATTR-07-003",
+            "axis": "color",
+            "applies_to": "ALL_CAT_07",
+            "rule": "Primary visual purchase option; exact colorway name preserved while mapped to central color dictionary."
+          },
+          {
+            "attribute_id": "ATTR-07-002",
+            "axis": "size_class",
+            "applies_to": [
+              "PT-07-000001",
+              "PT-07-000002",
+              "PT-07-000003",
+              "PT-07-000004",
+              "PT-07-000013",
+              "PT-07-000016"
+            ],
+            "rule": "Allowed when the same model line is offered in multiple sizes (e.g., 20\" Cabin vs 24\" Medium vs 28\" Large); each size variant carries its own height_cm, width_cm, depth_cm, capacity_liters, and empty_weight_kg."
+          },
+          {
+            "attribute_id": "ATTR-07-025",
+            "axis": "piece_count",
+            "applies_to": [
+              "PT-07-000005",
+              "PT-07-000014",
+              "PT-07-000016"
+            ],
+            "rule": "Allowed when identical set style is sold as 2-piece vs 3-piece luggage sets or 4-piece vs 6-piece packing cubes."
+          }
+        ],
+        "split_to_new_master_product_if": [
+          "Shell construction changes (Hard-Shell vs Soft-Shell).",
+          "Product type changes (e.g., Carry-On Suitcase vs Travel Backpack of the same brand collection).",
+          "Smart electronics/battery hardware differs (standard suitcase vs smart-battery suitcase).",
+          "Outer material changes fundamentally (e.g., Canvas vs Genuine Leather)."
+        ],
+        "cartesian_guardrail": "Never auto-generate Color x Size matrices; instantiate only combinations verified from manufacturer specs or active merchant offers.",
+        "offer_layer_separation": "Price (ETB/USD), stock quantity, merchant SKU, item condition (New/Used), city/region, and merchant warranty belong exclusively to the Offer layer—never encoded as variants.",
+        "cross_variant_filter_rule": "Facet queries MUST evaluate AND across attributes within the same variant and same offer (e.g., a master product with Variant A [Red, 20 in] and Variant B [Black, 28 in] MUST NOT match filter Color=Red AND Size=28 in)."
+      }
+    },
+    {
+      "department_id": "CAT-08",
+      "variant_rules": {
+        "mdm_separation": "One Master Product represents a single watch model family or jewelry design. Variants represent buyable customer-selectable options. Merchant offers (ETB/USD price, stock, condition New/Used, merchant SKU, warranty, hallmark proof) attach to specific variants without duplicating the master product.",
+        "allowed_variant_axes_by_family": [
+          {
+            "family": "Wristwatches (PT-08-000001..000004)",
+            "valid_axes": [
+              "primary_dial_or_metal_color",
+              "strap_material",
+              "case_diameter_mm"
+            ],
+            "requires_separate_master_product_when": [
+              "Movement changes (e.g., Tissot PRX Quartz vs Tissot PRX Powermatic 80 Automatic vs PRX Chronograph)",
+              "Distinct manufacturer reference/MPN with different complication set (e.g., Casio GA-2100 battery vs GA-B2100 Tough Solar/Bluetooth)"
+            ]
+          },
+          {
+            "family": "Watch Straps (PT-08-000005)",
+            "valid_axes": [
+              "lug_width_mm",
+              "primary_dial_or_metal_color",
+              "strap_material"
+            ],
+            "requires_separate_master_product_when": [
+              "Lug interface changes (standard straight spring-bar vs proprietary curved/integrated Tissot PRX quick-release)"
+            ]
+          },
+          {
+            "family": "Rings (PT-08-000007)",
+            "valid_axes": [
+              "ring_size",
+              "primary_dial_or_metal_color",
+              "precious_metal_fineness",
+              "gemstone_carat_weight"
+            ],
+            "requires_separate_master_product_when": [
+              "Setting design or base metal class changes fundamentally (e.g., Solid 18K Gold vs Fashion Gold-Plated Stainless Steel must never share one master product)"
+            ]
+          },
+          {
+            "family": "Necklaces, Bracelets & Anklets (PT-08-000008, 000010, 000012)",
+            "valid_axes": [
+              "chain_bracelet_length_cm",
+              "primary_dial_or_metal_color",
+              "precious_metal_fineness"
+            ],
+            "requires_separate_master_product_when": [
+              "Chain weave/style or solid-vs-plated material class changes"
+            ]
+          },
+          {
+            "family": "Jewelry Sets & Storage Boxes (PT-08-000006, 000013, 000015)",
+            "valid_axes": [
+              "primary_dial_or_metal_color",
+              "piece_or_slot_count"
+            ],
+            "requires_separate_master_product_when": [
+              "Manual watch box vs motorized automatic watch winder"
+            ]
+          }
+        ],
+        "invalid_cartesian_prevention": "Only explicitly existing manufacturer/merchant combinations may be instantiated; never auto-generate all Color x Ring Size x Karat combinations. Faceted search must match all selected variant attributes within the SAME variant and price/condition/location within the SAME merchant offer.",
+        "source_ids": [
+          "SRC-08-004",
+          "SRC-08-006",
+          "SRC-08-013"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-09",
+      "variant_rules": {
+        "master_product_grouping": "Group under one Master Product when Brand, Model, Product Type, Primary Material, and core design are identical.",
+        "allowed_variant_axes_by_product_type": [
+          {
+            "product_type_ids": [
+              "PT-09-000001",
+              "PT-09-000002",
+              "PT-09-000003"
+            ],
+            "axes": [
+              "ATTR-09-002 (Frame Color)",
+              "ATTR-09-012 (Lens Color)",
+              "ATTR-09-005 (Lens Width mm)",
+              "ATTR-09-010 (Polarized)"
+            ],
+            "split_master_rule": "Different model codes (e.g., Ray-Ban RB3025 vs RB3479 Folding Aviator) or different frame materials (Acetate vs Titanium) must be separate Master Products."
+          },
+          {
+            "product_type_ids": [
+              "PT-09-000004"
+            ],
+            "axes": [
+              "ATTR-09-002 (Color)",
+              "ATTR-09-013 (Belt Length cm)",
+              "ATTR-09-024 (Pack Quantity)"
+            ],
+            "split_master_rule": "Different buckle types (Ratchet vs Pin) or different strap materials (Full-Grain Leather vs Canvas Webbing) must be separate Master Products."
+          },
+          {
+            "product_type_ids": [
+              "PT-09-000006",
+              "PT-09-000007",
+              "PT-09-000008",
+              "PT-09-000009",
+              "PT-09-000013",
+              "PT-09-000015",
+              "PT-09-000016"
+            ],
+            "axes": [
+              "ATTR-09-002 (Color)",
+              "ATTR-09-024 (Pack Quantity)"
+            ],
+            "split_master_rule": "Different structural designs (e.g., Bifold vs Pop-Up Aluminum Cardholder, Manual vs Auto-Open Umbrella) must be separate Master Products."
+          },
+          {
+            "product_type_ids": [
+              "PT-09-000010",
+              "PT-09-000011",
+              "PT-09-000012"
+            ],
+            "axes": [
+              "ATTR-09-002 (Color)",
+              "ATTR-09-019 (Hat Size)",
+              "ATTR-09-021 (Glove Size)"
+            ],
+            "split_master_rule": "One-size adjustable caps vary by Color only; fitted hats and sized gloves vary by Color x Size."
+          },
+          {
+            "product_type_ids": [
+              "PT-09-000014"
+            ],
+            "axes": [
+              "ATTR-09-002 (Color)",
+              "ATTR-09-024 (Pack Quantity)"
+            ],
+            "split_master_rule": "Claw clips, headbands, and scrunchies are separate Master Products even within the same brand."
+          }
+        ],
+        "cartesian_product_guardrail": "Never auto-generate invalid Color x Size combinations; merchants attach offers only to explicitly existing variants.",
+        "offer_layer_separation": "Price (ETB/USD), Stock Quantity, Condition (New/Used), Merchant SKU, and Stock Location belong strictly to the Merchant Offer layer, never to the Master Product or Variant identity."
+      }
+    },
+    {
+      "department_id": "CAT-10",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "axis": "ATTR-10-004 (Color)",
+            "applies_to": "All CAT-10 product types",
+            "rule": "Use for distinct finish or upholstery color options of the exact same structural model."
+          },
+          {
+            "axis": "ATTR-10-015 (Standard Bed / Mattress Size) & ATTR-10-016 (Mattress Thickness)",
+            "applies_to": [
+              "PT-10-000006",
+              "PT-10-000007"
+            ],
+            "rule": "Valid combinations only (e.g., 120×190 cm, 150×190 cm, 180×200 cm); prohibit invalid Cartesian products."
+          },
+          {
+            "axis": "ATTR-10-009 (Dimensions L×W×H) & ATTR-10-014 (Seating Capacity)",
+            "applies_to": [
+              "PT-10-000001",
+              "PT-10-000004",
+              "PT-10-000011",
+              "PT-10-000013",
+              "PT-10-000016"
+            ],
+            "rule": "Use when the same design line is offered in multiple lengths or seat counts (e.g., 4-seater vs 6-seater dining table; 120cm vs 150cm desk)."
+          },
+          {
+            "axis": "ATTR-10-003 (Upholstery Material)",
+            "applies_to": [
+              "PT-10-000001",
+              "PT-10-000002",
+              "PT-10-000012",
+              "PT-10-000014"
+            ],
+            "rule": "Permitted only when frame geometry is identical (e.g., Mesh vs PU Leather of same chair model)."
+          }
+        ],
+        "split_to_new_master_product_triggers": [
+          "Different primary structural material class (e.g., Solid Wanza Wood bed vs Steel Bunk Bed).",
+          "Different core product type (e.g., Standalone Dining Table vs 7-Piece Dining Set with Chairs).",
+          "Different mattress core technology (e.g., Extra Bonded Foam vs Pocket Spring)."
+        ],
+        "offer_level_non_variants": [
+          "Condition (New vs Used — merchant offer attribute, not a master variant)",
+          "Merchant warranty duration, delivery fee, stock location (Addis Ababa sub-city/region), and assembly lead time"
+        ],
+        "exact_match_filter_rule": "Multi-attribute faceted search MUST evaluate AND across attributes within the SAME variant and SAME merchant offer (e.g., a 150cm Brown variant + 180cm White variant must NOT match a query for 150cm White)."
+      }
+    },
+    {
+      "department_id": "CAT-11",
+      "variant_rules": {
+        "purchasable_axes": [
+          "size (bed size / cm dimensions / apparel size for bathrobes)",
+          "color (commercial color)",
+          "piece_count (e.g. 2-pack vs 4-pack towels or cushion covers)",
+          "product_weight_kg (for heavy winter blankets sold in distinct weight tiers like 4kg vs 6kg vs 12kg)",
+          "pillow_firmness (Soft vs Medium vs Firm for identical sleeping pillow model)"
+        ],
+        "non_variant_specs": [
+          "material",
+          "thread_count",
+          "fabric_gsm",
+          "weave_construction",
+          "curtain_light_filtering",
+          "curtain_header_style",
+          "care_instructions",
+          "country_of_origin",
+          "merchant_price / stock_quantity / condition (Offer layer only)"
+        ],
+        "model_vs_variant_rule": "Different textile construction, weave, material family, or blackout rating MUST be separate Master Products (e.g., 100% Cotton Percale Sheet Set vs Microfiber Sheet Set; Sheer Curtain vs Blackout Curtain). Identical design/material offered in different bed sizes (90x190, 120x190, 150x190, 180x200 cm), colors, or pack counts are Variants under the same Master Product.",
+        "invalid_combination_prevention": "Only create explicitly stocked Size × Color × Piece Count combinations. Never cross-match filters across different Variants (e.g., a sheet set with White King and Beige Queen must NOT match White + Queen)."
+      }
+    },
+    {
+      "department_id": "CAT-12",
+      "variant_rules": {
+        "principles": [
+          "Buyable variant axes within a single master product are limited to Capacity (L/ml or Cini cup count), Diameter (cm), Piece Count, Tier Count, and Color.",
+          "Never auto-generate Cartesian products across incompatible sizes and colors; instantiate only merchant/OEM-verified SKUs.",
+          "Single-variant exact matching applies: filtering Capacity=1.5L AND Color=Black must match a single variant carrying both values."
+        ],
+        "allowed_variant_axes_by_family": [
+          {
+            "family": "Cookware & Bakeware (PT-12-000001..000006)",
+            "axes": [
+              "ATTR-12-003 (Capacity)",
+              "ATTR-12-007 (Diameter)",
+              "ATTR-12-008 (Piece Count)",
+              "ATTR-12-009 (Cini Cup Capacity)",
+              "ATTR-12-021 (Color)"
+            ]
+          },
+          {
+            "family": "Food Storage & Thermoses (PT-12-000009..000011)",
+            "axes": [
+              "ATTR-12-003 (Capacity)",
+              "ATTR-12-008 (Piece Count)",
+              "ATTR-12-021 (Color)"
+            ]
+          },
+          {
+            "family": "Tableware & Coffee Ceremony (PT-12-000012..000014)",
+            "axes": [
+              "ATTR-12-008 (Piece Count)",
+              "ATTR-12-009 (Cini Cup Capacity)",
+              "ATTR-12-021 (Color)"
+            ]
+          },
+          {
+            "family": "Organizers, Cleaning & Decor (PT-12-000015..000018)",
+            "axes": [
+              "ATTR-12-017 (Tiers)",
+              "ATTR-12-021 (Color)"
+            ]
+          }
+        ],
+        "separate_master_product_triggers": [
+          "Different primary material (e.g., Stainless Steel Pot vs Ceramic Pot vs Clay Dist).",
+          "Manual/stovetop vs electric version (electric version routes to CAT-04).",
+          "Different cleaning mechanism (360° Spin Mop vs Twist Mop)."
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-13",
+      "variant_rules": {
+        "principles": [
+          "Corded 220V–240V/50Hz tools and 110V/60Hz tools carry different manufacturer part numbers (e.g., Bosch GSB 13 RE 0601217170 vs 0601217160) and MUST be separate Master Products, never variants.",
+          "Bare Tool (Body Only) vs Battery+Charger Kit of the exact same cordless model may be variants under `battery_platform_and_inclusion` if clearly labeled and carrying distinct MPN/GTIN.",
+          "Differences in wattage (750W vs 1100W vs 2400W) or motor architecture (Brushed vs Brushless) MUST be separate Master Products."
+        ],
+        "by_product_type": [
+          {
+            "product_type_ids": [
+              "PT-13-000005",
+              "PT-13-000006",
+              "PT-13-000007"
+            ],
+            "allowed_variant_axes": [
+              "battery_platform_and_inclusion (Body Only vs 1x/2x Battery Kit)"
+            ],
+            "separate_master_triggers": [
+              "Different wattage/voltage",
+              "Different disc diameter (115mm vs 230mm)",
+              "Brushed vs Brushless"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-13-000009",
+              "PT-13-000013"
+            ],
+            "allowed_variant_axes": [
+              "tool_or_fastener_size (diameter/length)",
+              "piece_count (pack size)"
+            ],
+            "separate_master_triggers": [
+              "Different material (HSS vs Masonry Carbide)",
+              "Different shank (SDS-Plus vs Straight Shank)"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-13-000014"
+            ],
+            "allowed_variant_axes": [
+              "ladder_steps_and_height_m"
+            ],
+            "separate_master_triggers": [
+              "Aluminum vs Fiberglass insulated material"
+            ]
+          },
+          {
+            "product_type_ids": [
+              "PT-13-000016",
+              "PT-13-000017"
+            ],
+            "allowed_variant_axes": [
+              "tool_or_fastener_size (S, M, L, XL, XXL)",
+              "color (Helmet/Vest role color)"
+            ],
+            "separate_master_triggers": [
+              "Different PPE safety standard (Vented vs EN 50365 Electrical)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-14",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "axis": "placement_on_vehicle",
+            "attribute_id": "ATTR-14-009",
+            "rule": "Allowed for Left vs Right mirrors/headlights or Front vs Rear brake pads of the same vehicle model family when clearly differentiated by MPN."
+          },
+          {
+            "axis": "bulb_socket_base_code",
+            "attribute_id": "ATTR-14-018",
+            "rule": "Allowed for the same LED/halogen bulb series offered across H4, H7, H11 socket bases."
+          },
+          {
+            "axis": "wiper_blade_length_in",
+            "attribute_id": "ATTR-14-021",
+            "rule": "Allowed for universal wiper blade product lines across inch lengths (16-26 in)."
+          },
+          {
+            "axis": "color_finish",
+            "attribute_id": "ATTR-14-025",
+            "rule": "Allowed for seat covers, floor mats, steering covers, and motorcycle helmets."
+          },
+          {
+            "axis": "helmet_size",
+            "attribute_id": "ATTR-14-027",
+            "rule": "Allowed for motorcycle helmets (S/M/L/XL) within the same helmet shell model."
+          }
+        ],
+        "separate_master_product_triggers": [
+          "Different tire size (e.g., 195/60R15 vs 205/55R16) or different OEM part number (MPN) must be distinct Master Products.",
+          "Genuine OE vs Aftermarket parts for the same vehicle must NEVER be merged under one Master Product."
+        ],
+        "forbidden_variant_axes": [
+          "Price, stock, condition (New/Used), DOT batch year (offer-level), merchant warranty, or free-installation promises."
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-15",
+      "variant_rules": {
+        "purchasable_variant_axes": [
+          {
+            "axis": "equipment_size",
+            "attribute_id": "ATTR-15-002",
+            "rule": "Primary purchasable axis for free weights (5 kg / 10 kg / 15 kg), ball sizes (Size 4 / Size 5), helmet sizes (S/M/L head cm), tent capacities (2P / 4P), or bike wheel sizes."
+          },
+          {
+            "axis": "color_family",
+            "attribute_id": "ATTR-15-004",
+            "rule": "Secondary purchasable axis only when identical hardware is offered in multiple colorways (yoga mats, helmets, bottles, tents)."
+          },
+          {
+            "axis": "mat_thickness_mm",
+            "attribute_id": "ATTR-15-017",
+            "rule": "Purchasable axis for yoga/pilates mats offered in distinct cushion thicknesses (4 mm vs 6 mm vs 8 mm)."
+          }
+        ],
+        "anti_cartesian_product_enforcement": {
+          "rule": "Never auto-generate full Weight/Size × Color Cartesian products; register explicit valid SKU combinations only.",
+          "example": "A neoprene dumbbell line where 2 kg is pink, 5 kg is blue, and 10 kg is black must only instantiate those 3 valid tuples—never 9 phantom combinations."
+        },
+        "separate_master_product_triggers": [
+          "Different motor HP or ISO 20957 class (Home 3.5 HP treadmill vs Commercial 4.0 HP treadmill -> separate master products).",
+          "Single dumbbell vs Pair/Set of dumbbells with different piece_count_in_pack -> separate master products.",
+          "Different barbell sleeve diameter (28 mm Standard vs 50 mm Olympic -> separate master products).",
+          "Manual vs Motorized treadmill -> separate master products."
+        ],
+        "source_ids": [
+          "SRC-15-002",
+          "SRC-15-004",
+          "SRC-15-005"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-16",
+      "variant_rules": {
+        "master_product_identity_boundary": "A Master Product represents one distinct toy SKU/set, board game title, console model revision (e.g., PlayStation 4 Slim vs. PlayStation 4 Pro are SEPARATE Master Products), physical game title, or musical instrument model.",
+        "allowed_variant_axes": [
+          {
+            "axis": "primary_color",
+            "attribute_id": "ATTR-16-010",
+            "applicable_to": "Controllers, consoles, plush toys, ride-on cars, guitars, Krars"
+          },
+          {
+            "axis": "storage_capacity_gb",
+            "attribute_id": "ATTR-16-015",
+            "applicable_to": "Video game consoles and standalone VR headsets (e.g., 512GB vs 1TB)"
+          },
+          {
+            "axis": "console_platform",
+            "attribute_id": "ATTR-16-014",
+            "applicable_to": "Multi-platform physical video game discs (e.g., PS5 Disc vs Xbox Disc)"
+          },
+          {
+            "axis": "piece_count",
+            "attribute_id": "ATTR-16-006",
+            "applicable_to": "Same puzzle or block series sold in different piece counts (e.g., 500 pcs vs 1000 pcs)"
+          },
+          {
+            "axis": "language_edition",
+            "attribute_id": "ATTR-16-021",
+            "applicable_to": "Board/card games and educational sets with Amharic vs. English editions"
+          }
+        ],
+        "offer_layer_separation": [
+          "Selling price (ETB default or USD)",
+          "Condition (New or Used — approved baseline conditions only; crucial for PS4/Xbox/musical instruments)",
+          "Stock quantity, merchant warranty, and Ethiopian City/Region location"
+        ],
+        "approved_specialized_filters_only": [
+          {
+            "filter_id": "FILTER-SPEC-16-TYPE",
+            "label_ar": "النوع",
+            "label_en": "Type",
+            "mapped_attribute": "ATTR-16-001"
+          },
+          {
+            "filter_id": "FILTER-SPEC-16-AGE",
+            "label_ar": "العمر المناسب",
+            "label_en": "Recommended Age",
+            "mapped_attribute": "ATTR-16-002"
+          }
+        ],
+        "anti_cartesian_product_rule": "Instantiate only real manufacturer configurations (e.g., Xbox Series S 512GB White or 1TB Black — never generate non-existent combinations)."
+      }
+    },
+    {
+      "department_id": "CAT-17",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "attribute_id": "ATTR-17-003",
+            "axis": "size",
+            "applies_to": [
+              "PT-17-000009",
+              "PT-17-000014",
+              "PT-17-000015",
+              "PT-17-000017"
+            ],
+            "rule": "Primary purchase axis for baby clothing (0–3M..18–24M), maternity wear (S–XXL), crib bedding sizes, and safety gate widths."
+          },
+          {
+            "attribute_id": "ATTR-17-004",
+            "axis": "color",
+            "applies_to": "ALL_CAT_17",
+            "rule": "Visual colorway option across strollers, car seats, diaper bags, bathtubs, and apparel."
+          },
+          {
+            "attribute_id": "ATTR-17-013",
+            "axis": "bottle_capacity_ml",
+            "applies_to": [
+              "PT-17-000011"
+            ],
+            "rule": "Allowed when the same bottle model is sold in 150 ml vs 240 ml vs 330 ml."
+          },
+          {
+            "attribute_id": "ATTR-17-020",
+            "axis": "piece_count",
+            "applies_to": [
+              "PT-17-000005",
+              "PT-17-000014",
+              "PT-17-000016"
+            ],
+            "rule": "Allowed when identical set line is sold as 3-in-1 vs 5-in-1 diaper bag or 4-in-1 vs 6-in-1 bath tub set."
+          }
+        ],
+        "split_to_new_master_product_if": [
+          "Car seat safety standard or mounting changes (e.g., UN R129 i-Size ISOFIX vs belt-only ECE R44/04).",
+          "Feeding bottle material changes (Glass vs Polypropylene vs Silicone).",
+          "Electrical power model changes (manual vs electric bottle warmer/sterilizer)."
+        ],
+        "cartesian_guardrail": "Instantiate only real manufacturer/merchant variants; never generate invalid Age x Size combinations.",
+        "offer_layer_separation": "Used car seats MUST be blocked on the Offer layer for crash-history safety even though 'Used' is a general platform condition; price (ETB/USD), stock, city, and merchant SKU remain on the Offer layer."
+      }
+    },
+    {
+      "department_id": "CAT-18",
+      "variant_rules": {
+        "mdm_separation": "For Printed Books, ISO 2108 mandates a separate ISBN for every distinct edition and binding format (Paperback vs Hardcover); therefore each ISBN-13 represents its own Master Product (or strictly linked ISBN-level variant if grouped under one Work ID without colliding ISBNs). For Stationery, one Master Product groups buyable variants such as Ink Color, Pack Quantity, Paper Size (A4/A5), or Ruling Type.",
+        "allowed_variant_axes_by_family": [
+          {
+            "family": "Printed Books (PT-18-000001..000006)",
+            "valid_axes": [
+              "binding_type (only if each variant stores its own distinct ISBN-13)"
+            ],
+            "requires_separate_master_product_when": [
+              "Different edition (e.g., 9th Ed vs 10th Ed of Robbins Pathology)",
+              "Different language translation (e.g., Amharic vs English edition)",
+              "Solutions manual vs main student textbook"
+            ]
+          },
+          {
+            "family": "Notebooks & Copy Paper (PT-18-000007..000009)",
+            "valid_axes": [
+              "size_by_type (A4/A5/A3)",
+              "paper_weight_gsm",
+              "paper_ruling_type",
+              "page_or_sheet_count",
+              "pack_quantity",
+              "ink_or_lead_color"
+            ]
+          },
+          {
+            "family": "Writing Instruments (PT-18-000010..000012)",
+            "valid_axes": [
+              "ink_or_lead_color",
+              "tip_or_lead_size_mm",
+              "pencil_hardness_grade",
+              "pack_quantity"
+            ]
+          },
+          {
+            "family": "Binders, Desk Hardware & Whiteboards (PT-18-000013..000016)",
+            "valid_axes": [
+              "size_by_type",
+              "ink_or_lead_color",
+              "binder_ring_or_spine_spec",
+              "pack_quantity"
+            ]
+          }
+        ],
+        "invalid_cartesian_prevention": "Never merge Used/Secondhand textbooks onto a different edition's Master Product; condition ('New' vs 'Used') lives strictly on the Merchant Offer layer.",
+        "source_ids": [
+          "SRC-18-003",
+          "SRC-18-006",
+          "SRC-18-010"
+        ]
+      }
+    },
+    {
+      "department_id": "CAT-19",
+      "variant_rules": {
+        "master_product_grouping": "Group under one Master Product when Brand, Model Number, Product Type, Power Source, and Motor/Heating Technology are identical.",
+        "allowed_variant_axes_by_product_type": [
+          {
+            "product_type_ids": [
+              "PT-19-000001",
+              "PT-19-000002",
+              "PT-19-000003",
+              "PT-19-000004",
+              "PT-19-000005",
+              "PT-19-000006",
+              "PT-19-000008",
+              "PT-19-000014",
+              "PT-19-000016"
+            ],
+            "axes": [
+              "ATTR-19-021 (Color)"
+            ],
+            "split_master_rule": "Different model numbers (e.g., Kemei KM-8501 vs KM-8540), different wattages (1800W vs 2200W), or corded vs cordless editions must be separate Master Products."
+          },
+          {
+            "product_type_ids": [
+              "PT-19-000007",
+              "PT-19-000010",
+              "PT-19-000015"
+            ],
+            "axes": [
+              "ATTR-19-021 (Color)",
+              "ATTR-19-023 (Pack Quantity)"
+            ],
+            "split_master_rule": "Razor handle kits vs standalone replacement blade packs must be separate Master Products."
+          },
+          {
+            "product_type_ids": [
+              "PT-19-000012",
+              "PT-19-000013"
+            ],
+            "axes": [
+              "ATTR-19-021 (Color)",
+              "ATTR-19-019 (Bristle Firmness)",
+              "ATTR-19-023 (Pack Quantity)"
+            ],
+            "split_master_rule": "Electric toothbrush handles and replacement brush-head refills are separate Master Products linked via Compatibility Engine."
+          }
+        ],
+        "offer_layer_separation": "Price (ETB/USD), Warranty duration, Stock Quantity, Condition (New ONLY for skin/oral hygiene tools — see REG-19-004), and Merchant SKU reside strictly at the Merchant Offer layer."
+      }
+    },
+    {
+      "department_id": "CAT-20",
+      "variant_rules": {
+        "allowed_variant_axes": [
+          {
+            "axis": "ATTR-20-004 (Color & Design Theme)",
+            "applies_to": "All CAT-20 product types",
+            "rule": "Use for colorways or holiday print motifs of the exact same physical box, bag, balloon pack, or banner."
+          },
+          {
+            "axis": "ATTR-20-006 / ATTR-20-008 (Dimensions / Size Tier)",
+            "applies_to": [
+              "PT-20-000001",
+              "PT-20-000002",
+              "PT-20-000003",
+              "PT-20-000007",
+              "PT-20-000014"
+            ],
+            "rule": "Use for Small/Medium/Large gift boxes or 10-inch vs 18-inch balloons of the same model."
+          },
+          {
+            "axis": "ATTR-20-007 (Pack Quantity) / ATTR-20-016 (Guest Serving Count)",
+            "applies_to": [
+              "PT-20-000002",
+              "PT-20-000004",
+              "PT-20-000006",
+              "PT-20-000007",
+              "PT-20-000010",
+              "PT-20-000015"
+            ],
+            "rule": "Permitted for distinct retail pack counts (e.g., Pack of 10 vs Pack of 50)."
+          },
+          {
+            "axis": "ATTR-20-010 (Printed Message Language) & ATTR-20-012 (Pre-Inscribed Text)",
+            "applies_to": [
+              "PT-20-000005",
+              "PT-20-000006",
+              "PT-20-000008",
+              "PT-20-000009",
+              "PT-20-000014"
+            ],
+            "rule": "Permitted when physical card/banner/plaque is identical except for Amharic, Arabic, or English printed greeting."
+          }
+        ],
+        "split_to_new_master_product_triggers": [
+          "Different component manifest in a Curated Gift Set (PT-20-000012) MUST be a separate Master Product.",
+          "Different primary material (e.g., Wooden Gift Box vs Cardboard Gift Box; Latex Balloon vs Foil Mylar Balloon)."
+        ],
+        "exact_match_filter_rule": "AND across Occasion, Recipient, and Type must evaluate against the same master product/variant; OR applies within a single filter (e.g., Occasion = Wedding OR Graduation)."
+      }
+    }
+  ]
+}

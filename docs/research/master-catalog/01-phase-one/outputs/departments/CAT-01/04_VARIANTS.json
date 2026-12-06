@@ -1,0 +1,70 @@
+{
+  "department_id": "CAT-01",
+  "variant_rules": {
+    "purchasable_axes": [
+      "storage_capacity (e.g. 128 GB vs 256 GB vs 512 GB)",
+      "ram_capacity (e.g. 6 GB vs 8 GB vs 12 GB when paired with storage on Android devices)",
+      "color (commercial color selectable at checkout)",
+      "regional_version / sim_configuration (when materially altering hardware: e.g. Wi-Fi Only vs Wi-Fi + Cellular on tablets, or US eSIM-only vs Global Nano-SIM+eSIM)",
+      "cable_length (for charging_data_cable)",
+      "plug_type (for wall_charger_adapter: EU Type C/F vs UK Type G)",
+      "compatible_device_models (when a case/screen protector line is sold as variants per device model)",
+      "spare_part_grade (Original Service Pack vs Aftermarket for identical model spare parts)"
+    ],
+    "non_variant_specs": [
+      "chipset_soc",
+      "display_panel_type",
+      "refresh_rate",
+      "rear_camera_mp",
+      "ip_rating",
+      "operating_system",
+      "eca_type_approval_code",
+      "merchant_price / stock_quantity / condition / warranty_provider_type (belong to Offer layer, NEVER Variant layer)"
+    ],
+    "model_vs_variant_rule": "Different generation, screen size, chipset family, or form factor MUST be separate Master Products (e.g., iPhone 16 vs iPhone 16 Plus vs iPhone 16 Pro Max; Tecno Spark 40 vs Spark 40C; Samsung Galaxy A55 4G vs 5G if chipset/chassis differs). Identical Master Product chassis with different RAM/Storage, Color, Wi-Fi vs Cellular, or Regional SIM hardware SKU are Variants under the same Master Product. Different merchant prices, new vs used condition, stock locations, and warranties are independent Offers linked to the exact matching Variant.",
+    "invalid_combination_prevention": "Never generate a blind Cartesian product of all RAM × Storage × Color × Regional Version values. Only instantiate manufacturer-verified or explicitly submitted combinations (e.g., if Tecno Camon 30 ships in 256GB/8GB and 256GB/12GB only, block 128GB/12GB). Faceted search MUST evaluate multi-attribute filters within the exact same Variant and Offer (e.g., a product with Red 64GB and Blue 128GB variants MUST NOT match a query for Red + 128GB)."
+  },
+  "naming_rules": [
+    {
+      "product_type_group": "Smartphones & Foldable Smartphones (PT-01-000001, PT-01-000002)",
+      "pattern": "[Brand] [Model Series & Name] [5G if applicable] - [Storage] / [RAM] - [SIM/Regional Variant if distinguishing] - [Color]",
+      "example_ar": "سامسونج Galaxy A55 5G - سعة 256 جيجابايت / 8 جيجابايت رام - شريحتين (النسخة العالمية) - أزرق ثلجي",
+      "example_en": "Samsung Galaxy A55 5G - 256GB / 8GB RAM - Dual SIM (Global) - Iceblue",
+      "rules": [
+        "Preserve exact manufacturer model tokens (Galaxy A55, Camon 30, iPhone 16 Plus) in Latin script even in Arabic/Amharic titles to ensure accurate search and MDM deduplication.",
+        "Exclude merchant name, price, promotional claims ('Best Price', 'Original 100%'), stock status, and New/Used condition from the central Master Product name.",
+        "Use decimal GB/TB notation consistently (do not mix GB and GiB); state physical RAM only (exclude Virtual/Extended RAM from the title)."
+      ]
+    },
+    {
+      "product_type_group": "Tablets & E-Readers (PT-01-000004, PT-01-000005)",
+      "pattern": "[Brand] [Model Name] [Screen Size] - [Storage] / [RAM if applicable] - [Wi-Fi / Cellular] - [Color]",
+      "example_ar": "سامسونج Galaxy Tab S9 FE مقاس 10.9 بوصة - 128 جيجابايت - واي فاي - رمادي",
+      "example_en": "Samsung Galaxy Tab S9 FE 10.9-inch - 128GB - Wi-Fi - Gray",
+      "rules": [
+        "Explicitly distinguish Wi-Fi Only vs Wi-Fi + Cellular in the variant title.",
+        "Include screen size or generation when the brand reuses model names across years (e.g. Apple iPad Air 11-inch)."
+      ]
+    },
+    {
+      "product_type_group": "Chargers, Cables & Power Banks (PT-01-000006..PT-01-000010)",
+      "pattern": "[Brand] [Model/Series] [Product Type] [Capacity mAh or Power W] [Key Interface/Protocol] [Length/Plug if applicable]",
+      "example_ar": "أورايمو HyperGaN شاحن جداري سريع 65 واط - منفذ USB-C - قابس أوروبي",
+      "example_en": "oraimo HyperGaN 65W Fast Wall Charger - USB-C - EU Plug",
+      "rules": [
+        "Never confuse W (output power) with Wh (battery energy) or mAh (battery capacity).",
+        "State both connector ends for cables (e.g., USB-C to USB-C) and exact length in meters."
+      ]
+    },
+    {
+      "product_type_group": "Cases, Screen Protectors & Spare Parts (PT-01-000011..PT-01-000014, PT-01-000019..PT-01-000021)",
+      "pattern": "[Brand or Unbranded] [Product Type] [Material/Grade] متوافق مع / for [Exact Target Device Model] - [Color if applicable]",
+      "example_ar": "شاشة استبدال كاملة AMOLED أصلية (Service Pack) متوافقة مع Samsung Galaxy A55 (SM-A556)",
+      "example_en": "Original Service Pack AMOLED Replacement Display Assembly for Samsung Galaxy A55 (SM-A556)",
+      "rules": [
+        "Never place the target phone brand at the start as if it were the manufacturer of a third-party accessory; use 'for [Target Model]' / 'متوافق مع [الموديل]'.",
+        "For spare parts, always disclose spare_part_grade and exact compatible model number."
+      ]
+    }
+  ]
+}

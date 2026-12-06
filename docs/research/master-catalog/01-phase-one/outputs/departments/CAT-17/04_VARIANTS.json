@@ -1,0 +1,84 @@
+{
+  "department_id": "CAT-17",
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "attribute_id": "ATTR-17-003",
+        "axis": "size",
+        "applies_to": [
+          "PT-17-000009",
+          "PT-17-000014",
+          "PT-17-000015",
+          "PT-17-000017"
+        ],
+        "rule": "Primary purchase axis for baby clothing (0–3M..18–24M), maternity wear (S–XXL), crib bedding sizes, and safety gate widths."
+      },
+      {
+        "attribute_id": "ATTR-17-004",
+        "axis": "color",
+        "applies_to": "ALL_CAT_17",
+        "rule": "Visual colorway option across strollers, car seats, diaper bags, bathtubs, and apparel."
+      },
+      {
+        "attribute_id": "ATTR-17-013",
+        "axis": "bottle_capacity_ml",
+        "applies_to": [
+          "PT-17-000011"
+        ],
+        "rule": "Allowed when the same bottle model is sold in 150 ml vs 240 ml vs 330 ml."
+      },
+      {
+        "attribute_id": "ATTR-17-020",
+        "axis": "piece_count",
+        "applies_to": [
+          "PT-17-000005",
+          "PT-17-000014",
+          "PT-17-000016"
+        ],
+        "rule": "Allowed when identical set line is sold as 3-in-1 vs 5-in-1 diaper bag or 4-in-1 vs 6-in-1 bath tub set."
+      }
+    ],
+    "split_to_new_master_product_if": [
+      "Car seat safety standard or mounting changes (e.g., UN R129 i-Size ISOFIX vs belt-only ECE R44/04).",
+      "Feeding bottle material changes (Glass vs Polypropylene vs Silicone).",
+      "Electrical power model changes (manual vs electric bottle warmer/sterilizer)."
+    ],
+    "cartesian_guardrail": "Instantiate only real manufacturer/merchant variants; never generate invalid Age x Size combinations.",
+    "offer_layer_separation": "Used car seats MUST be blocked on the Offer layer for crash-history safety even though 'Used' is a general platform condition; price (ETB/USD), stock, city, and merchant SKU remain on the Offer layer."
+  },
+  "naming_rules": {
+    "canonical_patterns": [
+      {
+        "scope": "Strollers & Car Seats (PT-17-000001..000003)",
+        "pattern_en": "{Brand} {Model} {Product Type} ({Age/Height/Weight Limit}, {Safety Standard}) - {Color}",
+        "example_en": "Lionelo Irma Compact Baby Stroller (6–36M, Up to 15 kg, EN 1888) - Emerald Green",
+        "example_ar": "ليونيلو Irma عربة أطفال قابلة للطي (6–36 شهرًا، حتى 15 كجم، EN 1888) - أخضر زمردي",
+        "example_am": "ሊዮኔሎ Irma ተጣጣፊ የህፃናት ጋሪ (6–36 ወር፣ እስከ 15 ኪ.ግ) - አረንጓዴ",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "scope": "Feeding Hardware (PT-17-000011..000013)",
+        "pattern_en": "{Brand} {Model} {Product Type} ({Capacity / Bottle Slots}, BPA-Free) - {Color}",
+        "example_en": "Dr. Gym 6-Bottle Electric Steam Baby Bottle Sterilizer (220V) - White",
+        "example_ar": "دكتور جيم جهاز تعقيم رضاعات بالبخار لـ 6 رضاعات (220 فولت) - أبيض",
+        "example_am": "ዶክተር ጂም ባለ 6 ጡጦ የእንፋሎት ማምከኛ (220V) - ነጭ",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "scope": "Diaper Bags & Bath Sets (PT-17-000005, PT-17-000016)",
+        "pattern_en": "{Brand} {Piece Count}-in-1 {Product Type} - {Color}",
+        "example_en": "Chicco 5-in-1 Multifunction Maternity Diaper Bag Set - Navy Blue",
+        "example_ar": "شيكو طقم حقيبة حفاضات وأمومة 5 في 1 - كحلي",
+        "example_am": "ቺኮ 5-በ-1 የእናቶች እና የዳይፐር ቦርሳ ስብስብ - ሰማያዊ",
+        "am_translation_status": "needs_native_review"
+      }
+    ],
+    "prohibited_title_tokens": [
+      "Free Delivery",
+      "Best for Baby Health (unverified medical claim)",
+      "Prices (ETB/USD)",
+      "Phone numbers",
+      "Formula/Lotion bundle terms"
+    ]
+  }
+}

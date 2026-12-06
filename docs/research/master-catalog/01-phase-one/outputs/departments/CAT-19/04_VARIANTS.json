@@ -1,0 +1,88 @@
+{
+  "department_id": "CAT-19",
+  "variant_rules": {
+    "master_product_grouping": "Group under one Master Product when Brand, Model Number, Product Type, Power Source, and Motor/Heating Technology are identical.",
+    "allowed_variant_axes_by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-19-000001",
+          "PT-19-000002",
+          "PT-19-000003",
+          "PT-19-000004",
+          "PT-19-000005",
+          "PT-19-000006",
+          "PT-19-000008",
+          "PT-19-000014",
+          "PT-19-000016"
+        ],
+        "axes": [
+          "ATTR-19-021 (Color)"
+        ],
+        "split_master_rule": "Different model numbers (e.g., Kemei KM-8501 vs KM-8540), different wattages (1800W vs 2200W), or corded vs cordless editions must be separate Master Products."
+      },
+      {
+        "product_type_ids": [
+          "PT-19-000007",
+          "PT-19-000010",
+          "PT-19-000015"
+        ],
+        "axes": [
+          "ATTR-19-021 (Color)",
+          "ATTR-19-023 (Pack Quantity)"
+        ],
+        "split_master_rule": "Razor handle kits vs standalone replacement blade packs must be separate Master Products."
+      },
+      {
+        "product_type_ids": [
+          "PT-19-000012",
+          "PT-19-000013"
+        ],
+        "axes": [
+          "ATTR-19-021 (Color)",
+          "ATTR-19-019 (Bristle Firmness)",
+          "ATTR-19-023 (Pack Quantity)"
+        ],
+        "split_master_rule": "Electric toothbrush handles and replacement brush-head refills are separate Master Products linked via Compatibility Engine."
+      }
+    ],
+    "offer_layer_separation": "Price (ETB/USD), Warranty duration, Stock Quantity, Condition (New ONLY for skin/oral hygiene tools — see REG-19-004), and Merchant SKU reside strictly at the Merchant Offer layer."
+  },
+  "naming_rules": {
+    "canonical_pattern_en": "[Brand] [Model Number] [Power Source] [Key Spec: Wattage/Waterproof/Kit] [Product Type] - [Color/Pack]",
+    "canonical_pattern_ar": "[نوع المنتج] [العلامة التجارية] [رقم الموديل] [مصدر الطاقة] [الميزة الأساسية] - [اللون/العدد]",
+    "canonical_pattern_am": "[ብራንድ] [ሞዴል] [የኃይል ምንጭ] [ዋና ባህሪ] [የምርት ዓይነት] - [ቀለም]",
+    "am_status": "needs_native_review",
+    "prohibited_tokens_in_master_title": [
+      "Price/currency (ETB, USD)",
+      "Merchant names or delivery claims ('Delivery Free', 'Bulk prices')",
+      "Medical cure/diagnostic claims ('Cures gum disease', 'Medical grade laser', 'Slimming therapy')",
+      "Cosmetic consumable claims ('Includes whitening gel/shampoo')"
+    ],
+    "examples": [
+      {
+        "product_type_id": "PT-19-000004",
+        "title_en": "Wahl 5-Star Magic Clip Corded & Cordless Li-ion Hair Clipper 100-240V - Burgundy",
+        "title_ar": "ماكينة قص شعر واهل 5-Star Magic Clip سلكية ولاسلكية ليثيوم 100-240 فولت - عنابي",
+        "title_am": "Wahl 5-Star Magic Clip በገመድ እና ያለ ገመድ የፀጉር ቶንዶስ 100-240V - ቀይ ቡናማ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-19-000006",
+        "title_en": "Philips AquaTouch Series 1000 Cordless Wet & Dry Rotary Electric Shaver - Black",
+        "title_ar": "ماكينة حلاقة كهربائية فيليبس AquaTouch Series 1000 دوّارة لاسلكية رطب وجاف - أسود",
+        "title_am": "Philips AquaTouch Series 1000 ያለ ገመድ እርጥብ እና ደረቅ የኤሌክትሪክ መላጫ - ጥቁር",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-19-000014",
+        "title_en": "Generic Portable Rechargeable 230 ml IPX7 Dental Water Flosser (4 Nozzles) - White",
+        "title_ar": "جهاز خيط أسنان مائي لاسلكي قابل للشحن 230 مل IPX7 مع 4 رؤوس - أبيض",
+        "title_am": "ተንቀሳቃሽ ዳግም ሊሞላ የሚችል 230 ሚሊ የውሃ የጥርስ ማጽጃ (4 ጫፎች) - ነጭ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      }
+    ]
+  }
+}

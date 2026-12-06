@@ -1,0 +1,19 @@
+product_type_id,department_id,parent_node_id,canonical_key,label_ar,label_am,label_en,am_status,definition,separation_rationale,status
+PT-13-000001,CAT-13,CAT-13-S0001,wrench_socket_set,مفاتيح ربط وأطقم سوكيت,መፍቻ እና ሶኬት ሴት,Wrench & Socket Set,needs_native_review,,,PROPOSED
+PT-13-000002,CAT-13,CAT-13-S0001,screwdriver_hammer_pliers,مفكات براغي ومطارق وكماشات,ስክሩድራይቨር፣ መዶሻ እና ፕላየር,"Screwdriver, Hammer & Pliers",needs_native_review,,,PROPOSED
+PT-13-000003,CAT-13,CAT-13-S0002,hand_saw_manual_cutter,منشار يدوي أو قاطع أنابيب/بلاط,የእጅ መጋዝ ወይም መቁረጫ,Hand Saw & Manual Cutter,needs_native_review,,,PROPOSED
+PT-13-000004,CAT-13,CAT-13-S0002,toolbox_hand_tool_kit,صندوق أو حقيبة عدد (فارغة أو طقم),የመሳሪያ ሳጥን / ቱልቦክስ,Toolbox & Hand Tool Kit,needs_native_review,,,PROPOSED
+PT-13-000005,CAT-13,CAT-13-S0003,power_drill_rotary_hammer,مثقاب كهربائي أو لاسلكي / هيلتي,ድሪል / ሃመር ድሪል (ባለገመድ ወይም ቻርጄብል),Power Drill & Rotary Hammer,needs_native_review,,,PROPOSED
+PT-13-000006,CAT-13,CAT-13-S0004,angle_grinder,صاروخ قص وجلخ (Angle Grinder),አንግል ግራይንደር,Angle Grinder,needs_native_review,,,PROPOSED
+PT-13-000007,CAT-13,CAT-13-S0004,power_saw_circular_jigsaw_miter,منشار كهربائي (دائري / أركت / ميتري),የኤሌክትሪክ መጋዝ (ሰርኩላር / ጂግሶው),"Power Saw (Circular, Jigsaw, Miter)",needs_native_review,,,PROPOSED
+PT-13-000008,CAT-13,CAT-13-S0004,power_sander_electric_heat_gun,جهاز صنفرة أو مسدس هواء ساخن كهربائي,ሳንደር ወይም የኤሌክትሪክ ሙቀት ማውጫ (Heat Gun),Power Sander & Electric Heat Gun,needs_native_review,,,PROPOSED
+PT-13-000009,CAT-13,CAT-13-S0005,power_tool_consumables_sealed_oem_battery_pack,ريش ثقب وأقراص قص وبطارية أداة أصلية مغلقة,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና የመሳሪያ ባትሪ ፓክ,Power Tool Consumables & Sealed OEM Battery Pack,needs_native_review,,,PROPOSED
+PT-13-000010,CAT-13,CAT-13-S0006,tape_measure_laser_spirit_level,شريط قياس أو ميزان ماء أو ميزان ليزر,የመለኪያ ሜትር / ሌዘር ሌቭል,Tape Measure & Laser/Spirit Level,needs_native_review,,,PROPOSED
+PT-13-000011,CAT-13,CAT-13-S0007,digital_multimeter_electrical_tester,ملتيميتر رقمي أو جهاز فحص تيار,ዲጂታል መልቲሜትር / የቮልቴጅ ቴስተር,Digital Multimeter & Electrical Tester,needs_native_review,,,PROPOSED
+PT-13-000012,CAT-13,CAT-13-S0008,padlock_door_lock_hinge,قفل أو كالون باب أو مفصلات,ቁልፍ / የበር ቁልፍ / ማጠፊያ,"Padlock, Door Lock & Hinge",needs_native_review,,,PROPOSED
+PT-13-000013,CAT-13,CAT-13-S0009,fasteners_screws_bolts_anchors,أطقم براغي ومسامير وخابور تثبيت,ብሎኖች፣ ሚስማሮች እና የግድግዳ ማሰሪያዎች,"Fasteners, Screws, Bolts & Anchors",needs_native_review,,,PROPOSED
+PT-13-000014,CAT-13,CAT-13-S0010,step_extension_telescopic_ladder,سلم ألمنيوم أو فايبرجلاس,የአሉሚኒየም ወይም ፋይበርግላስ መሰላል,"Step, Extension & Telescopic Ladder",needs_native_review,,,PROPOSED
+PT-13-000015,CAT-13,CAT-13-S0011,workbench_vise_clamp_hand_truck,طاولة ورشة / ملزمة / عربة نقل يدوية,የዎርክሾፕ ጠረጴዛ / ቫይስ / የእጅ ትሮሊ,"Workbench, Vise, Clamp & Hand Truck",needs_native_review,,,PROPOSED
+PT-13-000016,CAT-13,CAT-13-S0012,safety_helmet_goggles_welding_shield,خوذة سلامة / نظارة وقاية / قناع لحام,የደህንነት ሄልሜት / መነጽር / የብየዳ መከላከያ,"Safety Helmet, Goggles & Welding Shield",needs_native_review,,,PROPOSED
+PT-13-000017,CAT-13,CAT-13-S0013,work_gloves_high_visibility_safety_vest,قفازات عمل وسترة عاكسة للسلامة,የደህንነት ጓንት እና አንጸባራቂ ቬስት,Work Gloves & High-Visibility Safety Vest,needs_native_review,,,PROPOSED
+PT-13-000018,CAT-13,CAT-13-S0014,manual_electric_garden_tool,أداة حدائق يدوية أو كهربائية,የአትክልት ስራ መሳሪያ (የእጅ / የኤሌክትሪክ),Manual & Electric Garden Tool,needs_native_review,,,PROPOSED

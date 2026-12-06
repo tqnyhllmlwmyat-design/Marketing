@@ -1,0 +1,62 @@
+{
+  "department_id": "CAT-04",
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "color_finish",
+        "attribute_id": "ATTR-04-028",
+        "rule": "Allowed when the manufacturer produces the exact same model family/spec in multiple finishes (e.g., Silver vs Matte Black vs White)."
+      },
+      {
+        "axis": "plug_type",
+        "attribute_id": "ATTR-04-009",
+        "rule": "Allowed only when identical electrical 220-240V/50Hz hardware ships with different regional cord plugs (e.g., Type F vs Type C)."
+      },
+      {
+        "axis": "mitad_baking_surface_diameter_cm",
+        "attribute_id": "ATTR-04-023",
+        "rule": "Allowed for locally manufactured electric mitads offered in diameter tiers (e.g., 45cm vs 50cm) under the same model line, provided power (W) is bound accurately per variant."
+      }
+    ],
+    "separate_master_product_triggers": [
+      "Different manufacturer model number (MPN) or capacity tier for branded major appliances (e.g., Hisense 9000 BTU vs 18000 BTU AC, or LG 330L vs 423L refrigerator must be distinct Master Products, not variants).",
+      "Different loading/installation architecture (e.g., Front-Load vs Top-Load washer; Built-In vs Freestanding dishwasher).",
+      "Different voltage standard (110V vs 220-240V — 110V-only appliances are rejected/blocked for Ethiopia)."
+    ],
+    "forbidden_variant_axes": [
+      "Price, discount, stock quantity, merchant SKU, merchant location, warranty duration, and condition (New vs Used) — these belong strictly to the independent Merchant Offer layer per ADR-0006."
+    ],
+    "cartesian_guardrail": "Never auto-generate invalid color x diameter x plug combinations; only explicitly existing manufacturer or verified local SKUs may be instantiated."
+  },
+  "naming_rules": {
+    "canonical_patterns": {
+      "large_appliances": "[Brand] [Appliance Type] [Capacity (L/kg/BTU/Place Settings)] [Key Tech e.g. Inverter/No Frost] [Model Code] - [Color]",
+      "small_kitchen_appliances": "[Brand] [Appliance Type] [Capacity (L/cm)] [Power (W)] [Model Code] - [Color]",
+      "electric_mitad_ethiopia": "[Brand or Local Maker] Electric Injera Mitad [Heating Tech] [Diameter cm] [Power W] - [Finish]"
+    },
+    "governance_rules": [
+      "Preserve exact OEM model codes (MPN) verbatim across AR, AM, and EN (e.g., MDRT414FGF02, H399CFS, GN-B312PFJB).",
+      "Translate generic product type nouns into AR, AM (marked needs_native_review until native linguist sign-off), and EN while keeping unified internal IDs.",
+      "Prohibit merchant names, prices (ETB/USD), phone numbers, condition words ('Brand New', 'Used'), delivery promises, or promotional hype ('Best', 'Original Quality!', 'Super Offer') in the Master Product Name.",
+      "Normalize units in titles (L, kg, W, BTU/h, cm) and reject misspelled units observed in classifieds (e.g., '310.litter', '18.btu', 'Fun System')."
+    ],
+    "examples": [
+      {
+        "product_type_id": "PT-04-000002",
+        "en": "Hisense Chest Freezer 297L Convertible H399CFS - Grey",
+        "ar": "فريزر أفقي هايسنس 297 لتر قابل للتحويل H399CFS - رمادي",
+        "am": "ሃይሴንስ ዲፕ ፍሪዘር 297 ሊትር H399CFS - ግራጫ",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT04-008"
+      },
+      {
+        "product_type_id": "PT-04-000010",
+        "en": "Samsung Bespoke Convection Microwave Oven 35L 900W - Grey",
+        "ar": "فرن ميكروويف سامسونج بيسبوك بالحمل الحراري 35 لتر 900 واط - رمادي",
+        "am": "ሳምሰንግ ኮንቬክሽን ማይክሮዌቭ ኦቨን 35 ሊትር 900 ዋት - ግራጫ",
+        "am_review_status": "needs_native_review",
+        "source_id": "SRC-CAT04-006"
+      }
+    ]
+  }
+}

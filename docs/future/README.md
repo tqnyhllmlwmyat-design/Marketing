@@ -1,21 +1,23 @@
-# مساحة العمل المؤقتة للوثائق المستقبلية | DOC-0013
+# فهرس الوثائق المستقبلية والمؤجلة والمستبعدة | DOC-0013
+تحديث 2026-12-06 | مقترح اعتماد الحفظ والتنظيم فقط؛ لا تفعيل.
 
-الحالة: نسخ عمل غير معتمدة للتفعيل، محفوظة في فرع العمل المؤقت فقط بانتظار مراجعة المالك. لا تغيير في متطلبات الإطلاق أو القرارات المعتمدة.
+نشأ هذا الطلب لتجميع ست نسخ عمل من خمسة موضوعات في فرع مؤقت. بعد اعتماد الفهارس الأربعة في #14، وثبوت تطابق النسخ الست مع الأرشيف الموجود في develop، تقترح النسخة المصححة فهرسًا موحدًا يحيل إلى الأصول دون إعادة نسخها أو تحويلها إلى متطلبات نشطة. النسخ الأصلية الست محفوظة في الأرشيف؛ ونسخ العمل السابقة محفوظة في [HEAD التاريخي للطلب #13](https://github.com/tqnyhllmlwmyat-design/Marketing/tree/318acdc3cce427bcec0abf8ac1db8a8e1ded5937/docs/future). لا تعديل لنصوصها أو معرفاتها.
 
-المصدر: الأرشيف المعتمد عبر [PR #12](https://github.com/tqnyhllmlwmyat-design/Marketing/pull/12) على develop، عند الالتزام `2fef50d4630d91b3eb9203ebefe1eed1f3aecf8c`. تم نسخ الملفات الستة ببصماتها الأصلية؛ لا حذف من الأرشيف ولا تغيير في نصوصها.
+| الدفعة | الوثيقة | الأصل المحفوظ | المرجع النشط |
+|---|---|---|---|
+| DOC-0005 | التصنيفات المستقبلية — النسخة الأولى | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md) | [المعتمد](../../docs/requirements/product-classification.md) |
+| DOC-0007 | التصنيفات المستقبلية — النسخة المحدثة | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md) | [المعتمد](../../docs/requirements/product-classification.md) |
+| DOC-0008 | البحث والتصفية والفرز | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md) | [المعتمد](../../docs/requirements/search-filter-sort.md) |
+| DOC-0009 | اللغات والعملات | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md) | [المعتمد](../../docs/requirements/languages-currencies.md) |
+| DOC-0010 | الحسابات والصلاحيات — القيود والشروط | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md) | [المعتمد](../../docs/requirements/accounts-users-permissions.md) |
+| DOC-0011 | القاموس التجاري — المؤجل والمستبعد | [فتح](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md) | [المعتمد](../../docs/requirements/central-product-catalog-mdm.md) |
 
-| الدفعة | الوثيقة | نسخة العمل | الأصل المؤرشف | المرجع النشط |
-|---|---|---|---|---|
-| DOC-0005 | التصنيفات المستقبلية — النسخة الأولى | [فتح](product-classification-future-DOC-0005.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md) | [المعتمد](../requirements/product-classification.md) |
-| DOC-0007 | التصنيفات المستقبلية — النسخة الأحدث | [فتح](product-classification-future-DOC-0007.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md) | [المعتمد](../requirements/product-classification.md) |
-| DOC-0008 | البحث والتصفية والفرز المستقبلي | [فتح](search-filter-sort-future.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md) | [المعتمد](../requirements/search-filter-sort.md) |
-| DOC-0009 | اللغات والعملات المستقبلية | [فتح](languages-currencies-future.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md) | [المعتمد](../requirements/languages-currencies.md) |
-| DOC-0010 | الحسابات والمستخدمون والصلاحيات — الاستبعادات والشروط | [فتح](accounts-users-permissions-future.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md) | [المعتمد](../requirements/accounts-users-permissions.md) |
-| DOC-0011 | القاموس التجاري المركزي — المؤجل والمستبعد | [فتح](central-product-catalog-mdm-future.md) | [الأصل](../../archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md) | [المعتمد](../requirements/central-product-catalog-mdm.md) |
+## ضوابط القراءة
+- 23 قسمًا مستقبلية مؤجلة من الإطلاق؛ الوثيقتان الخاصتان بالتصنيفات محفوظتان منفصلتين، وتقدم المحدثة في القراءة.
+- بعض الوثائق تتضمن قيودًا سلبية معتمدة، لا ميزات مؤجلة. الشروط القانونية والتنفيذية غير المحسومة ليست تأجيلًا تلقائيًا للقرار الوظيفي.
+- لا إضافة إلى نطاق الإطلاق، ولا موعد أو التزام تنفيذ، ولا ترقية للمسودة الخام إلى develop.
+- الروابط التاريخية في الأصول تبقى دون تعديل حفاظًا على البصمات؛ استخدم الفهرس للوصول إلى المراجع النشطة.
 
-الإجمالي: 6 نسخ وثائقية في 5 موضوعات، إضافة إلى هذا الفهرس. النسختان الخاصتان بالتصنيفات محفوظتان منفصلتين، ولا تعتبر النسخة الأولى بديلاً عن الأحدث. القيود السلبية المعتمدة تظل نافذة؛ حفظ الوثائق لا يعني اعتماد تفعيل الوظائف المؤجلة.
+[مستقبلي](../../مستقبلي/README.md) · [مؤجل](../../مؤجل/README.md) · [مستبعد](../../مستبعد/README.md) · [معتمد](../../معتمد/README.md)
 
-الروابط النسبية التاريخية داخل النسخ قد تعتمد موضعها الأصلي؛ استخدم الروابط الصحيحة للوثائق النشطة في هذا الفهرس. يبقى الأرشيف الأصلي دون تغيير. لا دمج أو تفعيل تلقائي؛ أي انتقال للمتطلبات إلى المسار النشط يتطلب مراجعة واعتماداً مستقلاً. لا نشر إصدار فعلي.
-
-## فهارس الحالات المقترحة
-تضاف الفهارس الأربعة في هذه المسودة للمعاينة: [معتمد](../../معتمد/README.md)، [مستقبلي](../../مستقبلي/README.md)، [مؤجل](../../مؤجل/README.md)، [مستبعد](../../مستبعد/README.md). تحديث مساحة العمل مرتبط بـDOC-0014؛ تبقى النسخ الست هنا كما هي، وفهارس develop تخضع لطلب DOC-0014 المستقل.
+[جرد التطابق](SOURCE_INDEX.json) · [سجل الدفعة](../releases/DOC-0013.md)

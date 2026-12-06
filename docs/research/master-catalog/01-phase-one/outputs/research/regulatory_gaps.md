@@ -1,0 +1,10 @@
+# الفجوات التنظيمية والقيود القانونية في إثيوبيا (Regulatory & Safety Gaps)
+
+| الجهة التنظيمية | المرجع الموثق | النطاق والأقسام المتأثرة | حالة الإجراء المطلوب |
+|---|---|---|---|
+| **National Bank of Ethiopia (NBE)** | [FXD/01/2024](https://nbe.gov.et/wp-content/uploads/2024/07/FXD012024-FOREIGN-EXCHANGE-1-1.pdf) | الدفع والتسوية بالعملتين `ETB` و`USD` (الوثيقة 03) | `NEEDS_VERIFICATION` — معتمد وظيفيًا ومشروط تنفيذيًا بضوابط NBE وبوابات الدفع |
+| **Ethiopian Communications Authority (ECA)** | [Proclamation 1148/2019](https://www.eca.et/services/) & [Directive 1024/2024](https://lawethiopiacomment.wordpress.com/wp-content/uploads/2024/10/1024-communications-service-license-and-regulatory-fees-directive-no.-1024-2024.pdf) | موافقة النوع `Type Approval` للهواتف والتابلت والراوترات والأجهزة اللاسلكية (CAT-01/02/03/14) | `NEEDS_VERIFICATION` — إلزام حقل/شهادة ECA قبل البيع عند التفعيل |
+| **Institute of Ethiopian Standards (IES)** | [IES 2025 Compulsory Catalogue](https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf) | المطابقة الإلزامية (PVoC/CoC) للأجهزة الكهربائية 220V/50Hz والمنسوجات والجلود | `NEEDS_VERIFICATION` — فحص جهد 220-240V/50Hz ومقابس C/E/F/L |
+| **Ethiopian Food & Drug Authority (EFDA)** | [EFDA Guidelines](https://www.eris.efda.gov.et/guidelines) | حدود استبعاد الأجهزة الطبية (EX-10) والعدسات الطبية ومضخات الثدي الطبية (CAT-09/17/19) | `APPROVED_BASELINE` (استبعاد صارم للمستلزمات الطبية) |
+| **MoTRI** | [Commercial Registration](https://motri.gov.et/en/service_category/commercial-registration/view) | وثائق توثيق التاجر الفرد والمؤسسة والشركة (TIN، السجل التجاري) | `NEEDS_VERIFICATION` — تحديد القائمة القانونية النهائية لوثائق التاجر |
+| **IATA DGR** | [Lithium Battery Guidance](https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf) | بنوك الطاقة وبطاريات الليثيوم المنفصلة وبطاريات الأمتعة الذكية (CAT-01/02/07/13/14) | `NEEDS_VERIFICATION` — عزل البطاريات السائبة وحظر الشحن غير المعزول |

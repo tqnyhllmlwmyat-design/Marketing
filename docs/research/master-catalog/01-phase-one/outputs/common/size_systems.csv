@@ -1,0 +1,12 @@
+size_system_id,canonical_key,label_ar,label_en,applicable_departments,standard_ref,status
+SZS-001,intl_alpha,المقاسات الحرفية العالمية (XS-XXL),INTL Alpha,CAT-05;CAT-15;CAT-17,ISO 8559 / Apparel,PROPOSED
+SZS-002,eu_footwear,نظام المقاسات الأوروبي للأحذية (EU),EU Footwear,CAT-06;CAT-15,EN 13402 / EU Shoe,PROPOSED
+SZS-003,uk_footwear,نظام المقاسات البريطاني للأحذية (UK),UK Footwear,CAT-06,UK Shoe Standard,PROPOSED
+SZS-004,us_footwear,نظام المقاسات الأمريكي للأحذية (US),US Footwear,CAT-06,US Shoe Standard (Men/Women/Kids),PROPOSED
+SZS-005,mondopoint_mm,مقاس طول القدم بالمليمتر (Mondopoint),Mondopoint (mm/cm),CAT-06,ISO 9407:2019,VERIFIED_EVIDENCE
+SZS-006,bedding_ethiopia_cm,مقاسات الأسرّة والمفروشات (سم),Bed & Bedding (cm),CAT-10;CAT-11;CAT-17,Ethiopia Local (90/120/150/180x190-200cm),VERIFIED_EVIDENCE
+SZS-007,iso_ring_circumference,مقاس الخواتم بالمحيط الداخلي (ملم),ISO 8653 Ring Size (mm),CAT-08,ISO 8653:2016,VERIFIED_EVIDENCE
+SZS-008,eyewear_mm,مقاس النظارات (عدسة-جسر-ذراع ملم),Eyewear (Lens-Bridge-Temple mm),CAT-09,Ray-Ban / Optical Standard,VERIFIED_EVIDENCE
+SZS-009,paper_iso_a,مقاسات الورق القياسية (ISO 216),ISO 216 Paper (A3/A4/A5),CAT-18,ISO 216,VERIFIED_EVIDENCE
+SZS-010,luggage_inch_cm,مقاسات حقائب السفر (بوصة/سم),Luggage Size (in/cm),CAT-07,Ethiopian Airlines / IATA Cabin 55x40x23cm,VERIFIED_EVIDENCE
+SZS-011,baby_age_months,مقاسات ملابس الأطفال بالأشهر,Baby Age-Month Sizing (0-24M),CAT-17,Apparel Infant Standard,PROPOSED
