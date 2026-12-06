@@ -28,7 +28,8 @@
       "verified": 499,
       "status": "PARTIAL_REVIEW_CANDIDATE",
       "executive_summary_sha256": "e2e32adf95eefd083b8d95a892e73e6a41de964adb3809a615a2ad81859c548e",
-      "archive_sha256_status": "Not transcribed in this index; 499/499 manifest hashes verified locally"
+      "sha256": "8591b3f00c4d4f052869fc5a6927efc2d0a0ef112948c404d9e90465ddc146c2",
+      "uncompressed_bytes": 51092304
     }
   ],
   "prompts": [
