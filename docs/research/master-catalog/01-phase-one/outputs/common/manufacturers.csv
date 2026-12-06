@@ -1,0 +1,14 @@
+manufacturer_id,canonical_key,manufacturer_name,associated_brands,applicable_departments,status
+MFR-0001,samsung_electronics_co_ltd,"Samsung Electronics Co., Ltd.",Samsung,CAT-01,VERIFIED_EVIDENCE
+MFR-0002,apple_inc,Apple Inc.,Apple,CAT-01,VERIFIED_EVIDENCE
+MFR-0003,shenzhen_transsion_holdings_co_ltd,"Shenzhen Transsion Holdings Co., Ltd.",TECNO; Infinix; itel,CAT-01,VERIFIED_EVIDENCE
+MFR-0004,xiaomi_corporation,Xiaomi Corporation,Xiaomi,CAT-01,VERIFIED_EVIDENCE
+MFR-0005,oraimo_technology_limited_transsion_holdings_ecosystem,ORAIMO TECHNOLOGY LIMITED (Transsion Holdings ecosystem),oraimo,CAT-01,VERIFIED_EVIDENCE
+MFR-0006,anker_innovations_technology_co_ltd,"Anker Innovations Technology Co., Ltd.",Anker,CAT-01,VERIFIED_EVIDENCE
+MFR-0007,ugreen_group_limited,Ugreen Group Limited,UGREEN,CAT-01,VERIFIED_EVIDENCE
+MFR-0008,google_llc,Google LLC,Google,CAT-01,VERIFIED_EVIDENCE
+MFR-0009,honor_device_co_ltd,"Honor Device Co., Ltd.",Honor,CAT-01,VERIFIED_EVIDENCE
+MFR-0010,guangdong_oppo_mobile_telecommunications_corp_ltd,"Guangdong OPPO Mobile Telecommunications Corp., Ltd.",OPPO,CAT-01,VERIFIED_EVIDENCE
+MFR-0011,lenovo_group_limited,Lenovo Group Limited,Lenovo,CAT-01,VERIFIED_EVIDENCE
+MFR-0012,inter_ikea_systems_b_v,Inter IKEA Systems B.V.,IKEA,CAT-11,VERIFIED_EVIDENCE
+MFR-0013,regional_ethiopian_textile_mills_handloom_cooperatives,Regional Ethiopian Textile Mills & Handloom Cooperatives,Dire Dawa Textile / Local Ethiopian Artisans,CAT-11,VERIFIED_EVIDENCE

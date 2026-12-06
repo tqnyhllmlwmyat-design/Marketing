@@ -1,0 +1,69 @@
+filter_id,filter_scope,label_ar,label_am,label_en,filter_tool_ui,status
+FLT-GEN-01,general,التصنيف,ምድብ,Category,Hierarchical & Dependent Filters,APPROVED_BASELINE
+FLT-GEN-02,general,العلامة التجارية,ብራንድ,Brand,Searchable Lists / Multi Select,APPROVED_BASELINE
+FLT-GEN-03,general,السعر,ዋጋ,Price,Price Range (ETB/USD unified comparison),APPROVED_BASELINE
+FLT-GEN-04,general,التقييم,ደረጃ,Rating,Rating Selector,APPROVED_BASELINE
+FLT-GEN-05,general,حالة المنتج,የምርት ሁኔታ,Condition,Multi Select (جديد/مستعمل),APPROVED_BASELINE
+FLT-GEN-06,general,الموقع الجغرافي,አካባቢ,Location,Location Selector (الإقليم والمدينة),APPROVED_BASELINE
+FLT-CAT-01-01,specialized,التخزين,التخزين,التخزين,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-01-02,specialized,RAM,RAM,RAM,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-01-03,specialized,نظام التشغيل,نظام التشغيل,نظام التشغيل,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-02-04,specialized,المعالج,المعالج,المعالج,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-02-05,specialized,RAM,RAM,RAM,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-02-06,specialized,التخزين,التخزين,التخزين,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-02-07,specialized,كرت الشاشة,كرت الشاشة,كرت الشاشة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-03-08,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-03-09,specialized,الدقة,الدقة,الدقة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-03-10,specialized,الحجم,الحجم,الحجم,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-03-11,specialized,الاتصال,الاتصال,الاتصال,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-04-12,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-04-13,specialized,السعة,السعة,السعة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-04-14,specialized,القدرة,القدرة,القدرة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-05-15,specialized,الجنس,الجنس,الجنس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-05-16,specialized,المقاس,المقاس,المقاس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-05-17,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-06-18,specialized,الجنس,الجنس,الجنس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-06-19,specialized,المقاس,المقاس,المقاس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-06-20,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-07-21,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-07-22,specialized,الحجم,الحجم,الحجم,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-07-23,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-08-24,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-08-25,specialized,الجنس,الجنس,الجنس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-08-26,specialized,الخامة,الخامة,الخامة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-09-27,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-09-28,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-09-29,specialized,الخامة,الخامة,الخامة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-10-30,specialized,الخامة,الخامة,الخامة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-10-31,specialized,الأبعاد,الأبعاد,الأبعاد,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-10-32,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-11-33,specialized,المقاس,المقاس,المقاس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-11-34,specialized,اللون,اللون,اللون,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-11-35,specialized,الخامة,الخامة,الخامة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-12-36,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-12-37,specialized,الخامة,الخامة,الخامة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-12-38,specialized,السعة,السعة,السعة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-13-39,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-13-40,specialized,القدرة,القدرة,القدرة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-13-41,specialized,الاستخدام,الاستخدام,الاستخدام,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-14-42,specialized,ماركة السيارة,ماركة السيارة,ماركة السيارة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-14-43,specialized,الموديل,الموديل,الموديل,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-14-44,specialized,سنة الصنع,سنة الصنع,سنة الصنع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-15-45,specialized,نوع الرياضة,نوع الرياضة,نوع الرياضة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-15-46,specialized,المقاس,المقاس,المقاس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-15-47,specialized,الاستخدام,الاستخدام,الاستخدام,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-16-48,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-16-49,specialized,العمر المناسب,العمر المناسب,العمر المناسب,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-17-50,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-17-51,specialized,العمر,العمر,العمر,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-17-52,specialized,المقاس,المقاس,المقاس,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-18-53,specialized,المجال,المجال,المجال,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-18-54,specialized,اللغة,اللغة,اللغة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-18-55,specialized,المؤلف,المؤلف,المؤلف,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-18-56,specialized,المقاس حسب النوع,المقاس حسب النوع,المقاس حسب النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-19-57,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-19-58,specialized,الاستخدام,الاستخدام,الاستخدام,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-19-59,specialized,مصدر الطاقة,مصدر الطاقة,مصدر الطاقة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-20-60,specialized,المناسبة,المناسبة,المناسبة,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-20-61,specialized,المستفيد,المستفيد,المستفيد,Dynamic Facet,APPROVED_BASELINE
+FLT-CAT-20-62,specialized,النوع,النوع,النوع,Dynamic Facet,APPROVED_BASELINE

@@ -1,0 +1,4 @@
+condition_id,canonical_key,label_ar,label_am,label_en,governance_note,status
+CND-01,new,جديد,አዲስ,New,Approved for launch storefront filter & offers,APPROVED_BASELINE
+CND-02,used,مستعمل,ያገለገለ,Used,Approved for launch storefront filter & offers,APPROVED_BASELINE
+CND-03_CANDIDATE,refurbished,مجدد (مرشح للمراجعة),የታደሰ (ለግምገማ),Refurbished (Review Candidate),NOT approved in baseline; isolated as PROPOSED review candidate only,PROPOSED

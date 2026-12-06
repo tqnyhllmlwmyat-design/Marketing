@@ -1,0 +1,11 @@
+test_id,requirement_ref,input_fixture,action,expected_result,actual_result,status,evidence
+EDGE-04-001,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-002,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-003,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-004,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-005,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-006,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-007,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-008,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-009,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv
+EDGE-04-010,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Defined in department spec; awaiting runtime QA fixture,NOT_RUN,departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv

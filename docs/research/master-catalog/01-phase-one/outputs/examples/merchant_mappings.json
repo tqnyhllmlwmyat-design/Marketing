@@ -1,0 +1,35 @@
+[
+  {
+    "mapping_id": "MAP-EX-01",
+    "merchant_id": "MRC-SYN-01",
+    "external_system": "Merchant_CSV_v1",
+    "external_sku": "ADDIS-MOB-101",
+    "external_name": "Samsung A55 8/128 Navy",
+    "mapped_master_id": "MP-EX-000001",
+    "mapped_variant_id": "VAR-EX-000001",
+    "match_status": "matched_verified",
+    "is_synthetic_example": true
+  },
+  {
+    "mapping_id": "MAP-EX-02",
+    "merchant_id": "MRC-SYN-02",
+    "external_system": "POS_Export",
+    "external_sku": "ADAMA-TECH-88",
+    "external_name": "Galaxy A55 5G SM-A556E 128GB",
+    "mapped_master_id": "MP-EX-000001",
+    "mapped_variant_id": "VAR-EX-000001",
+    "match_status": "matched_verified",
+    "is_synthetic_example": true
+  },
+  {
+    "mapping_id": "MAP-EX-03",
+    "merchant_id": "MRC-SYN-03",
+    "external_system": "Manual_Entry",
+    "external_sku": "HAW-PHN-09",
+    "external_name": "Samsung A55 Red 64GB Used",
+    "mapped_master_id": "MP-EX-000001",
+    "mapped_variant_id": "VAR-EX-000002",
+    "match_status": "needs_review",
+    "is_synthetic_example": true
+  }
+]

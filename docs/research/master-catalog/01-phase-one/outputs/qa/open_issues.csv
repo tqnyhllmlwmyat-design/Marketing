@@ -1,0 +1,5 @@
+issue_id,category,severity,description,owner_action_required
+ISS-001,Source Freshness,MEDIUM,Live GitHub repo unreachable (private); used verified snapshot main@86daa2e,Confirm if newer commits exist beyond 86daa2e
+ISS-002,Localization,HIGH,150 Amharic translations marked needs_native_review,Assign native Amharic reviewer
+ISS-003,Regulatory,HIGH,NBE FXD/01/2024 USD settlement & ECA Type Approval operational gating,Legal & payment gateway verification
+ISS-004,Condition Candidate,LOW,Refurbished isolated as PROPOSED candidate in conditions.csv,Owner approval decision

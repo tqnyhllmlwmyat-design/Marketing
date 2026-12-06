@@ -1,0 +1,20 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-02,Shopify Standard Product Taxonomy (Release 2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Shopify Product Taxonomy CHANGELOG.md,Shopify (GitHub),https://github.com/Shopify/product-taxonomy/blob/main/CHANGELOG.md,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Google Merchant Center Help: google_product_category,Google,https://support.google.com/merchants/answer/6324436?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,GS1 Global Product Classification (GPC) Browser,GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,GS1 Global Product Classification (GPC) in a Nutshell (v2.0),GS1 Netherlands / GS1 Belgium & Luxembourg,https://www.gs1.nl/media/sfpiaxye/gpc-in-a-nutshell_jun24-def.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,GS1 GPC Bricks Mapping to GDSN Context,GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Jiji Ethiopia — Laptops & Computers Listings,Jiji Ethiopia,https://jiji.com.et/computers-and-laptops,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Jiji Ethiopia — Computer Monitors Listings,Jiji Ethiopia,https://jiji.com.et/computer-monitors,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Jiji Ethiopia — Networking Products Listings,Jiji Ethiopia,https://jiji.com.et/networking-products,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Jiji Ethiopia — Printers & Scanners Listings,Jiji Ethiopia,https://jiji.com.et/printers-and-scanners,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,"HP EliteBook, ZBook & ProBook Laptops Specifications",HP Inc.,https://www.hp.com/us-en/shop/mlp/laptops/elitebook--zbook---probook,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,"Dell Laptop Computers, Desktops & Monitors Product Catalog",Dell Technologies,https://www.dell.com/en-nz/shop/laptop-computers/scr/laptop,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Lenovo ThinkPad X1 Carbon Gen 13 Aura Edition Tech Specs,Lenovo,https://www.lenovo.com/au/en/p/laptops/thinkpad/thinkpadx1/thinkpad-x1-carbon-gen-13-aura-edition-14-inch-intel/21ns0160au?CID=au%3Aemail%3Axfi0rm&bc_pid=MjFOUzAxNjBBVQ%3D%3D&bvstate=pg:2/ct:r,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,ASUS TUF Gaming F15 (FX506LH) Tech Specs,ASUSTeK Computer Inc.,https://www.asus.com/us/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-f15/techspec/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,ASUS TUF GAMING A620M-PLUS WIFI Motherboard Tech Specs,ASUSTeK Computer Inc.,https://www.asus.com/me-en/motherboards-components/motherboards/tuf-gaming/tuf-gaming-a620m-plus-wifi/techspec/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,TP-Link Archer AX55 AX3000 Dual-Band Gigabit Wi-Fi 6 Router Specs,TP-Link,https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,Ethiopian Communications Authority (ECA) — Services & Type Approval Mandate,Ethiopian Communications Authority (ECA),https://www.eca.et/services/,2026-12-01,VERIFIED_EVIDENCE
+CAT-02,ECA Communications Service License and Regulatory Fees Directive No. 1024/2024,Ethiopian Communications Authority (ECA),https://lawethiopiacomment.wordpress.com/wp-content/uploads/2024/10/1024-communications-service-license-and-regulatory-fees-directive-no.-1024-2024.pdf,2026-12-01,VERIFIED_EVIDENCE
