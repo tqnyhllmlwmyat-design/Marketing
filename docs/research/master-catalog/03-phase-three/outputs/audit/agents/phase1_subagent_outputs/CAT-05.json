@@ -1,0 +1,1580 @@
+{
+  "department_id": "CAT-05",
+  "sources": [
+    {
+      "source_id": "SRC-05-001",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "license": "MIT",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Open-source global product classification covering Apparel & Accessories > Clothing (Activewear, Tops, Bottoms, Dresses, Outerwear, Traditional/Ceremonial) and category attributes."
+    },
+    {
+      "source_id": "SRC-05-002",
+      "title": "Shopify's Standard Product Taxonomy & Category Metafields",
+      "publisher": "Shopify Help Center",
+      "url": "https://help.shopify.com/en/manual/products/details/product-category",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Proprietary Documentation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines category metafields (clothing size, neckline, sleeve length type, color swatches) and how color entries connect to variant options without collapsing display labels."
+    },
+    {
+      "source_id": "SRC-05-003",
+      "title": "Product data specification (7052112)",
+      "publisher": "Google Merchant Center Help",
+      "url": "https://support.google.com/merchants/answer/7052112?hl=en",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Proprietary Documentation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Canonical specification for product, item, variant, title, item_group_id, color, size, gender, age_group, material, and pattern attributes."
+    },
+    {
+      "source_id": "SRC-05-004",
+      "title": "Best practices for advertising clothing and accessories (7348545)",
+      "publisher": "Google Merchant Center Help",
+      "url": "https://support.google.com/merchants/answer/7348545?hl=en",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Proprietary Documentation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Mandates pairing size with size_system and size_type, and submitting each distinct color/size/material/pattern combination as a unique variant linked by item_group_id."
+    },
+    {
+      "source_id": "SRC-05-005",
+      "title": "Google Merchant Center Apparel Attribute Specs: gender, age_group, size, size_system, size_type, color, material, pattern, item_group_id",
+      "publisher": "Google Merchant Center Help",
+      "url": "https://support.google.com/merchants/answer/6324479?hl=en",
+      "related_urls": [
+        "https://support.google.com/merchants/answer/6324463?hl=en",
+        "https://support.google.com/merchants/answer/6324492?hl=en",
+        "https://support.google.com/merchants/answer/6324502?hl=en",
+        "https://support.google.com/merchants/answer/6324497?hl=en",
+        "https://support.google.com/merchants/answer/6324487?hl=en",
+        "https://support.google.com/merchants/answer/6324410?hl=en",
+        "https://support.google.com/merchants/answer/6324483?hl=en",
+        "https://support.google.com/merchants/answer/6324507?hl=en"
+      ],
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Proprietary Documentation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Exact syntax and separation rules: gender + age_group + size_system + size_type disambiguate size; material must not be mixed into color or pattern; item_group_id groups valid variants."
+    },
+    {
+      "source_id": "SRC-05-006",
+      "title": "GS1 Global Product Classification (GPC) Browser & Segment Hierarchy",
+      "publisher": "GS1 / GS1 New Zealand / GS1 UK",
+      "url": "https://gpc-browser.gs1.org/",
+      "related_urls": [
+        "https://gpclookup.gs1nz.org/Browser",
+        "https://www.gs1uk.org/knowledge-hub/product-identification/what-is-global-product-classification-gpc",
+        "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx"
+      ],
+      "access_date": "2026-12-01",
+      "version": "GDSN 3.1 / GPC Live",
+      "license": "GS1 Standard",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Four-tier Segment/Family/Class/Brick standard separating Clothing (67000000; Family 67010000; Bricks e.g. 10001350 Jackets/Blazers/Cardigans/Waistcoats, 10001352 Shirts/Blouses/Polo/T-shirts, 10006840 Sportswear) from Footwear (63000000), Personal Accessories (64000000), and Sports Equipment (71000000)."
+    },
+    {
+      "source_id": "SRC-05-007",
+      "title": "Jiji Ethiopia — Traditional Women's Clothing & Habesha Kemis Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/clothing/traditional",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Public Marketplace Observation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Ethiopian market listings for Habesha Kemis (ሀበሻ ቀሚስ / የባህል ልብስ), wedding Habesha Kemis, Turkish Abaya, Kaftan, bomber jackets, and traditional scarves."
+    },
+    {
+      "source_id": "SRC-05-008",
+      "title": "Jiji Ethiopia — Ethiopia Women's, Men's, Branded & Kids' Clothing Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/clothing/ethiopia",
+      "related_urls": [
+        "https://jiji.com.et/clothing",
+        "https://jiji.com.et/mens-clothing/adidas",
+        "https://jiji.com.et/25-track-suits",
+        "https://jiji.com.et/clothing/zara",
+        "https://jiji.com.et/clothing/ambassador",
+        "https://jiji.com.et/60-suits",
+        "https://jiji.com.et/addis-ketema/60-school-uniforms",
+        "https://jiji.com.et/clothing/off-the-shoulder"
+      ],
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Public Marketplace Observation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes active apparel types (Dresses, Shirts, Jackets & Coats, Sweatshirts & Hoodies, Activewear & Sportswear, Jeans, Tops, Tracksuits, Kids' Suits, Kids' Kaba, School Uniforms) and brands (Geez, Ambassador Garment, Zara, Adidas, Nike, Under Armour, SHEIN, Carter's, Mamas & Papas)."
+    },
+    {
+      "source_id": "SRC-05-009",
+      "title": "Traditional Ethiopian Clothing: Complete Guide & Names",
+      "publisher": "Habesha Dress Store / East Afro Dress",
+      "url": "https://habeshadress.store/blogs/trends/ethiopian-traditional-dress-complete-guide",
+      "related_urls": [
+        "https://eastafrodress.com/habesha-dress-2/"
+      ],
+      "access_date": "2026-12-01",
+      "version": "2026-05-18",
+      "license": "Public Editorial Reference",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines Ethiopian traditional garments and fabrics: Habesha Kemis (ሀበሻ ቀሚስ), Zuria (ዙርያ), Shifon (ሽፎን), Netela/Netsela, Gabi, Men's Habesha Libs (Kuta tunic + Suri pants), Kaba ceremonial cape, Shemma handwoven cotton, Fetel/Fetil hand-spun cotton, and Tibeb borders."
+    },
+    {
+      "source_id": "SRC-05-010",
+      "title": "Ethiopia - Trade Standards (ESA, ECAE, ENAO)",
+      "publisher": "U.S. International Trade Administration (trade.gov)",
+      "url": "https://www.trade.gov/country-commercial-guides/ethiopia-trade-standards",
+      "access_date": "2026-12-01",
+      "version": "2024-01-18",
+      "license": "Public Government Guide",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Ethiopia Conformity Assessment Enterprise (ECAE) requires product certification (Certificate of Analysis) for textile imports; Ethiopian Standards Agency (ESA) publishes technical regulations finalized in Negarite Gazetta; ENAO accredits textile testing bodies."
+    },
+    {
+      "source_id": "SRC-05-011",
+      "title": "ISO 3758:2023 Textile Care Labeling Symbols",
+      "publisher": "SGS / GINETEX",
+      "url": "https://www.sgs.com/en-es/news/2024/01/safeguards-17023-release-of-revised-textile-care-labeling-symbols-iso-3758-2023",
+      "related_urls": [
+        "https://www.ginetex.net/gb/labelling/care-symbols.asp"
+      ],
+      "access_date": "2026-12-01",
+      "version": "ISO 3758:2023",
+      "license": "International Standard Summary",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines the 5 ordered textile care symbol groups: washing, bleaching, drying, ironing, and professional textile care."
+    },
+    {
+      "source_id": "SRC-05-012",
+      "title": "EN ISO 8559-2:2025 & ISO 8559-3:2018 Clothing Size Designation and Body Measurement Tables",
+      "publisher": "ISO / iTeh Standards",
+      "url": "https://standards.iteh.ai/catalog/standards/cen/10e10ff0-4f96-407a-b9c9-a0165d48a0c7/en-iso-8559-2-2025",
+      "related_urls": [
+        "https://standards.iteh.ai/catalog/standards/iso/53ae3152-5618-4fec-b425-68e322173047/iso-8559-3-2018"
+      ],
+      "access_date": "2026-12-01",
+      "version": "2025 / 2018",
+      "license": "International Standard Summary",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes clothing size designation grounded in primary and secondary anthropometric body measurements (chest/bust, waist, hip girth in cm) and statistical size intervals rather than arbitrary label conversions."
+    }
+  ],
+  "categories": {
+    "hierarchy_policy": {
+      "primary_levels": 2,
+      "optional_level_3": true,
+      "level_4_allowed": false,
+      "product_type_role": "internal_unified_classification_not_navigation_level_4",
+      "approved_specialized_filters_only": [
+        { "key": "gender", "label_ar": "الجنس", "label_en": "Gender", "label_am": "ጾታ", "am_status": "needs_native_review" },
+        { "key": "size", "label_ar": "المقاس", "label_en": "Size", "label_am": "መጠን", "am_status": "needs_native_review" },
+        { "key": "color", "label_ar": "اللون", "label_en": "Color", "label_am": "ቀለም", "am_status": "needs_native_review" }
+      ],
+      "global_filters_inherited": ["Category", "Brand", "Price", "Rating", "Condition (New/Used)", "Geographic Location (Region/City)"]
+    },
+    "nodes": [
+      {
+        "id": "CAT-05",
+        "parent_id": null,
+        "level": 1,
+        "labels": {
+          "ar": "الملابس والأزياء",
+          "en": "Fashion",
+          "am": "ልብስና ፋሽን",
+          "am_status": "needs_native_review"
+        },
+        "definition": "Physical wearable apparel for men, women, and children (ages 2–14), including Ethiopian traditional garments, modest wear, outerwear, and everyday activewear. Excludes footwear (CAT-06), bags (CAT-07), personal accessories (CAT-09), sports equipment/protective gear (CAT-15), and newborn/infant 0–24M or maternity specialty apparel (CAT-17).",
+        "status": "APPROVED_BASELINE",
+        "external_mappings": [
+          { "system": "Shopify", "version": "2026-02", "path": "Apparel & Accessories > Clothing", "match_type": "broader", "source_id": "SRC-05-001" },
+          { "system": "GS1_GPC", "version": "GDSN 3.1", "code": "67000000", "label": "Clothing", "match_type": "broader", "source_id": "SRC-05-006" }
+        ]
+      },
+      {
+        "id": "CAT-05-C0001",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "ملابس رجالية", "en": "Men's Apparel", "am": "የወንዶች ልብስ", "am_status": "needs_native_review" },
+        "definition": "Ready-to-wear and tailored casual, business, and formal physical garments designed for adult and teen men.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0001",
+        "parent_id": "CAT-05-C0001",
+        "level": 3,
+        "labels": { "ar": "قطع علوية وقمصان رجالية", "en": "Men's Tops & Shirts", "am": "የወንዶች ሸሚዞችና ቲሸርቶች", "am_status": "needs_native_review" },
+        "definition": "Men's T-shirts, polo shirts, casual button-downs, and formal dress shirts.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0002",
+        "parent_id": "CAT-05-C0001",
+        "level": 3,
+        "labels": { "ar": "بناطيل وشورتات رجالية", "en": "Men's Bottoms & Denim", "am": "የወንዶች ሱሪዎችና ቁምጣዎች", "am_status": "needs_native_review" },
+        "definition": "Men's jeans, chinos, dress trousers, cargo pants, and casual shorts.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0003",
+        "parent_id": "CAT-05-C0001",
+        "level": 3,
+        "labels": { "ar": "بدل وبليزرات رجالية", "en": "Men's Suits & Tailoring", "am": "የወንዶች ሱፍና ኮቶች", "am_status": "needs_native_review" },
+        "definition": "Men's formal 2-piece and 3-piece suits, tuxedos, dress blazers, and tailored waistcoats.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-006", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-C0002",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "ملابس نسائية", "en": "Women's Apparel", "am": "የሴቶች ልብስ", "am_status": "needs_native_review" },
+        "definition": "Casual, workwear, evening, and formal garments for adult women, excluding maternity/nursing specialty wear owned by CAT-17.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0004",
+        "parent_id": "CAT-05-C0002",
+        "level": 3,
+        "labels": { "ar": "بلوزات وقطع علوية نسائية", "en": "Women's Tops & Blouses", "am": "የሴቶች ሸሚዞችና ቶፖች", "am_status": "needs_native_review" },
+        "definition": "Women's blouses, shirts, T-shirts, tunics, and everyday tops.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0005",
+        "parent_id": "CAT-05-C0002",
+        "level": 3,
+        "labels": { "ar": "فساتين وأوفرولات نسائية", "en": "Women's Dresses & Jumpsuits", "am": "የሴቶች ቀሚሶች", "am_status": "needs_native_review" },
+        "definition": "Contemporary mini, midi, maxi, bodycon, office, and evening dresses and jumpsuits (non-traditional).",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0006",
+        "parent_id": "CAT-05-C0002",
+        "level": 3,
+        "labels": { "ar": "بناطيل وتنانير نسائية", "en": "Women's Bottoms & Skirts", "am": "የሴቶች ሱሪዎችና ጉርዶች", "am_status": "needs_native_review" },
+        "definition": "Women's jeans, trousers, skirts, and shorts.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-C0003",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "ملابس أطفال (2–14 سنة)", "en": "Kids' Apparel (Ages 2–14)", "am": "የልጆች ልብስ (ከ2–14 ዓመት)", "am_status": "needs_native_review" },
+        "definition": "General boys' and girls' apparel for ages 2 to 14 years, including school uniforms and formal kids' sets. Strictly excludes newborn/infant 0–24M specialty garments (onesies, rompers, layettes) owned by CAT-17.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-005", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0007",
+        "parent_id": "CAT-05-C0003",
+        "level": 3,
+        "labels": { "ar": "ملابس يومية ورسمية للأطفال", "en": "Kids' Everyday & Formal Wear", "am": "የልጆች ዕለታዊና የበዓል ልብሶች", "am_status": "needs_native_review" },
+        "definition": "Kids' tops, bottoms, dresses, formal suits (የልጆች ሱፍ), and festive kids' outfits for ages 2–14.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-S0008",
+        "parent_id": "CAT-05-C0003",
+        "level": 3,
+        "labels": { "ar": "الزي المدرسي", "en": "School Uniforms", "am": "የትምህርት ቤት ዩኒፎርም", "am_status": "needs_native_review" },
+        "definition": "Standardized school uniform shirts, trousers, skirts, jumpers, and blazers for Ethiopian public and private schools.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-C0004",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "الأزياء الإثيوبية التقليدية", "en": "Traditional Ethiopian Apparel", "am": "የኢትዮጵያ የባህል ልብሶች", "am_status": "needs_native_review" },
+        "definition": "Authentic Ethiopian heritage garments crafted in handwoven cotton (shemma/fetel), chiffon (shifon), or tilfi/tibeb embroidery, including Habesha Kemis, Zuria, Men's Habesha Libs, Kaba, Netela, and wearable Gabi.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-007", "SRC-05-009"]
+      },
+      {
+        "id": "CAT-05-S0009",
+        "parent_id": "CAT-05-C0004",
+        "level": 3,
+        "labels": { "ar": "هبيشا كميس وزوريا وشيفون", "en": "Habesha Kemis, Zuria & Shifon", "am": "ሀበሻ ቀሚስ፣ ዙርያና ሽፎን", "am_status": "needs_native_review" },
+        "definition": "Women's and girls' traditional Ethiopian dresses with tibeb or tilfi borders for holidays (Timkat, Meskel, Genna, Fasika) and weddings.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-007", "SRC-05-009"]
+      },
+      {
+        "id": "CAT-05-S0010",
+        "parent_id": "CAT-05-C0004",
+        "level": 3,
+        "labels": { "ar": "الزي الحبشي الرجالي والكابا", "en": "Men's Habesha Libs & Ceremonial Kaba", "am": "የወንዶች የባህል ልብስና ካባ", "am_status": "needs_native_review" },
+        "definition": "Men's traditional cotton tunics (kuta), matching trousers (suri), and embroidered ceremonial capes (kaba) for weddings and graduations.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-008", "SRC-05-009"]
+      },
+      {
+        "id": "CAT-05-S0011",
+        "parent_id": "CAT-05-C0004",
+        "level": 3,
+        "labels": { "ar": "نطيلا وغابي التقليدية", "en": "Netela & Gabi Traditional Wraps", "am": "ነጠላና ጋቢ", "am_status": "needs_native_review" },
+        "definition": "Wearable traditional handwoven cotton shawls (2-layer Netela) and heavy wraps (4-layer Gabi) with tibeb borders worn as cultural attire.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-009"]
+      },
+      {
+        "id": "CAT-05-C0005",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "الأزياء المحتشمة والتقليدية", "en": "Modest & Cultural Wear", "am": "ጨዋና ባህላዊ አልባሳት", "am_status": "needs_native_review" },
+        "definition": "Full-coverage modest garments widely worn in Ethiopia including Abayas, Kaftans, Jalabiyas, and coordinated modest sets.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-007"]
+      },
+      {
+        "id": "CAT-05-C0006",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "ملابس رياضية وكاجوال رياضي", "en": "Activewear & Athleisure", "am": "የስፖርትና ዕለታዊ ልብሶች", "am_status": "needs_native_review" },
+        "definition": "Everyday athletic clothing such as tracksuits, joggers, gym T-shirts, sports jerseys, and leggings. Excludes sport-specific protective gear and equipment (CAT-15) and athletic footwear (CAT-06).",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-006", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-C0007",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "المعاطف والسترات والتريكو", "en": "Outerwear & Knitwear", "am": "ጃኬቶች፣ ኮቶችና ሹራቦች", "am_status": "needs_native_review" },
+        "definition": "Jackets, coats, raincoats, bombers, puffer jackets, sweaters, cardigans, and hoodies suited for Ethiopian highland climates and rainy seasons.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-006", "SRC-05-008"]
+      },
+      {
+        "id": "CAT-05-C0008",
+        "parent_id": "CAT-05",
+        "level": 2,
+        "labels": { "ar": "الملابس الداخلية والنوم والجوارب", "en": "Underwear, Sleepwear & Socks", "am": "የውስጥ ልብሶች፣ የመኝታ ልብሶችና ካልሲዎች", "am_status": "needs_native_review" },
+        "definition": "Everyday undergarments, pajamas, loungewear, and socks for men, women, and kids (2–14Y). Excludes medical compression garments (excluded) and nursing bras/postpartum underwear (CAT-17).",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-05-001", "SRC-05-008"]
+      }
+    ]
+  },
+  "product_types": [
+    {
+      "product_type_id": "PT-05-000001",
+      "primary_category_id": "CAT-05-S0001",
+      "secondary_allowed_categories": ["CAT-05-S0004", "CAT-05-S0007", "CAT-05-C0006"],
+      "labels": { "ar": "تيشيرت", "en": "T-Shirt", "am": "ቲሸርት", "am_status": "needs_native_review" },
+      "definition": "Pullover knit top with short or long sleeves and collarless neckline (crew, V-neck, Henley).",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Clothing Tops > T-Shirts", "match_type": "exact", "source_id": "SRC-05-001" },
+        { "system": "GS1_GPC", "code": "10001352", "label": "Shirts/Blouses/Polo Shirts/T-shirts", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018", "ATTR-05-019"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-013", "ATTR-05-015", "ATTR-05-016", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000002",
+      "primary_category_id": "CAT-05-S0001",
+      "secondary_allowed_categories": ["CAT-05-S0004", "CAT-05-S0007"],
+      "labels": { "ar": "قميص بأزرار (رسمي/كاجوال)", "en": "Button-Down & Dress Shirt", "am": "ሸሚዝ", "am_status": "needs_native_review" },
+      "definition": "Woven collared shirt with full or half front button placket for office, formal, or smart-casual wear.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Clothing Tops > Shirts", "match_type": "narrower", "source_id": "SRC-05-002" },
+        { "system": "GS1_GPC", "code": "10001352", "label": "Shirts/Blouses/Polo Shirts/T-shirts", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018", "ATTR-05-019", "ATTR-05-020"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-010", "ATTR-05-015", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000003",
+      "primary_category_id": "CAT-05-S0001",
+      "secondary_allowed_categories": ["CAT-05-S0007", "CAT-05-C0006"],
+      "labels": { "ar": "قميص بولو", "en": "Polo Shirt", "am": "ፖሎ ቲሸርት", "am_status": "needs_native_review" },
+      "definition": "Knitted pique or jersey shirt with fold-over collar and 2–3 button placket.",
+      "external_mappings": [
+        { "system": "GS1_GPC", "code": "10001352", "label": "Shirts/Blouses/Polo Shirts/T-shirts", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-015", "ATTR-05-016", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000004",
+      "primary_category_id": "CAT-05-S0004",
+      "secondary_allowed_categories": ["CAT-05-S0007"],
+      "labels": { "ar": "بلوزة وقطعة علوية نسائية", "en": "Blouse & Women's Top", "am": "የሴቶች ብላውዝና ቶፕ", "am_status": "needs_native_review" },
+      "definition": "Tailored or draped upper-body garment for women including blouses, tunics, and off-the-shoulder tops.",
+      "external_mappings": [
+        { "system": "GS1_GPC", "code": "10001352", "label": "Shirts/Blouses/Polo Shirts/T-shirts", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018", "ATTR-05-019"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-013", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000005",
+      "primary_category_id": "CAT-05-S0002",
+      "secondary_allowed_categories": ["CAT-05-S0006", "CAT-05-S0007"],
+      "labels": { "ar": "بنطال جينز", "en": "Jeans & Denim Pants", "am": "ጂንስ ሱሪ", "am_status": "needs_native_review" },
+      "definition": "Trousers constructed from denim twill, sized by numeric waist (or regional numeric/alpha) and optional inseam length.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Pants > Jeans", "match_type": "exact", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-010", "ATTR-05-014", "ATTR-05-017", "ATTR-05-020"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-011", "ATTR-05-012", "ATTR-05-015", "ATTR-05-016", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000006",
+      "primary_category_id": "CAT-05-S0002",
+      "secondary_allowed_categories": ["CAT-05-S0006", "CAT-05-S0007"],
+      "labels": { "ar": "بنطال قماش وكاجوال", "en": "Trousers, Chinos & Dress Pants", "am": "የጨርቅ ሱሪ", "am_status": "needs_native_review" },
+      "definition": "Non-denim full-length pants including formal tailored trousers, cotton chinos, linen pants, and cargo trousers.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Pants", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-010", "ATTR-05-014", "ATTR-05-017", "ATTR-05-020"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-011", "ATTR-05-012", "ATTR-05-015", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000007",
+      "primary_category_id": "CAT-05-S0002",
+      "secondary_allowed_categories": ["CAT-05-S0006", "CAT-05-S0007", "CAT-05-C0006"],
+      "labels": { "ar": "شورت", "en": "Shorts", "am": "ቁምጣ", "am_status": "needs_native_review" },
+      "definition": "Above-knee or knee-length lower-body garment in woven, denim, or athletic knit fabric.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Shorts", "match_type": "exact", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017"],
+      "optional_attribute_ids": ["ATTR-05-010", "ATTR-05-012", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000008",
+      "primary_category_id": "CAT-05-S0005",
+      "secondary_allowed_categories": ["CAT-05-S0007"],
+      "labels": { "ar": "فستان عصري", "en": "Contemporary Dress", "am": "ዘመናዊ ቀሚስ", "am_status": "needs_native_review" },
+      "definition": "One-piece non-traditional dress (mini, midi, maxi, wrap, bodycon, cocktail, evening) for women or girls (2–14Y). Excludes Habesha Kemis (PT-05-000014) and maternity dresses (CAT-17).",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Dresses", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018", "ATTR-05-019"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-010", "ATTR-05-011", "ATTR-05-013", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000009",
+      "primary_category_id": "CAT-05-S0006",
+      "secondary_allowed_categories": ["CAT-05-S0007"],
+      "labels": { "ar": "تنورة", "en": "Skirt", "am": "ጉርድ", "am_status": "needs_native_review" },
+      "definition": "Waist-worn lower garment in pleated, pencil, A-line, midi, or maxi silhouette.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Skirts", "match_type": "exact", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017"],
+      "optional_attribute_ids": ["ATTR-05-010", "ATTR-05-011", "ATTR-05-013", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000010",
+      "primary_category_id": "CAT-05-S0003",
+      "secondary_allowed_categories": ["CAT-05-C0002", "CAT-05-S0007"],
+      "labels": { "ar": "بدلة رسمية وبليزر", "en": "Suit & Tailored Blazer", "am": "ሱፍና ብሌዘር", "am_status": "needs_native_review" },
+      "definition": "Structured tailored jacket/blazer or coordinated 2-piece/3-piece formal suit (e.g., Ambassador Garment or Lucatelli executive suits observed in Addis Ababa).",
+      "external_mappings": [
+        { "system": "GS1_GPC", "code": "10001350", "label": "Jackets/Blazers/Cardigans/Waistcoats", "match_type": "related", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-025"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-010", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027", "ATTR-05-028"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000011",
+      "primary_category_id": "CAT-05-C0007",
+      "secondary_allowed_categories": ["CAT-05-C0001", "CAT-05-C0002", "CAT-05-C0003"],
+      "labels": { "ar": "جاكيت ومعطف", "en": "Jacket, Coat & Rainwear", "am": "ጃኬትና ኮት", "am_status": "needs_native_review" },
+      "definition": "Outerwear including bomber jackets, denim jackets, puffer jackets, trench coats, wool overcoats, and rain jackets.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Outerwear > Coats & Jackets", "match_type": "exact", "source_id": "SRC-05-001" },
+        { "system": "GS1_GPC", "code": "10001350", "label": "Jackets/Blazers/Cardigans/Waistcoats", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-020"],
+      "optional_attribute_ids": ["ATTR-05-007", "ATTR-05-009", "ATTR-05-013", "ATTR-05-015", "ATTR-05-016", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000012",
+      "primary_category_id": "CAT-05-C0007",
+      "secondary_allowed_categories": ["CAT-05-C0001", "CAT-05-C0002", "CAT-05-C0003", "CAT-05-C0006"],
+      "labels": { "ar": "سويتر وهودي وكارديجان", "en": "Sweater, Hoodie & Sweatshirt", "am": "ሹራብና ሁዲ", "am_status": "needs_native_review" },
+      "definition": "Knitted pullovers, cardigans, quarter-zips, fleece sweatshirts, and hooded sweatshirts.",
+      "external_mappings": [
+        { "system": "GS1_GPC", "code": "10001350", "label": "Jackets/Blazers/Cardigans/Waistcoats", "match_type": "related", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-018"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-015", "ATTR-05-016", "ATTR-05-019", "ATTR-05-020", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000013",
+      "primary_category_id": "CAT-05-C0006",
+      "secondary_allowed_categories": ["CAT-05-C0001", "CAT-05-C0002", "CAT-05-C0003"],
+      "labels": { "ar": "بدلة رياضية وطقم كاجوال رياضي", "en": "Tracksuit, Jersey & Athleisure Set", "am": "የስፖርት ቱታና ማልያ", "am_status": "needs_native_review" },
+      "definition": "Coordinated athletic tracksuits, joggers, athletic leggings, and team/fan football jerseys worn for fitness or casual lifestyle. Excludes protective pads and competition equipment (CAT-15).",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Activewear", "match_type": "narrower", "source_id": "SRC-05-001" },
+        { "system": "GS1_GPC", "code": "10006840", "label": "Sportswear", "match_type": "narrower", "source_id": "SRC-05-006" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-017", "ATTR-05-025"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-010", "ATTR-05-012", "ATTR-05-015", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000014",
+      "primary_category_id": "CAT-05-S0009",
+      "secondary_allowed_categories": ["CAT-05-C0004"],
+      "labels": { "ar": "فستان إثيوبي تقليدي (هبيشا كميس / زوريا / شيفون)", "en": "Habesha Kemis, Zuria & Shifon Dress", "am": "ሀበሻ ቀሚስ / ዙርያ / ሽፎን", "am_status": "needs_native_review" },
+      "definition": "Traditional Ethiopian women's or girls' ankle-length dress in handwoven shemma/fetel cotton or chiffon (shifon) finished with tibeb or tilfi embroidery; often sold with matching Netela.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-022", "ATTR-05-025", "ATTR-05-028"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-010", "ATTR-05-011", "ATTR-05-013", "ATTR-05-017", "ATTR-05-018", "ATTR-05-019", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000015",
+      "primary_category_id": "CAT-05-S0010",
+      "secondary_allowed_categories": ["CAT-05-C0004"],
+      "labels": { "ar": "زي حبشي رجالي وكابا احتفالية", "en": "Men's Habesha Libs & Ceremonial Kaba", "am": "የወንዶች የባህል ልብስና ካባ", "am_status": "needs_native_review" },
+      "definition": "Men's traditional Ethiopian ensemble (long cotton kuta tunic with tibeb trim and matching suri trousers) and embroidered ceremonial capes (kaba) for weddings, graduations, and kids' ceremonies.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-022", "ATTR-05-025", "ATTR-05-028"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-010", "ATTR-05-013", "ATTR-05-017", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000016",
+      "primary_category_id": "CAT-05-S0011",
+      "secondary_allowed_categories": ["CAT-05-C0004"],
+      "labels": { "ar": "نطيلا وغابي (شال ولفافة قطنية إثيوبية)", "en": "Netela & Gabi Traditional Cotton Wrap", "am": "ነጠላ እና ጋቢ", "am_status": "needs_native_review" },
+      "definition": "Traditional Ethiopian handwoven wearable cotton shawls (lightweight 2-layer Netela) and thick layered wraps (4-layer Gabi) with tibeb borders worn over attire. Bed-use cotton blankets belong to CAT-11; non-traditional fashion scarves belong to CAT-09.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-008", "ATTR-05-014", "ATTR-05-022", "ATTR-05-023"],
+      "optional_attribute_ids": ["ATTR-05-013", "ATTR-05-016", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000017",
+      "primary_category_id": "CAT-05-C0005",
+      "secondary_allowed_categories": ["CAT-05-C0002"],
+      "labels": { "ar": "عباية وقفطان وجلابية", "en": "Abaya, Kaftan & Jalabiya", "am": "አባያና ካፍታን", "am_status": "needs_native_review" },
+      "definition": "Full-length loose modest outer dress, embroidered kaftan, or jalabiya (e.g., Turkish Abaya and embellished kaftans observed on Jiji Ethiopia). Standalone hijabs/scarves belong in CAT-09 unless bundled as a matching set with an Abaya.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing", "match_type": "narrower", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-013", "ATTR-05-014", "ATTR-05-017", "ATTR-05-025"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-015", "ATTR-05-018", "ATTR-05-020", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026", "ATTR-05-027"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000018",
+      "primary_category_id": "CAT-05-C0008",
+      "secondary_allowed_categories": ["CAT-05-C0001", "CAT-05-C0002", "CAT-05-C0003"],
+      "labels": { "ar": "ملابس داخلية ومنامات وجوارب", "en": "Underwear, Sleepwear & Socks", "am": "የውስጥ ልብስ፣ ፒጃማና ካልሲ", "am_status": "needs_native_review" },
+      "definition": "Non-medical everyday underwear, bras, pajamas, sleepwear sets, and socks for men, women, and children (2–14Y). Excludes infant sleepsuits/crawling socks (CAT-17) and medical compression hosiery.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Underwear & Socks", "match_type": "exact", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-025"],
+      "optional_attribute_ids": ["ATTR-05-015", "ATTR-05-017", "ATTR-05-021", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-05-000019",
+      "primary_category_id": "CAT-05-S0008",
+      "secondary_allowed_categories": ["CAT-05-S0007"],
+      "labels": { "ar": "زي مدرسي وطقم أطفال (2–14 سنة)", "en": "Kids' School Uniform & Coordinated Set", "am": "የትምህርት ቤት ዩኒፎርምና የልጆች ስብስብ", "am_status": "needs_native_review" },
+      "definition": "Multi-piece coordinated kids' outfits and standardized school uniform sets for ages 2–14Y. Strictly excludes 0–24M baby layette sets (CAT-17).",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Apparel & Accessories > Clothing > Uniforms > School Uniforms", "match_type": "exact", "source_id": "SRC-05-001" }
+      ],
+      "required_attribute_ids": ["ATTR-05-001", "ATTR-05-002", "ATTR-05-003", "ATTR-05-004", "ATTR-05-005", "ATTR-05-006", "ATTR-05-008", "ATTR-05-014", "ATTR-05-025"],
+      "optional_attribute_ids": ["ATTR-05-009", "ATTR-05-010", "ATTR-05-015", "ATTR-05-017", "ATTR-05-024", "ATTR-05-026"],
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-05-001",
+      "canonical_key": "gender",
+      "group": "Core Audience & Filtering",
+      "labels": { "ar": "الجنس", "en": "Gender", "am": "ጾታ", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT05-GENDER (الجنس)",
+      "example_values": ["men", "women", "boys", "girls", "unisex"],
+      "source_ids": ["SRC-05-003", "SRC-05-005"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-05-002",
+      "canonical_key": "size_value",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "المقاس", "en": "Size", "am": "መጠን", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT05-SIZE (المقاس)",
+      "example_values": ["XS", "S", "M", "L", "XL", "XXL", "EU 40", "UK 12", "US 8", "W32/L32", "6-7Y", "Free Size", "Custom"],
+      "source_ids": ["SRC-05-003", "SRC-05-004", "SRC-05-005", "SRC-05-012"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-05-003",
+      "canonical_key": "color_family",
+      "group": "Color & Appearance",
+      "labels": { "ar": "اللون", "en": "Color Family (Filter)", "am": "ዋና ቀለም", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "multi",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT05-COLOR (اللون)",
+      "example_values": ["white", "black", "blue", "green", "red", "gold", "beige", "grey", "burgundy", "multicolor"],
+      "notes": "Normalized dictionary color family for storefront filter facet only; distinct from marketing display_color_name and purchasable_color_variant.",
+      "source_ids": ["SRC-05-002", "SRC-05-005", "SRC-05-006"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-05-004",
+      "canonical_key": "display_color_name",
+      "group": "Color & Appearance",
+      "labels": { "ar": "اسم اللون للعرض", "en": "Display Color Name", "am": "የእይታ ቀለም ስም", "am_status": "needs_native_review" },
+      "data_type": "localized_text",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Pure White with Emerald & Gold Tibeb", "Midnight Navy", "Stonewashed Indigo"],
+      "notes": "Descriptive/marketing swatch label shown on PDP; MUST NOT be treated as a separate variant axis or filter bucket.",
+      "source_ids": ["SRC-05-002", "SRC-05-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-005",
+      "canonical_key": "purchasable_color_variant",
+      "group": "Color & Appearance",
+      "labels": { "ar": "متغير اللون القابل للشراء", "en": "Purchasable Color Variant Key", "am": "የሚገዛ ቀለም አማራጭ", "am_status": "needs_native_review" },
+      "data_type": "string",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["WHT-EMR-TIBEB", "NVY", "BLK", "BRG"],
+      "notes": "Canonical purchasable option key paired with size_value to create valid SKU variants.",
+      "source_ids": ["SRC-05-004", "SRC-05-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-006",
+      "canonical_key": "size_system",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "نظام المقاسات", "en": "Size System", "am": "የመጠን ስርዓት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["INT", "EU", "UK", "US", "NUMERIC_WAIST_IN", "NUMERIC_WAIST_CM", "AGE_YEARS", "ONE_SIZE", "CUSTOM_MEASURE"],
+      "source_ids": ["SRC-05-004", "SRC-05-005", "SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-007",
+      "canonical_key": "size_type",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "فئة المقاس والقصة الخاصة", "en": "Size Type", "am": "የመጠን ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["regular", "petite", "tall", "plus", "big_and_tall", "custom_tailored"],
+      "notes": "Excludes 'maternity' which routes to CAT-17.",
+      "source_ids": ["SRC-05-004", "SRC-05-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-008",
+      "canonical_key": "age_group",
+      "group": "Core Audience & Filtering",
+      "labels": { "ar": "الفئة العمرية", "en": "Age Group", "am": "የዕድሜ ክልል", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["adult", "youth_teen_12_14y", "kids_2_11y"],
+      "notes": "Values 'newborn_0_3m' and 'infant_3_24m' are rejected in CAT-05 and routed to CAT-17.",
+      "source_ids": ["SRC-05-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-009",
+      "canonical_key": "chest_or_bust_cm",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "محيط الصدر (سم)", "en": "Chest / Bust Girth (cm)", "am": "የደረት ዙሪያ (ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "size_system != ONE_SIZE and garment covers upper body",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["88 cm", "96 cm", "104 cm"],
+      "source_ids": ["SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-010",
+      "canonical_key": "waist_cm",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "محيط الخصر (سم)", "en": "Waist Girth (cm)", "am": "የወገብ ዙሪያ (ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-05-000005, PT-05-000006, PT-05-000007, PT-05-000008, PT-05-000009, PT-05-000010, PT-05-000014]",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["72 cm", "81 cm", "86 cm"],
+      "source_ids": ["SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-011",
+      "canonical_key": "hip_cm",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "محيط الورك (سم)", "en": "Hip Girth (cm)", "am": "የዳሌ ዙሪያ (ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["94 cm", "102 cm"],
+      "source_ids": ["SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-012",
+      "canonical_key": "inseam_cm",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "طول الساق الداخلي (سم)", "en": "Inseam Length (cm)", "am": "የእግር ውስጣዊ ርዝመት (ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["76 cm (30 in)", "81 cm (32 in)", "86 cm (34 in)"],
+      "notes": "Variant candidate only for denim/trousers sold in distinct waist × inseam lengths.",
+      "source_ids": ["SRC-05-005", "SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-013",
+      "canonical_key": "garment_length_cm",
+      "group": "Sizing & Measurements",
+      "labels": { "ar": "طول القطعة (سم)", "en": "Garment Length (cm)", "am": "የልብሱ ርዝመት (ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-05-000014, PT-05-000016, PT-05-000017]",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["140 cm (Abaya)", "145 cm (Habesha Kemis)", "270 cm (Netela)"],
+      "source_ids": ["SRC-05-009", "SRC-05-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-014",
+      "canonical_key": "primary_fabric_material",
+      "group": "Materials & Construction",
+      "labels": { "ar": "الخامة الرئيسية", "en": "Primary Fabric / Material", "am": "ዋና ጨርቅ", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["cotton", "shemma_handwoven_cotton", "fetel_handspun_cotton", "chiffon_shifon", "denim", "polyester", "wool", "linen", "viscose", "nylon", "silk", "fleece"],
+      "source_ids": ["SRC-05-005", "SRC-05-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-015",
+      "canonical_key": "fabric_composition_pct",
+      "group": "Materials & Construction",
+      "labels": { "ar": "نسبة مكونات القماش (%)", "en": "Fabric Composition (%)", "am": "የጨርቅ ውህደት (%)", "am_status": "needs_native_review" },
+      "data_type": "structured_object",
+      "cardinality": "multi",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["100% Cotton", "98% Cotton / 2% Elastane", "65% Polyester / 35% Cotton"],
+      "notes": "Component percentages must sum to 100%.",
+      "source_ids": ["SRC-05-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-016",
+      "canonical_key": "fabric_weight_gsm",
+      "group": "Materials & Construction",
+      "labels": { "ar": "وزن القماش (جم/م²)", "en": "Fabric Weight (GSM)", "am": "የጨርቅ ክብደት (GSM)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-GSM",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["160 g/m2 (T-Shirt)", "320 g/m2 (Hoodie)", "400 g/m2 (Heavy Denim)"],
+      "source_ids": ["SRC-05-001"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-017",
+      "canonical_key": "fit_cut",
+      "group": "Design & Fit",
+      "labels": { "ar": "القصة والملاءمة", "en": "Fit / Cut", "am": "ቅርጽና መገጣጠም", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["slim", "regular", "relaxed", "oversized", "tailored", "bodycon", "a_line", "modest_loose", "straight", "skinny"],
+      "source_ids": ["SRC-05-002", "SRC-05-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-018",
+      "canonical_key": "sleeve_length",
+      "group": "Design & Fit",
+      "labels": { "ar": "طول الأكمام", "en": "Sleeve Length", "am": "የእጅጌ ርዝመት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "garment covers upper body",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["sleeveless", "short_sleeve", "three_quarter_sleeve", "long_sleeve"],
+      "source_ids": ["SRC-05-002"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-019",
+      "canonical_key": "neckline_collar_type",
+      "group": "Design & Fit",
+      "labels": { "ar": "نوع الياقة أو فتحة الرقبة", "en": "Neckline / Collar Type", "am": "የአንገት ቅርጽ", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "garment covers upper body",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["crew_neck", "v_neck", "spread_collar", "mandarin_collar", "off_the_shoulder", "turtleneck", "hooded"],
+      "source_ids": ["SRC-05-002", "SRC-05-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-020",
+      "canonical_key": "closure_type",
+      "group": "Design & Fit",
+      "labels": { "ar": "طريقة الإغلاق", "en": "Closure Type", "am": "መዝጊያ ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["button", "zipper", "pullover", "drawstring", "elastic_waist", "wrap_tie", "hook_and_eye", "snap"],
+      "source_ids": ["SRC-05-001"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-021",
+      "canonical_key": "pattern_design",
+      "group": "Color & Appearance",
+      "labels": { "ar": "النقش والنمط", "en": "Pattern / Print", "am": "ንድፍ", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["solid", "striped", "plaid", "floral", "paisley", "geometric_tibeb", "graphic_print", "marble_print"],
+      "source_ids": ["SRC-05-005", "SRC-05-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-022",
+      "canonical_key": "tibeb_or_tilfi_embroidery_type",
+      "group": "Traditional Ethiopian Craft",
+      "labels": { "ar": "نوع تطريز الطيبب / الطلفي", "en": "Tibeb / Tilfi Craft & Embroidery Type", "am": "የጥበብ / ጥልፍ ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "primary_category_id in [CAT-05-C0004, CAT-05-S0009, CAT-05-S0010, CAT-05-S0011]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["handwoven_tibeb", "hand_stitched_tilfi", "machine_embroidered_tibeb", "metallic_gold_silver_thread", "gonder_dense_tibeb", "tigrinya_zuria_panel", "plain_border"],
+      "source_ids": ["SRC-05-007", "SRC-05-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-023",
+      "canonical_key": "garment_layer_ply",
+      "group": "Traditional Ethiopian Craft",
+      "labels": { "ar": "عدد طبقات النسيج (نطيلا/غابي)", "en": "Weave Layer / Ply Count", "am": "የጨርቅ ድርብ ብዛት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-05-000016",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["2_layer_netela_light", "4_layer_gabi_heavy", "single_layer_kuta"],
+      "source_ids": ["SRC-05-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-024",
+      "canonical_key": "care_instructions_iso3758",
+      "group": "Care & Maintenance",
+      "labels": { "ar": "تعليمات العناية والغسيل (ISO 3758)", "en": "Care Instructions (ISO 3758)", "am": "የእንክብካቤ መመሪያ", "am_status": "needs_native_review" },
+      "data_type": "multi_reference",
+      "cardinality": "multi",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["hand_wash_ambient", "machine_wash_30c", "do_not_bleach", "line_dry_in_shade", "iron_low_no_steam", "dry_clean_only"],
+      "source_ids": ["SRC-05-011"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-025",
+      "canonical_key": "piece_count_in_set",
+      "group": "Packaging & Sale Unit",
+      "labels": { "ar": "عدد القطع في الطقم", "en": "Piece Count in Set", "am": "በስብስብ ውስጥ ያሉ ቁራጮች ብዛት", "am_status": "needs_native_review" },
+      "data_type": "integer",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-05-000010, PT-05-000013, PT-05-000014, PT-05-000015, PT-05-000017, PT-05-000018, PT-05-000019]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [1, 2, 3, 5],
+      "notes": "Distinguishes single garment vs 2-piece (e.g., Kemis + Netela or tracksuit) vs 3-piece suit.",
+      "source_ids": ["SRC-05-008", "SRC-05-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-026",
+      "canonical_key": "country_of_manufacture",
+      "group": "Origin & Provenance",
+      "labels": { "ar": "بلد التصنيع", "en": "Country of Manufacture", "am": "የተመረተበት ሀገር", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ethiopia", "Turkey", "China", "Bangladesh", "United Arab Emirates", "India"],
+      "notes": "Strictly separated from brand origin country and merchant location.",
+      "source_ids": ["SRC-05-008", "SRC-05-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-027",
+      "canonical_key": "occasion_usage",
+      "group": "Usage & Occasion",
+      "labels": { "ar": "المناسبة والاستخدام", "en": "Occasion / Usage", "am": "አጋጣሚ / አጠቃቀም", "am_status": "needs_native_review" },
+      "data_type": "multi_reference",
+      "cardinality": "multi",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["everyday_casual", "office_formal", "wedding_ceremony", "religious_holiday_timkat_meskel", "eid_ramadan", "gym_training", "school"],
+      "source_ids": ["SRC-05-007", "SRC-05-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-05-028",
+      "canonical_key": "custom_tailoring_required",
+      "group": "Traditional Ethiopian Craft",
+      "labels": { "ar": "يتطلب تفصيل بمقاسات خاصة", "en": "Custom Tailoring / Made-to-Measure", "am": "በልዩ መጠን የሚሰፋ", "am_status": "needs_native_review" },
+      "data_type": "boolean",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-05-000014, PT-05-000015]",
+      "layer": "offer",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "notes": "When true, offer lead time increases and buyer submits chest/waist/hip/length cm via order notes.",
+      "source_ids": ["SRC-05-009"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "purchasable_variant_axes": [
+      {
+        "axis": "purchasable_color_variant",
+        "attribute_id": "ATTR-05-005",
+        "rule": "Use only when buyers select among distinct physical colorways of the same style/model. Map each purchasable_color_variant to one or more normalized color_family values (ATTR-05-003) for the approved اللون filter, and attach a localized display_color_name (ATTR-05-004) for PDP display."
+      },
+      {
+        "axis": "size_value",
+        "attribute_id": "ATTR-05-002",
+        "rule": "Must be scoped by master size_system (ATTR-05-006), gender (ATTR-05-001), and age_group (ATTR-05-008). Never mix EU and US labels inside the same product's size axis."
+      },
+      {
+        "axis": "inseam_cm",
+        "attribute_id": "ATTR-05-012",
+        "rule": "Optional secondary size axis strictly for Jeans (PT-05-000005) and Trousers (PT-05-000006) sold in distinct waist × length combinations (e.g., W32/L30 vs W32/L32)."
+      }
+    ],
+    "display_color_vs_purchasable_color_policy": {
+      "separation_rule": "display_color_name (e.g., 'White with Emerald & Gold Tibeb') is descriptive PDP text; purchasable_color_variant (e.g., 'WHT-EMR-TIBEB') is the SKU option key; color_family (['white', 'green', 'gold']) powers the approved اللون filter.",
+      "prohibition": "Do not split two identical colorways into separate variants merely because two merchants typed different marketing adjectives ('Off-White' vs 'Ivory Cream')."
+    },
+    "anti_cartesian_product_enforcement": {
+      "rule": "STRICTLY FORBIDDEN to auto-generate full Color × Size Cartesian products.",
+      "implementation": "Catalog MDM and Merchant Offer APIs must accept an explicit sparse array of valid variant tuples `[(purchasable_color_variant, size_value, optional_inseam)]` with per-tuple existence validation. Inactive or unmanufactured combinations (e.g., XXL in a limited-run emerald colorway) must never be instantiated as zero-stock phantom SKUs."
+    },
+    "separate_master_product_triggers": [
+      "Different gender (Men's vs Women's cut of a similar T-shirt -> separate master products).",
+      "Different age_group (Adult vs Kids 2–14Y -> separate master products).",
+      "Different primary_fabric_material or weave construction (Handwoven Shemma Kemis vs Chiffon Shifon Kemis -> separate master products).",
+      "Different silhouette, sleeve length, or embroidery motif family (Gonder dense tibeb vs Tigrinya Zuria panel -> separate master products).",
+      "Different piece_count_in_set (Standalone Habesha Kemis vs 2-Piece Kemis + Matching Netela -> separate master products)."
+    ],
+    "source_ids": ["SRC-05-002", "SRC-05-004", "SRC-05-005"]
+  },
+  "naming_rules": {
+    "master_title_policies": [
+      "Include Brand (or 'Traditional Ethiopian / Artisan' when unbranded) + Gender/Audience + Product Type + Key Differentiator (Primary Fabric, Fit, or Tibeb/Tilfi Style) + Model/Style Code if available.",
+      "NEVER include price (ETB/USD), stock count, merchant shop name, discount claims, or delivery promises in the central master product name.",
+      "Preserve manufacturer model/style codes verbatim across Arabic, Amharic, and English titles; translate only generic garment terms.",
+      "Separate Master Title (canonical unique identity), Marketing Display Title (localized storefront headline), and Searchable Keywords."
+    ],
+    "templates_by_family": [
+      {
+        "family": "Standard Apparel (Tops, Dresses, Outerwear)",
+        "pattern_en": "[Brand] [Gender] [Fit] [Fabric] [Product Type] [Key Feature] [Model Code?]",
+        "pattern_ar": "[النوع] [الجنس] [الماركة] [الخامة] [القصة] [ميزة مميزة] [الموديل؟]",
+        "pattern_am": "[ብራንድ] [ጾታ] [ጨርቅ] [የልብስ ዓይነት] [ቅርጽ]",
+        "am_status": "needs_native_review"
+      },
+      {
+        "family": "Denim & Trousers",
+        "pattern_en": "[Brand] [Gender] [Fit] [Product Type] [Wash/Fabric] [Model Code?]",
+        "pattern_ar": "[النوع] [الجنس] [الماركة] [القصة] [الخامة] [الموديل؟]",
+        "pattern_am": "[ብራንድ] [ጾታ] [ቅርጽ] [ሱሪ ዓይነት]",
+        "am_status": "needs_native_review"
+      },
+      {
+        "family": "Traditional Ethiopian Apparel",
+        "pattern_en": "[Regional/Craft Style] [Gender] [Product Type] — [Fabric] with [Tibeb/Tilfi Detail] ([Piece Count]-Piece)",
+        "pattern_ar": "[النوع التقليدي] [الجنس] — [الخامة] مع [تفاصيل التطريز] ([عدد القطع] قطعة)",
+        "pattern_am": "[የባህል ልብስ ዓይነት] [ጾታ] — [ጨርቅ] ከ[ጥበብ/ጥልፍ] ጋር ([ብዛት] ቁራጭ)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "examples": [
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-05-008",
+        "en": "Zara Men's Knitted Polo Shirt",
+        "ar": "قميص بولو تريكو رجالي من زارا",
+        "am": "ዛራ የወንዶች የተሸመነ ፖሎ ቲሸርት",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-05-007",
+        "en": "Traditional Ethiopian Women's Habesha Kemis — Handwoven Cotton with Emerald & Gold Tibeb (2-Piece with Netela)",
+        "ar": "فستان هبيشا كميس إثيوبي تقليدي نسائي — قطن منسوج يدويًا بتطريز طيبب زمردي وذهبي (قطعتان مع نطيلا)",
+        "am": "የኢትዮጵያ የሴቶች ሀበሻ ቀሚስ — በእጅ የተሸመነ ጥጥ ከኤመራልድና ወርቃማ ጥበብ ጋር (ባለ 2 ቁራጭ ከነጠላ ጋር)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "synthetic_test_example",
+        "en": "Ambassador Garment Men's Tailored 2-Piece Wool-Blend Suit",
+        "ar": "بدلة رسمية رجالية من قطعتين بخامة صوف مخلوط من أمباسادور جارمنت",
+        "am": "አምባሳደር ጋርመንት የወንዶች ባለ 2 ቁራጭ ሱፍ",
+        "am_status": "needs_native_review"
+      }
+    ]
+  },
+  "brands_observed": [
+    { "brand_name": "Ambassador Garment", "origin_note": "Ethiopian suit & formalwear manufacturer (Addis Ababa / Merkato observed)", "observed_categories": ["CAT-05-S0003", "CAT-05-C0001"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Geez", "origin_note": "Made in Ethiopia shirts observed on Jiji Ethiopia", "observed_categories": ["CAT-05-S0001", "CAT-05-S0004"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Zara", "origin_note": "International fast-fashion brand observed across men's and women's listings on Jiji Ethiopia", "observed_categories": ["CAT-05-C0001", "CAT-05-C0002", "CAT-05-C0007"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Adidas", "origin_note": "Global sportswear brand observed in men's/women's tracksuits and gym T-shirts on Jiji Ethiopia", "observed_categories": ["CAT-05-C0006"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Nike", "origin_note": "Global sportswear brand observed in woven tracksuits, Tech Fleece sets, and gym T-shirts on Jiji Ethiopia", "observed_categories": ["CAT-05-C0006"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Under Armour", "origin_note": "Observed in gym T-shirts on Jiji Ethiopia", "observed_categories": ["CAT-05-C0006"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Umbro", "origin_note": "Observed in Ethiopian National Team football kits on Jiji Ethiopia", "observed_categories": ["CAT-05-C0006"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "SHEIN", "origin_note": "Observed in women's dresses (e.g., SHEIN BAE) on Jiji Ethiopia", "observed_categories": ["CAT-05-S0005", "CAT-05-C0002"], "source_ids": ["SRC-05-008"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Lucatelli", "origin_note": "Observed in executive double-breasted suits on Jiji Ethiopia", "observed_categories": ["CAT-05-S0003"], "source_ids": ["SRC-05-007"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Kirkland", "origin_note": "Observed in men's shirts on Jiji Ethiopia", "observed_categories": ["CAT-05-S0001"], "source_ids": ["SRC-05-007"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Unbranded / Local Ethiopian Artisan Weaver", "origin_note": "Standard MDM entity for handwoven Habesha Kemis, Netela, Gabi, and boutique tailored wear without registered trademark or GTIN", "observed_categories": ["CAT-05-C0004", "CAT-05-C0005"], "source_ids": ["SRC-05-007", "SRC-05-009"], "status": "PROPOSED" }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-05-001",
+      "canonical_key": "made_in_ethiopia",
+      "labels": { "ar": "صنع في إثيوبيا", "en": "Made in Ethiopia", "am": "በኢትዮጵያ የተመረተ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when country_of_manufacture == 'Ethiopia' (local textile mills or handwoven workshops).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-002",
+      "canonical_key": "handwoven_shemma",
+      "labels": { "ar": "نسيج شيما يدوي", "en": "Handwoven Shemma", "am": "በእጅ የተሸመነ ሸማ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when primary_fabric_material in ['shemma_handwoven_cotton', 'fetel_handspun_cotton'].",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-003",
+      "canonical_key": "custom_tailoring_available",
+      "labels": { "ar": "تفصيل حسب الطلب", "en": "Custom Tailoring Available", "am": "በትዕዛዝ የሚሰፋ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when custom_tailoring_required == true or merchant supports made-to-measure cm orders.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-004",
+      "canonical_key": "wedding_and_ceremony",
+      "labels": { "ar": "زفاف ومناسبات رسمية", "en": "Wedding & Ceremony", "am": "ለሰርግና ለክብረ በዓል", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign to bridal/groom Habesha Kemis, Kaba, formal suits, and evening dresses without duplicating into CAT-20.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-005",
+      "canonical_key": "holiday_timkat_meskel_genna",
+      "labels": { "ar": "أعياد إثيوبيا التقليدية", "en": "Timkat, Meskel & Genna", "am": "ለጥምቀት፣ መስቀልና ገና", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign to white/tibeb Habesha Kemis, Netela, Gabi, and Habesha Libs suitable for Ethiopian cultural holidays.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-006",
+      "canonical_key": "rainy_season_kiremt",
+      "labels": { "ar": "موسم الأمطار والبرد", "en": "Rainy Season (Kiremt)", "am": "ለክረምት ወቅት", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign to rainwear, heavy coats, wool sweaters, hoodies, and 4-layer Gabi wraps.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-05-007",
+      "canonical_key": "modest_coverage",
+      "labels": { "ar": "أزياء محتشمة", "en": "Modest Coverage", "am": "ጨዋ አለባበስ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign to Abayas, Kaftans, Jalabiyas, and full-length long-sleeve modest dresses.",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-05-001",
+      "type": "automated_reviewed",
+      "labels": { "ar": "تشكيلة الأعياد والزفاف الإثيوبي", "en": "Ethiopian Holidays & Wedding Heritage", "am": "የኢትዮጵያ የበዓላትና የሰርግ የባህል ልብሶች", "am_status": "needs_native_review" },
+      "inclusion_rule": "category in [CAT-05-C0004] AND tag in [TAG-05-004, TAG-05-005]",
+      "exclusion_rule": "condition == used",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-05-002",
+      "type": "automated_reviewed",
+      "labels": { "ar": "تشكيلة موسم الأمطار (كيريمت)", "en": "Kiremt Rainy Season Essentials", "am": "የክረምት ወቅት ልብሶች", "am_status": "needs_native_review" },
+      "inclusion_rule": "tag == TAG-05-006 AND product_type in [PT-05-000011, PT-05-000012, PT-05-000016]",
+      "exclusion_rule": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-05-003",
+      "type": "automated_reviewed",
+      "labels": { "ar": "العودة إلى المدرسة — الزي المدرسي", "en": "Back to School Uniforms (Ages 2–14)", "am": "ወደ ትምህርት ቤት — ዩኒፎርም", "am_status": "needs_native_review" },
+      "inclusion_rule": "category == CAT-05-S0008 AND age_group in [kids_2_11y, youth_teen_12_14y]",
+      "exclusion_rule": "age_group in [newborn_0_3m, infant_3_24m]",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-05-004",
+      "type": "automated_reviewed",
+      "labels": { "ar": "أزياء محتشمة وعبايات", "en": "Modest Wear & Abaya Edit", "am": "ጨዋ አልባሳትና አባያ", "am_status": "needs_native_review" },
+      "inclusion_rule": "category == CAT-05-C0005 OR tag == TAG-05-007",
+      "exclusion_rule": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-05-005",
+      "type": "manual_curated",
+      "labels": { "ar": "صُنع في إثيوبيا — أزياء محلية", "en": "Made in Ethiopia Fashion", "am": "በኢትዮጵያ የተመረቱ ፋሽኖች", "am_status": "needs_native_review" },
+      "inclusion_rule": "tag == TAG-05-001 AND admin_review_approved == true",
+      "exclusion_rule": "unverified_origin == true",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "search_policy": "Rule-based text normalization and scoped multilingual synonyms only; semantic/AI search is explicitly deferred.",
+    "synonym_groups": [
+      {
+        "canonical_term": "habesha_kemis",
+        "scope": "CAT-05-S0009",
+        "en": ["Habesha Kemis", "Habesha dress", "Ethiopian traditional dress", "Tibeb dress"],
+        "ar": ["هبيشا كميس", "فستان حبشي", "فستان إثيوبي تقليدي", "كميس إثيوبي"],
+        "am": ["ሀበሻ ቀሚስ", "የባህል ቀሚስ", "የባህል ልብስ", "ጥልፍ ቀሚስ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-007", "SRC-05-009"]
+      },
+      {
+        "canonical_term": "netela",
+        "scope": "CAT-05-S0011",
+        "en": ["Netela", "Netsela", "Ethiopian cotton shawl"],
+        "ar": ["نطيلا", "نتيلا", "شال إثيوبي تقليدي"],
+        "am": ["ነጠላ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-009"]
+      },
+      {
+        "canonical_term": "gabi",
+        "scope": "CAT-05-S0011",
+        "en": ["Gabi", "Ethiopian heavy cotton wrap", "4-layer cotton wrap"],
+        "ar": ["غابي", "جابي", "لفافة قطنية إثيوبية"],
+        "am": ["ጋቢ"],
+        "am_status": "needs_native_review",
+        "disambiguation_note": "Scoped to wearable cultural wrap in CAT-05; bed-blanket Gabi routes to CAT-11.",
+        "source_ids": ["SRC-05-009"]
+      },
+      {
+        "canonical_term": "tilfi_tibeb",
+        "scope": "CAT-05-C0004",
+        "en": ["Tilfi", "Tibeb", "Ethiopian border embroidery"],
+        "ar": ["طلفي", "طيبب", "تطريز إثيوبي تقليدي"],
+        "am": ["ጥልፍ", "ጥበብ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-009"]
+      },
+      {
+        "canonical_term": "trousers_pants",
+        "scope": "CAT-05-S0002, CAT-05-S0006",
+        "en": ["trousers", "pants", "chinos", "slacks", "suri"],
+        "ar": ["بنطال", "بنطلون", "سروال"],
+        "am": ["ሱሪ", "የጨርቅ ሱሪ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-008", "SRC-05-009"]
+      },
+      {
+        "canonical_term": "sweater_hoodie",
+        "scope": "CAT-05-C0007",
+        "en": ["sweater", "jumper", "pullover", "hoodie", "sweatshirt", "knitwear"],
+        "ar": ["سويتر", "كنزة", "بلوفر", "هودي", "سويت شيرت"],
+        "am": ["ሹራብ", "ሁዲ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-008"]
+      },
+      {
+        "canonical_term": "suit_formal",
+        "scope": "CAT-05-S0003, CAT-05-S0007",
+        "en": ["suit", "blazer", "tuxedo", "2-piece suit", "3-piece suit"],
+        "ar": ["بدلة", "بدلة رسمية", "بليزر", "طقم رسمي"],
+        "am": ["ሱፍ", "ሙሉ ሱፍ", "ኮትና ሱሪ"],
+        "am_status": "needs_native_review",
+        "disambiguation_note": "In Amharic 'ሱፍ' (suf) denotes both tailored suit and wool; scope synonym strictly to CAT-05 tailoring context.",
+        "source_ids": ["SRC-05-008"]
+      },
+      {
+        "canonical_term": "tracksuit",
+        "scope": "CAT-05-C0006",
+        "en": ["tracksuit", "track suit", "jogger set", "sweatsuit"],
+        "ar": ["بدلة رياضية", "ترنج رياضي", "طقم رياضي"],
+        "am": ["ቱታ", "ትራክስ", "የስፖርት ቱታ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-008"]
+      },
+      {
+        "canonical_term": "abaya_kaftan",
+        "scope": "CAT-05-C0005",
+        "en": ["Abaya", "Kaftan", "Jalabiya", "modest dress"],
+        "ar": ["عباية", "عباءة", "قفطان", "جلابية"],
+        "am": ["አባያ", "ካፍታን"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-05-007"]
+      }
+    ]
+  },
+  "compatibility_rules": {
+    "no_universal_size_conversion_policy": {
+      "statement": "Mutaz MUST NOT publish or compute undocumented universal size conversions (e.g., assuming US M always equals EU 48 or UK 12 across brands).",
+      "standard_basis": "All sizing must be anchored to ISO 8559 anthropometric body girth intervals in centimeters (chest/bust cm, waist cm, hip cm, inseam cm) scoped by (size_system, gender, age_group, brand_id, product_type_id).",
+      "source_ids": ["SRC-05-005", "SRC-05-012"]
+    },
+    "measurement_table_schema": {
+      "composite_key": ["brand_id_or_generic_standard", "product_type_id", "gender", "age_group", "size_system", "size_type"],
+      "required_columns": ["size_label", "chest_or_bust_cm_range", "waist_cm_range", "hip_cm_range", "height_cm_range_if_kids", "measurement_basis (body_girth_vs_garment_flat)", "source_verification_status"],
+      "illustrative_iso8559_structure_examples": [
+        {
+          "scope": "Generic Reference Template — Men's Tops (INT, Regular, Body Girth cm — Brand-Specific Chart Overrides)",
+          "disclaimer": "Template schema only; merchants must supply brand/manufacturer chart or verified garment flat measurements.",
+          "rows": [
+            { "size_label": "S", "chest_cm": "88–94", "waist_cm": "76–82", "basis": "body_girth_cm" },
+            { "size_label": "M", "chest_cm": "96–102", "waist_cm": "84–90", "basis": "body_girth_cm" },
+            { "size_label": "L", "chest_cm": "104–110", "waist_cm": "92–98", "basis": "body_girth_cm" },
+            { "size_label": "XL", "chest_cm": "112–118", "waist_cm": "100–106", "basis": "body_girth_cm" }
+          ]
+        },
+        {
+          "scope": "Generic Reference Template — Women's Dresses/Tops (EU Numeric, Regular, Body Girth cm — Brand-Specific Chart Overrides)",
+          "disclaimer": "Template schema only; merchants must supply brand/manufacturer chart or verified garment flat measurements.",
+          "rows": [
+            { "size_label": "EU 36", "bust_cm": "82–86", "waist_cm": "66–70", "hip_cm": "90–94", "basis": "body_girth_cm" },
+            { "size_label": "EU 38", "bust_cm": "86–90", "waist_cm": "70–74", "hip_cm": "94–98", "basis": "body_girth_cm" },
+            { "size_label": "EU 40", "bust_cm": "90–94", "waist_cm": "74–78", "hip_cm": "98–102", "basis": "body_girth_cm" },
+            { "size_label": "EU 42", "bust_cm": "94–98", "waist_cm": "78–82", "hip_cm": "102–106", "basis": "body_girth_cm" }
+          ]
+        },
+        {
+          "scope": "Generic Reference Template — Denim Numeric Waist (Inches Mapped to cm Waist Girth)",
+          "disclaimer": "1 inch = 2.54 cm exact mathematical unit conversion; garment waist ease varies by brand and rise.",
+          "rows": [
+            { "size_label": "W30", "waist_cm": "76.2", "basis": "nominal_waist_band_cm" },
+            { "size_label": "W32", "waist_cm": "81.3", "basis": "nominal_waist_band_cm" },
+            { "size_label": "W34", "waist_cm": "86.4", "basis": "nominal_waist_band_cm" }
+          ]
+        }
+      ]
+    },
+    "ensemble_compatibility_rules": [
+      "Habesha Kemis (PT-05-000014) sold as a 2-piece set must specify matching Netela inclusion in piece_count_in_set (2) and tibeb_or_tilfi_embroidery_type.",
+      "Men's Habesha Libs (PT-05-000015) must specify whether trousers (Suri) and Netela/Gabi are included or sold separately."
+    ]
+  },
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-05-001",
+      "topic": "Ethiopian Textile Import Conformity Assessment (ECAE / ESA)",
+      "requirement": "Imported commercial textiles and garments entering Ethiopia are subject to Ethiopian Standards Agency (ESA) technical regulations (published in Negarite Gazetta) and Ethiopia Conformity Assessment Enterprise (ECAE) Certificate of Analysis inspection where applicable.",
+      "marketplace_control": "Verified merchants importing commercial apparel lots must maintain valid import/conformity documentation upon compliance audit; do not fabricate certificate numbers.",
+      "source_ids": ["SRC-05-010"],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "rule_id": "REG-05-002",
+      "topic": "Care Labeling & Fiber Composition Disclosure (ISO 3758:2023)",
+      "requirement": "Encourage/display standardized ISO 3758:2023 care instructions (washing, bleaching, drying, ironing, professional care) and accurate fiber composition percentages—critical for delicate handwoven Shemma, Fetel cotton, metallic-thread Tibeb, and Chiffon.",
+      "marketplace_control": "Validate fabric_composition_pct sums to 100% when supplied; flag hand-wash/cold-water warnings for metallic Tibeb.",
+      "source_ids": ["SRC-05-011"],
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "REG-05-003",
+      "topic": "Children's Apparel Mechanical Safety (Ages 2–14)",
+      "requirement": "Restrict hazardous long hood/neck drawstrings and poorly secured small decorative beads/buttons on young children's clothing (ages 2–7Y).",
+      "marketplace_control": "Listing review flag for kids' hoodies, kids' Kaba, and embellished festive dresses.",
+      "source_ids": ["SRC-05-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "REG-05-004",
+      "topic": "Counterfeit & Trademark Enforcement",
+      "requirement": "Prohibit counterfeit apparel misrepresented as authentic Adidas, Nike, Zara, or Ambassador Garment.",
+      "marketplace_control": "Brand-gating / merchant verification checks for high-counterfeit global sportswear and fashion brands.",
+      "source_ids": ["SRC-05-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "REG-05-005",
+      "topic": "Secondhand / Used Apparel Hygiene & Condition Policy",
+      "requirement": "Used/pre-owned apparel must be explicitly tagged via global filter Condition = Used; used intimate underwear (PT-05-000018) is strictly prohibited for hygiene reasons.",
+      "marketplace_control": "Block Condition = Used on PT-05-000018 (Underwear).",
+      "source_ids": ["SRC-05-003"],
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "REG-05-006",
+      "topic": "Excluded Medical & Protective Claims",
+      "requirement": "Medical compression garments, orthopedic braces, postpartum medical binders, and certified industrial/ballistic PPE are excluded from CAT-05 (medical items are among the 13 excluded platform groups; industrial PPE routes to CAT-13 if non-restricted).",
+      "marketplace_control": "Keyword and attribute guardrail blocking medical claims in CAT-05.",
+      "source_ids": ["SRC-05-001", "SRC-05-006"],
+      "status": "APPROVED_BASELINE"
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-06",
+      "other_department_name": "الأحذية | Footwear",
+      "overlap_area": "Shoes, sandals, boots, sneakers, athletic footwear, traditional footwear",
+      "boundary_rule": "CAT-06 owns ALL footwear (including sports shoes and traditional sandals). CAT-05 owns ONLY garments and socks/hosiery (PT-05-000018).",
+      "owner_assignment": "CAT-06 for footwear; CAT-05 for socks and apparel."
+    },
+    {
+      "other_department_id": "CAT-07",
+      "other_department_name": "الحقائب ومستلزمات السفر | Bags & Luggage",
+      "overlap_area": "Handbags, clutches, backpacks, gym bags, matching evening bags",
+      "boundary_rule": "CAT-07 owns ALL bags and luggage. A matching clutch sold separately from a Habesha Kemis belongs in CAT-07.",
+      "owner_assignment": "CAT-07"
+    },
+    {
+      "other_department_id": "CAT-09",
+      "other_department_name": "الإكسسوارات الشخصية | Personal Accessories",
+      "overlap_area": "Belts, fashion scarves, standalone hijabs, hats, caps, beanies, ties, gloves, sunglasses",
+      "boundary_rule": "CAT-09 owns standalone fashion accessories (belts, caps, ties, non-traditional scarves, standalone hijabs). CAT-05 retains Ethiopian traditional Netela and Gabi (PT-05-000016) because they function as core cultural garments worn as part of traditional Ethiopian dress.",
+      "owner_assignment": "CAT-09 for belts/hats/fashion scarves/standalone hijabs; CAT-05 for traditional Netela & Gabi."
+    },
+    {
+      "other_department_id": "CAT-11",
+      "other_department_name": "المفروشات والمنسوجات المنزلية | Home Textiles",
+      "overlap_area": "Ethiopian Gabi (wearable wrap vs bed blanket), bathrobes/towels",
+      "boundary_rule": "Wearable traditional Gabi with tibeb borders worn as outer attire belongs in CAT-05 (PT-05-000016). Heavy cotton Gabi marketed specifically as bedding/throws, plus bed linens and towels, belong in CAT-11.",
+      "owner_assignment": "CAT-05 for wearable cultural Gabi; CAT-11 for home bedding/blankets."
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "الرياضة واللياقة البدنية | Sports & Fitness",
+      "overlap_area": "Activewear, tracksuits, football jerseys, compression sleeves, protective sports gear",
+      "boundary_rule": "CAT-05 owns everyday athletic & athleisure apparel (tracksuits, gym T-shirts, joggers, leggings, fan football jerseys in PT-05-000013). CAT-15 owns sports equipment, shin guards, helmets, martial arts protective gear, and specialized technical sports hardware.",
+      "owner_assignment": "CAT-05 for wearable activewear/jerseys; CAT-15 for sports equipment and protective gear."
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "الأمومة والطفولة | Mother & Baby",
+      "overlap_area": "Baby/infant clothing (0–24M), maternity & nursing apparel",
+      "boundary_rule": "CAT-17 strictly owns newborn & infant specialty apparel (ages 0–24 months: onesies, rompers, bodysuits, sleepsuits, baby layette sets, crawling socks) AND maternity/nursing specialty garments (maternity dresses, nursing bras). CAT-05 owns general Kids' apparel from age 2 to 14 years (CAT-05-C0003) and all non-maternity adult apparel.",
+      "owner_assignment": "CAT-17 for 0–24M infant & maternity/nursing; CAT-05 for 2–14Y kids & standard adult apparel."
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "الهدايا والمناسبات | Gifts & Occasions",
+      "overlap_area": "Wedding Habesha Kemis, Kaba, festive holiday outfits, gift-wrapped apparel boxes",
+      "boundary_rule": "All wearable garments remain primarily in CAT-05 and are surfaced in seasonal/wedding discovery via Tags (TAG-05-004/005) and Collections (COL-05-001). CAT-20 owns non-apparel gift packaging, party supplies, and multi-category curated gift hampers.",
+      "owner_assignment": "CAT-05 for apparel; CAT-20 for gift supplies/multi-category gift hampers."
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-05-001",
+      "title": "Custom-Tailored / Made-to-Measure Habesha Kemis & Suits",
+      "scenario": "Many Ethiopian Habesha Kemis and bespoke suits on Jiji Ethiopia are sewn to buyer measurements rather than stocked in S/M/L.",
+      "resolution": "Set size_system = 'CUSTOM_MEASURE', size_value = 'Custom', and custom_tailoring_required = true at the offer layer; require merchant preparation lead time and structured cm measurement inputs (bust/chest, waist, hip, height/length) at checkout."
+    },
+    {
+      "case_id": "EDGE-05-002",
+      "title": "Unbranded Handwoven Artisan Garments Without GTIN/MPN",
+      "scenario": "Shiromeda and regional weavers produce authentic handwoven Shemma Kemis, Netela, and Gabi without barcodes or registered brand names.",
+      "resolution": "Assign canonical MDM brand entity 'Unbranded / Local Ethiopian Artisan Weaver', set GTIN = null (exemption allowed for artisan/handmade), and enforce rich fabric, tibeb/tilfi, and dimension attributes."
+    },
+    {
+      "case_id": "EDGE-05-003",
+      "title": "Dual-Color Traditional Garments (White Base + Colored Tibeb)",
+      "scenario": "A white Habesha Kemis with emerald green and gold tibeb embroidery is searched under 'white', 'green', and 'gold'.",
+      "resolution": "Store display_color_name = 'White with Emerald & Gold Tibeb', purchasable_color_variant = 'WHT-EMR-GLD', and multi-valued color_family = ['white', 'green', 'gold'] so the approved اللون filter matches accurately without duplicating the product."
+    },
+    {
+      "case_id": "EDGE-05-004",
+      "title": "Mixed-Age Kids' Listings Straddling the 24M Boundary",
+      "scenario": "A merchant lists a kids' outfit sized '12M to 5Y' (crossing CAT-17 infant 0–24M and CAT-05 kids 2–14Y).",
+      "resolution": "Split into two master records by age_group: 0–24M infant variants in CAT-17 (Mother & Baby) and 2–5Y variants in CAT-05-C0003 (Kids' Apparel 2–14Y) so age/safety rules and size filters stay clean."
+    },
+    {
+      "case_id": "EDGE-05-005",
+      "title": "Multi-Piece Bundles vs Single Garments (Kemis + Netela / 3-Piece Suits)",
+      "scenario": "One merchant sells a Habesha Kemis alone while another sells the same Kemis bundled with a matching Netela.",
+      "resolution": "Treat different piece_count_in_set values as distinct master products (1-Piece vs 2-Piece Set) so merchant price comparisons remain strictly apples-to-apples."
+    },
+    {
+      "case_id": "EDGE-05-006",
+      "title": "Secondhand / Thrift ('Bale') Clothing with Missing Size Tags",
+      "scenario": "Pre-owned imported garments sold in Ethiopia often have faded or missing manufacturer size tags.",
+      "resolution": "Require Condition = Used and mandatory flat-lay chest/waist/length cm measurements in the variant record; prohibit Condition = Used for underwear (PT-05-000018)."
+    },
+    {
+      "case_id": "EDGE-05-007",
+      "title": "Netela / Gabi Single-Size Garments & Variant Prevention",
+      "scenario": "Traditional Netela and Gabi are generally sold in standard traditional dimensions rather than S/M/L.",
+      "resolution": "Set size_system = 'ONE_SIZE', size_value = 'Free Size', require garment_length_cm and garment_layer_ply (2-layer vs 4-layer), and prevent artificial S/M/L size axes."
+    }
+  ]
+}

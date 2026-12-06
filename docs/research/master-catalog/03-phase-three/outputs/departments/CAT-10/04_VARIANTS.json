@@ -1,0 +1,81 @@
+{
+  "department_id": "CAT-10",
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "ATTR-10-004 (Color)",
+        "applies_to": "All CAT-10 product types",
+        "rule": "Use for distinct finish or upholstery color options of the exact same structural model."
+      },
+      {
+        "axis": "ATTR-10-015 (Standard Bed / Mattress Size) & ATTR-10-016 (Mattress Thickness)",
+        "applies_to": [
+          "PT-10-000006",
+          "PT-10-000007"
+        ],
+        "rule": "Valid combinations only (e.g., 120×190 cm, 150×190 cm, 180×200 cm); prohibit invalid Cartesian products."
+      },
+      {
+        "axis": "ATTR-10-009 (Dimensions L×W×H) & ATTR-10-014 (Seating Capacity)",
+        "applies_to": [
+          "PT-10-000001",
+          "PT-10-000004",
+          "PT-10-000011",
+          "PT-10-000013",
+          "PT-10-000016"
+        ],
+        "rule": "Use when the same design line is offered in multiple lengths or seat counts (e.g., 4-seater vs 6-seater dining table; 120cm vs 150cm desk)."
+      },
+      {
+        "axis": "ATTR-10-003 (Upholstery Material)",
+        "applies_to": [
+          "PT-10-000001",
+          "PT-10-000002",
+          "PT-10-000012",
+          "PT-10-000014"
+        ],
+        "rule": "Permitted only when frame geometry is identical (e.g., Mesh vs PU Leather of same chair model)."
+      }
+    ],
+    "split_to_new_master_product_triggers": [
+      "Different primary structural material class (e.g., Solid Wanza Wood bed vs Steel Bunk Bed).",
+      "Different core product type (e.g., Standalone Dining Table vs 7-Piece Dining Set with Chairs).",
+      "Different mattress core technology (e.g., Extra Bonded Foam vs Pocket Spring)."
+    ],
+    "offer_level_non_variants": [
+      "Condition (New vs Used — merchant offer attribute, not a master variant)",
+      "Merchant warranty duration, delivery fee, stock location (Addis Ababa sub-city/region), and assembly lead time"
+    ],
+    "exact_match_filter_rule": "Multi-attribute faceted search MUST evaluate AND across attributes within the SAME variant and SAME merchant offer (e.g., a 150cm Brown variant + 180cm White variant must NOT match a query for 150cm White)."
+  },
+  "naming_rules": {
+    "master_title_formula": "[Brand / 'Unbranded' omitted if artisan] + [Model/Series if verified] + [Key Differentiator: Size/Seating/Doors] + [Primary Material] + [Product Type] + [Color (variant level)]",
+    "examples": [
+      {
+        "en": "Wanza Furnishings 150×190 cm Solid Wanza Wood Bed Frame – Natural Walnut",
+        "ar": "وانزا للأثاث هيكل سرير خشب وانزا طبيعي 150×190 سم – جوزي طبيعي",
+        "am": "ዋንዛ ፈርኒቸር 150×190 ሴ.ሜ ጠንካራ የዋንዛ እንጨት አልጋ – ቡናማ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Keste Damena Rainbow 150×190×20 cm High-Density Polyurethane Foam Mattress",
+        "ar": "كيستي دامينا رينبو مرتبة إسفنج عالي الكثافة 150×190×20 سم",
+        "am": "ቀስተ ዳመና ሬይንቦው 150×190×20 ሴ.ሜ ባለከፍተኛ ጥግግት ፎም ፍራሽ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "3F Finfine 6-Seater Solid Wood Dining Table Set (180×80 cm, 7 Pieces)",
+        "ar": "3F فينفيني طقم طاولة طعام خشب طبيعي لـ 6 أشخاص (180×80 سم، 7 قطع)",
+        "am": "3F ፊንፊኔ ባለ 6 መቀመጫ የእንጨት የምግብ ጠረጴዛ ስብስብ (180×80 ሴ.ሜ፣ 7 ቁራጮች)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "prohibited_in_master_title": [
+      "Prices in ETB/USD or discount percentages ('-10%', 'ETB 65,000')",
+      "Merchant names, phone numbers, or delivery promos ('Free Delivery Addis Ababa', 'Call 09...')",
+      "Promotional fluff ('Luxury', 'Order Instantly', 'Best Quality', 'መልካም በአል')",
+      "Per-square-meter custom workshop quotes ('Priced Per Square Meter' / 'በካሬ')"
+    ],
+    "unit_normalization": "Normalize Ethiopian Jiji meter shorthand ('1.20m', '1.50m', '1.80m') to centimeters ('120 cm', '150 cm', '180 cm') in structured attributes while keeping meter synonyms searchable."
+  }
+}

@@ -1,0 +1,204 @@
+department_id,attribute_id,raw_id,reason,details
+CAT-04,ATTR-0071,ATTR-04-001,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0074,ATTR-04-004,department_candidate_scope_no_explicit_type_list,product_type_id == PT-04-000015
+CAT-04,ATTR-0075,ATTR-04-005,department_candidate_scope_no_explicit_type_list,product_type_id == PT-04-000007
+CAT-04,ATTR-0076,ATTR-04-006,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0077,ATTR-04-007,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0078,ATTR-04-008,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0414,ATTR-04-009,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0079,ATTR-04-010,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0080,ATTR-04-011,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0081,ATTR-04-012,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0082,ATTR-04-013,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0083,ATTR-04-014,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0084,ATTR-04-015,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0085,ATTR-04-016,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0087,ATTR-04-018,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0088,ATTR-04-019,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0089,ATTR-04-020,department_candidate_scope_no_explicit_type_list,product_type_id == PT-04-000003
+CAT-04,ATTR-0091,ATTR-04-022,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0092,ATTR-04-023,department_candidate_scope_no_explicit_type_list,product_type_id == PT-04-000008
+CAT-04,ATTR-0093,ATTR-04-024,department_candidate_scope_no_explicit_type_list,product_type_id == PT-04-000008
+CAT-04,ATTR-0094,ATTR-04-025,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0095,ATTR-04-026,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0096,ATTR-04-027,department_candidate_scope_no_explicit_type_list,"energy_source_type in ['Rechargeable Battery + AC', 'USB 5V Rechargeable']"
+CAT-04,ATTR-0097,ATTR-04-028,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0098,ATTR-04-029,department_candidate_scope_no_explicit_type_list,
+CAT-04,ATTR-0099,ATTR-04-030,department_candidate_scope_no_explicit_type_list,rated_power_watts >= 2000
+CAT-05,ATTR-0100,ATTR-05-001,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0101,ATTR-05-002,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0102,ATTR-05-003,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0103,ATTR-05-004,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0104,ATTR-05-005,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0105,ATTR-05-006,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0106,ATTR-05-007,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0107,ATTR-05-008,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0108,ATTR-05-009,department_candidate_scope_no_explicit_type_list,size_system != ONE_SIZE and garment covers upper body
+CAT-05,ATTR-0110,ATTR-05-011,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0111,ATTR-05-012,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0113,ATTR-05-014,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0114,ATTR-05-015,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0115,ATTR-05-016,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0116,ATTR-05-017,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0117,ATTR-05-018,department_candidate_scope_no_explicit_type_list,garment covers upper body
+CAT-05,ATTR-0118,ATTR-05-019,department_candidate_scope_no_explicit_type_list,garment covers upper body
+CAT-05,ATTR-0119,ATTR-05-020,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0120,ATTR-05-021,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0121,ATTR-05-022,department_candidate_scope_no_explicit_type_list,"primary_category_id in [CAT-05-C0004, CAT-05-S0009, CAT-05-S0010, CAT-05-S0011]"
+CAT-05,ATTR-0122,ATTR-05-023,department_candidate_scope_no_explicit_type_list,product_type == PT-05-000016
+CAT-05,ATTR-0123,ATTR-05-024,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0125,ATTR-05-026,department_candidate_scope_no_explicit_type_list,
+CAT-05,ATTR-0126,ATTR-05-027,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0100,ATTR-06-001,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0107,ATTR-06-002,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0415,ATTR-06-003,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0105,ATTR-06-004,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0128,ATTR-06-005,department_candidate_scope_no_explicit_type_list,Required for all footwear variants (PT-06-000001..PT-06-000014) when brand chart or manufacturer Mondopoint value is available
+CAT-06,ATTR-0129,ATTR-06-006,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0130,ATTR-06-007,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0131,ATTR-06-008,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0132,ATTR-06-009,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0133,ATTR-06-010,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0134,ATTR-06-011,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0135,ATTR-06-012,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0119,ATTR-06-013,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0136,ATTR-06-014,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0137,ATTR-06-015,department_candidate_scope_no_explicit_type_list,product_type_id == PT-06-000004 (Heels & Pumps) or heeled boots
+CAT-06,ATTR-0140,ATTR-06-018,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0141,ATTR-06-019,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0145,ATTR-06-023,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0146,ATTR-06-024,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0125,ATTR-06-025,department_candidate_scope_no_explicit_type_list,
+CAT-06,ATTR-0147,ATTR-06-026,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0150,ATTR-07-004,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000008, PT-07-000013]"
+CAT-07,ATTR-0151,ATTR-07-005,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0152,ATTR-07-006,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0153,ATTR-07-007,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0154,ATTR-07-008,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000005, PT-07-000013]"
+CAT-07,ATTR-0155,ATTR-07-009,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000007, PT-07-000013]"
+CAT-07,ATTR-0156,ATTR-07-010,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0133,ATTR-07-011,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0157,ATTR-07-012,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000005, PT-07-000012]"
+CAT-07,ATTR-0158,ATTR-07-013,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000005, PT-07-000013]"
+CAT-07,ATTR-0159,ATTR-07-014,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-07-000001..PT-07-000005, PT-07-000016]"
+CAT-07,ATTR-0160,ATTR-07-015,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0119,ATTR-07-018,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0163,ATTR-07-019,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0164,ATTR-07-020,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0165,ATTR-07-021,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0166,ATTR-07-022,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0167,ATTR-07-023,department_candidate_scope_no_explicit_type_list,"ATTR-07-022 in ['Integrated Removable Power Bank', 'Integrated GPS/Tracking Module']"
+CAT-07,ATTR-0168,ATTR-07-024,department_candidate_scope_no_explicit_type_list,
+CAT-07,ATTR-0170,ATTR-07-026,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0439,ATTR-10-001,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0196,ATTR-10-002,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0197,ATTR-10-003,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-10-000001, PT-10-000002, PT-10-000014] or upholstered_bed == true"
+CAT-10,ATTR-0003,ATTR-10-004,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0198,ATTR-10-005,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0199,ATTR-10-006,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0200,ATTR-10-007,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0201,ATTR-10-008,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0202,ATTR-10-009,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0203,ATTR-10-010,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0440,ATTR-10-011,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0204,ATTR-10-012,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0169,ATTR-10-013,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0207,ATTR-10-016,department_candidate_scope_no_explicit_type_list,product_type_id == PT-10-000007
+CAT-10,ATTR-0208,ATTR-10-017,department_candidate_scope_no_explicit_type_list,product_type_id == PT-10-000007
+CAT-10,ATTR-0210,ATTR-10-019,department_candidate_scope_no_explicit_type_list,product_type_id == PT-10-000004
+CAT-10,ATTR-0212,ATTR-10-021,department_candidate_scope_no_explicit_type_list,product_type_id == PT-10-000014
+CAT-10,ATTR-0213,ATTR-10-022,department_candidate_scope_no_explicit_type_list,product_type_id == PT-10-000016
+CAT-10,ATTR-0215,ATTR-10-024,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0216,ATTR-10-025,department_candidate_scope_no_explicit_type_list,
+CAT-10,ATTR-0217,ATTR-10-026,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0260,ATTR-14-001,department_candidate_scope_no_explicit_type_list,fitment_type != 'Universal'
+CAT-14,ATTR-0261,ATTR-14-002,department_candidate_scope_no_explicit_type_list,fitment_type != 'Universal'
+CAT-14,ATTR-0262,ATTR-14-003,department_candidate_scope_no_explicit_type_list,fitment_type != 'Universal'
+CAT-14,ATTR-0263,ATTR-14-004,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0264,ATTR-14-005,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0265,ATTR-14-006,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0266,ATTR-14-007,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0267,ATTR-14-008,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-14-000001..PT-14-000008, PT-14-000017]"
+CAT-14,ATTR-0269,ATTR-14-010,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0270,ATTR-14-011,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0271,ATTR-14-012,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0273,ATTR-14-014,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0274,ATTR-14-015,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0275,ATTR-14-016,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0276,ATTR-14-017,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000010
+CAT-14,ATTR-0277,ATTR-14-018,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000005
+CAT-14,ATTR-0463,ATTR-14-020,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0279,ATTR-14-021,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000006
+CAT-14,ATTR-0281,ATTR-14-023,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0464,ATTR-14-024,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0097,ATTR-14-025,department_candidate_scope_no_explicit_type_list,
+CAT-14,ATTR-0282,ATTR-14-026,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000009
+CAT-14,ATTR-0283,ATTR-14-027,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000018
+CAT-14,ATTR-0284,ATTR-14-028,department_candidate_scope_no_explicit_type_list,product_type_id == PT-14-000018
+CAT-15,ATTR-0285,ATTR-15-001,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0286,ATTR-15-002,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0287,ATTR-15-003,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0003,ATTR-15-004,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0288,ATTR-15-005,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0465,ATTR-15-008,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0292,ATTR-15-010,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0293,ATTR-15-011,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000006 and power_source == mains_electric
+CAT-15,ATTR-0294,ATTR-15-012,department_candidate_scope_no_explicit_type_list,equipment is mains-powered
+CAT-15,ATTR-0295,ATTR-15-013,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000006
+CAT-15,ATTR-0297,ATTR-15-015,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000002
+CAT-15,ATTR-0300,ATTR-15-018,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0301,ATTR-15-019,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000013
+CAT-15,ATTR-0302,ATTR-15-020,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000013
+CAT-15,ATTR-0305,ATTR-15-024,department_candidate_scope_no_explicit_type_list,"sold as pair or set (e.g., 2 dumbbells, 2 trekking poles, 5 resistance bands)"
+CAT-15,ATTR-0125,ATTR-15-025,department_candidate_scope_no_explicit_type_list,
+CAT-15,ATTR-0306,ATTR-15-026,department_candidate_scope_no_explicit_type_list,product_type == PT-15-000017 and item is a bottle or bladder
+CAT-16,ATTR-0307,ATTR-16-001,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0308,ATTR-16-002,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0309,ATTR-16-003,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0310,ATTR-16-004,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-16-000001..PT-16-000011, PT-16-000017]"
+CAT-16,ATTR-0311,ATTR-16-005,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0313,ATTR-16-008,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0466,ATTR-16-009,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0130,ATTR-16-010,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0314,ATTR-16-012,department_candidate_scope_no_explicit_type_list,"power_source in [AA/AAA Batteries, Rechargeable Lithium-Ion]"
+CAT-16,ATTR-0317,ATTR-16-015,department_candidate_scope_no_explicit_type_list,product_type_id == PT-16-000012 or standalone VR headset
+CAT-16,ATTR-0320,ATTR-16-018,department_candidate_scope_no_explicit_type_list,product_type_id == PT-16-000014
+CAT-16,ATTR-0324,ATTR-16-022,department_candidate_scope_no_explicit_type_list,product_type_id == PT-16-000008 (Ride-On Toys / Scooters)
+CAT-16,ATTR-0325,ATTR-16-023,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0326,ATTR-16-024,department_candidate_scope_no_explicit_type_list,
+CAT-16,ATTR-0125,ATTR-16-025,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0003,ATTR-17-004,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0328,ATTR-17-005,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-17-000001..PT-17-000004, PT-17-000006..PT-17-000008, PT-17-000012]"
+CAT-17,ATTR-0330,ATTR-17-007,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-17-000001..PT-17-000003, PT-17-000006, PT-17-000011, PT-17-000012]"
+CAT-17,ATTR-0331,ATTR-17-008,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-17-000001..PT-17-000003, PT-17-000012]"
+CAT-17,ATTR-0333,ATTR-17-010,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000003'
+CAT-17,ATTR-0468,ATTR-17-012,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0335,ATTR-17-013,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000011'
+CAT-17,ATTR-0336,ATTR-17-014,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000011'
+CAT-17,ATTR-0337,ATTR-17-015,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000013'
+CAT-17,ATTR-0469,ATTR-17-017,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0234,ATTR-17-018,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-17-000001..PT-17-000003, PT-17-000006, PT-17-000007, PT-17-000012]"
+CAT-17,ATTR-0470,ATTR-17-019,department_candidate_scope_no_explicit_type_list,"product_type_id in [PT-17-000001..PT-17-000003, PT-17-000006..PT-17-000009, PT-17-000012, PT-17-000016, PT-17-000017]"
+CAT-17,ATTR-0339,ATTR-17-021,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0340,ATTR-17-022,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000017'
+CAT-17,ATTR-0341,ATTR-17-023,department_candidate_scope_no_explicit_type_list,product_type_id == 'PT-17-000010'
+CAT-17,ATTR-0342,ATTR-17-024,department_candidate_scope_no_explicit_type_list,
+CAT-17,ATTR-0472,ATTR-17-025,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0369,ATTR-20-001,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0370,ATTR-20-002,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0371,ATTR-20-003,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0372,ATTR-20-004,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0495,ATTR-20-005,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0497,ATTR-20-007,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0373,ATTR-20-008,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0354,ATTR-20-009,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0376,ATTR-20-012,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0377,ATTR-20-013,department_candidate_scope_no_explicit_type_list,product_type_id == PT-20-000007
+CAT-20,ATTR-0378,ATTR-20-014,department_candidate_scope_no_explicit_type_list,product_type_id == PT-20-000007
+CAT-20,ATTR-0380,ATTR-20-016,department_candidate_scope_no_explicit_type_list,product_type_id == PT-20-000010
+CAT-20,ATTR-0381,ATTR-20-017,department_candidate_scope_no_explicit_type_list,product_type_id == PT-20-000012
+CAT-20,ATTR-0383,ATTR-20-019,department_candidate_scope_no_explicit_type_list,product_type_id == PT-20-000013
+CAT-20,ATTR-0384,ATTR-20-020,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0386,ATTR-20-022,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0387,ATTR-20-023,department_candidate_scope_no_explicit_type_list,
+CAT-20,ATTR-0388,ATTR-20-024,department_candidate_scope_no_explicit_type_list,

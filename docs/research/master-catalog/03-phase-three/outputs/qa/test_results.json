@@ -1,0 +1,29 @@
+{
+  "status": "PHASE3_LOCAL_CONTRACT_TESTS_ONLY",
+  "phase3_results": "phase3_test_results.json",
+  "edge_cases": "phase3_edge_case_results.json",
+  "counts": {
+    "attribute_shape": {
+      "PASS": 497,
+      "FAIL": 0
+    },
+    "functional": {
+      "PASS": 47,
+      "FAIL": 0
+    },
+    "integrity": {
+      "PASS": 37,
+      "FAIL": 0
+    },
+    "mutation": {
+      "PASS": 13,
+      "FAIL": 0
+    }
+  },
+  "edge_counts": {
+    "PASS_LOCAL_CONTRACT": 24,
+    "FAIL_LOCAL_CONTRACT": 0,
+    "NOT_RUN_PHASE3": 131
+  },
+  "production_approval": false
+}

@@ -1,0 +1,406 @@
+{
+  "is_synthetic_example": true,
+  "synthetic_test_exchange_rate_note": "TEST_ONLY_RATE_1_USD_EQ_120_ETB (not a live NBE rate)",
+  "test_cases": [
+    {
+      "id": "FIX-OR-AND-01",
+      "query": {
+        "color": [
+          "CLR-008"
+        ],
+        "storage_gb": [
+          128
+        ]
+      },
+      "expected_matching_variants": [],
+      "expected_master_count": 0,
+      "rule_tested": "Red 64GB + Blue 128GB must NOT match Red AND 128GB"
+    },
+    {
+      "id": "FIX-OFFER-01",
+      "query": {
+        "max_price_etb": 30000,
+        "city": "Bole"
+      },
+      "expected_matching_offers": [],
+      "rule_tested": "Cheap offer in Hawassa + expensive offer in Bole must NOT match Price<=30000 AND City=Bole"
+    },
+    {
+      "id": "FIX-DEDUP-01",
+      "query": {
+        "color": [
+          "CLR-007"
+        ],
+        "storage_gb": [
+          128
+        ]
+      },
+      "expected_master_count": 1,
+      "expected_offer_count": 2,
+      "rule_tested": "Single Master Product returned once even with 2 matching merchant offers"
+    },
+    {
+      "id": "FIX-CURR-01",
+      "query": {
+        "sort": "price_asc",
+        "compare_currency": "ETB",
+        "test_rate_usd_to_etb": 120
+      },
+      "expected_order": [
+        "OFR-EX-000003 (29000 ETB)",
+        "OFR-EX-000001 (42000 ETB)",
+        "OFR-EX-000004 (350 USD = 42000 ETB)",
+        "OFR-EX-000002 (44500 ETB)"
+      ],
+      "rule_tested": "Unified comparison currency sorting with synthetic test rate"
+    }
+  ],
+  "multi_department_fixtures": {
+    "is_synthetic_example": true,
+    "synthetic_test_exchange_rate_note": "TEST_ONLY_RATE_1_USD_EQ_120_ETB (not a live NBE rate)",
+    "search_policy_note": "Deterministic lexical, normalized-key, and scoped-synonym matching only; NO semantic/vector search.",
+    "test_cases": [
+      {
+        "id": "FIX-OR-AND-01",
+        "department_id": "CAT-01",
+        "query": {
+          "color": [
+            "CLR-008"
+          ],
+          "storage_gb": [
+            128
+          ]
+        },
+        "expected_matching_variants": [],
+        "expected_master_count": 0,
+        "rule_tested": "OR within facet, AND across facets on the SAME variant: Red 64GB + Blue 128GB must NOT match Red AND 128GB."
+      },
+      {
+        "id": "FIX-OFFER-01",
+        "department_id": "CAT-01",
+        "query": {
+          "max_price_etb": 30000,
+          "city": "Bole"
+        },
+        "expected_matching_offers": [],
+        "expected_master_count": 0,
+        "rule_tested": "Single-offer binding: Cheap offer in Hawassa + expensive offer in Bole must NOT match Price<=30000 AND City=Bole."
+      },
+      {
+        "id": "FIX-DEDUP-01",
+        "department_id": "CAT-01",
+        "query": {
+          "color": [
+            "CLR-007"
+          ],
+          "storage_gb": [
+            128
+          ]
+        },
+        "expected_master_count": 1,
+        "expected_offer_count": 2,
+        "rule_tested": "Master Product deduplication: single Master Product returned once even with 2 matching merchant offers and 3 UI languages."
+      },
+      {
+        "id": "FIX-CURR-01",
+        "department_id": "CAT-01",
+        "query": {
+          "sort": "price_asc",
+          "compare_currency": "ETB",
+          "test_rate_usd_to_etb": 120
+        },
+        "expected_order": [
+          "OFR-EX-000003 (29000 ETB)",
+          "OFR-EX-000001 (42000 ETB)",
+          "OFR-EX-000004 (350 USD = 42000 ETB)",
+          "OFR-EX-000002 (44500 ETB)"
+        ],
+        "rule_tested": "Unified comparison currency sorting using TEST_ONLY_RATE_1_USD_EQ_120_ETB with deterministic tie-breaker."
+      },
+      {
+        "id": "FIX-CAT06-SIZE-01",
+        "department_id": "CAT-06",
+        "query": {
+          "brand": [
+            "Nike"
+          ],
+          "gender": [
+            "Men"
+          ],
+          "size_system": [
+            "US_MEN"
+          ],
+          "size_value": [
+            "9"
+          ]
+        },
+        "fixture_variants": [
+          {
+            "brand": "Nike",
+            "gender": "Men",
+            "size_system": "US_MEN",
+            "size_value": "9",
+            "eu": "42.5",
+            "foot_length_cm": 26.2
+          },
+          {
+            "brand": "adidas",
+            "gender": "Men",
+            "size_system": "US_MEN",
+            "size_value": "9",
+            "eu": "42 2/3",
+            "foot_length_cm": 26.3
+          }
+        ],
+        "expected_matching_variants": [
+          "Nike Men US 9 (EU 42.5 / 26.2 cm)"
+        ],
+        "expected_master_count": 1,
+        "rule_tested": "No universal EU-to-US auto-conversion: preserve brand-native size_system + gender + foot_length_cm."
+      },
+      {
+        "id": "FIX-CAT06-VAR-02",
+        "department_id": "CAT-06",
+        "query": {
+          "color": [
+            "Black"
+          ],
+          "size_system": [
+            "EU"
+          ],
+          "size_value": [
+            "42",
+            "43"
+          ],
+          "condition": [
+            "New"
+          ]
+        },
+        "fixture_variants": [
+          {
+            "variant_id": "VAR-06-A",
+            "color": "Black",
+            "size_system": "EU",
+            "size_value": "44",
+            "offers": [
+              {
+                "condition": "New",
+                "stock": 3
+              }
+            ]
+          },
+          {
+            "variant_id": "VAR-06-B",
+            "color": "White",
+            "size_system": "EU",
+            "size_value": "42",
+            "offers": [
+              {
+                "condition": "New",
+                "stock": 2
+              }
+            ]
+          },
+          {
+            "variant_id": "VAR-06-C",
+            "color": "Black",
+            "size_system": "EU",
+            "size_value": "42",
+            "offers": [
+              {
+                "condition": "Used",
+                "stock": 1
+              }
+            ]
+          }
+        ],
+        "expected_matching_variants": [],
+        "expected_master_count": 0,
+        "rule_tested": "OR within Size (42 OR 43), AND across Color (Black) AND Condition (New) on the SAME variant+offer."
+      },
+      {
+        "id": "FIX-CAT06-TYPO-03",
+        "department_id": "CAT-06",
+        "query": {
+          "q": "anbessa safty shose",
+          "department_id": "CAT-06"
+        },
+        "expected_normalized_tokens": [
+          "anbessa",
+          "safety",
+          "shoes"
+        ],
+        "expected_scoped_synonyms": [
+          "SYN-0013",
+          "SYN-0015"
+        ],
+        "expected_master_count_min": 1,
+        "rule_tested": "Deterministic typo normalization ('shose'->'shoes', 'safty'->'safety') + scoped synonym expansion without semantic search."
+      },
+      {
+        "id": "FIX-CAT18-COND-01",
+        "department_id": "CAT-18",
+        "query": {
+          "subcategory_id": "CAT-18-C0002",
+          "product_type_id": "PT-18-Stationery-Notebook"
+        },
+        "expected_visible_specialized_filters": [
+          "FLT-CAT-18-53",
+          "FLT-CAT-18-56"
+        ],
+        "expected_hidden_specialized_filters": [
+          "FLT-CAT-18-55"
+        ],
+        "rule_tested": "Conditional Author filter (FLT-CAT-18-55) is hidden/disabled for Stationery (notebooks/pens) and shown only for Books."
+      },
+      {
+        "id": "FIX-CAT14-FIT-01",
+        "department_id": "CAT-14",
+        "query": {
+          "car_make": "Toyota",
+          "car_model": "Corolla",
+          "model_year": 2018,
+          "compatibility_status_filter": [
+            "compatible"
+          ]
+        },
+        "fixture_items": [
+          {
+            "sku": "BP-TOY-18",
+            "fitment_status": "compatible",
+            "makes": [
+              "Toyota"
+            ],
+            "models": [
+              "Corolla"
+            ],
+            "years": [
+              2017,
+              2018,
+              2019
+            ]
+          },
+          {
+            "sku": "BP-GEN-UNK",
+            "fitment_status": "unknown",
+            "makes": [
+              "Toyota"
+            ],
+            "models": [],
+            "years": []
+          }
+        ],
+        "expected_matching_skus": [
+          "BP-TOY-18"
+        ],
+        "excluded_skus": [
+          "BP-GEN-UNK"
+        ],
+        "rule_tested": "Automotive Make/Model/Year typed fitment: 'unknown' compatibility must NEVER be returned as 'compatible'."
+      },
+      {
+        "id": "FIX-CAT04-UNIT-01",
+        "department_id": "CAT-04",
+        "query": {
+          "power_watts_min": 1500,
+          "power_watts_max": 2500
+        },
+        "fixture_items": [
+          {
+            "sku": "MITAD-2000W",
+            "power_w": 2000,
+            "battery_wh": null
+          },
+          {
+            "sku": "SOLAR-UPS-1800WH",
+            "power_w": 600,
+            "battery_wh": 1800
+          }
+        ],
+        "expected_matching_skus": [
+          "MITAD-2000W"
+        ],
+        "excluded_skus": [
+          "SOLAR-UPS-1800WH"
+        ],
+        "rule_tested": "Unit dimension isolation: Power (W) filter must NEVER match Energy capacity (Wh)."
+      },
+      {
+        "id": "FIX-CAT16-AGE-01",
+        "department_id": "CAT-16",
+        "query": {
+          "type": [
+            "Building Blocks"
+          ],
+          "recommended_age": [
+            "1-2 Years"
+          ]
+        },
+        "fixture_items": [
+          {
+            "sku": "BLK-MINI-200",
+            "choking_hazard_small_parts": true,
+            "min_age_months": 36,
+            "recommended_age": "3-5 Years"
+          },
+          {
+            "sku": "BLK-DUPLO-BIG",
+            "choking_hazard_small_parts": false,
+            "min_age_months": 18,
+            "recommended_age": "1-2 Years"
+          }
+        ],
+        "expected_matching_skus": [
+          "BLK-DUPLO-BIG"
+        ],
+        "excluded_skus": [
+          "BLK-MINI-200"
+        ],
+        "rule_tested": "CAT-16 Age filter + EN 71/ASTM F963 small-parts safety separation."
+      },
+      {
+        "id": "FIX-CAT16-RELAX-02",
+        "department_id": "CAT-16",
+        "query": {
+          "q": "gebeta",
+          "recommended_age": [
+            "6-8 Years"
+          ],
+          "city": "Hawassa",
+          "max_price_etb": 500
+        },
+        "initial_result_count": 0,
+        "expected_relaxation_suggestions": [
+          {
+            "remove_filter": "max_price_etb",
+            "estimated_results": 2
+          },
+          {
+            "remove_filter": "city",
+            "estimated_results": 4
+          }
+        ],
+        "rule_tested": "Zero-result filter relaxation: preserve search query ('gebeta'->'ገበጣ') and suggest relaxing restrictive offer filters."
+      },
+      {
+        "id": "FIX-CAT16-SYN-03",
+        "department_id": "CAT-16",
+        "query": {
+          "q": "ps4 joustick",
+          "department_id": "CAT-16"
+        },
+        "expected_normalized_tokens": [
+          "playstation 4",
+          "joystick"
+        ],
+        "expected_scoped_synonyms": [
+          "SYN-0024"
+        ],
+        "expected_excluded_keywords": [
+          "jailbreak"
+        ],
+        "rule_tested": "Typo + scoped synonym expansion ('joustick'->'joystick'->'controller') in CAT-16 without semantic search or pirated listings."
+      }
+    ]
+  }
+}

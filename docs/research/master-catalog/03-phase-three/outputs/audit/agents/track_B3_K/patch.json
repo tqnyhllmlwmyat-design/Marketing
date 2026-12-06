@@ -1,0 +1,551 @@
+{
+  "track_id": "TRACK-B3-K",
+  "scope": [
+    "CAT-03",
+    "CAT-13",
+    "Ethiopia Regulatory Compliance"
+  ],
+  "generated_at": "2026-12-01",
+  "regulatory_matrix": [
+    {
+      "rule_id": "REG-ET-NBE-01",
+      "authority": "National Bank of Ethiopia (NBE)",
+      "legal_reference": "Foreign Exchange Directive No. FXD/01/2024 (amended by FXD/3/2025 & FXD/05/2026)",
+      "source_url": "https://nbe.gov.et/wp-content/uploads/2024/07/FXD012024-FOREIGN-EXCHANGE-1-1.pdf",
+      "affected_departments": [
+        "ALL (CAT-01..CAT-20)"
+      ],
+      "rule_summary": "Governs foreign exchange transactions and domestic vs FX settlement in Ethiopia. Marketplace supports independent ETB (default) and USD display with locked order currency at checkout; actual USD payment and merchant settlement are strictly gated by NBE FXD/01/2024 rules and authorized Ethiopian payment/banking rails.",
+      "catalog_and_checkout_enforcement": [
+        "Display ETB as default currency; allow independent USD reference display without implying unlicensed FX settlement.",
+        "Lock order currency, exchange rate snapshot, and settlement rail at order confirmation.",
+        "Gate USD checkout/settlement behind verified NBE-compliant payment gateway & merchant FX eligibility."
+      ],
+      "status": "NEEDS_VERIFICATION"
+    },
+    {
+      "rule_id": "REG-ET-ECA-01",
+      "authority": "Ethiopian Communications Authority (ECA)",
+      "legal_reference": "Communications Service Proclamation No. 1148/2019 & Directive No. 1024/2024",
+      "source_url": "https://www.eca.et/services/",
+      "secondary_url": "https://lawethiopiacomment.wordpress.com/wp-content/uploads/2024/10/1024-communications-service-license-and-regulatory-fees-directive-no.-1024-2024.pdf",
+      "affected_departments": [
+        "CAT-01",
+        "CAT-02",
+        "CAT-03",
+        "CAT-14"
+      ],
+      "rule_summary": "Mandatory Equipment Type Approval for all radio-frequency (RF) and telecommunications terminal equipment marketed in Ethiopia (Bluetooth, Wi-Fi, 2.4GHz/UHF wireless mics, 4G/LTE solar CCTV, smart TVs, routers, smartphones). RF/GPS jammers and unauthorized covert surveillance transmitters are strictly prohibited.",
+      "catalog_and_checkout_enforcement": [
+        "Set `eca_rf_type_approval_required = true` on all RF-enabled SKUs in CAT-01/02/03/14.",
+        "Require merchant attestation or ECA Type Approval certificate reference before activating `TAG-03-002 (ECA RF Verified)`.",
+        "Hard-block RF/GPS jammers and covert spy transmitters at catalog intake."
+      ],
+      "status": "NEEDS_VERIFICATION"
+    },
+    {
+      "rule_id": "REG-ET-IES-01",
+      "authority": "Institute of Ethiopian Standards (IES)",
+      "legal_reference": "IES 2025 Compulsory Ethiopian Standards Catalogue (ES IEC electrical & product safety)",
+      "source_url": "https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf",
+      "secondary_url": "https://www.power-plugs-sockets.com/ethiopia/",
+      "affected_departments": [
+        "CAT-02",
+        "CAT-03",
+        "CAT-04",
+        "CAT-05",
+        "CAT-06",
+        "CAT-13",
+        "CAT-19"
+      ],
+      "rule_summary": "Mandates conformity (PVoC/CoC) for regulated electrical, textile, leather, and safety goods. Ethiopian mains operate at 220–240V AC / 50Hz using Type C, E, F, and L plugs. 110V-only imports (e.g., US-spec TVs or Bosch 110V drills) are incompatible without a step-down transformer and carry distinct MPNs.",
+      "catalog_and_checkout_enforcement": [
+        "Require `mains_voltage_frequency` and `plug_type_ethiopia` on all AC-powered SKUs in CAT-03 and CAT-13.",
+        "Auto-separate 110V/60Hz SKUs into distinct Master Products with an explicit incompatibility warning.",
+        "Auto-tag compliant 220V/50Hz Type C/E/F/L SKUs with `TAG-03-001` / `TAG-13-001`."
+      ],
+      "status": "NEEDS_VERIFICATION"
+    },
+    {
+      "rule_id": "REG-ET-EFDA-01",
+      "authority": "Ethiopian Food and Drug Authority (EFDA)",
+      "legal_reference": "Proclamation No. 1112/2019 & EFDA Medical Device Registration Guidelines",
+      "source_url": "https://www.eris.efda.gov.et/guidelines",
+      "affected_departments": [
+        "EX-10",
+        "CAT-03",
+        "CAT-09",
+        "CAT-13",
+        "CAT-17",
+        "CAT-19"
+      ],
+      "rule_summary": "All medical devices, diagnostics, and clinical supplies are strictly excluded at launch (EX-10). Physical consumer goods with medical boundaries must be screened: medical hearing aids (CAT-03), prescription/medical contact lenses (CAT-09), clinical thermometers & surgical PPE (CAT-13), medical breast pumps/nebulizers (CAT-17), and diagnostic health monitors (CAT-19).",
+      "catalog_and_checkout_enforcement": [
+        "Enforce hard intake rejection for any SKU making medical, diagnostic, or therapeutic claims.",
+        "Allow non-medical industrial/construction PPE (EN 397 hard hats, ANSI Z87.1 goggles, EN 388 work gloves) in CAT-13 while blocking surgical/medical masks."
+      ],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "rule_id": "REG-INT-IATA-01",
+      "authority": "IATA Dangerous Goods Regulations (DGR)",
+      "legal_reference": "IATA Lithium Battery Guidance Document (UN 3480 / UN 3481)",
+      "source_url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+      "affected_departments": [
+        "CAT-01",
+        "CAT-02",
+        "CAT-03",
+        "CAT-07",
+        "CAT-13",
+        "CAT-14"
+      ],
+      "rule_summary": "Standalone lithium-ion cells/batteries (UN 3480) are forbidden as cargo on passenger aircraft and restricted to Cargo Aircraft Only (at <=30% state of charge), whereas batteries packed with or contained in equipment (UN 3481) follow Section I/II air rules and ground/surface shipping remains permitted. Never ban an entire product category (e.g., cordless drills, cameras, headphones) based on passenger-aircraft air cargo restrictions alone.",
+      "catalog_and_checkout_enforcement": [
+        "Strictly exclude loose, unprotected lithium cells (e.g., bare 18650 cells) and lead-acid/SLA batteries under EX-13.",
+        "Allow finished consumer electronics (CAT-03) and sealed OEM cordless tool battery packs/kits (CAT-13) with mandatory Wh/Ah disclosure.",
+        "Attach shipping-mode routing flag (`ground_surface_or_cao_only` for standalone OEM tool battery packs UN 3480; `standard_with_wh_disclosure` for UN 3481) instead of banning the category."
+      ],
+      "status": "NEEDS_VERIFICATION"
+    }
+  ],
+  "keywords": [
+    {
+      "keyword_id": "KW-03-001",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000001",
+      "term_ar": "تلفاز ذكي 4K",
+      "term_am": "ስማርት ቴሌቪዥን 4K",
+      "term_en": "4K Smart TV",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-002",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000001",
+      "term_ar": "شاشة OLED",
+      "term_am": "OLED ቴሌቪዥን",
+      "term_en": "OLED TV",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-003",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000002",
+      "term_ar": "أندرويد تي في بوكس",
+      "term_am": "አንድሮይድ ቲቪ ቦክስ",
+      "term_en": "Android TV Box",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-004",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000004",
+      "term_ar": "حامل تلفاز جداري",
+      "term_am": "የቴሌቪዥን መስቀያ",
+      "term_en": "TV Wall Mount",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-005",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000006",
+      "term_ar": "بروجكتر عرض",
+      "term_am": "ፕሮጀክተር",
+      "term_en": "Projector",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-006",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000008",
+      "term_ar": "سماعة رأس عازلة للضوضاء",
+      "term_am": "የጆሮ ማዳመጫ ANC",
+      "term_en": "ANC Headphones",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-007",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000009",
+      "term_ar": "سماعات أذن لاسلكية",
+      "term_am": "ገመድ አልባ ኢርባድስ",
+      "term_en": "Wireless Earbuds",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-008",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000010",
+      "term_ar": "سبيكر بلوتوث",
+      "term_am": "ብሉቱዝ ስፒከር",
+      "term_en": "Bluetooth Speaker",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-009",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000011",
+      "term_ar": "ساوند بار",
+      "term_am": "ሳውንድባር",
+      "term_en": "Soundbar",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-010",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000013",
+      "term_ar": "ميكروفون لاسلكي",
+      "term_am": "ገመድ አልባ ማይክሮፎን",
+      "term_en": "Wireless Lavalier Microphone",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-011",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000015",
+      "term_ar": "كاميرا احترافية",
+      "term_am": "ዲጂታል ካሜራ",
+      "term_en": "Mirrorless / DSLR Camera",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-012",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000018",
+      "term_ar": "كاميرا مراقبة",
+      "term_am": "የደህንነት ሲሲቲቪ ካሜራ",
+      "term_en": "CCTV Security Camera",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-013",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000020",
+      "term_ar": "منظم جهد كهربائي",
+      "term_am": "ስታብላይዘር (AVR)",
+      "term_en": "Voltage Stabilizer AVR",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-03-014",
+      "department_id": "CAT-03",
+      "scope_id": "PT-03-000021",
+      "term_ar": "كيبل HDMI 2.1",
+      "term_am": "HDMI ገመድ",
+      "term_en": "HDMI 2.1 Cable",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-001",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000001",
+      "term_ar": "طقم مفاتيح ربط",
+      "term_am": "መፍቻ ሴት",
+      "term_en": "Wrench & Socket Set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-002",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000004",
+      "term_ar": "صندوق عدة",
+      "term_am": "የመሳሪያ ሳጥን",
+      "term_en": "Toolbox",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-003",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000005",
+      "term_ar": "دريل شحن",
+      "term_am": "ቻርጄብል ድሪል",
+      "term_en": "Cordless Drill",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-004",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000005",
+      "term_ar": "هيلتي تكسير",
+      "term_am": "ሃመር ድሪል",
+      "term_en": "Rotary Hammer Drill",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-005",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000006",
+      "term_ar": "صاروخ جلخ",
+      "term_am": "አንግል ግራይንደር",
+      "term_en": "Angle Grinder",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-006",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000007",
+      "term_ar": "منشار دائري",
+      "term_am": "የእንጨት መቁረጫ ማሽን",
+      "term_en": "Circular Saw",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-007",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000010",
+      "term_ar": "ميزان ليزر",
+      "term_am": "ሌዘር ሌቭል",
+      "term_en": "Laser Level",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-008",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000011",
+      "term_ar": "ملتيميتر رقمي",
+      "term_am": "ዲጂታል መልቲሜትር",
+      "term_en": "Digital Multimeter",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-009",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000012",
+      "term_ar": "قفل باب",
+      "term_am": "የበር ቁልፍ",
+      "term_en": "Padlock / Door Lock",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-010",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000014",
+      "term_ar": "سلم ألمنيوم",
+      "term_am": "የአሉሚኒየም መሰላል",
+      "term_en": "Aluminum Ladder",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-011",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000016",
+      "term_ar": "خوذة سلامة",
+      "term_am": "የደህንነት ሄልሜት",
+      "term_en": "Safety Helmet",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-13-012",
+      "department_id": "CAT-13",
+      "scope_id": "PT-13-000017",
+      "term_ar": "قفازات عمل",
+      "term_am": "የደህንነት ጓንት",
+      "term_en": "Work Gloves",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "synonyms": [
+    {
+      "synonym_id": "SYN-03-001",
+      "department_scope": "CAT-03",
+      "canonical_term": "television",
+      "variants_ar": "تلفاز | تلفزيون | شاشة سمارت | تي في",
+      "variants_am": "ቴሌቪዥን | ቲቪ | ስማርት ቲቪ",
+      "variants_en": "TV | Smart TV | Televishion | Flat Screen TV",
+      "context_scope": "CAT-03-C0001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-002",
+      "department_scope": "CAT-03",
+      "canonical_term": "tv_wall_mount",
+      "variants_ar": "حامل تلفاز | قاعدة شاشة | ستاند تلفزيون",
+      "variants_am": "ቲቪ መስቀያ | የቴሌቪዥን መስቀያ",
+      "variants_en": "TV Bracket | VESA Mount | TV Wall Mount",
+      "context_scope": "CAT-03-S0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-003",
+      "department_scope": "CAT-03",
+      "canonical_term": "wireless_earbuds_headphones",
+      "variants_ar": "سماعة بلوتوث | إيربودز | هيدفون | سماعة رأس",
+      "variants_am": "ብሉቱዝ ኤልፎን | የጆሮ ማዳመጫ | ኢርባድስ | ሄድፎን",
+      "variants_en": "TWS | Earbuds | Bluetooth Headphones | ANC Headset",
+      "context_scope": "CAT-03-C0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-004",
+      "department_scope": "CAT-03",
+      "canonical_term": "soundbar_home_theater",
+      "variants_ar": "ساوند بار | مكبر صوت للتلفاز | مسرح منزلي | صب ووفر",
+      "variants_am": "ሳውንድባር | ሳውንድ ባር | ሆም ቲያትር",
+      "variants_en": "Sound Bar | TV Speaker Bar | Home Theater | Subwoofer System",
+      "context_scope": "CAT-03-S0009",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-005",
+      "department_scope": "CAT-03",
+      "canonical_term": "lavalier_microphone",
+      "variants_ar": "ميكروفون لاسلكي | مايك ياقة | مايك بودكاست",
+      "variants_am": "ማይክሮፎን | ገመድ አልባ ማይክ | የኮንቴንት ክሬተር ማይክ",
+      "variants_en": "Lapel Mic | Collar Clip Mic | Vlogging Mic | Wireless Mic",
+      "context_scope": "CAT-03-C0005",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-006",
+      "department_scope": "CAT-03",
+      "canonical_term": "cctv_security_camera",
+      "variants_ar": "كاميرا مراقبة | سي سي تي في | كاميرا أمنية",
+      "variants_am": "የደህንነት ካሜራ | የሲሲቲቪ ካሜራ",
+      "variants_en": "Surveillance Camera | IP Camera | ColorVu | Turbo HD | NVR Kit",
+      "context_scope": "CAT-03-C0007",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-007",
+      "department_scope": "CAT-03",
+      "canonical_term": "voltage_stabilizer",
+      "variants_ar": "منظم جهد | ستابلايزر | مشترك حماية",
+      "variants_am": "ስታብላይዘር | የቮልቴጅ መቆጣጠሪያ | ዲቫይደር",
+      "variants_en": "AVR | Automatic Voltage Regulator | Surge Protector | Power Divider",
+      "context_scope": "CAT-03-S0018",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-03-008",
+      "department_scope": "CAT-03",
+      "canonical_term": "av_coaxial_cables",
+      "variants_ar": "كابل دش | سلك كواكسيال | كيبل HDMI | سلك أوبتيكال",
+      "variants_am": "የዲሽ ገመድ | የHDMI ገመድ",
+      "variants_en": "RG6 Coax | BNC Cable | Ultra High Speed HDMI | TOSLINK Optical",
+      "context_scope": "CAT-03-S0019",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-001",
+      "department_scope": "CAT-13",
+      "canonical_term": "power_drill",
+      "variants_ar": "مثقاب | دريل | شنيور | هيلتي | دريل شحن",
+      "variants_am": "ድሪል | ቻርጄብል ድሪል | ሃመር ድሪል",
+      "variants_en": "Cordless Drill | Chargeable Drill | Rotary Hammer | Impact Drill",
+      "context_scope": "CAT-13-S0003",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-002",
+      "department_scope": "CAT-13",
+      "canonical_term": "angle_grinder",
+      "variants_ar": "صاروخ قص | صاروخ جلخ | جرايندر",
+      "variants_am": "ግራይንደር | አንግል ግራይንደር | መቁረጫ ማሽን",
+      "variants_en": "Grinder | Electrical Grinder | Cutting Grinder",
+      "context_scope": "CAT-13-S0004",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-003",
+      "department_scope": "CAT-13",
+      "canonical_term": "power_saw",
+      "variants_ar": "منشار دائري | منشار أركت | منشار كهربائي",
+      "variants_am": "ጂግሶዎ | የማርብል መቁረጫ ማሽን | ሰርኩላር ሶው",
+      "variants_en": "Circular Saw | Jigsaw | Miter Saw | Marble Cutter",
+      "context_scope": "CAT-13-S0004",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-004",
+      "department_scope": "CAT-13",
+      "canonical_term": "work_safety_gloves",
+      "variants_ar": "قفازات عمل | جوانتي سلامة | قفازات جلد",
+      "variants_am": "የደህንነት ጓንቶች | የእጅ ጓንት | የስራ ጓንት",
+      "variants_en": "Safety Gloves | Nitrile Gloves | Leather Work Gloves",
+      "context_scope": "CAT-13-S0013",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-005",
+      "department_scope": "CAT-13",
+      "canonical_term": "digital_multimeter",
+      "variants_ar": "أفوميتر | ملتيميتر | جهاز قياس فولت | كلامب ميتر",
+      "variants_am": "መልቲሜትር | የኤሌክትሪክ መለኪያ",
+      "variants_en": "Multimeter | AVO Meter | Clamp Meter | Voltage Tester",
+      "context_scope": "CAT-13-S0007",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-13-006",
+      "department_scope": "CAT-13",
+      "canonical_term": "safety_helmet_hard_hat",
+      "variants_ar": "خوذة سلامة | خوذة بناء | خوذة عمل",
+      "variants_am": "የደህንነት ሄልሜት | የግንባታ ሄልሜት",
+      "variants_en": "Hard Hat | Safety Helmet | EN 397 Helmet",
+      "context_scope": "CAT-13-S0012",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat03_cat13_findings": {
+    "cat03_audit": {
+      "status": "PASS_WITH_PHASE2_ENRICHMENT",
+      "structure_verified": "8 L2 categories, 19 L3 subcategories (no L4), 21 Product Types, 30 Attributes.",
+      "filter_lock_compliance": "Verified strict adherence to approved filters only: النوع (Type), الدقة (Resolution), الحجم (Size), الاتصال (Connectivity).",
+      "key_gaps_resolved_in_patch": [
+        "Added 14 discrete trilingual keyword rows (KW-03-001..014) and 8 normalized synonym rows (SYN-03-001..008) matching common/keywords.csv and common/synonyms.csv schemas.",
+        "Linked ECA Type Approval explicitly to Proclamation No. 1148/2019 & Directive No. 1024/2024.",
+        "Clarified IATA UN 3480 vs UN 3481 transport-mode routing so finished electronics with integrated batteries are not over-blocked."
+      ]
+    },
+    "cat13_audit": {
+      "status": "PASS_WITH_PHASE2_ENRICHMENT",
+      "structure_verified": "7 L2 categories, 14 L3 subcategories (no L4), 18 Product Types, 27 Attributes.",
+      "filter_lock_compliance": "Verified strict adherence to approved filters only: النوع (Type), القدرة (Power), الاستخدام (Usage).",
+      "key_gaps_resolved_in_patch": [
+        "Added 12 discrete trilingual keyword rows (KW-13-001..012) and 6 normalized synonym rows (SYN-13-001..006).",
+        "Applied IATA UN 3480 Cargo Aircraft Only / Ground routing for standalone sealed OEM 20V tool battery packs (e.g., TOTAL TFBLI2002) while preserving hard ban on loose unprotected lithium cells (EX-13).",
+        "Enforced EFDA boundary separating non-medical EN 397/ANSI Z87.1/EN 388 PPE in CAT-13 from medical/surgical PPE (EX-10) and safety boots (CAT-06)."
+      ]
+    }
+  }
+}

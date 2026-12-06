@@ -1,0 +1,1995 @@
+{
+  "department_id": "CAT-06",
+  "sources": [
+    {
+      "source_id": "SRC-06-01",
+      "title": "Shopify Standard Product Taxonomy (GitHub Repository)",
+      "publisher": "Shopify",
+      "url": "https://github.com/Shopify/product-taxonomy",
+      "access_date": "2026-12-01",
+      "published_or_version": "Open-source MIT repository (2026 releases)",
+      "scope": "Global e-commerce taxonomy reference for Shoes (aa-8) and Shoe Accessories",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines standardized multi-vertical product taxonomy, category attributes, and crosswalk mappings to Google Product Taxonomy."
+    },
+    {
+      "source_id": "SRC-06-02",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "published_or_version": "2026-02",
+      "scope": "Apparel & Accessories > Shoes & Shoe Accessories top-level branches",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Level 2 separation between Shoes and Shoe Accessories under Apparel & Accessories."
+    },
+    {
+      "source_id": "SRC-06-03",
+      "title": "Shoes Google Product Category ID 187 & Shopify Crosswalk",
+      "publisher": "WISEPIM (citing Shopify 2026-08 crosswalk to Google 2021-09-21)",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/187-shoes",
+      "access_date": "2026-12-01",
+      "published_or_version": "Crosswalk 2026-08 / Google 2021-09-21",
+      "scope": "Shopify aa-8 branch IDs (aa-8-1 Athletic Shoes, aa-8-3 Boots, aa-8-6 Sandals, aa-8-7 Slippers, aa-8-8 Sneakers, aa-8-9 Flats, aa-8-10 Heels, aa-8-11 Baby & Children's Shoes, sg-1-1-7 American Football Shoes) mapped to Google ID 187",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents 37 Shopify shoe categories mapping into Google Product Category 187 (Apparel & Accessories > Shoes), including kids' and athletic branches."
+    },
+    {
+      "source_id": "SRC-06-04",
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live en-US official taxonomy file",
+      "scope": "Official Google numeric category ID 187 - Apparel & Accessories > Shoes",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms canonical Google taxonomy entry `187 - Apparel & Accessories > Shoes`."
+    },
+    {
+      "source_id": "SRC-06-05",
+      "title": "Google product category [google_product_category] - Merchant Center Help",
+      "publisher": "Google",
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "access_date": "2026-12-01",
+      "published_or_version": "Official Help Documentation",
+      "scope": "Separation between standardized google_product_category and store-specific product_type",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Distinguishes fixed external taxonomy categories from internal merchant/marketplace product_type attributes."
+    },
+    {
+      "source_id": "SRC-06-06",
+      "title": "GS1 GPC Bricks Mapping To GDS (Segment 63000000 Footwear)",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "access_date": "2026-12-01",
+      "published_or_version": "GDS r3.1.7 / GPC Jun 2018",
+      "scope": "GS1 Segment 63000000 Footwear bricks: 10001070, 10001071, 10001074, 10001080, 10001081, 10001082",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes GS1 GPC brick separation for Athletic Footwear (General Purpose 10001070 vs Specialist 10001071), Footwear Inserts (10001074), and Safety/Protective Footwear (63010500: Boots 10001080, Overshoes 10001081, Shoes 10001082)."
+    },
+    {
+      "source_id": "SRC-06-07",
+      "title": "GS1 GPC Brick Codes: Global Product Classification Guide",
+      "publisher": "WISEPIM",
+      "url": "https://wisepim.com/guides/product-taxonomy/gs1-gpc",
+      "access_date": "2026-12-01",
+      "published_or_version": "Updated 2026-08-09",
+      "scope": "GS1 GPC General Purpose Shoes brick 10001077",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms GS1 GPC path Footwear > Footwear > General Purpose Footwear > Shoes - General Purpose (Brick 10001077)."
+    },
+    {
+      "source_id": "SRC-06-08",
+      "title": "ISO 9407:2019 Footwear sizing — Mondopoint system of sizing and marking",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://cdn.standards.iteh.ai/samples/71594/d598a540c28541a9b6035aee81bd965f/ISO-9407-2019.pdf",
+      "access_date": "2026-12-01",
+      "published_or_version": "ISO 9407:2019(E)",
+      "scope": "Mondopoint foot length (mm) and width sizing standard across all footwear types",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines footwear as an article made of an outsole and upper designed to protect or cover the foot, and defines foot length as maximum horizontal heel-to-longest-toe distance while standing with weight equally distributed."
+    },
+    {
+      "source_id": "SRC-06-09",
+      "title": "Nike Shoe Size Chart (US, UK, EU, Inches & cm)",
+      "publisher": "Sizely (compiled from official Nike size guide)",
+      "url": "https://www.size.ly/size-chart/nike",
+      "access_date": "2026-12-01",
+      "published_or_version": "Updated June 2026",
+      "scope": "Nike Men's (US 3.5–14), Women's (US 3.5–16.5), and Kids' C/Y sizing with cm foot length",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Shows Nike Men's US 9 = UK 8 = EU 42.5 = 26.2 cm; Men's US 10 = UK 9 = EU 44 = 27.1 cm; Women's US 8 = UK 5.5 = EU 39 = 24.5 cm; Kids' 1C–13.5C (baby/toddler) and 1Y–7Y (youth, where 7Y ≈ 24.6 cm)."
+    },
+    {
+      "source_id": "SRC-06-10",
+      "title": "Nike All Footwear Size Charts (Women, Infant/Toddler, Preschool, Grade School)",
+      "publisher": "Academy Sports / Nike Product Documents",
+      "url": "https://academy.scene7.com/is/content/academy/ProductDocuments/sizechart/Nike_All_Footwear_sizechart",
+      "access_date": "2026-12-01",
+      "published_or_version": "Nike Footwear Chart",
+      "scope": "Nike Kids' age-to-size mapping (0C–10C Infant/Toddler, 10.5C–3Y Preschool, 3.5Y–7Y Grade School)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents exact Nike kids' size tiers and EU/UK/CM mappings (e.g., 2C = EU 17 = 8 cm; 10.5C = EU 27.5 = 16.5 cm; 3.5Y = EU 35.5 = 22.5 cm; 7Y = EU 40 = 25 cm)."
+    },
+    {
+      "source_id": "SRC-06-11",
+      "title": "adidas Size Chart for Men's & Women's Shoes",
+      "publisher": "adidas",
+      "url": "https://www.adidas.com/us/help/size_charts/men-shoes",
+      "access_date": "2026-12-01",
+      "published_or_version": "Official adidas US Size Guide",
+      "scope": "adidas official fractional EU sizing (1/3 and 2/3 increments), US Men/Women, UK, JP/mm, and Heel-Toe cm",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Proves non-universal brand sizing: adidas Men's US 9 = Women's US 10 = UK 8.5 = EU 42 2/3 = JP 270 = 26.3 cm heel-toe, differing from Nike Men's US 9 (UK 8, EU 42.5, 26.2 cm)."
+    },
+    {
+      "source_id": "SRC-06-12",
+      "title": "Adidas Shoe Size Chart (Men, Women, Children 10.5k–3, Youth 3.5–7.5)",
+      "publisher": "Sizely (compiled from official adidas size guide)",
+      "url": "https://www.size.ly/size-chart/adidas",
+      "access_date": "2026-12-01",
+      "published_or_version": "Updated October 2026",
+      "scope": "adidas Kids' K sizes (1k–13.5k) and Youth sizes (1–7.5) overlapping adult sizing",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents adidas K sizing (e.g., 10.5k = EU 28 = 16.5 cm) and Big Kids' overlap (Big Kids' 6.5 = EU 39 1/3 = 24.2 cm = Women's US 7.5)."
+    },
+    {
+      "source_id": "SRC-06-13",
+      "title": "Clarks Shoe Size Chart & Width Fit Guide",
+      "publisher": "Clarks",
+      "url": "https://www.clarks.com/en-gb/fitguide",
+      "access_date": "2026-12-01",
+      "published_or_version": "Official Clarks UK Fit Guide",
+      "scope": "Clarks width fitting system (D Standard, E Wide, EE Extra Wide for Women) and half-size availability",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms multi-width fitting architecture as a core sizing dimension for dress/comfort leather footwear."
+    },
+    {
+      "source_id": "SRC-06-14",
+      "title": "Clarks Size Guide & Width Fittings (D, E, F, G, H)",
+      "publisher": "Walsh Brothers Shoes",
+      "url": "https://www.walshbrothersshoes.ie/pages/clarks-size-guide",
+      "access_date": "2026-12-01",
+      "published_or_version": "Retailer Clarks Reference Guide",
+      "scope": "Clarks Men's widths (F Narrow, G Standard, H Wide), Ladies' (D/E/EE), Kids' (E/F/G/H), and Clarks EU vs Standard EU divergence",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Shows Clarks EU differs from Standard EU (e.g., Men's UK 6 = Standard EU 39 vs Clarks EU 39.5 = 24.6 cm; UK 10 = Standard EU 45 vs Clarks EU 44.5 = 28.1 cm) and kids' school shoes require 1.0–1.5 cm growing room."
+    },
+    {
+      "source_id": "SRC-06-15",
+      "title": "Men's Shoes in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/mens-shoes",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (18,580 listings)",
+      "scope": "Observed Ethiopian men's footwear market types, brands, Amharic terms, and replica/quality phrasing",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes high listing volume for Sneakers, Loafers, Slip-Ons, Leather Shoes; brands Nike, Adidas, Clarks, Puma, Converse, Franco Banetti, Calvin Klein; Amharic term 'የወንዶች ጫማ'; and 'Master Quality' replica phrasing."
+    },
+    {
+      "source_id": "SRC-06-16",
+      "title": "Women's Shoes in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/shoes",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (11,164 listings)",
+      "scope": "Observed Ethiopian women's footwear subcategories, brands, and local phrasing",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes Sneakers, Boots, Flat Shoes, High Heels, Sandals, Slippers, Football Shoes, Safety Boots, Platform Shoes, Mules, Pumps, Wedges, Clogs, Kitten Heels, and Waterproof Shoe Covers; brands Nike, New Balance, Puma, Zara, The North Face, Adidas."
+    },
+    {
+      "source_id": "SRC-06-17",
+      "title": "Children's Shoes in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/childrens-shoes",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (287 listings)",
+      "scope": "Observed Ethiopian children's footwear types and closure features",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes Baby Shoes, Sneakers, School Shoes, Boots, Flat Shoes, Sandals, Ballet Flats, Clog Sandals, Infant Walking Shoes, anti-slip soles, and hook-and-loop closures."
+    },
+    {
+      "source_id": "SRC-06-18",
+      "title": "Safety Boots in Addis Ketema for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/addis-ketema/55-safety-boots",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot",
+      "scope": "Observed safety footwear brands and types in Addis Ababa",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes protective work boots and waterproof PVC safety boots under brands Vido, Finder, and Rocklander."
+    },
+    {
+      "source_id": "SRC-06-19",
+      "title": "Anbessa Safety Shoes Listing (Bole, Addis Ababa)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/bole/shoes/anbessa-safety-shoes-Bw1zLNQjWyHym6N1964PyGO4.html",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live listing snapshot",
+      "scope": "Local Ethiopian brand Anbessa leather safety shoes with EU 40–41 sizing",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Verifies domestic Anbessa leather safety shoes with protective toe, slip-resistant sole, leather upper/lining/insole, sold in EU sizes 40 and 41."
+    },
+    {
+      "source_id": "SRC-06-20",
+      "title": "Anbessa Shoe Share Company — Official Product Catalog",
+      "publisher": "Anbessa Shoe Share Company",
+      "url": "https://anbessashoesc.com/products",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live catalog",
+      "scope": "Verified Ethiopian leather footwear manufacturer (Men, Ladies, Kids)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Anbessa Shoe Share Company (Akaky Kaliti, Addis Ababa) manufactures Men's, Ladies', and Kids' leather footwear in Ethiopia."
+    },
+    {
+      "source_id": "SRC-06-21",
+      "title": "Tikur Abay Shoe S.C. — Addis Ababa Business Profile",
+      "publisher": "2Merkato.com",
+      "url": "https://www.2merkato.com/directory/3345-tikur-abay-shoe-sc",
+      "access_date": "2026-12-01",
+      "published_or_version": "Directory listing",
+      "scope": "Verified Ethiopian leather shoe manufacturer (Tikur Abay Shoe S.C.)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Tikur Abay Shoe S.C. in Addis Ababa as a domestic Ethiopian leather footwear manufacturer and exporter."
+    },
+    {
+      "source_id": "SRC-06-22",
+      "title": "SoleRebels — Ethiopian Footwear Company",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/SoleRebels",
+      "access_date": "2026-12-01",
+      "published_or_version": "Encyclopedia article",
+      "scope": "Verified Ethiopian handcrafted footwear brand using recycled tire soles",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms SoleRebels (founded 2005 in Addis Ababa) produces handcrafted footwear with recycled rubber tire soles and loom-woven fabrics."
+    },
+    {
+      "source_id": "SRC-06-23",
+      "title": "Oliberté Handmade Fair Trade Leather Footwear (Ethiopia)",
+      "publisher": "Eco Escape Travel",
+      "url": "https://ecoescapetravel.com/eco_product/oliberte-shoes-gear-handmade-fairtrade/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Brand profile",
+      "scope": "Verified Ethiopian-manufactured leather footwear brand",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Oliberté's handmade leather footwear factory established in Addis Ababa, Ethiopia."
+    },
+    {
+      "source_id": "SRC-06-24",
+      "title": "ISO 20345:2021 Personal protective equipment — Safety footwear",
+      "publisher": "International Organization for Standardization (ISO)",
+      "url": "https://cdn.standards.iteh.ai/samples/73222/18e150f9beda42279b91e10cc4d0c564/ISO-20345-2021.pdf",
+      "access_date": "2026-12-01",
+      "published_or_version": "ISO 20345:2021",
+      "scope": "International safety footwear requirements, metallic/non-metallic toecaps (ISO 22568), and special-risk boundaries",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes safety footwear requirements and notes that specialized risks (firefighting, chainsaw, chemical splash, electrical insulation) fall under complementary specialized standards."
+    },
+    {
+      "source_id": "SRC-06-25",
+      "title": "ASTM F2413 Safety Footwear Standard Overview",
+      "publisher": "ECQA",
+      "url": "https://ecqa.com/astm-f2413-safety-footwear-standard/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Published 2026-07-10",
+      "scope": "ASTM F2413 vs EN ISO 20345 markings (I, C, Mt, PR, EH, SD, Cd vs SB, S1, S2, S3)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines safety toe markings and warns against claiming unverified protection or assuming automatic equivalence between ASTM F2413 and EN ISO 20345."
+    },
+    {
+      "source_id": "SRC-06-26",
+      "title": "Ethiopian Standard ES 1180:2021 Leather — Terminology",
+      "publisher": "Ethiopian Standards Agency (ESA / IES)",
+      "url": "https://www.ethiostandards.org/sites/default/files/2021-03/ES%201180-2021.pdf",
+      "access_date": "2026-12-01",
+      "published_or_version": "ES 1180:2021 (TC 74 Leather & Leather Products)",
+      "scope": "Ethiopian national leather terminology and sole leather abrasion resistance",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes Ethiopia's national standards technical committee (TC 74) terminology for hides, skins, and sole leather properties."
+    },
+    {
+      "source_id": "SRC-06-27",
+      "title": "EFDA Guideline for Marketing Authorization of Low-Risk Medical Devices",
+      "publisher": "Ethiopian Food and Drug Authority (EFDA)",
+      "url": "https://www.ethiobiomedical.com/wp-content/uploads/2025/11/Guideline-for-Marketing-Authorization-of-Low-risk-Medical-devices_EFDA.pdf",
+      "access_date": "2026-12-01",
+      "published_or_version": "Proclamation No. 1112/2019 (EFDA Guideline)",
+      "scope": "Medical device regulatory boundary supporting Mutaz EX-10 exclusion of prescription orthopedic/post-op footwear",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Under Ethiopian Food and Medicine Administration Proclamation No. 1112/2019, medical devices require EFDA regulatory compliance/authorization, reinforcing Mutaz's launch exclusion EX-10 for medical orthopedic footwear."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-06",
+      "parent_id": null,
+      "level": 1,
+      "name_ar": "الأحذية",
+      "name_am": "ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Footwear",
+      "definition": "Physical, non-medical, non-chemical footwear for men, women, and children, plus physical non-chemical footwear accessories (laces, non-medical comfort insoles, shoe trees, shoe covers).",
+      "inclusions": [
+        "Everyday sneakers, casual shoes, formal dress shoes, loafers, heels, flats, boots, sandals, slippers",
+        "General running, training, and lifestyle court shoes",
+        "Standard occupational and certified safety work boots/shoes (ISO 20345 / ASTM F2413)",
+        "Physical non-chemical shoe accessories (laces, non-medical insoles, shoe trees, waterproof covers)"
+      ],
+      "exclusions": [
+        "Liquid shoe polishes, creams, waterproofing sprays, deodorizing sprays, chemical cleaners (EX-06)",
+        "Shoe glues, rubber cements, leather dyes, and paints (EX-09)",
+        "Prescription orthopedic shoes, diabetic therapeutic footwear, post-op surgical offloading shoes, and medical orthotic braces (EX-10)",
+        "Socks and hosiery (CAT-05)",
+        "Specialized technical sport equipment boots such as ski/snowboard boots or clip-in cycling shoes (CAT-15)"
+      ],
+      "status": "APPROVED_BASELINE",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "187",
+          "external_path": "Apparel & Accessories > Shoes",
+          "match_type": "broader",
+          "source_id": "SRC-06-04"
+        },
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8",
+          "external_path": "Apparel & Accessories > Shoes",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "63000000",
+          "external_path": "Footwear",
+          "match_type": "broader",
+          "source_id": "SRC-06-06"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-06-C0001",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "أحذية رجالية",
+      "name_am": "የወንዶች ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Men's Footwear",
+      "definition": "Everyday, formal, casual, boot, and open footwear sized and lasted for adult men.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-15", "SRC-06-20"]
+    },
+    {
+      "category_id": "CAT-06-S0001",
+      "parent_id": "CAT-06-C0001",
+      "level": 3,
+      "name_ar": "سنيكرز وأحذية كاجوال رجالية",
+      "name_am": "የወንዶች ስኒከርስ እና ዕለታዊ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Men's Sneakers & Casual Shoes",
+      "definition": "Low-top, mid-top, and high-top casual sneakers, canvas shoes, and everyday slip-ons for men.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-8",
+          "external_path": "Apparel & Accessories > Shoes > Sneakers",
+          "match_type": "narrower",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-15"]
+    },
+    {
+      "category_id": "CAT-06-S0002",
+      "parent_id": "CAT-06-C0001",
+      "level": 3,
+      "name_ar": "أحذية رسمية ولوفر رجالية",
+      "name_am": "የወንዶች መደበኛ እና ሎፈር ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Men's Formal Shoes & Loafers",
+      "definition": "Oxfords, Derbies, brogues, monk straps, and leather/suede loafers for office and formal wear.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "10001077",
+          "external_path": "Footwear > Footwear > General Purpose Footwear > Shoes - General Purpose",
+          "match_type": "narrower",
+          "source_id": "SRC-06-07"
+        }
+      ],
+      "source_ids": ["SRC-06-07", "SRC-06-15", "SRC-06-20"]
+    },
+    {
+      "category_id": "CAT-06-S0003",
+      "parent_id": "CAT-06-C0001",
+      "level": 3,
+      "name_ar": "أحذية بوت رجالية",
+      "name_am": "የወንዶች ቦት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Men's Boots",
+      "definition": "Non-PPE Chelsea, desert/chukka, lace-up casual, and weatherproof leather/suede boots for men.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-3",
+          "external_path": "Apparel & Accessories > Shoes > Boots",
+          "match_type": "narrower",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-15", "SRC-06-23"]
+    },
+    {
+      "category_id": "CAT-06-S0004",
+      "parent_id": "CAT-06-C0001",
+      "level": 3,
+      "name_ar": "صنادل وشباشب رجالية",
+      "name_am": "የወንዶች ሰንደል እና ስሊፐር",
+      "name_am_status": "needs_native_review",
+      "name_en": "Men's Sandals & Slippers",
+      "definition": "Open-toe sandals, slides, flip-flops, and indoor house slippers for men.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-6",
+          "external_path": "Apparel & Accessories > Shoes > Sandals",
+          "match_type": "related",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-15"]
+    },
+    {
+      "category_id": "CAT-06-C0002",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "أحذية نسائية",
+      "name_am": "የሴቶች ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Footwear",
+      "definition": "Casual, dress, heeled, flat, boot, and open footwear sized and lasted for adult women.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-16", "SRC-06-20"]
+    },
+    {
+      "category_id": "CAT-06-S0005",
+      "parent_id": "CAT-06-C0002",
+      "level": 3,
+      "name_ar": "سنيكرز وأحذية كاجوال نسائية",
+      "name_am": "የሴቶች ስኒከርስ እና ዕለታዊ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Sneakers & Casual Shoes",
+      "definition": "Everyday sneakers, platform sneakers, canvas shoes, and casual slip-ons for women.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-S0006",
+      "parent_id": "CAT-06-C0002",
+      "level": 3,
+      "name_ar": "أحذية كعب عالٍ وسهرة نسائية",
+      "name_am": "የሴቶች ባለ ተረከዝ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Heels & Dress Shoes",
+      "definition": "Pumps, stilettos, block heels, kitten heels, wedges, and heeled dress sandals for women.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-10",
+          "external_path": "Apparel & Accessories > Shoes > Heels",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-S0007",
+      "parent_id": "CAT-06-C0002",
+      "level": 3,
+      "name_ar": "أحذية مسطحة ولوفر نسائية",
+      "name_am": "የሴቶች ጠፍጣፋ እና ሎፈር ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Flats & Loafers",
+      "definition": "Ballet flats, Mary Janes, women's loafers, and low-heel mules for office and daily wear.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-9",
+          "external_path": "Apparel & Accessories > Shoes > Flats",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-S0008",
+      "parent_id": "CAT-06-C0002",
+      "level": 3,
+      "name_ar": "أحذية بوت نسائية",
+      "name_am": "የሴቶች ቦት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Boots",
+      "definition": "Ankle boots, Chelsea boots, mid-calf boots, knee-high boots, and rain/winter boots for women.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-S0009",
+      "parent_id": "CAT-06-C0002",
+      "level": 3,
+      "name_ar": "صنادل وشباشب نسائية",
+      "name_am": "የሴቶች ሰንደል እና ስሊፐር",
+      "name_am_status": "needs_native_review",
+      "name_en": "Women's Sandals & Slippers",
+      "definition": "Flat sandals, slides, flip-flops, clogs, and cozy indoor slippers for women.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-C0003",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "أحذية الأطفال والرضع",
+      "name_am": "የልጆች እና የህፃናት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' & Baby Footwear",
+      "definition": "Structured-sole footwear for infants/toddlers (first-walkers), preschool, and grade-school/youth children.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-11",
+          "external_path": "Apparel & Accessories > Shoes > Baby & Children's Shoes",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-10", "SRC-06-17"]
+    },
+    {
+      "category_id": "CAT-06-S0010",
+      "parent_id": "CAT-06-C0003",
+      "level": 3,
+      "name_ar": "أحذية الرضع والخطوات الأولى",
+      "name_am": "የህፃናት የመጀመሪያ እርምጃ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Baby & Toddler First-Walkers",
+      "definition": "Soft-sole and flexible anti-slip first-walker shoes for infants and toddlers (approx. EU 16–24 / Nike 1C–7C).",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-11-6",
+          "external_path": "Apparel & Accessories > Shoes > Baby & Children's Shoes > First Steps & Crawlers",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-10", "SRC-06-17"]
+    },
+    {
+      "category_id": "CAT-06-S0011",
+      "parent_id": "CAT-06-C0003",
+      "level": 3,
+      "name_ar": "سنيكرز وأحذية يومية للأطفال",
+      "name_am": "የልጆች ስኒከርስ እና ዕለታዊ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' Sneakers & Everyday Shoes",
+      "definition": "Hook-and-loop, elastic-lace, and lace-up everyday sneakers and casual shoes for boys and girls.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-11-5",
+          "external_path": "Apparel & Accessories > Shoes > Baby & Children's Shoes > Baby & Children's Sneakers",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-17"]
+    },
+    {
+      "category_id": "CAT-06-S0012",
+      "parent_id": "CAT-06-C0003",
+      "level": 3,
+      "name_ar": "أحذية مدرسية ورسمية للأطفال",
+      "name_am": "የልጆች የትምህርት ቤት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' School & Formal Shoes",
+      "definition": "Durable leather and synthetic black/brown uniform school shoes and dress shoes for children.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-14", "SRC-06-17", "SRC-06-20"]
+    },
+    {
+      "category_id": "CAT-06-S0013",
+      "parent_id": "CAT-06-C0003",
+      "level": 3,
+      "name_ar": "صنادل وبوت للأطفال",
+      "name_am": "የልጆች ሰንደል እና ቦት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' Sandals & Boots",
+      "definition": "Open sandals, clogs, and weather/rain boots for children.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-06-03", "SRC-06-17"]
+    },
+    {
+      "category_id": "CAT-06-C0004",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "أحذية رياضية",
+      "name_am": "የስፖርት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Sports & Athletic Footwear",
+      "definition": "General-purpose running, walking, gym training, and court athletic shoes for men, women, and youth (excluding specialized technical sport equipment boots owned by CAT-15).",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-8-1",
+          "external_path": "Apparel & Accessories > Shoes > Athletic Shoes",
+          "match_type": "exact",
+          "source_id": "SRC-06-03"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "10001070",
+          "external_path": "Footwear > Footwear > Athletic Footwear > Athletic Footwear - General Purpose",
+          "match_type": "exact",
+          "source_id": "SRC-06-06"
+        }
+      ],
+      "source_ids": ["SRC-06-03", "SRC-06-06", "SRC-06-15", "SRC-06-16"]
+    },
+    {
+      "category_id": "CAT-06-C0005",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "أحذية العمل والسلامة",
+      "name_am": "የስራ እና የደህንነት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Work & Safety Footwear",
+      "definition": "Standalone occupational shoes, waterproof PVC work boots, and protective-toe safety boots/shoes (EN ISO 20345 / ASTM F2413) for construction, factory, and warehouse use.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "63010500",
+          "external_path": "Footwear > Footwear > Safety/Protective Footwear",
+          "match_type": "exact",
+          "source_id": "SRC-06-06"
+        }
+      ],
+      "source_ids": ["SRC-06-06", "SRC-06-18", "SRC-06-19", "SRC-06-24", "SRC-06-25"]
+    },
+    {
+      "category_id": "CAT-06-C0006",
+      "parent_id": "CAT-06",
+      "level": 2,
+      "name_ar": "ملحقات الأحذية غير الكيميائية",
+      "name_am": "ኬሚካል ያልሆኑ የጫማ መለዋወጫዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Non-Chemical Footwear Accessories",
+      "definition": "Physical, non-chemical, non-medical shoe accessories including replacement shoelaces, non-medical comfort insoles/heel pads, wooden/plastic shoe trees, shoe horns, and reusable waterproof shoe covers.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "aa-7",
+          "external_path": "Apparel & Accessories > Shoe Accessories",
+          "match_type": "narrower",
+          "source_id": "SRC-06-02"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "10001074",
+          "external_path": "Footwear > Footwear > Footwear Accessories > Footwear Inserts",
+          "match_type": "narrower",
+          "source_id": "SRC-06-06"
+        }
+      ],
+      "source_ids": ["SRC-06-02", "SRC-06-06", "SRC-06-16"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-06-000001",
+      "primary_category_id": "CAT-06-S0001",
+      "secondary_applicable_categories": ["CAT-06-S0005", "CAT-06-S0011"],
+      "name_ar": "حذاء سنيكرز كاجوال",
+      "name_am": "ስኒከር ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Casual Sneakers",
+      "definition": "Everyday lifestyle sneakers and canvas trainers designed for urban walking and casual wear rather than competitive sport.",
+      "splitting_rationale": "Distinct construction (cupsole/vulcanized rubber sole, lifestyle uppers) and high volume on Jiji Ethiopia separate casual sneakers from technical running shoes.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-8", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000002",
+      "primary_category_id": "CAT-06-S0002",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء رسمي (أوكسفورد / ديربي)",
+      "name_am": "መደበኛ የቆዳ ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Formal Dress Shoes (Oxfords & Derbies)",
+      "definition": "Lace-up or monk-strap structured dress shoes typically crafted from leather or synthetic leather for formal and business occasions.",
+      "splitting_rationale": "Requires dress-specific attributes (toe shape, formal leather upper, width fitting) distinct from casual sneakers and slip-on loafers.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001077", "match_type": "narrower", "source_id": "SRC-06-07" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000003",
+      "primary_category_id": "CAT-06-S0002",
+      "secondary_applicable_categories": ["CAT-06-S0007"],
+      "name_ar": "حذاء لوفر / سهل الارتداء",
+      "name_am": "ሎፈር ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Loafers & Slip-On Shoes",
+      "definition": "Laceless low-cut shoes (penny, tassel, driving, and casual slip-ons) worn for smart-casual and office settings.",
+      "splitting_rationale": "Closure is inherently slip-on; observed as a top distinct sub-type on Jiji Ethiopia for both men and women.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001077", "match_type": "narrower", "source_id": "SRC-06-07" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000004",
+      "primary_category_id": "CAT-06-S0006",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء بكعب عالٍ",
+      "name_am": "ባለ ተረከዝ ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Heels & Pumps",
+      "definition": "Women's elevated-heel footwear including stilettos, block heels, pumps, kitten heels, wedges, and heeled dress sandals.",
+      "splitting_rationale": "Requires mandatory heel_height_cm and heel_type attributes inapplicable to flat footwear.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-10", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000005",
+      "primary_category_id": "CAT-06-S0007",
+      "secondary_applicable_categories": ["CAT-06-S0012"],
+      "name_ar": "حذاء مسطح (باليرينا / ماري جين)",
+      "name_am": "ጠፍጣፋ ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ballet Flats & Mary Janes",
+      "definition": "Closed-toe flat or very-low-heel women's and girls' shoes with flexible soles and optional instep strap.",
+      "splitting_rationale": "High listing volume on Jiji Ethiopia ('Flat Shoes' / 'Mary Jane'); distinct silhouette and heel profile from heels and sneakers.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-9", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000006",
+      "primary_category_id": "CAT-06-S0003",
+      "secondary_applicable_categories": ["CAT-06-S0008", "CAT-06-S0013"],
+      "name_ar": "حذاء بوت كاجوال وموضة",
+      "name_am": "ቦት ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Casual & Fashion Boots",
+      "definition": "Ankle, Chelsea, chukka, mid-calf, knee-high, and weather/rain boots without certified industrial protective toe caps.",
+      "splitting_rationale": "Requires shaft_height and water_resistance attributes; strictly separated from certified PPE safety boots (PT-06-000011).",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-3", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000007",
+      "primary_category_id": "CAT-06-S0004",
+      "secondary_applicable_categories": ["CAT-06-S0009", "CAT-06-S0013"],
+      "name_ar": "صندل / شبشب مفتوح",
+      "name_am": "ሰንደል ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Sandals & Slides",
+      "definition": "Open footwear secured by straps or a single vamp band, including leather sandals, sport sandals, slides, and flip-flops.",
+      "splitting_rationale": "Open construction excludes enclosed-upper attributes and emphasizes strap closure and water friendliness.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-6", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000008",
+      "primary_category_id": "CAT-06-S0004",
+      "secondary_applicable_categories": ["CAT-06-S0009"],
+      "name_ar": "شبشب منزلي / كلوغ / ميول",
+      "name_am": "የቤት ስሊፐር እና ክሎግ",
+      "name_am_status": "needs_native_review",
+      "name_en": "House Slippers, Clogs & Mules",
+      "definition": "Backless or soft-lined indoor slippers, EVA/suede clogs, and casual slip-on mules.",
+      "splitting_rationale": "Maps to GS1 Indoor Footwear and Shopify Slippers (aa-8-7); distinct indoor/comfort sole requirements.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-7", "match_type": "broader", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000009",
+      "primary_category_id": "CAT-06-C0004",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء جري وتدريب رياضي",
+      "name_am": "የሩጫ እና የስፖርት ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Running & Training Shoes",
+      "definition": "Cushioned road-running, walking, and gym cross-training shoes engineered for athletic impact absorption and breathable support.",
+      "splitting_rationale": "Requires athletic performance attributes (breathable mesh/knit, pair_weight_grams, cushioning) distinct from lifestyle sneakers.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001070", "match_type": "exact", "source_id": "SRC-06-06" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000010",
+      "primary_category_id": "CAT-06-C0004",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء ملاعب وكرة (سلة / قدم خماسي)",
+      "name_am": "የሜዳ እና የኳስ ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Court & Turf Athletic Shoes",
+      "definition": "Basketball, indoor futsal/turf, and tennis court footwear worn for recreational sport and streetwear (excluding specialized metal-stud/track-spike equipment in CAT-15).",
+      "splitting_rationale": "High local demand on Jiji Ethiopia (basketball & turf/football shoes); requires non-marking court or turf outsole attributes.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-1", "match_type": "narrower", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000011",
+      "primary_category_id": "CAT-06-C0005",
+      "secondary_applicable_categories": [],
+      "name_ar": "بوت سلامة مهنية",
+      "name_am": "የደህንነት ቦት ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Safety & Protective Work Boots",
+      "definition": "Ankle-high or mid-calf industrial safety boots (leather or waterproof PVC) featuring protective steel/composite toe caps and slip/puncture-resistant outsoles.",
+      "splitting_rationale": "Mandatory regulatory safety attributes (protective_toe_cap, safety_standard_rating, slip_resistance_rating) under EN ISO 20345 / ASTM F2413.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001080", "match_type": "exact", "source_id": "SRC-06-06" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000012",
+      "primary_category_id": "CAT-06-C0005",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء سلامة مهنية منخفض",
+      "name_am": "ዝቅተኛ የደህንነት ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Safety & Occupational Low-Cut Shoes",
+      "definition": "Low-cut leather or sneaker-style occupational safety shoes with protective toe caps for warehousing, factory floors, and logistics.",
+      "splitting_rationale": "Distinct GS1 GPC brick (10001082) from safety boots (10001080); observed locally via Anbessa Safety Shoes.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001082", "match_type": "exact", "source_id": "SRC-06-06" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000013",
+      "primary_category_id": "CAT-06-S0012",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء مدرسي للأطفال",
+      "name_am": "የልጆች የትምህርት ቤት ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' School Shoes",
+      "definition": "Uniform-compliant durable leather or synthetic school shoes for boys and girls, typically featuring scuff-resistant toes and hook-and-loop or lace closures.",
+      "splitting_rationale": "Major seasonal segment in Ethiopia (Anbessa, Clarks, Jiji); requires kids' sizing systems (EU 25–39 / UK kids) and growing-room guidance.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-11", "match_type": "narrower", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000014",
+      "primary_category_id": "CAT-06-S0010",
+      "secondary_applicable_categories": [],
+      "name_ar": "حذاء رضع وخطوات أولى",
+      "name_am": "የህፃናት የመጀመሪያ እርምጃ ጫማ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Baby & Toddler First-Walker Shoes",
+      "definition": "Lightweight, flexible, anti-slip footwear for pre-walkers and toddlers learning to walk (excludes knitted crib socks in CAT-05/CAT-17).",
+      "splitting_rationale": "Distinct sizing range (EU 16–24, Nike 1C–7C, adidas 1k–7k) and soft flexible outsole safety requirements.",
+      "external_mapping": { "system": "Shopify", "id": "aa-8-11-6", "match_type": "exact", "source_id": "SRC-06-03" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000015",
+      "primary_category_id": "CAT-06-C0006",
+      "secondary_applicable_categories": [],
+      "name_ar": "نعل داخلي مريح غير طبي",
+      "name_am": "የጫማ ውስጥ ምቹ ሶል (ሕክምናዊ ያልሆነ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Non-Medical Comfort Insoles & Heel Pads",
+      "definition": "Over-the-counter foam, gel, or leather cushioning insoles, heel liners, and toe pads making no medical or orthopedic therapeutic claims.",
+      "splitting_rationale": "Accessory product requiring size-range compatibility rather than upper/closure shoe attributes; strictly screened against EX-10 medical orthotics.",
+      "external_mapping": { "system": "GS1 GPC", "id": "10001074", "match_type": "exact", "source_id": "SRC-06-06" },
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-06-000016",
+      "primary_category_id": "CAT-06-C0006",
+      "secondary_applicable_categories": [],
+      "name_ar": "أربطة وقوالب وأغطية أحذية",
+      "name_am": "የጫማ ማሰሪያ፣ ቅርጽ መጠበቂያ እና የዝናብ መሸፈኛ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Shoelaces, Shoe Trees & Waterproof Shoe Covers",
+      "definition": "Physical replacement shoelaces, shoe trees, shoe horns, and reusable silicone/PVC rain shoe covers (observed on Jiji Ethiopia).",
+      "splitting_rationale": "Physical non-chemical accessories; requires compatibility attributes (lace length / cover EU size range) and excludes chemical sprays/polishes (EX-06).",
+      "external_mapping": { "system": "Shopify", "id": "aa-7", "match_type": "narrower", "source_id": "SRC-06-02" },
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-06-001",
+      "canonical_key": "gender",
+      "group": "Core Identity & Fit",
+      "label_ar": "الجنس",
+      "label_am": "ጾታ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Gender",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-SPEC-06-GENDER",
+      "example_values": ["Men", "Women", "Unisex", "Boys", "Girls", "Kids Unisex"],
+      "source_ids": ["SRC-06-09", "SRC-06-11", "SRC-06-15", "SRC-06-16"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-06-002",
+      "canonical_key": "age_group",
+      "group": "Core Identity & Fit",
+      "label_ar": "الفئة العمرية",
+      "label_am": "የዕድሜ ክልል",
+      "label_am_status": "needs_native_review",
+      "label_en": "Age Group",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Infant (0–12m)", "Toddler (1–3y)", "Little Kids (4–7y)", "Big Kids / Youth (8–14y)", "Adult"],
+      "source_ids": ["SRC-06-10", "SRC-06-12", "SRC-06-14"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-003",
+      "canonical_key": "size_value",
+      "group": "Sizing & Measurements",
+      "label_ar": "المقاس",
+      "label_am": "መጠን",
+      "label_am_status": "needs_native_review",
+      "label_en": "Shoe Size",
+      "data_type": "string",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-SPEC-06-SIZE",
+      "example_values": ["42", "42.5", "42 2/3", "9", "7Y", "10.5k", "EU 40-42 (Accessory)"],
+      "notes": "Must always be paired with ATTR-06-004 (size_system) and ATTR-06-001 (gender) to prevent invalid cross-system conflation.",
+      "source_ids": ["SRC-06-08", "SRC-06-09", "SRC-06-11", "SRC-06-14"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-06-004",
+      "canonical_key": "size_system",
+      "group": "Sizing & Measurements",
+      "label_ar": "نظام المقاس",
+      "label_am": "የመጠን ስርዓት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Size System",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["EU", "UK", "US_MEN", "US_WOMEN", "US_KIDS", "MONDOPOINT_MM", "CM_JP"],
+      "notes": "EU is the dominant retail scale in Ethiopia (observed on Jiji and Anbessa), but US/UK/JP appear on imported sneakers.",
+      "source_ids": ["SRC-06-08", "SRC-06-09", "SRC-06-11", "SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-005",
+      "canonical_key": "foot_length_cm",
+      "group": "Sizing & Measurements",
+      "label_ar": "طول القدم (سم)",
+      "label_am": "የእግር ርዝመት (ሴ.ሜ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Foot Length (cm)",
+      "data_type": "decimal",
+      "unit_id": "UNIT-CM",
+      "requiredness": "conditional",
+      "required_if": "Required for all footwear variants (PT-06-000001..PT-06-000014) when brand chart or manufacturer Mondopoint value is available",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [16.5, 24.5, 26.2, 26.3, 27.1],
+      "notes": "Canonical physical anchor per ISO 9407:2019 Mondopoint (mm / 10); avoids broken universal EU-to-US conversion.",
+      "source_ids": ["SRC-06-08", "SRC-06-09", "SRC-06-11", "SRC-06-14"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-006",
+      "canonical_key": "shoe_width",
+      "group": "Sizing & Measurements",
+      "label_ar": "عرض الحذاء",
+      "label_am": "የጫማ ስፋት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Shoe Width / Fitting",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Narrow (B/F)", "Standard/Regular (D/G)", "Wide (E/2E/H)", "Extra Wide (EE/4E)"],
+      "notes": "Variant axis ONLY when the manufacturer produces multiple width fittings for the same model (e.g., Clarks D/E/EE/F/G/H or Nike Wide/Extra Wide).",
+      "source_ids": ["SRC-06-13", "SRC-06-14"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-007",
+      "canonical_key": "primary_color",
+      "group": "Appearance",
+      "label_ar": "اللون الأساسي",
+      "label_am": "ዋና ቀለም",
+      "label_am_status": "needs_native_review",
+      "label_en": "Primary Color",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-SPEC-06-COLOR",
+      "example_values": ["Black", "White", "Brown", "Tan", "Navy", "Gray", "Red", "Burgundy", "Beige", "Multi-Color"],
+      "source_ids": ["SRC-06-15", "SRC-06-16"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-06-008",
+      "canonical_key": "secondary_color",
+      "group": "Appearance",
+      "label_ar": "اللون الثانوي",
+      "label_am": "ሁለተኛ ቀለም",
+      "label_am_status": "needs_native_review",
+      "label_en": "Secondary Color",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["White", "Black", "Gold", "Gum", "Red"],
+      "source_ids": ["SRC-06-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-009",
+      "canonical_key": "upper_material",
+      "group": "Materials & Construction",
+      "label_ar": "خامة الجزء العلوي",
+      "label_am": "የላይኛው ቁሳቁስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Upper Material",
+      "data_type": "multi_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Full-Grain Leather", "Suede", "Nubuck", "Synthetic Leather (PU)", "Breathable Mesh", "Engineered Knit", "Canvas", "PVC / Rubber"],
+      "source_ids": ["SRC-06-08", "SRC-06-19", "SRC-06-26"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-010",
+      "canonical_key": "lining_material",
+      "group": "Materials & Construction",
+      "label_ar": "خامة البطانة الداخلية",
+      "label_am": "የውስጥ ሽፋን ቁሳቁስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Lining Material",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Leather", "Textile / Mesh", "Fleece / Faux Fur", "Synthetic", "Unlined"],
+      "source_ids": ["SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-011",
+      "canonical_key": "insole_material",
+      "group": "Materials & Construction",
+      "label_ar": "خامة النعل الداخلي",
+      "label_am": "የውስጥ ሶል ቁሳቁስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Insole Material",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Leather", "EVA Foam", "Memory Foam", "Cork", "Textile", "Silicone Gel"],
+      "source_ids": ["SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-012",
+      "canonical_key": "outsole_material",
+      "group": "Materials & Construction",
+      "label_ar": "خامة النعل الخارجي",
+      "label_am": "የውጪ ሶል ቁሳቁስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Outsole Material",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Rubber", "Recycled Tire Rubber", "EVA", "Polyurethane (PU)", "TPU", "Leather", "PVC"],
+      "source_ids": ["SRC-06-08", "SRC-06-22", "SRC-06-26"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-013",
+      "canonical_key": "closure_type",
+      "group": "Design & Ergonomics",
+      "label_ar": "نوع الإغلاق",
+      "label_am": "የመዝጊያ ዓይነት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Closure Type",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Lace-Up", "Slip-On", "Hook-and-Loop (Velcro)", "Side Zipper", "Buckle Strap", "Elastic Gore", "Bungee Lace"],
+      "source_ids": ["SRC-06-16", "SRC-06-17"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-014",
+      "canonical_key": "toe_shape",
+      "group": "Design & Ergonomics",
+      "label_ar": "شكل مقدمة الحذاء",
+      "label_am": "የጫማ ጫፍ ቅርጽ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Toe Shape",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Round Toe", "Pointed Toe", "Square Toe", "Almond Toe", "Open Toe", "Peep Toe"],
+      "source_ids": ["SRC-06-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-015",
+      "canonical_key": "heel_height_cm",
+      "group": "Design & Ergonomics",
+      "label_ar": "ارتفاع الكعب (سم)",
+      "label_am": "የተረከዝ ከፍታ (ሴ.ሜ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Heel Height (cm)",
+      "data_type": "decimal",
+      "unit_id": "UNIT-CM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-06-000004 (Heels & Pumps) or heeled boots",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [2.5, 5.0, 7.5, 10.0],
+      "source_ids": ["SRC-06-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-016",
+      "canonical_key": "heel_type",
+      "group": "Design & Ergonomics",
+      "label_ar": "نوع الكعب",
+      "label_am": "የተረከዝ ዓይነት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Heel Type",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-06-000004, PT-06-000005, PT-06-000006]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Flat", "Block Heel", "Stiletto", "Wedge", "Kitten Heel", "Platform"],
+      "source_ids": ["SRC-06-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-017",
+      "canonical_key": "shaft_height",
+      "group": "Design & Ergonomics",
+      "label_ar": "ارتفاع الساق / الرقبة",
+      "label_am": "የጫማ አንገት ከፍታ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Shaft / Collar Height",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-06-000001, PT-06-000006, PT-06-000010, PT-06-000011]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Low-Top", "Mid-Top", "High-Top", "Ankle", "Mid-Calf", "Knee-High"],
+      "source_ids": ["SRC-06-15", "SRC-06-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-018",
+      "canonical_key": "intended_usage",
+      "group": "Usage & Performance",
+      "label_ar": "الاستخدام المقصود",
+      "label_am": "የአጠቃቀም ዓላማ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Intended Usage",
+      "data_type": "multi_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Casual / Everyday", "Formal / Office", "Running / Walking", "Gym Training", "School Uniform", "Outdoor / Rain", "Construction / Industrial", "Indoor / Home"],
+      "source_ids": ["SRC-06-15", "SRC-06-16", "SRC-06-17", "SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-019",
+      "canonical_key": "water_resistance",
+      "group": "Usage & Performance",
+      "label_ar": "مقاومة الماء",
+      "label_am": "ውሃ መቋቋም",
+      "label_am_status": "needs_native_review",
+      "label_en": "Water Resistance",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Not Water-Resistant", "Water-Resistant", "Waterproof"],
+      "source_ids": ["SRC-06-16", "SRC-06-18", "SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-020",
+      "canonical_key": "slip_resistance",
+      "group": "Safety & Compliance",
+      "label_ar": "مقاومة الانزلاق",
+      "label_am": "መንሸራተት መከላከያ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Slip Resistance",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-06-000011, PT-06-000012, PT-06-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Standard Grip", "Anti-Slip (General)", "ISO 20345 SRA", "ISO 20345 SRB", "ISO 20345 SRC"],
+      "source_ids": ["SRC-06-17", "SRC-06-19", "SRC-06-24"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-021",
+      "canonical_key": "protective_toe_cap",
+      "group": "Safety & Compliance",
+      "label_ar": "غطاء مقدمة واقٍ",
+      "label_am": "መከላከያ የጣት ጫፍ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Protective Toe Cap",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-06-000011, PT-06-000012]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["None", "Steel Toe", "Composite Toe", "Aluminum Toe"],
+      "source_ids": ["SRC-06-19", "SRC-06-24", "SRC-06-25"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-022",
+      "canonical_key": "safety_standard_rating",
+      "group": "Safety & Compliance",
+      "label_ar": "تصنيف معيار السلامة",
+      "label_am": "የደህንነት መስፈርት ደረጃ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Safety Standard Rating",
+      "data_type": "string",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-06-000011, PT-06-000012] when certified PPE protection is claimed",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["EN ISO 20345 SB", "EN ISO 20345 S1P", "EN ISO 20345 S3", "ASTM F2413 I/C EH", "Unverified / Non-Certified Work Shoe"],
+      "source_ids": ["SRC-06-24", "SRC-06-25"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-023",
+      "canonical_key": "seasonality",
+      "group": "Usage & Performance",
+      "label_ar": "الموسم المناسب",
+      "label_am": "ወቅታዊ ተስማሚነት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Seasonality",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["All-Season", "Dry / Warm Season", "Rainy Season (Kiremt)", "Cold / Winter"],
+      "source_ids": ["SRC-06-16", "SRC-06-19"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-024",
+      "canonical_key": "cushioning_comfort_feature",
+      "group": "Usage & Performance",
+      "label_ar": "ميزة التبطين والراحة (غير طبية)",
+      "label_am": "የምቾት ባህሪ (ሕክምናዊ ያልሆነ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Non-Medical Comfort Feature",
+      "data_type": "multi_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Padded Collar", "Memory Foam Footbed", "Shock-Absorbing Midsole", "Removable Insole"],
+      "notes": "Strictly non-clinical comfort descriptors; medical therapeutic claims trigger EX-10 rejection.",
+      "source_ids": ["SRC-06-16", "SRC-06-27"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-025",
+      "canonical_key": "country_of_manufacture",
+      "group": "Provenance & Logistics",
+      "label_ar": "بلد التصنيع",
+      "label_am": "የተመረተበት ሀገር",
+      "label_am_status": "needs_native_review",
+      "label_en": "Country of Manufacture",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ethiopia", "Vietnam", "Indonesia", "China", "Turkey", "Italy", "India"],
+      "notes": "Separated from brand country of origin and merchant city/region.",
+      "source_ids": ["SRC-06-20", "SRC-06-21", "SRC-06-22", "SRC-06-23"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-06-026",
+      "canonical_key": "pair_weight_grams",
+      "group": "Provenance & Logistics",
+      "label_ar": "وزن الزوج (غرام)",
+      "label_am": "የጥንድ ክብደት (ግራም)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Pair Weight (g)",
+      "data_type": "integer",
+      "unit_id": "UNIT-G",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [480, 620, 1250],
+      "source_ids": ["SRC-06-08"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "master_product_identity_boundary": "A Master Product represents a single Brand + Model/Style + Upper Material + Construction + Gender/Age Line (e.g., Nike Air Force 1 '07 Low Leather Men's). Different models, mid vs. low collar heights, or leather vs. Gore-Tex waterproof editions are separate Master Products.",
+    "allowed_variant_axes": [
+      {
+        "axis": "primary_color",
+        "attribute_id": "ATTR-06-007",
+        "required": true,
+        "notes": "Represents purchasable colorway (distinct colorway codes / secondary accents belong to the color variant)."
+      },
+      {
+        "axis": "size_value",
+        "attribute_id": "ATTR-06-003",
+        "required": true,
+        "co_required_fields": ["ATTR-06-004 (size_system)", "ATTR-06-001 (gender)", "ATTR-06-005 (foot_length_cm when known)"],
+        "notes": "No universal EU-to-US auto-conversion is permitted; each variant stores its native size_system, gender, and brand-verified foot_length_cm."
+      },
+      {
+        "axis": "shoe_width",
+        "attribute_id": "ATTR-06-006",
+        "required": false,
+        "condition": "Enabled only when the brand/model explicitly manufactures multiple width fittings (e.g., Clarks D/E/EE or F/G/H; Nike Wide/Extra Wide)."
+      }
+    ],
+    "offer_layer_separation": [
+      "Merchant selling price (ETB default or USD)",
+      "Available stock quantity per variant",
+      "Condition (New or Used — approved baseline conditions only)",
+      "Merchant stock location (Ethiopian Region & City)",
+      "Merchant external SKU, warranty, and handling time"
+    ],
+    "anti_cartesian_product_rule": "Never auto-generate full Color x Size x Width matrices. Only instantiate variants that actually exist for the model and have valid manufacturer/merchant specifications.",
+    "strict_variant_filter_matching": "Multi-facet queries (e.g., Color = Black AND Size = EU 42) must match on the SAME purchasable variant with active in-stock offer. A Master Product having Black EU 44 and White EU 42 must NOT match Black + EU 42.",
+    "unisex_dual_sizing_rule": "For unisex models (e.g., Nike Air Force 1, Converse Chuck Taylor), store canonical size_system + dual display label (e.g., 'US M 9 / W 10.5 | EU 42.5 | 26.2 cm') linked to exact foot_length_cm so both Men and Women shoppers filter accurately.",
+    "approved_specialized_filters_only": [
+      { "filter_id": "FILTER-SPEC-06-GENDER", "label_ar": "الجنس", "label_en": "Gender", "mapped_attribute": "ATTR-06-001" },
+      { "filter_id": "FILTER-SPEC-06-SIZE", "label_ar": "المقاس", "label_en": "Size", "mapped_attribute": "ATTR-06-003" },
+      { "filter_id": "FILTER-SPEC-06-COLOR", "label_ar": "اللون", "label_en": "Color", "mapped_attribute": "ATTR-06-007" }
+    ],
+    "source_ids": ["SRC-06-08", "SRC-06-09", "SRC-06-11", "SRC-06-13", "SRC-06-14"]
+  },
+  "naming_rules": {
+    "master_product_pattern": "[Brand] [Model / Collection Name] [Product Type] - [Gender / Age Group] - [Key Distinguishing Feature (Material / Height / Safety Rating)]",
+    "variant_display_pattern": "[Master Product Title] ([Primary Color], [Size System] [Size Value] / [Foot Length cm])",
+    "rules": [
+      "Preserve official model codes, alphanumeric series, and safety ratings verbatim in Latin script across AR/AM/EN titles (e.g., 'Air Force 1 Low', 'P-6000', 'Vomero 5', 'EN ISO 20345 S3').",
+      "Translate only generic product type, gender, material, and color terms across AR/AM/EN.",
+      "Strictly prohibit merchant store names, prices (ETB/USD), stock notes ('Available on Hand'), delivery promises, or replica euphemisms ('Master Quality', 'High Copy', 'AAA') in Master Product names.",
+      "For unbranded or artisanal Ethiopian leather shoes, omit Brand prefix and lead with '[Product Type] [Upper Material] - [Gender] - [Key Feature]' with brand_status = UNBRANDED_OR_ARTISANAL.",
+      "Maintain RTL/LTR bidi isolation around Latin model numbers and measurement units in Arabic and Amharic titles."
+    ],
+    "examples": [
+      {
+        "type": "Branded Sneaker (Synthetic test example based on observed Jiji model)",
+        "en": "Nike Zoom Vomero 5 Running Shoes - Unisex - Breathable Mesh",
+        "ar": "حذاء جري نايك Zoom Vomero 5 - للجنسين - شبك مسامي",
+        "am": "ናይኪ Zoom Vomero 5 የሩጫ ጫማ - ለሁለቱም ጾታ - ሜሽ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Leather Safety Shoe (Based on observed Anbessa listing)",
+        "en": "Anbessa Safety Low-Cut Shoes - Men's - Full-Grain Leather Protective Toe",
+        "ar": "حذاء سلامة مهنية أنبيسا - رجالي - جلد طبيعي بمقدمة واقية",
+        "am": "አንበሳ የደህንነት ጫማ - የወንዶች - የተፈጥሮ ቆዳ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Unbranded Local Leather Oxford",
+        "en": "Formal Oxford Dress Shoes - Men's - Handmade Full-Grain Leather",
+        "ar": "حذاء رسمي أوكسفورد - رجالي - جلد طبيعي صناعة يدوية",
+        "am": "መደበኛ ኦክስፎርድ የቆዳ ጫማ - የወንዶች - በእጅ የተሰራ",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "source_ids": ["SRC-06-15", "SRC-06-16", "SRC-06-19", "SRC-06-20"]
+  },
+  "brands_observed": [
+    {
+      "brand_name": "Anbessa Shoe Share Company",
+      "aliases": ["Anbessa", "Anbessa Chama", "አንበሳ ጫማ"],
+      "origin_country": "Ethiopia",
+      "segment": "Domestic Ethiopian leather dress, casual, kids' school, and safety footwear",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-19", "SRC-06-20"]
+    },
+    {
+      "brand_name": "Tikur Abay Shoe S.C.",
+      "aliases": ["Tikur Abay", "ጥቁር አባይ ጫማ"],
+      "origin_country": "Ethiopia",
+      "segment": "Domestic Ethiopian leather footwear manufacturer and exporter",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-21"]
+    },
+    {
+      "brand_name": "SoleRebels",
+      "aliases": ["soleRebels"],
+      "origin_country": "Ethiopia",
+      "segment": "Handcrafted Ethiopian footwear with recycled tire soles and woven uppers",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-22"]
+    },
+    {
+      "brand_name": "Oliberté",
+      "aliases": ["Oliberte"],
+      "origin_country": "Ethiopia (manufacturing)",
+      "segment": "Handmade leather boots and casual shoes manufactured in Addis Ababa",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-23"]
+    },
+    {
+      "brand_name": "Nike",
+      "aliases": ["Air Jordan", "Nike Air Force", "Nike Air Max", "Nike Zoom Vomero"],
+      "origin_country": "United States",
+      "segment": "Athletic, running, basketball, and lifestyle sneakers (high counterfeit/replica risk on local classifieds)",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-09", "SRC-06-15", "SRC-06-16"]
+    },
+    {
+      "brand_name": "adidas",
+      "aliases": ["Adidas", "adidas Samba"],
+      "origin_country": "Germany",
+      "segment": "Athletic and lifestyle sneakers (uses fractional 1/3 & 2/3 EU sizing)",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-11", "SRC-06-15", "SRC-06-16"]
+    },
+    {
+      "brand_name": "Clarks",
+      "aliases": ["Clarks Originals"],
+      "origin_country": "United Kingdom",
+      "segment": "Leather formal, casual, comfort, and kids' school shoes (multi-width D/E/EE/F/G/H)",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-13", "SRC-06-14", "SRC-06-15"]
+    },
+    {
+      "brand_name": "Puma",
+      "aliases": ["PUMA"],
+      "origin_country": "Germany",
+      "segment": "Sport and casual sneakers",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-15", "SRC-06-16"]
+    },
+    {
+      "brand_name": "New Balance",
+      "aliases": ["NB"],
+      "origin_country": "United States",
+      "segment": "Running and lifestyle sneakers",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-16"]
+    },
+    {
+      "brand_name": "Converse",
+      "aliases": ["All Star Converse"],
+      "origin_country": "United States",
+      "segment": "Canvas casual sneakers",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-15"]
+    },
+    {
+      "brand_name": "Reebok",
+      "aliases": [],
+      "origin_country": "United States / United Kingdom",
+      "segment": "Training and casual sneakers",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-16"]
+    },
+    {
+      "brand_name": "Zara",
+      "aliases": ["ZARA"],
+      "origin_country": "Spain",
+      "segment": "Women's flats, heels, and fashion footwear",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-16"]
+    },
+    {
+      "brand_name": "Vido",
+      "aliases": ["VIDO"],
+      "origin_country": "International (observed in Addis Ketema)",
+      "segment": "Protective work boots and waterproof PVC safety boots",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-18"]
+    },
+    {
+      "brand_name": "Finder",
+      "aliases": [],
+      "origin_country": "International (observed in Addis Ketema)",
+      "segment": "Industrial safety shoes",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-18"]
+    },
+    {
+      "brand_name": "Rocklander",
+      "aliases": [],
+      "origin_country": "International (observed in Addis Ketema)",
+      "segment": "Industrial safety shoes",
+      "verification_status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-06-18"]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-06-001",
+      "canonical_key": "made_in_ethiopia_leather",
+      "label_ar": "جلد صناعة إثيوبية",
+      "label_am": "በኢትዮጵያ የተሰራ ቆዳ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Made in Ethiopia Leather",
+      "assignment_rule": "country_of_manufacture == Ethiopia AND upper_material includes Leather/Suede",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-002",
+      "canonical_key": "rainy_season_waterproof",
+      "label_ar": "مقاوم لموسم الأمطار",
+      "label_am": "ለክረምት ዝናብ ተስማሚ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Rainy Season / Waterproof",
+      "assignment_rule": "water_resistance == Waterproof OR product_type_id == PT-06-000016 (rain covers)",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-003",
+      "canonical_key": "school_uniform_ready",
+      "label_ar": "مناسب للزي المدرسي",
+      "label_am": "ለትምህርት ቤት ዩኒፎርም",
+      "label_am_status": "needs_native_review",
+      "label_en": "School Uniform Ready",
+      "assignment_rule": "product_type_id == PT-06-000013",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-004",
+      "canonical_key": "certified_safety_toe",
+      "label_ar": "مقدمة واقية معتمدة",
+      "label_am": "የተረጋገጠ የደህንነት ጫፍ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Certified Safety Toe",
+      "assignment_rule": "protective_toe_cap != None AND safety_standard_rating matches EN ISO 20345 or ASTM F2413",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-005",
+      "canonical_key": "slip_on_easy_wear",
+      "label_ar": "سهل الارتداء بدون أربطة",
+      "label_am": "ያለ ማሰሪያ ቀላል ጫማ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Easy Slip-On",
+      "assignment_rule": "closure_type in [Slip-On, Hook-and-Loop (Velcro), Elastic Gore]",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-006",
+      "canonical_key": "wide_fit_available",
+      "label_ar": "متوفر بقصة عريضة",
+      "label_am": "ሰፊ ቅርጽ ያለው",
+      "label_am_status": "needs_native_review",
+      "label_en": "Wide Fit Available",
+      "assignment_rule": "shoe_width in [Wide (E/2E/H), Extra Wide (EE/4E)]",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-06-007",
+      "canonical_key": "anti_slip_kids",
+      "label_ar": "نعل مانع للانزلاق للأطفال",
+      "label_am": "የማያንሸራትት የልጆች ጫማ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Kids Anti-Slip Grip",
+      "assignment_rule": "age_group in [Infant, Toddler, Little Kids] AND slip_resistance != Standard Grip",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-06-001",
+      "type": "automatic",
+      "name_ar": "أحذية الجلد الإثيوبي الأصيل",
+      "name_am": "የኢትዮጵያ የተፈጥሮ ቆዳ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ethiopian Leather Footwear",
+      "rule": "department_id == CAT-06 AND TAG-06-001",
+      "governance": "Curated discovery path; does not duplicate products or create a parallel category.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-06-002",
+      "type": "automatic",
+      "name_ar": "العودة إلى المدارس — أحذية الطلاب",
+      "name_am": "ወደ ትምህርት ቤት — የተማሪዎች ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Back to School Footwear",
+      "rule": "product_type_id in [PT-06-000013, PT-06-000001] AND age_group in [Little Kids, Big Kids / Youth]",
+      "governance": "Seasonal collection reviewed by marketplace merchandising team.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-06-003",
+      "type": "automatic",
+      "name_ar": "أحذية موسم الأمطار (كيرمت)",
+      "name_am": "የክረምት ዝናብ ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kiremt Rainy Season Footwear",
+      "rule": "department_id == CAT-06 AND TAG-06-002",
+      "governance": "Auto-populated from waterproof boots, PVC work boots, and rain shoe covers.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-06-004",
+      "type": "manual_reviewed",
+      "name_ar": "أحذية مواقع العمل والسلامة المهنية",
+      "name_am": "የስራ ቦታ እና የደህንነት ጫማዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Worksite & Safety Footwear",
+      "rule": "category_id == CAT-06-C0005 AND TAG-06-004",
+      "governance": "Requires safety rating verification before inclusion.",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "policy": "Deterministic text-normalization and scoped synonym expansion only (no deferred semantic/AI search). Polysemous terms are strictly scoped to CAT-06 to prevent cross-department pollution.",
+    "synonym_groups": [
+      {
+        "group_id": "SYN-06-001",
+        "canonical_term_en": "shoes",
+        "ar_terms": ["أحذية", "حذاء", "جزمة", "جزم", "شوز"],
+        "am_terms": ["ጫማ", "ጫማዎች", "chama"],
+        "am_status": "needs_native_review",
+        "en_terms": ["shoes", "footwear", "shose (common typo observed on Jiji)"],
+        "scope": "CAT-06",
+        "source_ids": ["SRC-06-15", "SRC-06-16"]
+      },
+      {
+        "group_id": "SYN-06-002",
+        "canonical_term_en": "sneakers",
+        "ar_terms": ["سنيكرز", "كوتشي", "حذاء رياضي كاجوال", "كنادر رياضية"],
+        "am_terms": ["ስኒከር", "ስኒከርስ", "ሸራ ጫማ"],
+        "am_status": "needs_native_review",
+        "en_terms": ["sneakers", "trainers", "kicks", "tennis shoes", "canvas shoes"],
+        "scope": "PT-06-000001, PT-06-000009",
+        "source_ids": ["SRC-06-15", "SRC-06-16"]
+      },
+      {
+        "group_id": "SYN-06-003",
+        "canonical_term_en": "safety boots",
+        "ar_terms": ["أحذية سلامة", "حذاء سيفتي", "بوت عمل واقي", "حذاء مقدمة حديدية"],
+        "am_terms": ["የደህንነት ጫማ", "ሴፍቲ ጫማ", "የስራ ቦት"],
+        "am_status": "needs_native_review",
+        "en_terms": ["safety boots", "safety shoes", "steel toe boots", "work boots", "protective footwear"],
+        "scope": "CAT-06-C0005",
+        "source_ids": ["SRC-06-18", "SRC-06-19", "SRC-06-24"]
+      },
+      {
+        "group_id": "SYN-06-004",
+        "canonical_term_en": "heels",
+        "ar_terms": ["كعب عالي", "كعب عالٍ", "أحذية سهرة", "بامب"],
+        "am_terms": ["ባለ ተረከዝ ጫማ", "ሂል ጫማ", "hill chama (observed spelling)"],
+        "am_status": "needs_native_review",
+        "en_terms": ["heels", "high heels", "pumps", "stilettos", "wedges", "block heels"],
+        "scope": "PT-06-000004",
+        "source_ids": ["SRC-06-16"]
+      },
+      {
+        "group_id": "SYN-06-005",
+        "canonical_term_en": "sandals and slippers",
+        "ar_terms": ["صندل", "صنادل", "شبشب", "شباشب", "سلايدز", "نعال"],
+        "am_terms": ["ሰንደል", "ስሊፐር", "የቤት ጫማ", "ባርባሶ"],
+        "am_status": "needs_native_review",
+        "en_terms": ["sandals", "slides", "flip-flops", "slippers", "mules", "clogs"],
+        "scope": "PT-06-000007, PT-06-000008",
+        "source_ids": ["SRC-06-16", "SRC-06-17"]
+      },
+      {
+        "group_id": "SYN-06-006",
+        "canonical_term_en": "boots",
+        "ar_terms": ["بوت", "جزمة برقبة", "هاف بوت", "تشيلسي بوت"],
+        "am_terms": ["ቦት", "ቦት ጫማ", "ከስክስ (observed on Jiji)"],
+        "am_status": "needs_native_review",
+        "en_terms": ["boots", "ankle boots", "chelsea boots", "knee-high boots"],
+        "scope": "CAT-06 ONLY (blocks automotive trunk 'boot' in CAT-14)",
+        "source_ids": ["SRC-06-16"]
+      },
+      {
+        "group_id": "SYN-06-007",
+        "canonical_term_en": "hook-and-loop closure",
+        "ar_terms": ["فيلكرو", "لاصق قماشي", "شريط لاصق"],
+        "am_terms": ["መለጠፊያ ማሰሪያ"],
+        "am_status": "needs_native_review",
+        "en_terms": ["hook-and-loop", "velcro", "strap closure"],
+        "scope": "ATTR-06-013",
+        "source_ids": ["SRC-06-17"]
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-06-001",
+      "source_product_type": "PT-06-000015",
+      "target_scope": "PT-06-000001..PT-06-000013 (closed-toe footwear)",
+      "relation_type": "fits_inside",
+      "matching_criteria": "Insole EU size range AND foot_length_cm range must cover target shoe's foot_length_cm (or be marked trim-to-fit with explicit min/max cm).",
+      "unknown_handling": "Never display as compatible when foot_length_cm or size_range is missing; mark as 'unknown'."
+    },
+    {
+      "rule_id": "COMP-06-002",
+      "source_product_type": "PT-06-000016 (Shoelaces)",
+      "target_scope": "Lace-up footwear (ATTR-06-013 == Lace-Up)",
+      "relation_type": "replacement_part_for",
+      "matching_criteria": "Lace length (cm) matched to target shoe eyelet-pair count (e.g., 4–5 eyelets ≈ 90–100 cm; 6–7 eyelets ≈ 120 cm; 8+ boot eyelets ≈ 150–180 cm).",
+      "unknown_handling": "Mark as 'unknown' if eyelet count or lace length is omitted."
+    },
+    {
+      "rule_id": "COMP-06-003",
+      "source_product_type": "PT-06-000016 (Waterproof Shoe Covers & Shoe Trees)",
+      "target_scope": "PT-06-000001..PT-06-000012",
+      "relation_type": "fits_over_or_inside",
+      "matching_criteria": "Accessory EU size range (e.g., M: EU 38–41, L: EU 42–45) plus silhouette constraint (heels/stilettos incompatible with flat silicone rain covers).",
+      "unknown_handling": "Explicitly mark heels as 'incompatible' for flat rain covers."
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "reg_id": "REG-06-001",
+      "topic": "Medical Orthopedic Footwear Exclusion (EX-10 / EFDA)",
+      "authority_or_standard": "Ethiopian Food and Drug Authority (EFDA) — Food and Medicine Administration Proclamation No. 1112/2019",
+      "rule": "Any footwear marketed as prescription orthopedic, diabetic therapeutic, surgical post-op offloading, or corrective medical orthotic is classified as a medical device subject to EFDA regulation and is STRICTLY EXCLUDED from Mutaz launch scope (EX-10).",
+      "enforcement": "Automated keyword screen + manual catalog review rejecting medical/therapeutic claims.",
+      "source_ids": ["SRC-06-27"]
+    },
+    {
+      "reg_id": "REG-06-002",
+      "topic": "Chemical Care & Adhesive Exclusion (EX-06 & EX-09)",
+      "authority_or_standard": "Mutaz Launch Scope Policy (DOC-0005 / DOC-0007 / ADR-0002)",
+      "rule": "Liquid shoe polishes, wax creams, waterproofing aerosol sprays, chemical sneaker cleaners/foamers (EX-06), and shoe glues/adhesives/leather dyes (EX-09) are strictly excluded both standalone and inside shoe-care gift bundles.",
+      "enforcement": "Component-level bundle inspection and blocked SKU intake.",
+      "source_ids": ["SRC-06-02"]
+    },
+    {
+      "reg_id": "REG-06-003",
+      "topic": "Safety Footwear Certification & Anti-Misrepresentation",
+      "authority_or_standard": "EN ISO 20345:2021 & ASTM F2413",
+      "rule": "Merchants listing work boots under CAT-06-C0005 may only declare safety ratings (SB/S1/S1P/S2/S3 or ASTM I/C/EH/PR) if permanently marked on the shoe tongue/lining and supported by manufacturer specs. Never assume equivalence between ASTM F2413 and EN ISO 20345.",
+      "enforcement": "Require explicit safety_standard_rating or mark as 'Unverified / Non-Certified Work Shoe' without PPE badge.",
+      "source_ids": ["SRC-06-24", "SRC-06-25"]
+    },
+    {
+      "reg_id": "REG-06-004",
+      "topic": "Footwear Sizing Standardization (No Universal Conversion)",
+      "authority_or_standard": "ISO 9407:2019 (Mondopoint)",
+      "rule": "Catalog must never apply a single hardcoded EU-to-US-to-UK lookup table across brands or genders. Store native size_system + gender/age_group + foot_length_cm (Mondopoint mm/10) grounded in brand-specific charts.",
+      "enforcement": "Schema validation requiring size_system whenever size_value is populated.",
+      "source_ids": ["SRC-06-08", "SRC-06-09", "SRC-06-11", "SRC-06-14"]
+    },
+    {
+      "reg_id": "REG-06-005",
+      "topic": "Leather Terminology & Domestic Standards",
+      "authority_or_standard": "Ethiopian Standards Agency (ESA / IES) — ES 1180:2021 (TC 74)",
+      "rule": "Distinguish genuine full-grain/suede leather from synthetic PU/PVC leather accurately in upper_material to protect buyers of Ethiopian leather footwear.",
+      "enforcement": "Controlled upper_material vocabulary prohibiting ambiguous 'leather' labels on PU synthetics.",
+      "source_ids": ["SRC-06-26"]
+    },
+    {
+      "reg_id": "REG-06-006",
+      "topic": "Brand Authenticity & Replica Governance ('Master Quality')",
+      "authority_or_standard": "Mutaz Central MDM Integrity Policy",
+      "rule": "Listings using local classifieds euphemisms such as 'Master Quality' (observed on Jiji Ethiopia for Clarks/Nike) must NEVER be merged into verified brand Master Products and are subject to counterfeit/IP takedown.",
+      "enforcement": "MDM deduplication guardrail blocking unverified offers from attaching to protected brand Master Products.",
+      "source_ids": ["SRC-06-15"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness",
+      "overlap_area": "Running, training, basketball, football cleats, cycling shoes, ski/climbing boots",
+      "ownership_rule": "CAT-06 owns everyday running, gym training, and recreational court/turf footwear (CAT-06-C0004). CAT-15 owns specialized technical sport-equipment footwear requiring bindings, spikes, or sport-specific hardware (clip-in cycling shoes, ski/snowboard boots, rock-climbing shoes, track spikes, specialized metal-stud football cleats sold as team gear).",
+      "discovery_bridge": "Use controlled tags/collections rather than duplicating Master Products across CAT-06 and CAT-15.",
+      "source_ids": ["SRC-06-03", "SRC-06-06"]
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "Tools & Equipment",
+      "overlap_area": "Safety work boots vs. industrial PPE kits and specialized hazard protection",
+      "ownership_rule": "CAT-06 owns standalone occupational and EN ISO 20345 / ASTM F2413 safety boots and shoes (CAT-06-C0005). CAT-13 owns multi-item industrial PPE bundles, welding spats/gaiters, chainsaw protective chaps, and specialized electrical/chemical-suit protection equipment.",
+      "discovery_bridge": "Cross-link via COL-06-004 (Worksite & Safety Footwear) without duplicating SKUs.",
+      "source_ids": ["SRC-06-06", "SRC-06-18", "SRC-06-24"]
+    },
+    {
+      "other_department_id": "CAT-05",
+      "other_department_name": "Fashion",
+      "overlap_area": "Socks, hosiery, shoe-style soft knitted booties",
+      "ownership_rule": "CAT-06 owns footwear with a distinct upper and outsole per ISO 9407. Socks, tights, stockings, and unsoled knitted baby booties belong to CAT-05 (or CAT-17 for infant layette sets).",
+      "source_ids": ["SRC-06-08"]
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "Mother & Baby",
+      "overlap_area": "Infant and toddler first-walker shoes",
+      "ownership_rule": "CAT-06 owns structured-sole infant/toddler first-walker shoes (CAT-06-S0010). CAT-17 owns baby layette clothing packs, crib socks, and non-footwear baby gear.",
+      "source_ids": ["SRC-06-03", "SRC-06-17"]
+    },
+    {
+      "other_department_id": "CAT-07",
+      "other_department_name": "Bags & Luggage",
+      "overlap_area": "Shoe travel bags and gym shoe pouches",
+      "ownership_rule": "Shoe storage/carry bags belong to CAT-07; only items worn on or placed inside/over the shoe itself (laces, non-medical insoles, shoe trees, rain covers) belong to CAT-06-C0006.",
+      "source_ids": ["SRC-06-02"]
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "Gifts & Occasions",
+      "overlap_area": "Shoe gift boxes and bundled sets",
+      "ownership_rule": "Gift sets combining shoes with belts/wallets require component-level validation; any gift box containing liquid polish or chemical cleaner is rejected under EX-06.",
+      "source_ids": ["SRC-06-02"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "edge_case_id": "EC-06-001",
+      "scenario": "Cross-brand EU/UK/US conversion divergence (Nike vs. adidas vs. Clarks)",
+      "input_fixture": "Men's US 9 across Nike (UK 8, EU 42.5, 26.2 cm) vs. adidas (UK 8.5, EU 42 2/3, 26.3 cm) vs. Clarks Men's UK 8 (Standard EU 42, Clarks EU 42, 26.4 cm)",
+      "expected_behavior": "System stores native brand size_system + size_value + foot_length_cm per variant and refuses to overwrite with a universal static conversion table.",
+      "source_ids": ["SRC-06-09", "SRC-06-11", "SRC-06-14"]
+    },
+    {
+      "edge_case_id": "EC-06-002",
+      "scenario": "Strict variant-level multi-facet filter matching (Negative test)",
+      "input_fixture": "Master Product has Variant A (Black, EU 42, In Stock) and Variant B (White, EU 44, In Stock). Shopper filters Color = Black AND Size = EU 44.",
+      "expected_behavior": "Product MUST NOT appear in filtered results; variant intersection is evaluated per purchasable variant + active offer.",
+      "source_ids": ["SRC-06-15"]
+    },
+    {
+      "edge_case_id": "EC-06-003",
+      "scenario": "Mixed bundle containing excluded chemical shoe polish (EX-06)",
+      "input_fixture": "Merchant submits 'Anbessa Men's Leather Oxford + 100ml Liquid Black Shoe Polish Bundle'.",
+      "expected_behavior": "Reject bundle intake under EX-06 (Chemical Cleaners/Polishes); allow merchant to list the leather shoes standalone only.",
+      "source_ids": ["SRC-06-20"]
+    },
+    {
+      "edge_case_id": "EC-06-004",
+      "scenario": "Medical orthopedic / diabetic post-op shoe submitted under Comfort Shoes (EX-10)",
+      "input_fixture": "Merchant submits 'Diabetic Offloading Post-Op Surgical Shoe' into CAT-06-C0001.",
+      "expected_behavior": "Block and reject under EX-10 (Medical Supplies) and EFDA Proclamation No. 1112/2019.",
+      "source_ids": ["SRC-06-27"]
+    },
+    {
+      "edge_case_id": "EC-06-005",
+      "scenario": "Unisex sneaker dual-gender size labeling",
+      "input_fixture": "Nike Air Force 1 Low labeled 'M 9 / W 10.5' (EU 42.5, 26.2 cm).",
+      "expected_behavior": "Indexed with gender = Unisex, foot_length_cm = 26.2, and searchable under both Men's US 9 / EU 42.5 and Women's US 10.5 / EU 42.5 without creating two duplicate Master Products.",
+      "source_ids": ["SRC-06-09", "SRC-06-15"]
+    },
+    {
+      "edge_case_id": "EC-06-006",
+      "scenario": "'Master Quality' replica listing attempting to attach to official brand Master Product",
+      "input_fixture": "Merchant submits 'Clarks Men's Master Quality Shoes' with no valid GTIN/MPN.",
+      "expected_behavior": "Reject attachment to Clarks Master Product; flag for IP/counterfeit compliance review.",
+      "source_ids": ["SRC-06-15"]
+    },
+    {
+      "edge_case_id": "EC-06-007",
+      "scenario": "Uncertified boot claiming 'Steel Toe Safety S3' without documentation",
+      "input_fixture": "Merchant lists generic fashion combat boot under CAT-06-C0005 with safety_standard_rating = 'EN ISO 20345 S3' but no marking evidence.",
+      "expected_behavior": "Hold in catalog review; either reclassify to PT-06-000006 (Casual Boots) or require verified manufacturer marking before granting TAG-06-004.",
+      "source_ids": ["SRC-06-24", "SRC-06-25"]
+    },
+    {
+      "edge_case_id": "EC-06-008",
+      "scenario": "Kids' Youth size overlap with adult sizes",
+      "input_fixture": "Nike 7Y (EU 40, ~24.6 cm) and adidas Big Kids' 6.5 (EU 39 1/3, 24.2 cm).",
+      "expected_behavior": "Preserve age_group = Big Kids / Youth and youth size_system (US_KIDS) so youth-lasted footwear is not silently merged into adult Master Products despite matching EU numbers.",
+      "source_ids": ["SRC-06-09", "SRC-06-12"]
+    },
+    {
+      "edge_case_id": "EC-06-009",
+      "scenario": "Handcrafted Ethiopian leather footwear without GTIN",
+      "input_fixture": "Local Addis Ababa artisan workshop submits handmade leather desert boots without EAN/UPC.",
+      "expected_behavior": "Allow creation under GTIN-exempt artisan workflow using brand/workshop + model/style + upper_material + outsole_material + reference photos, without inventing fake barcodes.",
+      "source_ids": ["SRC-06-22", "SRC-06-23"]
+    },
+    {
+      "edge_case_id": "EC-06-010",
+      "scenario": "Used / Pre-owned footwear offer alongside New offers",
+      "input_fixture": "Merchant A offers New Nike P-6000 EU 43 at 8,000 ETB; Merchant B offers Used Nike P-6000 EU 43 at 4,800 ETB.",
+      "expected_behavior": "Both attach to the same Master Product and Variant, differentiated at Offer layer via approved Condition filter (New / Used). Reject non-baseline conditions like 'Refurbished' pending governance.",
+      "source_ids": ["SRC-06-15"]
+    },
+    {
+      "edge_case_id": "EC-06-011",
+      "scenario": "Multi-currency offer display and checkout lock (ETB / USD)",
+      "input_fixture": "Shopper switches UI language to Amharic (default) and display currency to USD while viewing an ETB-priced Anbessa shoe.",
+      "expected_behavior": "Language and currency remain independent; display converts via admin reference rate with timestamp, and final price + currency lock upon order confirmation.",
+      "source_ids": ["SRC-06-20"]
+    },
+    {
+      "edge_case_id": "EC-06-012",
+      "scenario": "Shoe glue / leather dye submitted under Footwear Accessories (EX-09)",
+      "input_fixture": "Merchant submits 'Shoe Sole Repair Adhesive Glue 50ml' into CAT-06-C0006.",
+      "expected_behavior": "Block and reject under EX-09 (Adhesives & Paints); CAT-06-C0006 accepts only physical non-chemical accessories.",
+      "source_ids": ["SRC-06-02"]
+    }
+  ]
+}

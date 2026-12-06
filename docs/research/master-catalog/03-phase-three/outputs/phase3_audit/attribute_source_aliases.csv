@@ -1,0 +1,534 @@
+department_id,raw_attribute_id,raw_index,raw_label_en,central_attribute_id,central_key,old_id_reused,source_path
+CAT-01,storage_capacity,0,Internal Storage Capacity,ATTR-0008,storage_capacity,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/0
+CAT-01,ram_capacity,1,RAM Capacity,ATTR-0009,ram_capacity,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/1
+CAT-01,operating_system,2,Operating System,ATTR-0010,operating_system,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/2
+CAT-01,color,3,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/3
+CAT-01,regional_version,4,Regional Version,ATTR-0011,regional_version,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/4
+CAT-01,sim_configuration,5,SIM Configuration,ATTR-0012,sim_configuration,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/5
+CAT-01,model_number,6,Manufacturer Model Number (MPN),ATTR-0013,model_number,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/6
+CAT-01,network_generation,7,Highest Cellular Network Generation,ATTR-0014,network_generation,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/7
+CAT-01,cellular_bands_support,8,Supported Cellular Frequency Bands,ATTR-0015,cellular_bands_support,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/8
+CAT-01,carrier_lock_status,9,Carrier Lock Status,ATTR-0016,carrier_lock_status,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/9
+CAT-01,eca_type_approval_code,10,ECA Type Approval Certificate Number,ATTR-0017,eca_type_approval_code,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/10
+CAT-01,screen_size,11,Display Size,ATTR-0018,screen_size,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/11
+CAT-01,display_panel_type,12,Display Panel Type,ATTR-0019,display_panel_type,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/12
+CAT-01,refresh_rate,13,Display Refresh Rate,ATTR-0020,refresh_rate,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/13
+CAT-01,fold_form_factor,14,Fold Form Factor,ATTR-0021,fold_form_factor,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/14
+CAT-01,ip_rating,15,Ingress Protection (IP) Rating,ATTR-0022,ip_rating,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/15
+CAT-01,chipset_soc,16,Chipset / SoC,ATTR-0023,chipset_soc,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/16
+CAT-01,rear_camera_mp,17,Primary Rear Camera Resolution,ATTR-0024,rear_camera_mp,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/17
+CAT-01,expandable_storage_slot,18,Expandable Storage (microSD) Support,ATTR-0025,expandable_storage_slot,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/18
+CAT-01,battery_capacity_mah,19,Battery Capacity (mAh),ATTR-0026,battery_capacity_mah,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/19
+CAT-01,battery_energy_wh,20,Battery Watt-Hour Rating (Wh),ATTR-0027,battery_energy_wh,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/20
+CAT-01,charging_power_w,21,Maximum Charging Output / Input Power (W),ATTR-0028,charging_power_w,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/21
+CAT-01,fast_charging_protocol,22,Fast Charging Protocol,ATTR-0029,fast_charging_protocol,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/22
+CAT-01,magsafe_compatible,23,MagSafe / Magnetic Alignment Compatible,ATTR-0030,magsafe_compatible,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/23
+CAT-01,connector_interface,24,Connector / Port Interface,ATTR-0031,connector_interface,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/24
+CAT-01,cable_length,25,Cable Length,ATTR-0032,cable_length,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/25
+CAT-01,plug_type,26,AC Plug Type,ATTR-0033,plug_type,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/26
+CAT-01,compatible_device_models,27,Compatible Device Models,ATTR-0034,compatible_device_models,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/27
+CAT-01,case_material,28,Case Material,ATTR-0035,case_material,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/28
+CAT-01,protector_material,29,Protector Material & Finish,ATTR-0036,protector_material,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/29
+CAT-01,spare_part_grade,30,Spare Part Quality Grade,ATTR-0037,spare_part_grade,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/30
+CAT-01,stylus_protocol,31,Stylus Protocol,ATTR-0038,stylus_protocol,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/31
+CAT-01,mount_placement,32,Mount Placement,ATTR-0039,mount_placement,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/32
+CAT-01,warranty_provider_type,33,Warranty Type,ATTR-0040,warranty_provider_type,true,audit/agents/phase1_subagent_outputs/CAT-01.json#/attributes/33
+CAT-02,ATTR-02-001,0,Processor (CPU),ATTR-0041,processor_cpu,true,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/0
+CAT-02,ATTR-02-002,1,RAM Capacity,ATTR-0009,ram_capacity,true,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/1
+CAT-02,ATTR-02-003,2,Storage Capacity,ATTR-0389,cat_02_storage_capacity,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/2
+CAT-02,ATTR-02-004,3,Graphics Card (GPU),ATTR-0390,graphics_card_gpu,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/3
+CAT-02,ATTR-02-005,4,Storage Type,ATTR-0391,storage_type,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/4
+CAT-02,ATTR-02-006,5,RAM Generation & Type,ATTR-0392,ram_generation_type,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/5
+CAT-02,ATTR-02-007,6,CPU Socket,ATTR-0393,cpu_socket,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/6
+CAT-02,ATTR-02-008,7,Motherboard Chipset,ATTR-0394,motherboard_chipset,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/7
+CAT-02,ATTR-02-009,8,Chassis / Board Form Factor,ATTR-0395,chassis_board_form_factor,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/8
+CAT-02,ATTR-02-010,9,Video Memory (VRAM),ATTR-0396,video_memory_vram,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/9
+CAT-02,ATTR-02-011,10,Screen Size,ATTR-0397,cat_02_screen_size,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/10
+CAT-02,ATTR-02-012,11,Display Resolution,ATTR-0398,display_resolution,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/11
+CAT-02,ATTR-02-013,12,Panel Technology,ATTR-0399,panel_technology,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/12
+CAT-02,ATTR-02-014,13,Refresh Rate,ATTR-0400,cat_02_refresh_rate,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/13
+CAT-02,ATTR-02-015,14,Preinstalled Operating System,ATTR-0401,preinstalled_operating_system,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/14
+CAT-02,ATTR-02-016,15,Storage Interface & Form Factor,ATTR-0402,storage_interface_form_factor,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/15
+CAT-02,ATTR-02-017,16,Battery Energy Capacity (Wh),ATTR-0096,battery_energy_capacity_wh,true,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/16
+CAT-02,ATTR-02-018,17,Power Rating / Charger Wattage (W),ATTR-0403,power_rating_charger_wattage_w,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/17
+CAT-02,ATTR-02-019,18,Power Connector Type,ATTR-0404,power_connector_type,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/18
+CAT-02,ATTR-02-020,19,Keyboard Layout,ATTR-0405,keyboard_layout,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/19
+CAT-02,ATTR-02-021,20,Wi-Fi Standard,ATTR-0406,wi_fi_standard,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/20
+CAT-02,ATTR-02-022,21,Ethernet Port Count & Speed,ATTR-0407,ethernet_port_count_speed,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/21
+CAT-02,ATTR-02-023,22,ECA Type Approval Status,ATTR-0408,eca_type_approval_status,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/22
+CAT-02,ATTR-02-024,23,Print Technology,ATTR-0409,print_technology,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/23
+CAT-02,ATTR-02-025,24,Supported Imaging Functions,ATTR-0410,supported_imaging_functions,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/24
+CAT-02,ATTR-02-026,25,I/O & Video Ports,ATTR-0411,i_o_video_ports,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/25
+CAT-02,ATTR-02-027,26,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/26
+CAT-02,ATTR-02-028,27,Net Weight,ATTR-0412,net_weight,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/27
+CAT-02,ATTR-02-029,28,Manufacturer Part Number (MPN),ATTR-0007,mpn,true,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/28
+CAT-02,ATTR-02-030,29,AC Input Voltage & Frequency,ATTR-0413,ac_input_voltage_frequency,false,audit/agents/phase1_subagent_outputs/CAT-02.json#/attributes/29
+CAT-03,ATT-03-001,0,Type,ATTR-0042,device_type,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/0
+CAT-03,ATT-03-002,1,Resolution,ATTR-0043,resolution,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/1
+CAT-03,ATT-03-003,2,Size,ATTR-0044,screen_or_physical_size,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/2
+CAT-03,ATT-03-004,3,Connectivity,ATTR-0045,connectivity,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/3
+CAT-03,ATT-03-005,4,Display / Projection Technology,ATTR-0046,display_panel_technology,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/4
+CAT-03,ATT-03-006,5,Native Refresh Rate,ATTR-0047,refresh_rate_hz,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/5
+CAT-03,ATT-03-007,6,Smart Platform / OS,ATTR-0048,smart_tv_os,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/6
+CAT-03,ATT-03-008,7,HDR Formats Supported,ATTR-0049,hdr_formats,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/7
+CAT-03,ATT-03-009,8,HDMI Version & Port Count,ATTR-0050,hdmi_version_and_count,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/8
+CAT-03,ATT-03-010,9,HDMI ARC / eARC Support,ATTR-0051,audio_return_channel,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/9
+CAT-03,ATT-03-011,10,VESA Mounting Pattern,ATTR-0052,vesa_mount_pattern,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/10
+CAT-03,ATT-03-012,11,Max Load Capacity,ATTR-0053,max_load_capacity_kg,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/11
+CAT-03,ATT-03-013,12,Brightness (ANSI Lumens),ATTR-0054,brightness_ansi_lumens,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/12
+CAT-03,ATT-03-014,13,Throw Ratio,ATTR-0055,throw_ratio,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/13
+CAT-03,ATT-03-015,14,Audio Channels,ATTR-0056,audio_channels,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/14
+CAT-03,ATT-03-016,15,Audio Output Power (RMS),ATTR-0057,audio_output_power_rms_w,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/15
+CAT-03,ATT-03-017,16,Noise Cancellation,ATTR-0058,noise_cancellation_type,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/16
+CAT-03,ATT-03-018,17,Driver Unit Size,ATTR-0059,driver_unit_mm,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/17
+CAT-03,ATT-03-019,18,Ingress Protection (IP Rating),ATTR-0060,ip_ingress_rating,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/18
+CAT-03,ATT-03-020,19,Image Sensor Format,ATTR-0061,camera_sensor_format,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/19
+CAT-03,ATT-03-021,20,Lens Mount,ATTR-0062,lens_mount,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/20
+CAT-03,ATT-03-022,21,Focal Length & Max Aperture,ATTR-0063,focal_length_and_aperture,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/21
+CAT-03,ATT-03-023,22,Camera Kit Configuration,ATTR-0064,camera_kit_configuration,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/22
+CAT-03,ATT-03-024,23,Night Vision Type & IR Range,ATTR-0065,cctv_night_vision_type,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/23
+CAT-03,ATT-03-025,24,NVR/DVR Channel Count,ATTR-0066,cctv_channel_count,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/24
+CAT-03,ATT-03-026,25,Input Voltage & Frequency,ATTR-0067,power_input_voltage_hz,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/25
+CAT-03,ATT-03-027,26,Power Plug Type (Ethiopia Compatibility),ATTR-0068,power_plug_type,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/26
+CAT-03,ATT-03-028,27,ECA RF Type Approval Required,ATTR-0069,eca_rf_type_approval_required,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/27
+CAT-03,ATT-03-029,28,AVR Capacity (VA) & Outlet Count,ATTR-0070,avr_capacity_va_and_outlets,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/28
+CAT-03,ATT-03-030,29,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-03.json#/attributes/29
+CAT-04,ATTR-04-001,0,Appliance Type,ATTR-0071,appliance_type,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/0
+CAT-04,ATTR-04-002,1,Volume Capacity (L),ATTR-0072,volume_capacity_liters,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/1
+CAT-04,ATTR-04-003,2,Laundry Load Capacity (kg),ATTR-0073,laundry_load_capacity_kg,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/2
+CAT-04,ATTR-04-004,3,Cooling Capacity (BTU/h),ATTR-0074,cooling_capacity_btu,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/3
+CAT-04,ATTR-04-005,4,Place Settings Capacity,ATTR-0075,dishwasher_place_settings,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/4
+CAT-04,ATTR-04-006,5,Rated Electrical Power (W),ATTR-0076,rated_power_watts,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/5
+CAT-04,ATTR-04-007,6,Rated Voltage (V),ATTR-0077,rated_voltage_v,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/6
+CAT-04,ATTR-04-008,7,Rated Frequency (Hz),ATTR-0078,rated_frequency_hz,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/7
+CAT-04,ATTR-04-009,8,Power Plug Type,ATTR-0414,cat_04_plug_type,false,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/8
+CAT-04,ATTR-04-010,9,Energy Efficiency Rating,ATTR-0079,energy_efficiency_rating,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/9
+CAT-04,ATTR-04-011,10,Installation Type,ATTR-0080,installation_type,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/10
+CAT-04,ATTR-04-012,11,Product Dimensions (W x D x H mm),ATTR-0081,product_dimensions_mm,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/11
+CAT-04,ATTR-04-013,12,Net Weight (kg),ATTR-0082,net_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/12
+CAT-04,ATTR-04-014,13,Annual Energy Consumption (kWh/year),ATTR-0083,annual_energy_consumption_kwh,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/13
+CAT-04,ATTR-04-015,14,Noise Level (dB(A)),ATTR-0084,noise_level_db,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/14
+CAT-04,ATTR-04-016,15,Compressor / Motor Technology,ATTR-0085,compressor_or_motor_technology,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/15
+CAT-04,ATTR-04-017,16,Defrost System,ATTR-0086,defrost_system,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/16
+CAT-04,ATTR-04-018,17,Climate Class,ATTR-0087,climate_class,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/17
+CAT-04,ATTR-04-019,18,Factory-Sealed Refrigerant Type,ATTR-0088,refrigerant_type,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/18
+CAT-04,ATTR-04-020,19,Maximum Spin Speed (RPM),ATTR-0089,max_spin_speed_rpm,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/19
+CAT-04,ATTR-04-021,20,Number of Burners / Cooking Zones,ATTR-0090,burner_or_cooking_zones_count,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/20
+CAT-04,ATTR-04-022,21,Energy / Fuel Source,ATTR-0091,energy_source_type,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/21
+CAT-04,ATTR-04-023,22,Mitad Baking Surface Diameter (cm),ATTR-0092,mitad_baking_surface_diameter_cm,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/22
+CAT-04,ATTR-04-024,23,Mitad Heating Technology,ATTR-0093,mitad_heating_technology,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/23
+CAT-04,ATTR-04-025,24,Control Interface Type,ATTR-0094,control_interface_type,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/24
+CAT-04,ATTR-04-026,25,Primary Body / Cavity Material,ATTR-0095,primary_body_or_cavity_material,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/25
+CAT-04,ATTR-04-027,26,Battery Energy Capacity (Wh),ATTR-0096,battery_energy_capacity_wh,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/26
+CAT-04,ATTR-04-028,27,Color / Finish,ATTR-0097,color_finish,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/27
+CAT-04,ATTR-04-029,28,Smart Connectivity,ATTR-0098,smart_connectivity,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/28
+CAT-04,ATTR-04-030,29,Rated Current (A),ATTR-0099,rated_current_amperes,true,audit/agents/phase1_subagent_outputs/CAT-04.json#/attributes/29
+CAT-05,ATTR-05-001,0,Gender,ATTR-0100,gender,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/0
+CAT-05,ATTR-05-002,1,Size,ATTR-0101,size_value,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/1
+CAT-05,ATTR-05-003,2,Color Family (Filter),ATTR-0102,color_family,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/2
+CAT-05,ATTR-05-004,3,Display Color Name,ATTR-0103,display_color_name,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/3
+CAT-05,ATTR-05-005,4,Purchasable Color Variant Key,ATTR-0104,purchasable_color_variant,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/4
+CAT-05,ATTR-05-006,5,Size System,ATTR-0105,size_system,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/5
+CAT-05,ATTR-05-007,6,Size Type,ATTR-0106,size_type,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/6
+CAT-05,ATTR-05-008,7,Age Group,ATTR-0107,age_group,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/7
+CAT-05,ATTR-05-009,8,Chest / Bust Girth (cm),ATTR-0108,chest_or_bust_cm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/8
+CAT-05,ATTR-05-010,9,Waist Girth (cm),ATTR-0109,waist_cm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/9
+CAT-05,ATTR-05-011,10,Hip Girth (cm),ATTR-0110,hip_cm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/10
+CAT-05,ATTR-05-012,11,Inseam Length (cm),ATTR-0111,inseam_cm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/11
+CAT-05,ATTR-05-013,12,Garment Length (cm),ATTR-0112,garment_length_cm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/12
+CAT-05,ATTR-05-014,13,Primary Fabric / Material,ATTR-0113,primary_fabric_material,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/13
+CAT-05,ATTR-05-015,14,Fabric Composition (%),ATTR-0114,fabric_composition_pct,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/14
+CAT-05,ATTR-05-016,15,Fabric Weight (GSM),ATTR-0115,fabric_weight_gsm,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/15
+CAT-05,ATTR-05-017,16,Fit / Cut,ATTR-0116,fit_cut,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/16
+CAT-05,ATTR-05-018,17,Sleeve Length,ATTR-0117,sleeve_length,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/17
+CAT-05,ATTR-05-019,18,Neckline / Collar Type,ATTR-0118,neckline_collar_type,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/18
+CAT-05,ATTR-05-020,19,Closure Type,ATTR-0119,closure_type,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/19
+CAT-05,ATTR-05-021,20,Pattern / Print,ATTR-0120,pattern_design,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/20
+CAT-05,ATTR-05-022,21,Tibeb / Tilfi Craft & Embroidery Type,ATTR-0121,tibeb_or_tilfi_embroidery_type,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/21
+CAT-05,ATTR-05-023,22,Weave Layer / Ply Count,ATTR-0122,garment_layer_ply,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/22
+CAT-05,ATTR-05-024,23,Care Instructions (ISO 3758),ATTR-0123,care_instructions_iso3758,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/23
+CAT-05,ATTR-05-025,24,Piece Count in Set,ATTR-0124,piece_count_in_set,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/24
+CAT-05,ATTR-05-026,25,Country of Manufacture,ATTR-0125,country_of_manufacture,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/25
+CAT-05,ATTR-05-027,26,Occasion / Usage,ATTR-0126,occasion_usage,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/26
+CAT-05,ATTR-05-028,27,Custom Tailoring / Made-to-Measure,ATTR-0127,custom_tailoring_required,true,audit/agents/phase1_subagent_outputs/CAT-05.json#/attributes/27
+CAT-06,ATTR-06-001,0,Gender,ATTR-0100,gender,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/0
+CAT-06,ATTR-06-002,1,Age Group,ATTR-0107,age_group,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/1
+CAT-06,ATTR-06-003,2,Shoe Size,ATTR-0415,cat_06_size_value,false,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/2
+CAT-06,ATTR-06-004,3,Size System,ATTR-0105,size_system,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/3
+CAT-06,ATTR-06-005,4,Foot Length (cm),ATTR-0128,foot_length_cm,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/4
+CAT-06,ATTR-06-006,5,Shoe Width / Fitting,ATTR-0129,shoe_width,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/5
+CAT-06,ATTR-06-007,6,Primary Color,ATTR-0130,primary_color,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/6
+CAT-06,ATTR-06-008,7,Secondary Color,ATTR-0131,secondary_color,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/7
+CAT-06,ATTR-06-009,8,Upper Material,ATTR-0132,upper_material,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/8
+CAT-06,ATTR-06-010,9,Lining Material,ATTR-0133,lining_material,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/9
+CAT-06,ATTR-06-011,10,Insole Material,ATTR-0134,insole_material,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/10
+CAT-06,ATTR-06-012,11,Outsole Material,ATTR-0135,outsole_material,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/11
+CAT-06,ATTR-06-013,12,Closure Type,ATTR-0119,closure_type,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/12
+CAT-06,ATTR-06-014,13,Toe Shape,ATTR-0136,toe_shape,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/13
+CAT-06,ATTR-06-015,14,Heel Height (cm),ATTR-0137,heel_height_cm,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/14
+CAT-06,ATTR-06-016,15,Heel Type,ATTR-0138,heel_type,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/15
+CAT-06,ATTR-06-017,16,Shaft / Collar Height,ATTR-0139,shaft_height,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/16
+CAT-06,ATTR-06-018,17,Intended Usage,ATTR-0140,intended_usage,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/17
+CAT-06,ATTR-06-019,18,Water Resistance,ATTR-0141,water_resistance,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/18
+CAT-06,ATTR-06-020,19,Slip Resistance,ATTR-0142,slip_resistance,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/19
+CAT-06,ATTR-06-021,20,Protective Toe Cap,ATTR-0143,protective_toe_cap,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/20
+CAT-06,ATTR-06-022,21,Safety Standard Rating,ATTR-0144,safety_standard_rating,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/21
+CAT-06,ATTR-06-023,22,Seasonality,ATTR-0145,seasonality,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/22
+CAT-06,ATTR-06-024,23,Non-Medical Comfort Feature,ATTR-0146,cushioning_comfort_feature,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/23
+CAT-06,ATTR-06-025,24,Country of Manufacture,ATTR-0125,country_of_manufacture,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/24
+CAT-06,ATTR-06-026,25,Pair Weight (g),ATTR-0147,pair_weight_grams,true,audit/agents/phase1_subagent_outputs/CAT-06.json#/attributes/25
+CAT-07,ATTR-07-001,0,Type,ATTR-0148,bag_type,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/0
+CAT-07,ATTR-07-002,1,Size,ATTR-0149,size_class,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/1
+CAT-07,ATTR-07-003,2,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/2
+CAT-07,ATTR-07-004,3,Capacity (Liters),ATTR-0150,capacity_liters,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/3
+CAT-07,ATTR-07-005,4,Height (cm),ATTR-0151,height_cm,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/4
+CAT-07,ATTR-07-006,5,Width (cm),ATTR-0152,width_cm,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/5
+CAT-07,ATTR-07-007,6,Depth (cm),ATTR-0153,depth_cm,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/6
+CAT-07,ATTR-07-008,7,Luggage Size (Inch),ATTR-0154,luggage_size_inch,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/7
+CAT-07,ATTR-07-009,8,Empty Weight (kg),ATTR-0155,empty_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/8
+CAT-07,ATTR-07-010,9,Outer Material,ATTR-0156,outer_material,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/9
+CAT-07,ATTR-07-011,10,Lining Material,ATTR-0133,lining_material,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/10
+CAT-07,ATTR-07-012,11,Shell Construction,ATTR-0157,shell_construction,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/11
+CAT-07,ATTR-07-013,12,Wheel Configuration,ATTR-0158,wheel_configuration,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/12
+CAT-07,ATTR-07-014,13,Lock Type,ATTR-0159,lock_type,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/13
+CAT-07,ATTR-07-015,14,Expandable,ATTR-0160,is_expandable,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/14
+CAT-07,ATTR-07-016,15,Cabin Standard Compliance,ATTR-0161,cabin_standard_compliance,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/15
+CAT-07,ATTR-07-017,16,Max Laptop Size (Inch),ATTR-0162,max_laptop_size_inch,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/16
+CAT-07,ATTR-07-018,17,Closure Type,ATTR-0119,closure_type,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/17
+CAT-07,ATTR-07-019,18,Water Resistance,ATTR-0163,water_resistance_level,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/18
+CAT-07,ATTR-07-020,19,Handle & Strap Type,ATTR-0164,handle_and_strap_type,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/19
+CAT-07,ATTR-07-021,20,Foldable / Packable,ATTR-0165,is_foldable,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/20
+CAT-07,ATTR-07-022,21,USB Port / Smart Electronics,ATTR-0166,has_usb_or_smart_electronics,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/21
+CAT-07,ATTR-07-023,22,Removable Battery Disclosure & Wh Rating,ATTR-0167,removable_battery_disclosure,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/22
+CAT-07,ATTR-07-024,23,RFID-Blocking,ATTR-0168,rfid_blocking,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/23
+CAT-07,ATTR-07-025,24,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/24
+CAT-07,ATTR-07-026,25,Target Gender,ATTR-0170,target_gender,true,audit/agents/phase1_subagent_outputs/CAT-07.json#/attributes/25
+CAT-08,ATTR-08-0001,0,Type / Style,ATTR-0171,item_type_style,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/0
+CAT-08,ATTR-08-0002,1,Gender,ATTR-0416,cat_08_target_gender,false,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/1
+CAT-08,ATTR-08-0003,2,Material,ATTR-0172,primary_material,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/2
+CAT-08,ATTR-08-0004,3,Movement Type,ATTR-0173,watch_movement_type,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/3
+CAT-08,ATTR-08-0005,4,Display Type,ATTR-0174,watch_display_type,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/4
+CAT-08,ATTR-08-0006,5,Case Diameter (mm),ATTR-0175,case_diameter_mm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/5
+CAT-08,ATTR-08-0007,6,Case Thickness (mm),ATTR-0176,case_thickness_mm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/6
+CAT-08,ATTR-08-0008,7,Lug-to-Lug Length (mm),ATTR-0177,lug_to_lug_mm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/7
+CAT-08,ATTR-08-0009,8,Lug Width / Strap Width (mm),ATTR-0178,lug_width_mm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/8
+CAT-08,ATTR-08-0010,9,Water Resistance Rating,ATTR-0179,water_resistance_rating,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/9
+CAT-08,ATTR-08-0011,10,Crystal / Glass Material,ATTR-0180,crystal_material,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/10
+CAT-08,ATTR-08-0012,11,Strap / Band Material,ATTR-0181,strap_material,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/11
+CAT-08,ATTR-08-0013,12,Clasp / Buckle / Backing Type,ATTR-0182,clasp_buckle_type,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/12
+CAT-08,ATTR-08-0014,13,Compatible Wrist Circumference (mm),ATTR-0183,wrist_fit_range_mm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/13
+CAT-08,ATTR-08-0015,14,Complications & Functions,ATTR-0184,watch_complications,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/14
+CAT-08,ATTR-08-0016,15,Precious Metal Karat / Fineness,ATTR-0185,precious_metal_fineness,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/15
+CAT-08,ATTR-08-0017,16,Plating & Surface Finish,ATTR-0186,plating_and_finish,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/16
+CAT-08,ATTR-08-0018,17,Net Weight (g),ATTR-0187,net_weight_g,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/17
+CAT-08,ATTR-08-0019,18,Ring Size (ISO 8653 / US / UK / EU),ATTR-0188,ring_size,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/18
+CAT-08,ATTR-08-0020,19,Chain / Bracelet / Anklet Length (cm),ATTR-0189,chain_bracelet_length_cm,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/19
+CAT-08,ATTR-08-0021,20,Gemstone Type,ATTR-0190,gemstone_type,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/20
+CAT-08,ATTR-08-0022,21,Gemstone Total Carat Weight (ct),ATTR-0191,gemstone_carat_weight,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/21
+CAT-08,ATTR-08-0023,22,Diamond Grading (Color / Clarity / Cut),ATTR-0192,diamond_4cs_grading,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/22
+CAT-08,ATTR-08-0024,23,Hallmark Stamp & Authenticity Proof,ATTR-0193,hallmark_authenticity_proof,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/23
+CAT-08,ATTR-08-0025,24,Primary / Dial Color,ATTR-0194,primary_dial_or_metal_color,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/24
+CAT-08,ATTR-08-0026,25,Piece Count / Watch Slot Capacity,ATTR-0195,piece_or_slot_count,true,audit/agents/phase1_subagent_outputs/CAT-08.json#/attributes/25
+CAT-09,ATTR-09-001,0,Accessory Type / Style,ATTR-0417,accessory_type_style,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/0
+CAT-09,ATTR-09-002,1,Primary Color,ATTR-0130,primary_color,true,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/1
+CAT-09,ATTR-09-003,2,Primary Material,ATTR-0418,cat_09_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/2
+CAT-09,ATTR-09-004,3,Target Gender,ATTR-0170,target_gender,true,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/3
+CAT-09,ATTR-09-005,4,Lens Width,ATTR-0419,lens_width,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/4
+CAT-09,ATTR-09-006,5,Bridge Width,ATTR-0420,bridge_width,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/5
+CAT-09,ATTR-09-007,6,Temple Length,ATTR-0421,temple_length,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/6
+CAT-09,ATTR-09-008,7,UV Protection Rating,ATTR-0422,uv_protection_rating,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/7
+CAT-09,ATTR-09-009,8,Lens Filter Category (ISO 12312-1),ATTR-0423,lens_filter_category_iso_12312_1,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/8
+CAT-09,ATTR-09-010,9,Polarized Lens,ATTR-0424,polarized_lens,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/9
+CAT-09,ATTR-09-011,10,Frame Shape,ATTR-0425,frame_shape,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/10
+CAT-09,ATTR-09-012,11,Lens Color,ATTR-0426,lens_color,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/11
+CAT-09,ATTR-09-013,12,Belt Length,ATTR-0427,belt_length,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/12
+CAT-09,ATTR-09-014,13,Belt Strap Width,ATTR-0428,belt_strap_width,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/13
+CAT-09,ATTR-09-015,14,Buckle Type,ATTR-0429,buckle_type,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/14
+CAT-09,ATTR-09-016,15,Card Slot Capacity,ATTR-0430,card_slot_capacity,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/15
+CAT-09,ATTR-09-017,16,RFID Blocking,ATTR-0431,cat_09_rfid_blocking,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/16
+CAT-09,ATTR-09-018,17,Dimensions (Length x Width),ATTR-0432,dimensions_length_x_width,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/17
+CAT-09,ATTR-09-019,18,Head Circumference / Hat Size,ATTR-0433,head_circumference_hat_size,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/18
+CAT-09,ATTR-09-020,19,Closure / Adjustment Mechanism,ATTR-0434,closure_adjustment_mechanism,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/19
+CAT-09,ATTR-09-021,20,Glove Size,ATTR-0435,glove_size,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/20
+CAT-09,ATTR-09-022,21,Umbrella Canopy Diameter & Rib Count,ATTR-0436,umbrella_canopy_diameter_rib_count,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/21
+CAT-09,ATTR-09-023,22,Umbrella Open/Close Mechanism,ATTR-0437,umbrella_open_close_mechanism,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/22
+CAT-09,ATTR-09-024,23,Pack Quantity,ATTR-0438,cat_09_pack_quantity,false,audit/agents/phase1_subagent_outputs/CAT-09.json#/attributes/23
+CAT-10,ATTR-10-001,0,Primary Material,ATTR-0439,cat_10_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/0
+CAT-10,ATTR-10-002,1,Frame Material,ATTR-0196,frame_material,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/1
+CAT-10,ATTR-10-003,2,Upholstery Material,ATTR-0197,upholstery_material,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/2
+CAT-10,ATTR-10-004,3,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/3
+CAT-10,ATTR-10-005,4,Surface Finish,ATTR-0198,surface_finish,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/4
+CAT-10,ATTR-10-006,5,Overall Length (cm),ATTR-0199,overall_length_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/5
+CAT-10,ATTR-10-007,6,Overall Width / Depth (cm),ATTR-0200,overall_width_depth_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/6
+CAT-10,ATTR-10-008,7,Overall Height (cm),ATTR-0201,overall_height_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/7
+CAT-10,ATTR-10-009,8,Overall Dimensions (L×W×H cm),ATTR-0202,dimensions_lwh_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/8
+CAT-10,ATTR-10-010,9,Product Net Weight (kg),ATTR-0203,item_net_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/9
+CAT-10,ATTR-10-011,10,Maximum Load Capacity (kg),ATTR-0440,cat_10_max_load_capacity_kg,false,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/10
+CAT-10,ATTR-10-012,11,Assembly Required,ATTR-0204,assembly_required,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/11
+CAT-10,ATTR-10-013,12,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/12
+CAT-10,ATTR-10-014,13,Seating Capacity,ATTR-0205,seating_capacity,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/13
+CAT-10,ATTR-10-015,14,Standard Bed / Mattress Size,ATTR-0206,bed_mattress_standard_size,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/14
+CAT-10,ATTR-10-016,15,Mattress Thickness (cm),ATTR-0207,mattress_thickness_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/15
+CAT-10,ATTR-10-017,16,Mattress Core Type,ATTR-0208,mattress_core_type,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/16
+CAT-10,ATTR-10-018,17,Seat Height (cm),ATTR-0209,seat_height_cm,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/17
+CAT-10,ATTR-10-019,18,Max Supported TV Screen Size (inch),ATTR-0210,max_tv_screen_size_inch,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/18
+CAT-10,ATTR-10-020,19,"Drawers, Doors & Shelves Count",ATTR-0211,storage_compartments,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/19
+CAT-10,ATTR-10-021,20,Ergonomic Adjustability Features,ATTR-0212,ergonomic_features,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/20
+CAT-10,ATTR-10-022,21,Weather & UV Resistant,ATTR-0213,weather_uv_resistant,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/21
+CAT-10,ATTR-10-023,22,Anti-Tip Wall Restraint Included,ATTR-0214,anti_tip_restraint_included,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/22
+CAT-10,ATTR-10-024,23,Wood Species / Panel Grade,ATTR-0215,wood_species_or_panel_grade,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/23
+CAT-10,ATTR-10-025,24,Foldable / Stackable / Extendable Mechanism,ATTR-0216,space_saving_mechanism,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/24
+CAT-10,ATTR-10-026,25,Package Box Count & Shipping Dimensions,ATTR-0217,shipping_package_details,true,audit/agents/phase1_subagent_outputs/CAT-10.json#/attributes/25
+CAT-11,size,0,Size,ATTR-0218,size,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/0
+CAT-11,color,1,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/1
+CAT-11,material,2,Material,ATTR-0004,material,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/2
+CAT-11,width_cm,3,Width (cm),ATTR-0152,width_cm,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/3
+CAT-11,length_cm,4,Length / Height (cm),ATTR-0219,length_cm,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/4
+CAT-11,mattress_pocket_depth_cm,5,Mattress Pocket Depth (cm),ATTR-0220,mattress_pocket_depth_cm,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/5
+CAT-11,thread_count,6,Thread Count (TC),ATTR-0221,thread_count,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/6
+CAT-11,fabric_gsm,7,Fabric Weight (GSM),ATTR-0222,fabric_gsm,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/7
+CAT-11,piece_count,8,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/8
+CAT-11,filling_material,9,Filling Material,ATTR-0223,filling_material,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/9
+CAT-11,fiber_composition_detail,10,Fiber Composition (%),ATTR-0224,fiber_composition_detail,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/10
+CAT-11,weave_construction,11,Weave / Construction Type,ATTR-0225,weave_construction,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/11
+CAT-11,curtain_light_filtering,12,Light Filtering / Blackout Level,ATTR-0226,curtain_light_filtering,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/12
+CAT-11,curtain_header_style,13,Curtain Header / Hanging Style,ATTR-0227,curtain_header_style,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/13
+CAT-11,rug_pile_height,14,Rug Pile Height,ATTR-0228,rug_pile_height,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/14
+CAT-11,anti_slip_backing,15,Anti-Slip Backing,ATTR-0229,anti_slip_backing,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/15
+CAT-11,waterproof_resistant,16,Waterproof / Water-Resistant,ATTR-0230,waterproof_resistant,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/16
+CAT-11,pillow_firmness,17,Pillow Firmness Level,ATTR-0231,pillow_firmness,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/17
+CAT-11,closure_type,18,Closure Type,ATTR-0119,closure_type,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/18
+CAT-11,pattern_style,19,Pattern / Design,ATTR-0232,pattern_style,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/19
+CAT-11,shape,20,Shape,ATTR-0233,shape,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/20
+CAT-11,product_weight_kg,21,Product Weight (kg),ATTR-0234,product_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/21
+CAT-11,care_instructions,22,Care & Washing Instructions,ATTR-0235,care_instructions,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/22
+CAT-11,country_of_origin,23,Country of Origin,ATTR-0005,country_of_origin,true,audit/agents/phase1_subagent_outputs/CAT-11.json#/attributes/23
+CAT-12,ATTR-12-001,0,Item Type / Subtype,ATTR-0441,item_type_subtype,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/0
+CAT-12,ATTR-12-002,1,Primary Material,ATTR-0442,cat_12_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/1
+CAT-12,ATTR-12-003,2,Capacity (Volume),ATTR-0443,capacity_volume,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/2
+CAT-12,ATTR-12-004,3,Food-Contact Safe Certification,ATTR-0444,food_contact_safe_certification,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/3
+CAT-12,ATTR-12-005,4,Stovetop & Heat Source Compatibility,ATTR-0445,stovetop_heat_source_compatibility,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/4
+CAT-12,ATTR-12-006,5,Interior Coating Type,ATTR-0446,interior_coating_type,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/5
+CAT-12,ATTR-12-007,6,Diameter (cm),ATTR-0447,diameter_cm,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/6
+CAT-12,ATTR-12-008,7,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/7
+CAT-12,ATTR-12-009,8,Coffee Cup Serving Capacity (Cini Count),ATTR-0448,coffee_cup_serving_capacity_cini_count,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/8
+CAT-12,ATTR-12-010,9,Lid Included,ATTR-0449,lid_included,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/9
+CAT-12,ATTR-12-011,10,Microwave Safe,ATTR-0450,microwave_safe,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/10
+CAT-12,ATTR-12-012,11,Dishwasher Safe,ATTR-0451,dishwasher_safe,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/11
+CAT-12,ATTR-12-013,12,Thermal Retention Duration (Hours),ATTR-0452,thermal_retention_duration_hours,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/12
+CAT-12,ATTR-12-014,13,BPA-Free,ATTR-0453,bpa_free,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/13
+CAT-12,ATTR-12-015,14,Airtight & Leakproof Seal,ATTR-0454,airtight_leakproof_seal,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/14
+CAT-12,ATTR-12-016,15,Blade Length (cm),ATTR-0455,blade_length_cm,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/15
+CAT-12,ATTR-12-017,16,Number of Tiers / Shelves,ATTR-0456,number_of_tiers_shelves,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/16
+CAT-12,ATTR-12-018,17,Manual Cleaning / Wringing Mechanism,ATTR-0457,manual_cleaning_wringing_mechanism,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/17
+CAT-12,ATTR-12-019,18,Mounting Type,ATTR-0458,mounting_type,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/18
+CAT-12,ATTR-12-020,19,Dimensions (L x W x H cm),ATTR-0459,dimensions_l_x_w_x_h_cm,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/19
+CAT-12,ATTR-12-021,20,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/20
+CAT-12,ATTR-12-022,21,Fragile Handling Required,ATTR-0460,fragile_handling_required,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/21
+CAT-12,ATTR-12-023,22,Handcrafted / Artisanal,ATTR-0461,handcrafted_artisanal,false,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/22
+CAT-12,ATTR-12-024,23,Net Weight (kg),ATTR-0082,net_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-12.json#/attributes/23
+CAT-13,ATT-13-001,0,Type,ATTR-0236,tool_type,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/0
+CAT-13,ATT-13-002,1,Power,ATTR-0237,power_rating,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/1
+CAT-13,ATT-13-003,2,Usage,ATTR-0238,usage_application,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/2
+CAT-13,ATT-13-004,3,Power Source,ATTR-0239,power_source,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/3
+CAT-13,ATT-13-005,4,Mains Voltage & Frequency,ATTR-0240,mains_voltage_frequency,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/4
+CAT-13,ATT-13-006,5,Plug Type (Ethiopia Compatibility),ATTR-0241,plug_type_ethiopia,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/5
+CAT-13,ATT-13-007,6,Motor Type,ATTR-0242,motor_type,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/6
+CAT-13,ATT-13-008,7,No-Load Speed (RPM),ATTR-0243,no_load_speed_rpm,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/7
+CAT-13,ATT-13-009,8,Max Torque (Nm),ATTR-0244,max_torque_nm,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/8
+CAT-13,ATT-13-010,9,Chuck / Bit Holder Type & Capacity,ATTR-0245,chuck_or_holder_type,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/9
+CAT-13,ATT-13-011,10,Disc / Blade Diameter,ATTR-0246,disc_or_blade_diameter_mm,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/10
+CAT-13,ATT-13-012,11,Spindle Thread / Arbor,ATTR-0247,spindle_thread,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/11
+CAT-13,ATT-13-013,12,Battery Platform & Kit Inclusion,ATTR-0248,battery_platform_and_inclusion,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/12
+CAT-13,ATT-13-014,13,Battery Chemistry & Capacity Disclosure,ATTR-0249,battery_chemistry_disclosure,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/13
+CAT-13,ATT-13-015,14,Max Drilling Diameter (Wood/Steel/Concrete),ATTR-0250,max_drilling_capacity_mm,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/14
+CAT-13,ATT-13-016,15,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/15
+CAT-13,ATT-13-017,16,Material / Alloy Grade,ATTR-0251,material_grade,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/16
+CAT-13,ATT-13-018,17,Tool / Fastener / PPE Size,ATTR-0252,tool_or_fastener_size,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/17
+CAT-13,ATT-13-019,18,Measurement Range & Accuracy,ATTR-0253,measurement_range_and_accuracy,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/18
+CAT-13,ATT-13-020,19,IEC Electrical Safety Category,ATTR-0254,electrical_safety_category,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/19
+CAT-13,ATT-13-021,20,Ladder Step Count & Max Height,ATTR-0255,ladder_steps_and_height_m,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/20
+CAT-13,ATT-13-022,21,Max Load Capacity (kg),ATTR-0462,cat_13_max_load_capacity_kg,false,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/21
+CAT-13,ATT-13-023,22,PPE Certification Standard,ATTR-0256,ppe_safety_standard,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/22
+CAT-13,ATT-13-024,23,Lock Mechanism & Shackle Type,ATTR-0257,lock_security_mechanism,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/23
+CAT-13,ATT-13-025,24,Tool Net Weight,ATTR-0258,tool_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/24
+CAT-13,ATT-13-026,25,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/25
+CAT-13,ATT-13-027,26,Duty Grade,ATTR-0259,duty_grade,true,audit/agents/phase1_subagent_outputs/CAT-13.json#/attributes/26
+CAT-14,ATTR-14-001,0,Car / Vehicle Make,ATTR-0260,compatible_vehicle_make,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/0
+CAT-14,ATTR-14-002,1,Vehicle Model,ATTR-0261,compatible_vehicle_model,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/1
+CAT-14,ATTR-14-003,2,Model Year,ATTR-0262,compatible_model_year_range,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/2
+CAT-14,ATTR-14-004,3,Engine / Trim Specification,ATTR-0263,compatible_engine_or_trim,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/3
+CAT-14,ATTR-14-005,4,Chassis / Platform Code,ATTR-0264,chassis_or_vin_code_prefix,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/4
+CAT-14,ATTR-14-006,5,Vehicle Category Type,ATTR-0265,vehicle_category_type,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/5
+CAT-14,ATTR-14-007,6,Part Provenance / Grade,ATTR-0266,part_provenance_grade,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/6
+CAT-14,ATTR-14-008,7,OEM / Interchange Part Number,ATTR-0267,oem_or_interchange_part_number,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/7
+CAT-14,ATTR-14-009,8,Placement on Vehicle,ATTR-0268,placement_on_vehicle,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/8
+CAT-14,ATTR-14-010,9,Fitment Type,ATTR-0269,fitment_type,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/9
+CAT-14,ATTR-14-011,10,Tire Section Width (mm),ATTR-0270,tire_section_width_mm,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/10
+CAT-14,ATTR-14-012,11,Tire Aspect Ratio (%),ATTR-0271,tire_aspect_ratio_pct,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/11
+CAT-14,ATTR-14-013,12,Rim Diameter (inches),ATTR-0272,rim_diameter_inches,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/12
+CAT-14,ATTR-14-014,13,Tire Load Index (LI),ATTR-0273,tire_load_index,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/13
+CAT-14,ATTR-14-015,14,Tire Speed Rating,ATTR-0274,tire_speed_rating,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/14
+CAT-14,ATTR-14-016,15,Tire Construction & Tread Type,ATTR-0275,tire_construction_and_tread_type,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/15
+CAT-14,ATTR-14-017,16,Wheel Bolt Pattern (PCD),ATTR-0276,wheel_pcd_bolt_pattern,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/16
+CAT-14,ATTR-14-018,17,Bulb Socket Base Code,ATTR-0277,bulb_socket_base_code,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/17
+CAT-14,ATTR-14-019,18,Operating Voltage (V DC),ATTR-0278,operating_dc_voltage_v,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/18
+CAT-14,ATTR-14-020,19,Rated Power (W),ATTR-0463,cat_14_rated_power_watts,false,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/19
+CAT-14,ATTR-14-021,20,Wiper Blade Length (in),ATTR-0279,wiper_blade_length_in,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/20
+CAT-14,ATTR-14-022,21,Display / Recording Resolution,ATTR-0280,screen_or_video_resolution,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/21
+CAT-14,ATTR-14-023,22,Connectivity Interface,ATTR-0281,connectivity_interface,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/22
+CAT-14,ATTR-14-024,23,Primary Material,ATTR-0464,cat_14_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/23
+CAT-14,ATTR-14-025,24,Color / Finish,ATTR-0097,color_finish,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/24
+CAT-14,ATTR-14-026,25,Tire Manufacture Year (DOT),ATTR-0282,dot_manufacture_year,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/25
+CAT-14,ATTR-14-027,26,Helmet Size,ATTR-0283,helmet_size,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/26
+CAT-14,ATTR-14-028,27,Helmet Safety Standard,ATTR-0284,helmet_safety_certification,true,audit/agents/phase1_subagent_outputs/CAT-14.json#/attributes/27
+CAT-15,ATTR-15-001,0,Sport Type,ATTR-0285,sport_type,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/0
+CAT-15,ATTR-15-002,1,Size,ATTR-0286,equipment_size,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/1
+CAT-15,ATTR-15-003,2,Usage,ATTR-0287,usage_environment_and_grade,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/2
+CAT-15,ATTR-15-004,3,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/3
+CAT-15,ATTR-15-005,4,Item Net Weight (kg),ATTR-0288,product_net_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/4
+CAT-15,ATTR-15-006,5,Max User Load Capacity (kg),ATTR-0289,max_user_load_capacity_kg,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/5
+CAT-15,ATTR-15-007,6,Max Total Structural Load (kg),ATTR-0290,max_total_structural_load_kg,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/6
+CAT-15,ATTR-15-008,7,Primary Material,ATTR-0465,cat_15_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/7
+CAT-15,ATTR-15-009,8,Assembled Dimensions (L×W×H cm),ATTR-0291,assembled_dimensions_cm,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/8
+CAT-15,ATTR-15-010,9,Foldable / Collapsible,ATTR-0292,foldable_or_collapsible,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/9
+CAT-15,ATTR-15-011,10,Motor Power (Continuous HP),ATTR-0293,motor_power_hp,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/10
+CAT-15,ATTR-15-012,11,Electrical Voltage & Frequency (Ethiopia 220-240V / 50Hz),ATTR-0294,electrical_voltage_frequency,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/11
+CAT-15,ATTR-15-013,12,Max Speed (km/h) & Incline (%),ATTR-0295,max_speed_kmh_and_incline_pct,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/12
+CAT-15,ATTR-15-014,13,Adjustable Weight Mechanism,ATTR-0296,adjustable_weight_mechanism,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/13
+CAT-15,ATTR-15-015,14,Barbell Sleeve / Plate Bore Diameter (mm),ATTR-0297,bar_sleeve_diameter_mm,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/14
+CAT-15,ATTR-15-016,15,Resistance Level / System,ATTR-0298,resistance_level_or_system,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/15
+CAT-15,ATTR-15-017,16,Mat Thickness (mm),ATTR-0299,mat_thickness_mm,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/16
+CAT-15,ATTR-15-018,17,Recommended Pressure (PSI/Bar) / Valve Type,ATTR-0300,inflation_pressure_or_valve_type,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/17
+CAT-15,ATTR-15-019,18,Wheel Diameter (inches),ATTR-0301,bicycle_wheel_size_in,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/18
+CAT-15,ATTR-15-020,19,Gear Speeds & Brake System,ATTR-0302,bicycle_speed_and_brake_type,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/19
+CAT-15,ATTR-15-021,20,Waterproof Rating (mm) / Comfort Temp (°C),ATTR-0303,weather_or_temperature_rating,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/20
+CAT-15,ATTR-15-022,21,Safety Standard / Certification,ATTR-0304,safety_standard_certification,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/21
+CAT-15,ATTR-15-023,22,Assembly Required,ATTR-0204,assembly_required,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/22
+CAT-15,ATTR-15-024,23,Piece Count / Pack Quantity,ATTR-0305,piece_count_in_pack,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/23
+CAT-15,ATTR-15-025,24,Country of Manufacture,ATTR-0125,country_of_manufacture,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/24
+CAT-15,ATTR-15-026,25,Hydration Capacity (mL),ATTR-0306,hydration_capacity_ml,true,audit/agents/phase1_subagent_outputs/CAT-15.json#/attributes/25
+CAT-16,ATTR-16-001,0,Type,ATTR-0307,entertainment_type,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/0
+CAT-16,ATTR-16-002,1,Recommended Age,ATTR-0308,recommended_age_range,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/1
+CAT-16,ATTR-16-003,2,Minimum Age (Months),ATTR-0309,min_age_months,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/2
+CAT-16,ATTR-16-004,3,Choking Hazard / Small Parts Disclosure,ATTR-0310,choking_hazard_small_parts,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/3
+CAT-16,ATTR-16-005,4,Toy Safety Certification,ATTR-0311,toy_safety_standard,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/4
+CAT-16,ATTR-16-006,5,Piece Count,ATTR-0169,piece_count,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/5
+CAT-16,ATTR-16-007,6,Number of Players,ATTR-0312,player_count_range,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/6
+CAT-16,ATTR-16-008,7,Play Duration (Minutes),ATTR-0313,play_duration_minutes,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/7
+CAT-16,ATTR-16-009,8,Primary Material,ATTR-0466,cat_16_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/8
+CAT-16,ATTR-16-010,9,Primary Color,ATTR-0130,primary_color,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/9
+CAT-16,ATTR-16-011,10,Power Source,ATTR-0239,power_source,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/10
+CAT-16,ATTR-16-012,11,Batteries Included,ATTR-0314,batteries_included,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/11
+CAT-16,ATTR-16-013,12,Connectivity,ATTR-0315,wireless_connectivity,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/12
+CAT-16,ATTR-16-014,13,Gaming Platform,ATTR-0316,console_platform,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/13
+CAT-16,ATTR-16-015,14,Storage Capacity (GB),ATTR-0317,storage_capacity_gb,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/14
+CAT-16,ATTR-16-016,15,Physical Media Format,ATTR-0318,media_format,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/15
+CAT-16,ATTR-16-017,16,Region Code,ATTR-0319,region_code,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/16
+CAT-16,ATTR-16-018,17,Game Content Rating (PEGI / ESRB),ATTR-0320,content_age_rating,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/17
+CAT-16,ATTR-16-019,18,Acoustic vs. Electric,ATTR-0321,instrument_amplification,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/18
+CAT-16,ATTR-16-020,19,String / Key / Hole Count,ATTR-0322,string_or_key_count,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/19
+CAT-16,ATTR-16-021,20,Language Edition,ATTR-0323,language_edition,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/20
+CAT-16,ATTR-16-022,21,Max Rider Weight (kg),ATTR-0324,max_rider_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/21
+CAT-16,ATTR-16-023,22,Product Dimensions (L x W x H cm),ATTR-0325,dimensions_cm,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/22
+CAT-16,ATTR-16-024,23,Item Weight (g),ATTR-0326,weight_grams,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/23
+CAT-16,ATTR-16-025,24,Country of Manufacture,ATTR-0125,country_of_manufacture,true,audit/agents/phase1_subagent_outputs/CAT-16.json#/attributes/24
+CAT-17,ATTR-17-001,0,Type,ATTR-0327,product_subtype,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/0
+CAT-17,ATTR-17-002,1,Age,ATTR-0467,cat_17_recommended_age_range,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/1
+CAT-17,ATTR-17-003,2,Size,ATTR-0218,size,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/2
+CAT-17,ATTR-17-004,3,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/3
+CAT-17,ATTR-17-005,4,Max Child Weight (kg),ATTR-0328,max_child_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/4
+CAT-17,ATTR-17-006,5,Child Height Range (cm),ATTR-0329,child_height_range_cm,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/5
+CAT-17,ATTR-17-007,6,Safety Standard / Certification,ATTR-0330,safety_certification,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/6
+CAT-17,ATTR-17-008,7,Harness Type,ATTR-0331,harness_type,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/7
+CAT-17,ATTR-17-009,8,ISOFIX / Mounting System,ATTR-0332,isofix_installation,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/8
+CAT-17,ATTR-17-010,9,Seat Orientation,ATTR-0333,car_seat_orientation,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/9
+CAT-17,ATTR-17-011,10,BPA & Phthalate Free,ATTR-0334,bpa_phthalate_free,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/10
+CAT-17,ATTR-17-012,11,Primary Material,ATTR-0468,cat_17_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/11
+CAT-17,ATTR-17-013,12,Bottle / Cup Capacity (ml),ATTR-0335,bottle_capacity_ml,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/12
+CAT-17,ATTR-17-014,13,Teat Flow Rate,ATTR-0336,teat_flow_rate,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/13
+CAT-17,ATTR-17-015,14,Bottle Slot Capacity,ATTR-0337,bottle_slots_capacity,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/14
+CAT-17,ATTR-17-016,15,Power Supply & Voltage,ATTR-0338,power_supply_voltage,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/15
+CAT-17,ATTR-17-017,16,Foldable,ATTR-0469,cat_17_is_foldable,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/16
+CAT-17,ATTR-17-018,17,Product Weight (kg),ATTR-0234,product_weight_kg,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/17
+CAT-17,ATTR-17-019,18,Dimensions (L x W x H cm),ATTR-0470,cat_17_dimensions_cm,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/18
+CAT-17,ATTR-17-020,19,Set Piece Count,ATTR-0471,cat_17_piece_count,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/19
+CAT-17,ATTR-17-021,20,Recline Positions,ATTR-0339,recline_positions,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/20
+CAT-17,ATTR-17-022,21,Adjustable Gate Width Range (cm),ATTR-0340,gate_width_range_cm,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/21
+CAT-17,ATTR-17-023,22,Monitor Connectivity,ATTR-0341,monitor_connectivity,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/22
+CAT-17,ATTR-17-024,23,Non-Consumable & Non-Medical Verification,ATTR-0342,non_consumable_verification,true,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/23
+CAT-17,ATTR-17-025,24,Gender,ATTR-0472,cat_17_target_gender,false,audit/agents/phase1_subagent_outputs/CAT-17.json#/attributes/24
+CAT-18,ATTR-18-0001,0,Field / Genre,ATTR-0343,book_field_genre,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/0
+CAT-18,ATTR-18-0002,1,Language,ATTR-0344,publication_language,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/1
+CAT-18,ATTR-18-0003,2,Author,ATTR-0345,book_author,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/2
+CAT-18,ATTR-18-0004,3,Size by Type,ATTR-0346,size_by_type,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/3
+CAT-18,ATTR-18-0005,4,ISBN-13 (ISO 2108),ATTR-0347,isbn_13,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/4
+CAT-18,ATTR-18-0006,5,Legacy ISBN-10,ATTR-0348,isbn_10_legacy,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/5
+CAT-18,ATTR-18-0007,6,Publisher,ATTR-0349,publisher_name,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/6
+CAT-18,ATTR-18-0008,7,Edition & Publication Year (GC / EC),ATTR-0350,edition_and_year,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/7
+CAT-18,ATTR-18-0009,8,Binding / Cover Type,ATTR-0351,binding_type,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/8
+CAT-18,ATTR-18-0010,9,Page / Sheet Count,ATTR-0352,page_or_sheet_count,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/9
+CAT-18,ATTR-18-0011,10,Grade / Academic Level,ATTR-0353,academic_grade_level,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/10
+CAT-18,ATTR-18-0012,11,Paper Weight (gsm),ATTR-0354,paper_weight_gsm,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/11
+CAT-18,ATTR-18-0013,12,Ruling / Page Layout,ATTR-0355,paper_ruling_type,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/12
+CAT-18,ATTR-18-0014,13,Ink / Lead / Item Color,ATTR-0356,ink_or_lead_color,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/13
+CAT-18,ATTR-18-0015,14,Tip / Point / Lead Size (mm),ATTR-0357,tip_or_lead_size_mm,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/14
+CAT-18,ATTR-18-0016,15,Graphite Hardness Grade,ATTR-0358,pencil_hardness_grade,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/15
+CAT-18,ATTR-18-0017,16,Pack / Box Quantity,ATTR-0359,pack_quantity,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/16
+CAT-18,ATTR-18-0018,17,Marker Ink Formula,ATTR-0360,marker_ink_type,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/17
+CAT-18,ATTR-18-0019,18,Binder Ring Count & Spine Width,ATTR-0361,binder_ring_or_spine_spec,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/18
+CAT-18,ATTR-18-0020,19,Compatible Staple Size,ATTR-0362,staple_pin_compatibility,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/19
+CAT-18,ATTR-18-0021,20,Max Sheet Capacity (80 gsm),ATTR-0363,sheet_capacity,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/20
+CAT-18,ATTR-18-0022,21,Calculator Type & Function Count,ATTR-0364,calculator_function_tier,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/21
+CAT-18,ATTR-18-0023,22,Power Source (Calculator),ATTR-0365,calculator_power_source,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/22
+CAT-18,ATTR-18-0024,23,Board Surface & Magnetic Support,ATTR-0366,board_surface_and_magnetic,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/23
+CAT-18,ATTR-18-0025,24,Body / Construction Material,ATTR-0367,stationery_body_material,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/24
+CAT-18,ATTR-18-0026,25,Calendar System (Diaries & Planners),ATTR-0368,calendar_system,true,audit/agents/phase1_subagent_outputs/CAT-18.json#/attributes/25
+CAT-19,ATTR-19-001,0,Tool Type,ATTR-0473,cat_19_tool_type,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/0
+CAT-19,ATTR-19-002,1,Primary Usage Area,ATTR-0474,primary_usage_area,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/1
+CAT-19,ATTR-19-003,2,Power Source,ATTR-0239,power_source,true,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/2
+CAT-19,ATTR-19-004,3,Rated Voltage & Frequency,ATTR-0475,rated_voltage_frequency,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/3
+CAT-19,ATTR-19-005,4,Plug Type,ATTR-0476,cat_19_plug_type,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/4
+CAT-19,ATTR-19-006,5,Rated Power (Wattage),ATTR-0477,rated_power_wattage,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/5
+CAT-19,ATTR-19-007,6,Cordless Runtime,ATTR-0478,cordless_runtime,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/6
+CAT-19,ATTR-19-008,7,Full Charge Time,ATTR-0479,full_charge_time,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/7
+CAT-19,ATTR-19-009,8,Wet/Dry & IPX Water Resistance,ATTR-0480,wet_dry_ipx_water_resistance,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/8
+CAT-19,ATTR-19-010,9,Cutting Length Range,ATTR-0481,cutting_length_range,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/9
+CAT-19,ATTR-19-011,10,Blade Material,ATTR-0482,blade_material,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/10
+CAT-19,ATTR-19-012,11,Included Guide Combs / Attachments Count,ATTR-0483,included_guide_combs_attachments_count,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/11
+CAT-19,ATTR-19-013,12,Shaver Head Mechanism,ATTR-0484,shaver_head_mechanism,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/12
+CAT-19,ATTR-19-014,13,Heating Plate / Barrel Material,ATTR-0485,heating_plate_barrel_material,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/13
+CAT-19,ATTR-19-015,14,Maximum Temperature,ATTR-0486,maximum_temperature,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/14
+CAT-19,ATTR-19-016,15,Ionic / Cool Shot Feature,ATTR-0487,ionic_cool_shot_feature,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/15
+CAT-19,ATTR-19-017,16,Brushing / Irrigation Technology,ATTR-0488,brushing_irrigation_technology,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/16
+CAT-19,ATTR-19-018,17,Water Tank Capacity,ATTR-0489,water_tank_capacity,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/17
+CAT-19,ATTR-19-019,18,Bristle Firmness,ATTR-0490,bristle_firmness,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/18
+CAT-19,ATTR-19-020,19,Maximum Weight Capacity,ATTR-0491,maximum_weight_capacity,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/19
+CAT-19,ATTR-19-021,20,Color,ATTR-0003,color,true,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/20
+CAT-19,ATTR-19-022,21,Body / Tool Material,ATTR-0492,body_tool_material,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/21
+CAT-19,ATTR-19-023,22,Pack Quantity,ATTR-0493,cat_19_pack_quantity,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/22
+CAT-19,ATTR-19-024,23,Compatible Head / Blade System,ATTR-0494,compatible_head_blade_system,false,audit/agents/phase1_subagent_outputs/CAT-19.json#/attributes/23
+CAT-20,ATTR-20-001,0,Occasion,ATTR-0369,occasion,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/0
+CAT-20,ATTR-20-002,1,Recipient,ATTR-0370,recipient,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/1
+CAT-20,ATTR-20-003,2,Type,ATTR-0371,gift_occasion_type,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/2
+CAT-20,ATTR-20-004,3,Color & Design Theme,ATTR-0372,color_and_theme,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/3
+CAT-20,ATTR-20-005,4,Primary Material,ATTR-0495,cat_20_primary_material,false,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/4
+CAT-20,ATTR-20-006,5,Dimensions (L×W×H cm),ATTR-0496,cat_20_dimensions_lwh_cm,false,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/5
+CAT-20,ATTR-20-007,6,Pack Quantity / Piece Count,ATTR-0497,cat_20_pack_quantity,false,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/6
+CAT-20,ATTR-20-008,7,Size Tier,ATTR-0373,size_tier,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/7
+CAT-20,ATTR-20-009,8,Paper Weight (gsm),ATTR-0354,paper_weight_gsm,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/8
+CAT-20,ATTR-20-010,9,Printed Message Language,ATTR-0374,printed_language,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/9
+CAT-20,ATTR-20-011,10,Envelope Included,ATTR-0375,envelope_included,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/10
+CAT-20,ATTR-20-012,11,Pre-Inscribed / Pre-Printed Text,ATTR-0376,pre_inscribed_message,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/11
+CAT-20,ATTR-20-013,12,Inflated Balloon Size (inch),ATTR-0377,balloon_inflated_size_inch,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/12
+CAT-20,ATTR-20-014,13,Inflation Method (Non-Pressurized Only),ATTR-0378,balloon_inflation_method,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/13
+CAT-20,ATTR-20-015,14,Food-Contact Safe,ATTR-0379,food_contact_safe,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/14
+CAT-20,ATTR-20-016,15,Guest Serving Count,ATTR-0380,guest_serving_count,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/15
+CAT-20,ATTR-20-017,16,Included Physical Components Manifest,ATTR-0381,included_components_manifest,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/16
+CAT-20,ATTR-20-018,17,No-Excluded-Items Compliance Verified,ATTR-0382,exclusion_compliance_verified,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/17
+CAT-20,ATTR-20-019,18,Ethiopian Cultural Origin / Craft Tradition,ATTR-0383,cultural_origin_region,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/18
+CAT-20,ATTR-20-020,19,Handmade / Artisan Crafted,ATTR-0384,handmade_craft_indicator,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/19
+CAT-20,ATTR-20-021,20,Choking Hazard & Minimum Age Warning,ATTR-0385,choking_and_age_warning,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/20
+CAT-20,ATTR-20-022,21,Gift-Ready Boxed Presentation,ATTR-0386,gift_ready_presentation,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/21
+CAT-20,ATTR-20-023,22,Reusable vs Disposable,ATTR-0387,reusable_or_disposable,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/22
+CAT-20,ATTR-20-024,23,Item Net Weight (g),ATTR-0388,item_net_weight_g,true,audit/agents/phase1_subagent_outputs/CAT-20.json#/attributes/23

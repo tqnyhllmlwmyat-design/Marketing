@@ -1,0 +1,1621 @@
+{
+  "department_id": "CAT-11",
+  "sources": [
+    {
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "version_or_date": "2021-09-21",
+      "evidence_summary": "Authoritative IDs and paths for Bedding (569), Bed Sheets (2314), Blankets (1985), Duvet Covers (2541), Mattress Protectors (4452), Tablecloths (4143), Table Runners (6325), Placemats (2547), Cloth Napkins (4203), Towels (4077), Rugs, and Curtains & Drapes.",
+      "confidence": "high"
+    },
+    {
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "version_or_date": "2026-02",
+      "evidence_summary": "Defines Home & Garden branches for Linens & Bedding, Rugs, Throw Pillows, Slipcovers, Window Treatments, and Window Treatment Accessories.",
+      "confidence": "high"
+    },
+    {
+      "title": "GS1 GPC Bricks Mapping to GDSN Context (Release 3.1.7)",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "version_or_date": "2018-10",
+      "evidence_summary": "Defines GS1 GPC Segment 75000000 (Household/Office Furniture/Furnishings), Family 75020000 (Fabric/Textile Furnishings), Class 75020100 (Household/Office Fabric/Textile Furnishings), and Fabric/Textile Towels.",
+      "confidence": "high"
+    },
+    {
+      "title": "Duvet & Bedding in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/53-duvets",
+      "version_or_date": "2026",
+      "evidence_summary": "Documents active Ethiopian bedding listings and local terms: ብርድ ልብስ (Blanket), ጋቢ (Gabi Comforter/Blanket), የኮንፈርት መክተቻ (Duvet Cover), Dire Dawa Blanket, Indian Blankets, 12kg heavy blankets, and brands IKEA, Adam Home, Truly Soft, Cotton House.",
+      "confidence": "high"
+    },
+    {
+      "title": "Carpets & Rugs in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/53-rugs",
+      "version_or_date": "2026",
+      "evidence_summary": "Documents 210+ Ethiopian rug/mat listings including Turkish Carpets, Super Absorbent Bath Mats, Doormats, Kitchen Rugs, Fluffy Sheepskin-Style Carpets, and local Amharic term ምንጣፍ.",
+      "confidence": "high"
+    },
+    {
+      "title": "Curtains in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/53-curtains",
+      "version_or_date": "2026",
+      "evidence_summary": "Documents 181+ Ethiopian curtain listings: Turkish curtains (የቱርክ መጋረጃ), double-layer curtains, waterproof shower curtains (180x180 cm / 180x200 cm), mosquito nets (አጎበር/ዛንዚራ), and highlights tailoring/installation services that must be excluded.",
+      "confidence": "high"
+    },
+    {
+      "title": "Towels in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/53-towels",
+      "version_or_date": "2026",
+      "evidence_summary": "Confirms active Ethiopian bath and home towel market (152+ listings on Jiji.com.et).",
+      "confidence": "high"
+    },
+    {
+      "title": "Cotton Sector Development in Ethiopia (Role of Cotton in Ethiopia's Apparel & Textile Industry)",
+      "publisher": "ResearchGate / Alemu Abate",
+      "url": "https://www.researchgate.net/profile/Alemu-Abate-3/publication/378699943_Cotton_Genetics_and_Breeding/links/66bcbeb88d00735592522a08/Cotton-Genetics-and-Breeding.pdf",
+      "version_or_date": "2024",
+      "evidence_summary": "Documents traditional Ethiopian handwoven cotton textiles including Gabi (thicker wrap/night blanket), Buluko (heavy blanket), and Tibeb borders, supporting the boundary between home bedding throws (CAT-11) and wearable Kemis/Netela (CAT-05).",
+      "confidence": "high"
+    },
+    {
+      "title": "Bedding Size Chart: Duvet, Sheet & Pillowcase Sizes in Inches and cm",
+      "publisher": "TAKEANAP",
+      "url": "https://takeanap.com/pages/bedding-size-chart",
+      "version_or_date": "2026",
+      "evidence_summary": "Provides metric/imperial cross-reference for fitted sheets (90x200, 120x200, 160x200, 180x200 cm), duvet covers (155x210, 210x220, 230x230 cm), and pillowcases (50x70 cm), confirming non-universal brand sizing requires explicit cm dimensions.",
+      "confidence": "high"
+    },
+    {
+      "title": "Extra Soft Cotton Blanket Multi-Purpose Bedspread 120 x 180 cm (Ethiopia)",
+      "publisher": "Ubuy Ethiopia",
+      "url": "https://www.ubuy.et/en/productde/IDLDU2RCO-extra-soft-cotton-blanket-four-seasons-multipurpose-bedspread-throw-for-bed-throw-sofa-throw-120-x-180-cm-sand-beige",
+      "version_or_date": "2026",
+      "evidence_summary": "Illustrates metric bed-width sizing guidance (90 cm, 120 cm, 150 cm beds; 20–30 cm mattress pocket depth) relevant to Ethiopian retail bedding.",
+      "confidence": "medium"
+    }
+  ],
+  "categories": [
+    {
+      "id": "CAT-11-C0001",
+      "canonical_key": "bedding_bed_linens",
+      "ar": "مفروشات السرير والبطانيات",
+      "am": "የአልጋ ልብሶች እና ብርድ ልብሶች",
+      "en": "Bedding & Bed Linens",
+      "am_status": "needs_native_review",
+      "definition_ar": "جميع المنسوجات المادية المستخدمة لفرش وتغطية الأسرّة والمراتب والوسائد في غرف النوم، بما في ذلك الألحفة والملايات وواقيات المراتب والبطانيات والغابي المنزلي.",
+      "inclusion_scope": "أطقم الألحفة والكونفرت، الملايات المسطحة والمطاطية، أغطية الألحفة والوسائد، وسائد النوم، واقيات المراتب، البطانيات الثقيلة والخفيفة، وأغطية السرير القطنية الإثيوبية (Gabi/Buluko للاستخدام المنزلي).",
+      "exclusion_scope": "المراتب وهياكل الأسرّة (CAT-10)، مفروشات أسرّة الرضّع وبطانيات التقميط (CAT-17)، ملاءات المستشفيات الطبية المعقمة (EX-10)، والغابي/النتيلا الملبوسة كأزياء تقليدية (CAT-05).",
+      "subcategories": [
+        {
+          "id": "CAT-11-S0001",
+          "canonical_key": "duvets_comforters_blankets",
+          "ar": "الألحفة والبطانيات والمفارش",
+          "am": "ኮንፈርተሮች እና ብርድ ልብሶች",
+          "en": "Duvets, Comforters & Blankets",
+          "am_status": "needs_native_review",
+          "definition_ar": "أغطية التدفئة المبطنة والبطانيات والألحفة ومفارش السرير.",
+          "inclusion_scope": "الألحفة المحشوة (Duvets/Comforters)، أطقم المفارش متعددة القطع، البطانيات الصوفية والقطنية والمايكروفايبر والبطانيات الثقيلة (مثل 6–12 كجم)، وأغطية Gabi/Buluko المنزلية.",
+          "exclusion_scope": "البطانيات الكهربائية المزودة بسلك تسخين (CAT-04)، وبطانيات الأطفال الرضع (CAT-17)."
+        },
+        {
+          "id": "CAT-11-S0002",
+          "canonical_key": "sheets_covers_protectors",
+          "ar": "الملايات وأغطية الألحفة وواقيات المراتب",
+          "am": "አንሶላዎች፣ የኮንፈርት መክተቻዎች እና የፍራሽ መከላከያዎች",
+          "en": "Bed Sheets, Duvet Covers & Mattress Protectors",
+          "am_status": "needs_native_review",
+          "definition_ar": "الملايات المطاطية والمسطحة وأغطية الألحفة (تلبيسات) وأغطية الوسائد وواقيات المراتب القابلة للغسل.",
+          "inclusion_scope": "ملايات السرير (90/120/150/180×190–200 سم)، أغطية الألحفة، أطقم أكياس المخدات، واقيات المراتب المقاومة للماء أو القطنية.",
+          "exclusion_scope": "المراتب نفسها واللبادات الإسفنجية السميكة الهيكلية (CAT-10)، وأغطية المراتب الطبية ذات الاستخدام الواحد (EX-10)."
+        },
+        {
+          "id": "CAT-11-S0003",
+          "canonical_key": "pillows_cushion_covers",
+          "ar": "وسائد النوم وأغطية الكوشات",
+          "am": "ትራሶች እና የትራስ ልብሶች",
+          "en": "Sleeping Pillows & Decorative Cushions",
+          "am_status": "needs_native_review",
+          "definition_ar": "وسائد النوم المحشوة وأغطية وسائد الزينة (الكوشات) والكنب والمجالس.",
+          "inclusion_scope": "وسائد النوم القطنية والمايكروفايبر والريش والميموري فوم، وسائد الزينة وأغطية الكوشات، وأغطية المجالس النسيجية.",
+          "exclusion_scope": "الوسائد الطبية العلاجية الموصوفة كأجهزة طبية (EX-10)، وهياكل الكنب والمجالس الخشبية/الإسفنجية (CAT-10)."
+        }
+      ]
+    },
+    {
+      "id": "CAT-11-C0002",
+      "canonical_key": "curtains_drapes_window_textiles",
+      "ar": "الستائر ومنسوجات النوافذ",
+      "am": "መጋረጃዎች",
+      "en": "Curtains, Drapes & Window Textiles",
+      "am_status": "needs_native_review",
+      "definition_ar": "الستائر القماشية الجاهزة للنوافذ والأبواب والحمامات، بما في ذلك ستائر التعتيم (Blackout) والشفافة (Sheer) وناموسيات الأسرّة النسيجية.",
+      "inclusion_scope": "ألواح الستائر القماشية الجاهزة (تعتيم، شفافة، مزدوجة الطبقة)، ستائر الدش/الحمام المقاومة للماء، وناموسيات السرير القماشية الجاهزة.",
+      "exclusion_scope": "مواسير وقضبان وحلقات الستائر المعدنية/الخشبية (CAT-12)، الستائر المعدنية/البلاستيكية الصلبة (Venetian/Aluminum Blinds إن كانت تجهيزات بناء)، وخدمات تفصيل وتركيب الستائر (EX-12)."
+    },
+    {
+      "id": "CAT-11-C0003",
+      "canonical_key": "carpets_rugs_mats",
+      "ar": "السجاد والمفروشات الأرضية",
+      "am": "ምንጣፎች",
+      "en": "Carpets, Rugs & Floor Mats",
+      "am_status": "needs_native_review",
+      "definition_ar": "السجاد المنزلي الجاهز والمشايات ومفارش المداخل والحمامات والمطابخ ذات الأبعاد المحددة مسبقًا.",
+      "inclusion_scope": "سجاد غرف المعيشة والنوم (التركي، المنسوج، الفرو/الشاجي)، مشايات الممرات، دواسات الحمام عالية الامتصاص، دواسات المداخل والمطابخ.",
+      "exclusion_scope": "دواسات أرضيات السيارات (CAT-14)، خدمات غسيل أو تركيب السجاد (EX-12)، وأشرطة اللصق الكيميائية/الصناعية المستقلة (EX-09)."
+    },
+    {
+      "id": "CAT-11-C0004",
+      "canonical_key": "bath_textiles",
+      "ar": "منسوجات الحمام والمناشف",
+      "am": "የመታጠቢያ ፎጣዎች እና ጨርቆች",
+      "en": "Bath Textiles",
+      "am_status": "needs_native_review",
+      "definition_ar": "المناشف وأرواب الاستحمام المادية المصنوعة من القطن أو المايكروفايبر أو الخيزران للاستخدام المنزلي.",
+      "inclusion_scope": "مناشف الاستحمام، مناشف اليد والوجه، أطقم المناشف، أرواب الاستحمام المنزلية (Bathrobes).",
+      "exclusion_scope": "دواسات الحمام الأرضية (CAT-11-C0003)، ستائر الدش (CAT-11-C0002)، أرواب النوم والبيجامات (CAT-05)، ومناشف الرضّع بغطاء رأس (CAT-17)."
+    },
+    {
+      "id": "CAT-11-C0005",
+      "canonical_key": "table_kitchen_linens",
+      "ar": "مفارش المائدة ومنسوجات المطبخ",
+      "am": "የጠረጴዛ እና የኩሽና ጨርቆች",
+      "en": "Table & Kitchen Linens",
+      "am_status": "needs_native_review",
+      "definition_ar": "المنسوجات القماشية القابلة لإعادة الاستخدام المخصصة لتزيين وحماية طاولات الطعام وأعمال الطهي في المطبخ.",
+      "inclusion_scope": "مفارش الطاولات، مشايات الطاولات (Table Runners)، مفارش الصحون القماشية، مناديل المائدة القماشية، فوط المطبخ، مرايل الطبخ، وقفازات الفرن القماشية العازلة للحرارة.",
+      "exclusion_scope": "أدوات الطبخ والأواني والصحون (CAT-12)، المناديل الورقية ذات الاستخدام الواحد (CAT-12)، وقفازات العمل الصناعية (CAT-13)، ومواد التنظيف الكيميائية (EX-06)."
+    }
+  ],
+  "product_types": [
+    {
+      "id": "PT-11-000001",
+      "parent_node_id": "CAT-11-S0001",
+      "canonical_key": "duvet_comforter_set",
+      "ar": "لحاف أو طقم مفرش سرير مبطن",
+      "am": "ኮንፈርተር / የአልጋ ልብስ ስብስብ",
+      "en": "Duvet, Comforter & Bedding Set",
+      "am_status": "needs_native_review",
+      "definition_ar": "لحاف محشو مفرد أو طقم مفرش سرير متكامل متعدد القطع (لحاف + ملاية + أكياس مخدات) بمقاس محدد للسرير.",
+      "positive_examples": [
+        "Cotton House 6-Piece King Comforter Set 220x240 cm",
+        "IKEA All-Season Microfiber Duvet Insert 200x200 cm",
+        "Luxury Turkish 7-Piece Bedding Set for 180x200 cm Bed"
+      ],
+      "negative_examples": [
+        "Empty duvet cover without filling (PT-11-000003)",
+        "Baby crib comforter set (CAT-17)"
+      ],
+      "separation_rationale": "يحتوي على حشوة داخلية ويتطلب سمات نوع الحشوة ودرجة الدفء وعدد القطع والمقاس الدقيق بالسنتيمتر.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "569 | Home & Garden > Linens & Bedding > Bedding (Quilts & Comforters)",
+          "match_type": "exact",
+          "rationale": "Maps to Google Bedding > Quilts & Comforters."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Linens & Bedding > Bedding",
+          "match_type": "broader",
+          "rationale": "Parent Bedding node in Shopify Taxonomy 2026-02."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/53-duvets",
+        "https://takeanap.com/pages/bedding-size-chart"
+      ]
+    },
+    {
+      "id": "PT-11-000002",
+      "parent_node_id": "CAT-11-S0002",
+      "canonical_key": "bed_sheet_set",
+      "ar": "ملاية سرير أو طقم ملايات",
+      "am": "አንሶላ / የአንሶላ ስብስብ",
+      "en": "Bed Sheet & Fitted Sheet Set",
+      "am_status": "needs_native_review",
+      "definition_ar": "ملاية سرير مسطحة أو مطاطية (Fitted) أو طقم ملايات مع أكياس وسائد مخصصة لمقاسات المراتب المنزلية.",
+      "positive_examples": [
+        "100% Cotton 4-Piece Fitted Sheet Set for 150x190 cm Bed (30 cm Pocket)",
+        "400-Thread-Count Egyptian Cotton King Flat & Fitted Sheet Set 180x200 cm"
+      ],
+      "negative_examples": [
+        "Waterproof mattress protector pad (PT-11-000005)",
+        "Disposable hospital exam bed sheet (EX-10)"
+      ],
+      "separation_rationale": "يعتمد على عدد الخيوط (Thread Count) وعمق جيب المرتبة (Pocket Depth cm) ومطابقة عرض وطول المرتبة الإثيوبية (90/120/150/180 سم).",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "2314 | Home & Garden > Linens & Bedding > Bedding > Bed Sheets",
+          "match_type": "exact",
+          "rationale": "Exact match to Google ID 2314."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://takeanap.com/pages/bedding-size-chart",
+        "https://www.ubuy.et/en/productde/IDLDU2RCO-extra-soft-cotton-blanket-four-seasons-multipurpose-bedspread-throw-for-bed-throw-sofa-throw-120-x-180-cm-sand-beige"
+      ]
+    },
+    {
+      "id": "PT-11-000003",
+      "parent_node_id": "CAT-11-S0002",
+      "canonical_key": "duvet_cover_pillowcase_set",
+      "ar": "غطاء لحاف (تلبيسة) وأكياس وسائد",
+      "am": "የኮንፈርት መክተቻ እና የትራስ ልብስ",
+      "en": "Duvet Cover & Pillowcase Set",
+      "am_status": "needs_native_review",
+      "definition_ar": "غلاف قماشي قابل للنزع والغسل (بسحاب أو أزرار) لتغطية حشوة اللحاف، يباع مفردًا أو مع أكياس وسائد متناسقة.",
+      "positive_examples": [
+        "Cotton Duvet Cover Set 210x220 cm + 2 Pillowcases (50x70 cm)",
+        "Zippered Microfiber Duvet Cover (የኮንፈርት መክተቻ) Queen Size"
+      ],
+      "negative_examples": [
+        "Filled comforter/duvet insert (PT-11-000001)",
+        "Decorative sofa cushion cover (PT-11-000008)"
+      ],
+      "separation_rationale": "منتج شائع جدًا في السوق الإثيوبي (የኮንፈርት መክተቻ) بدون حشوة داخلية؛ يرتبط بتوافق مباشر مع مقاس حشوة اللحاف ونوع الإغلاق.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "2541 | Home & Garden > Linens & Bedding > Bedding > Duvet Covers",
+          "match_type": "exact",
+          "rationale": "Exact match to Google ID 2541."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/53-duvets",
+        "https://takeanap.com/pages/bedding-size-chart"
+      ]
+    },
+    {
+      "id": "PT-11-000004",
+      "parent_node_id": "CAT-11-S0003",
+      "canonical_key": "sleeping_pillow",
+      "ar": "وسادة نوم (مخدة)",
+      "am": "የመኝታ ትራስ",
+      "en": "Sleeping Pillow",
+      "am_status": "needs_native_review",
+      "definition_ar": "وسادة مخصصة لدعم الرأس والرقبة أثناء النوم، محشوة بالمايكروفايبر أو القطن أو الريش أو الميموري فوم بمقاسات قياسية (مثل 50×70 سم).",
+      "positive_examples": [
+        "Hotel-Quality Microfiber Sleeping Pillow 50x70 cm (Set of 2)",
+        "Ergonomic Memory Foam Bed Pillow with Washable Cotton Cover"
+      ],
+      "negative_examples": [
+        "Decorative living room throw pillow cover (PT-11-000008)",
+        "Prescription orthopedic medical neck traction pillow (EX-10)"
+      ],
+      "separation_rationale": "يتطلب سمات نوع الحشوة ودرجة الصلابة (Soft/Medium/Firm) والوزن بالجرام ومقاس كيس الوسادة المتوافق.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Linens & Bedding > Bedding > Pillows",
+          "match_type": "exact",
+          "rationale": "Exact match to Google Bedding > Pillows."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://takeanap.com/pages/bedding-size-chart"
+      ]
+    },
+    {
+      "id": "PT-11-000005",
+      "parent_node_id": "CAT-11-S0002",
+      "canonical_key": "mattress_protector",
+      "ar": "واقي مرتبة",
+      "am": "የፍራሽ መከላከያ",
+      "en": "Mattress Protector & Pad",
+      "am_status": "needs_native_review",
+      "definition_ar": "غطاء واقٍ للمرتبة (مقاوم للماء أو مبطن بقطن مسامي) يحمي المرتبة من السوائل والغبار والعث ويُثبت بحواف مطاطية.",
+      "positive_examples": [
+        "Waterproof TPU-Backed Cotton Terry Mattress Protector 180x200 cm",
+        "Quilted Breathable Mattress Pad 120x190 cm"
+      ],
+      "negative_examples": [
+        "Foam or spring mattress (CAT-10)",
+        "Regular fitted bed sheet without protective barrier (PT-11-000002)"
+      ],
+      "separation_rationale": "يتميز بسمات مقاومة الماء والتهوية وعمق المرتبة المدعوم، ويمنع الخلط مع المراتب في CAT-10.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "4452 | Home & Garden > Linens & Bedding > Bedding > Mattress Protectors",
+          "match_type": "exact",
+          "rationale": "Exact match to Google ID 4452."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt"
+      ]
+    },
+    {
+      "id": "PT-11-000006",
+      "parent_node_id": "CAT-11-S0001",
+      "canonical_key": "blanket_throw",
+      "ar": "بطانية أو شال أريكة (ثرو)",
+      "am": "ብርድ ልብስ",
+      "en": "Blanket & Home Throw",
+      "am_status": "needs_native_review",
+      "definition_ar": "بطانية منزلية منسوجة أو وبرية (صوف، قطن، بوليستر، فلانيل، أو بطانيات ثقيلة) للاستخدام على السرير أو الأريكة.",
+      "positive_examples": [
+        "Dire Dawa Heavy Winter Blanket (የድሬዳዋ ብርድ ልብስ) 200x240 cm",
+        "Indian Double-Ply Fleece Blanket 6kg King Size",
+        "Cotton Waffle Sofa Throw Blanket 120x180 cm"
+      ],
+      "negative_examples": [
+        "Traditional Ethiopian handwoven Gabi/Buluko (PT-11-000007)",
+        "Baby receiving/swaddling blanket (CAT-17)"
+      ],
+      "separation_rationale": "من أكثر منتجات المفروشات طلبًا في المرتفعات الإثيوبية (مثل أديس أبابا)؛ يُقيّم بالوزن (كجم أو GSM) وعدد الطبقات والخامة.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "1985 | Home & Garden > Linens & Bedding > Bedding > Blankets",
+          "match_type": "exact",
+          "rationale": "Exact match to Google ID 1985."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/53-duvets",
+        "https://www.ubuy.et/en/productde/IDLDU2RCO-extra-soft-cotton-blanket-four-seasons-multipurpose-bedspread-throw-for-bed-throw-sofa-throw-120-x-180-cm-sand-beige"
+      ]
+    },
+    {
+      "id": "PT-11-000007",
+      "parent_node_id": "CAT-11-S0001",
+      "canonical_key": "ethiopian_gabi_home_throw",
+      "ar": "غابي أو بولوكو قطني إثيوبي للاستخدام المنزلي",
+      "am": "ጋቢ / ቡሉኮ (የቤት መሸፈኛ)",
+      "en": "Ethiopian Gabi & Buluko Home Blanket/Throw",
+      "am_status": "needs_native_review",
+      "definition_ar": "منسوجات قطنية إثيوبية تقليدية سميكة (غابي متعدد الطبقات أو بولوكو) مخصصة للاستخدام كبطانية سرير أو غطاء أريكة منزلي.",
+      "positive_examples": [
+        "4-Layer Handwoven Cotton Gabi Home Blanket (ጋቢ) 160x240 cm with Tibeb Border",
+        "Heavy Cotton Buluko Bed Blanket (ቡሉኮ)"
+      ],
+      "negative_examples": [
+        "Lightweight wearable Netela shawl or Kemis dress (CAT-05 Fashion)"
+      ],
+      "separation_rationale": "خصوصية محلية أساسية في السوق الإثيوبي رُصدت بكثافة في قوائم المفروشات المحلية؛ تُفصل عن الملابس التقليدية في CAT-05 بناءً على وظيفة الغطاء المنزلي والوزن والأبعاد.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "1985 | Home & Garden > Linens & Bedding > Bedding > Blankets",
+          "match_type": "broader",
+          "rationale": "Maps to Blankets (1985) as a culturally specific cotton blanket/throw."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/53-duvets",
+        "https://www.researchgate.net/profile/Alemu-Abate-3/publication/378699943_Cotton_Genetics_and_Breeding/links/66bcbeb88d00735592522a08/Cotton-Genetics-and-Breeding.pdf"
+      ]
+    },
+    {
+      "id": "PT-11-000008",
+      "parent_node_id": "CAT-11-S0003",
+      "canonical_key": "decorative_cushion_cover",
+      "ar": "وسادة زينة أو غطاء كوشة / مجلس",
+      "am": "የጌጥ ትራስ እና የሶፋ ትራስ ሽፋን",
+      "en": "Decorative Cushion, Throw Pillow & Majlis Cover",
+      "am_status": "needs_native_review",
+      "definition_ar": "وسائد الزينة وأغطية الكوشات المربعة/المستطيلة وأغطية المجالس والكنب القماشية الجاهزة.",
+      "positive_examples": [
+        "Velvet Decorative Cushion Cover 45x45 cm (Set of 4)",
+        "Turkish Majlis Floor Seating Fabric Cover Set (የቱርክ መጅልስ ሽፋን)"
+      ],
+      "negative_examples": [
+        "Bed sleeping pillow (PT-11-000004)",
+        "Complete wooden/foam sofa or majlis furniture set (CAT-10)"
+      ],
+      "separation_rationale": "مقاساتها ونمط استخدامها (40×40، 45×45، 50×50 سم وأغطية المجالس) تختلف عن وسائد النوم وتعتمد على الخامة الزخرفية ونوع السحاب.",
+      "external_mappings": [
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Throw Pillows / Slipcovers",
+          "match_type": "related",
+          "rationale": "Maps to Shopify Throw Pillows and Slipcovers leaves."
+        }
+      ],
+      "source_urls": [
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+        "https://jiji.com.et/53-curtains",
+        "https://jiji.com.et/53-duvets"
+      ]
+    },
+    {
+      "id": "PT-11-000009",
+      "parent_node_id": "CAT-11-C0002",
+      "canonical_key": "window_curtain_drape",
+      "ar": "ستارة نافذة قماشية جاهزة",
+      "am": "የመስኮት መጋረጃ",
+      "en": "Window Curtain & Drape Panel",
+      "am_status": "needs_native_review",
+      "definition_ar": "ألواح ستائر قماشية جاهزة بمقاسات قياسية للنوافذ والغرف (تعتيم، نصف تعتيم، شفافة/شيفون، أو طبقة مزدوجة) مع نظام تعليق جاهز.",
+      "positive_examples": [
+        "Blackout Thermal Curtain Panel 140x260 cm (Grommet / Eyelet)",
+        "Turkish Double-Layer Sheer & Velvet Curtain Set (2 Panels)",
+        "Romantic Bed Mosquito Net Canopy (አጎበር / ዛንዚራ) 180x200 cm"
+      ],
+      "negative_examples": [
+        "Curtain rods, rails, and wall brackets (CAT-12)",
+        "Custom on-site curtain tailoring and installation service (EX-12)"
+      ],
+      "separation_rationale": "تتطلب سمات العرض × الارتفاع (سم)، نسبة التعتيم (Blackout %)، ونوع رأس التعليق (حلقات/شريط/جيب قضيب) لضمان التوافق مع قضيب الستارة.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Window Treatments > Curtains & Drapes",
+          "match_type": "exact",
+          "rationale": "Direct match to Google Curtains & Drapes leaf."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Window Treatments",
+          "match_type": "broader",
+          "rationale": "Parent node in Shopify Standard Product Taxonomy 2026-02."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+        "https://jiji.com.et/53-curtains"
+      ]
+    },
+    {
+      "id": "PT-11-000010",
+      "parent_node_id": "CAT-11-C0002",
+      "canonical_key": "shower_curtain",
+      "ar": "ستارة حمام (دش) مقاومة للماء",
+      "am": "የሻወር ቤት መጋረጃ",
+      "en": "Waterproof Shower Curtain",
+      "am_status": "needs_native_review",
+      "definition_ar": "ستارة حمام مقاومة للماء والعفن بمقاسات قياسية (مثل 180×180 سم أو 180×200 سم) من البوليستر المعالج أو PEVA.",
+      "positive_examples": [
+        "Waterproof Linen-Look Shower Curtain 180x180 cm with Hooks",
+        "White Anti-Mildew PEVA Shower Curtain 180x200 cm"
+      ],
+      "negative_examples": [
+        "Living room blackout drapery (PT-11-000009)",
+        "Telescopic stainless steel shower curtain rod (CAT-12)"
+      ],
+      "separation_rationale": "مقاساتها ثابتة تقريبًا (180×180 / 180×200 سم) وتتطلب خاصية مقاومة الماء ومقاومة العفن بما يميزها عن ستائر النوافذ.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Bathroom Accessories > Shower Curtains",
+          "match_type": "exact",
+          "rationale": "Dedicated Shower Curtains leaf in Google Taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/53-curtains",
+        "https://jiji.com.et/53-curtains/white"
+      ]
+    },
+    {
+      "id": "PT-11-000011",
+      "parent_node_id": "CAT-11-C0003",
+      "canonical_key": "area_rug_carpet",
+      "ar": "سجادة غرفة أو مشاية ممر",
+      "am": "የክፍል ምንጣፍ",
+      "en": "Area Rug & Carpet",
+      "am_status": "needs_native_review",
+      "definition_ar": "سجاد أرضي منسوج آليًا أو يدويًا أو سجاد فرو/شاجي ومشايات ممرات لغرف المعيشة والنوم والمكاتب.",
+      "positive_examples": [
+        "Turkish Woven Living Room Carpet 200x300 cm",
+        "Fluffy Sheepskin-Style Shaggy Rug 160x230 cm",
+        "Hallway Runner Carpet 80x250 cm"
+      ],
+      "negative_examples": [
+        "Small absorbent bathroom floor mat (PT-11-000012)",
+        "Car interior floor mat (CAT-14)",
+        "Carpet double-sided adhesive tape sold standalone (EX-09)"
+      ],
+      "separation_rationale": "تتطلب سمات ارتفاع الوبرة (Pile Height)، الكثافة، الشكل (مستطيل/دائري/مشاية)، والوزن/الأبعاد الكبيرة للشحن.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Rugs",
+          "match_type": "exact",
+          "rationale": "Exact match to Google Rugs leaf."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Rugs",
+          "match_type": "exact",
+          "rationale": "Exact match in Shopify Taxonomy 2026-02."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+        "https://jiji.com.et/53-rugs"
+      ]
+    },
+    {
+      "id": "PT-11-000012",
+      "parent_node_id": "CAT-11-C0003",
+      "canonical_key": "bath_mat_doormat",
+      "ar": "دواسة حمام أو مدخل أو مطبخ",
+      "am": "የመታጠቢያ ቤት እና የበር ምንጣፍ",
+      "en": "Bath Mat, Kitchen Mat & Doormat",
+      "am_status": "needs_native_review",
+      "definition_ar": "مفارش أرضية صغيرة وظيفية عالية الامتصاص أو مانعة للانزلاق مخصصة للحمامات ومداخل الأبواب وأمام مجلى المطبخ.",
+      "positive_examples": [
+        "Super Absorbent Non-Slip Diatomite/Microfiber Bath Mat 40x60 cm",
+        "Anti-Fatigue Washable Kitchen Floor Mat Set (2 Pieces)",
+        "Heavy-Duty Coir & Rubber Entrance Doormat 45x75 cm"
+      ],
+      "negative_examples": [
+        "Large 200x300 cm living room area rug (PT-11-000011)"
+      ],
+      "separation_rationale": "حجم طلب مرتفع جدًا في إثيوبيا؛ تعتمد على خاصية منع الانزلاق وسرعة امتصاص الماء والغسل المتكرر.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Decor > Rugs (Bath Mats & Doormats)",
+          "match_type": "narrower",
+          "rationale": "Specialized functional floor mats under Rugs/Bath Accessories."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/53-rugs"
+      ]
+    },
+    {
+      "id": "PT-11-000013",
+      "parent_node_id": "CAT-11-C0004",
+      "canonical_key": "bath_hand_towel",
+      "ar": "منشفة استحمام أو يد أو طقم مناشف",
+      "am": "የመታጠቢያ እና የእጅ ፎጣ",
+      "en": "Bath Towel, Hand Towel & Towel Set",
+      "am_status": "needs_native_review",
+      "definition_ar": "مناشف تجفيف للاستحمام والوجه واليدين والشاطئ مصنوعة من القطن الممشط أو الخيزران أو المايكروفايبر، مقاسة بوزن القماش GSM.",
+      "positive_examples": [
+        "100% Cotton 600 GSM Bath Towel 70x140 cm",
+        "4-Piece Hotel Bath & Hand Towel Set (White)",
+        "Quick-Dry Microfiber Face & Hand Towel 35x75 cm"
+      ],
+      "negative_examples": [
+        "Kitchen dish drying cloth (PT-11-000016)",
+        "Hooded infant baby bath towel (CAT-17)"
+      ],
+      "separation_rationale": "تُقاس أساسًا بكثافة النسيج (GSM: 400–700+) ومقاسات المناشف القياسية (وجه/يد/استحمام/شاطئ).",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "4077 | Home & Garden > Linens & Bedding > Towels > Bath Towels & Washcloths",
+          "match_type": "exact",
+          "rationale": "Matches Google Towels (4077) > Bath Towels & Washcloths."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "75020100 | Household/Office Fabric/Textile Furnishings (Fabric/Textile Towels)",
+          "match_type": "exact",
+          "rationale": "Maps to GS1 Fabric/Textile Towels under Class 75020100."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+        "https://jiji.com.et/53-towels"
+      ]
+    },
+    {
+      "id": "PT-11-000014",
+      "parent_node_id": "CAT-11-C0004",
+      "canonical_key": "bathrobe",
+      "ar": "روب استحمام منزلي",
+      "am": "የመታጠቢያ ጋውን (ባዝሮብ)",
+      "en": "Bathrobe",
+      "am_status": "needs_native_review",
+      "definition_ar": "روب استحمام ممتص للماء من القطن التيري أو الوافل أو المايكروفايبر للاستخدام بعد الاستحمام.",
+      "positive_examples": [
+        "Unisex 100% Cotton Terry Bathrobe 450 GSM (Size L/XL)",
+        "Waffle-Weave Spa Bathrobe with Belt"
+      ],
+      "negative_examples": [
+        "Silk sleepwear robe / nightgown / pajamas (CAT-05 Fashion)"
+      ],
+      "separation_rationale": "يُعامل كمنسوج حمام ممتص للماء (يقاس بـ GSM مع مقاسات S/M/L/XL) ويُفصل عن ملابس النوم والأزياء في CAT-05.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "4077 | Home & Garden > Linens & Bedding > Towels",
+          "match_type": "related",
+          "rationale": "Grouped under Bath Textiles alongside towels in Mutaz taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/53-towels"
+      ]
+    },
+    {
+      "id": "PT-11-000015",
+      "parent_node_id": "CAT-11-C0005",
+      "canonical_key": "tablecloth_runner_placemat",
+      "ar": "مفرش طاولة أو مشاية مائدة أو مناديل قماشية",
+      "am": "የጠረጴዛ ልብስ እና ማስጌጫ",
+      "en": "Tablecloth, Table Runner & Cloth Placemat/Napkin",
+      "am_status": "needs_native_review",
+      "definition_ar": "مفارش طاولات الطعام والقهوة ومشايات المائدة ومفارش الصحون والمناديل القماشية القابلة للغسل.",
+      "positive_examples": [
+        "Stain-Resistant Jacquard Dining Tablecloth 150x220 cm (6–8 Seater)",
+        "Handwoven Ethiopian Cotton Table Runner 35x200 cm",
+        "Washable Linen Cloth Napkins Set of 6 (45x45 cm)"
+      ],
+      "negative_examples": [
+        "Disposable paper napkins (CAT-12)",
+        "Dining table furniture (CAT-10)"
+      ],
+      "separation_rationale": "ترتبط بأبعاد الطاولة وشكلها (مستطيلة/دائرية/مربعة) وعدد المقاعد ومقاومة البقع.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "4143 | Home & Garden > Linens & Bedding > Table Linens > Tablecloths (also 6325 Runners, 2547 Placemats, 4203 Cloth Napkins)",
+          "match_type": "exact",
+          "rationale": "Covers Google Table Linens sub-leaves 4143, 6325, 2547, and 4203."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt"
+      ]
+    },
+    {
+      "id": "PT-11-000016",
+      "parent_node_id": "CAT-11-C0005",
+      "canonical_key": "kitchen_linen_apron_mitt",
+      "ar": "فوط مطبخ ومريلة طبخ وقفازات فرن قماشية",
+      "am": "የኩሽና ፎጣ፣ አፕሮን እና የምድጃ ጓንት",
+      "en": "Kitchen Towel, Apron & Oven Mitt",
+      "am_status": "needs_native_review",
+      "definition_ar": "منسوجات المطبخ العملية القابلة للغسل: فوط تجفيف الأواني، مرايل الطبخ القماشية، قفازات الفرن ومساكات القدور القماشية العازلة للحرارة.",
+      "positive_examples": [
+        "100% Cotton Waffle Kitchen Dish Towels (Pack of 4)",
+        "Adjustable Canvas Cooking Apron with Front Pockets",
+        "Quilted Heat-Resistant Cotton Oven Mitts & Pot Holder Set"
+      ],
+      "negative_examples": [
+        "Stainless steel cookware or utensils (CAT-12)",
+        "Disposable paper kitchen roll (CAT-12)",
+        "Industrial welding/work gloves (CAT-13)"
+      ],
+      "separation_rationale": "تفصل منسوجات المطبخ القماشية (CAT-11) عن أواني وأدوات الطبخ الصلبة (CAT-12) بناءً على الطبيعة النسيجية.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Home & Garden > Linens & Bedding > Towels > Kitchen Towels (and Kitchen Linens Sets)",
+          "match_type": "related",
+          "rationale": "Maps to Google Kitchen Towels and Kitchen Linens Sets."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://www.scribd.com/document/624528434/taxonomy-with-ids-en-US"
+      ]
+    }
+  ],
+  "attributes": [
+    {
+      "canonical_key": "size",
+      "group": "sizing_dimensions",
+      "ar": "المقاس",
+      "am": "መጠን",
+      "en": "Size",
+      "definition_ar": "المقاس التجاري الموحد للمنتج (مقاسات الأسرّة مثل Single 90x190 / 120x190 / Queen 150x190 / King 180x200 سم، أو مقاسات السجاد والستائر والمناشف والأرواب).",
+      "data_type": "enum_reference",
+      "unit_key": "cm",
+      "allowed_unit_dimension": "length_area_standard_size",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all CAT-11 product types",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-CAT11-SIZES",
+      "example_values": ["Single (90x190 cm)", "Twin XL / Full (120x190 cm)", "Queen (150x190 / 160x200 cm)", "King (180x200 cm)", "200x300 cm", "140x260 cm", "70x140 cm", "L/XL"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT11-SIZE",
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "color",
+      "group": "appearance_variant",
+      "ar": "اللون",
+      "am": "ቀለም",
+      "en": "Color",
+      "definition_ar": "اللون الأساسي الموحد للمفروش أو المنسوج المنزلي القابل للاختيار عند الشراء.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all CAT-11 product types",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-GLOBAL-COLORS",
+      "example_values": ["White", "Beige", "Gray", "Navy Blue", "Cream", "Burgundy", "Multicolor"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT11-COLOR",
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "material",
+      "group": "materials",
+      "ar": "الخامة",
+      "am": "ቁሳቁስ / ጨርቅ",
+      "en": "Material",
+      "definition_ar": "الخامة النسيجية الأساسية للسطح الخارجي للمنتج.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "required",
+      "required_if": "required for all CAT-11 product types",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-GLOBAL-TEXTILE-MATERIALS",
+      "example_values": ["100% Cotton", "Ethiopian Handwoven Cotton", "Microfiber Polyester", "Cotton-Polyester Blend", "Linen", "Velvet", "Wool", "Bamboo Viscose", "Polypropylene", "PEVA"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT11-MATERIAL",
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "width_cm",
+      "group": "sizing_dimensions",
+      "ar": "العرض (سم)",
+      "am": "ስፋት (ሴ.ሜ)",
+      "en": "Width (cm)",
+      "definition_ar": "العرض الفعلي للمنتج بالسنتيمتر لضمان المطابقة الدقيقة دون الاعتماد على تسمية المقاس فقط.",
+      "data_type": "measurement",
+      "unit_key": "cm",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all sheets, duvets, curtains, rugs, mats, towels, and tablecloths",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": ["90 cm", "120 cm", "140 cm", "150 cm", "180 cm", "200 cm"],
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "tablecloth_runner_placemat"]
+    },
+    {
+      "canonical_key": "length_cm",
+      "group": "sizing_dimensions",
+      "ar": "الطول / الارتفاع (سم)",
+      "am": "ርዝመት (ሴ.ሜ)",
+      "en": "Length / Height (cm)",
+      "definition_ar": "الطول أو الارتفاع الفعلي للمنتج بالسنتيمتر (الارتفاع للستائر، والطول للملايات والسجاد والبطانيات).",
+      "data_type": "measurement",
+      "unit_key": "cm",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all sheets, duvets, curtains, rugs, mats, towels, and tablecloths",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": ["180 cm", "190 cm", "200 cm", "220 cm", "260 cm", "300 cm"],
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "tablecloth_runner_placemat"]
+    },
+    {
+      "canonical_key": "mattress_pocket_depth_cm",
+      "group": "sizing_dimensions",
+      "ar": "عمق جيب المرتبة (سم)",
+      "am": "የፍራሽ ጥልቀት (ሴ.ሜ)",
+      "en": "Mattress Pocket Depth (cm)",
+      "definition_ar": "أقصى ارتفاع/سماكة للمرتبة يناسبها مطاط الملاية أو واقي المرتبة بالسنتيمتر.",
+      "data_type": "measurement",
+      "unit_key": "cm",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for fitted bed_sheet_set and mattress_protector",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": ["20 cm", "25 cm", "30 cm", "35 cm"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["bed_sheet_set", "mattress_protector"]
+    },
+    {
+      "canonical_key": "thread_count",
+      "group": "fabric_quality",
+      "ar": "عدد الخيوط (Thread Count)",
+      "am": "የክር ብዛት (Thread Count)",
+      "en": "Thread Count (TC)",
+      "definition_ar": "عدد الخيوط الأفقية والعمودية في البوصة المربعة لقماش الملايات وأغطية الألحفة.",
+      "data_type": "integer",
+      "unit_key": "TC",
+      "allowed_unit_dimension": "count_per_area",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": null,
+      "example_values": [200, 300, 400, 600, 800],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["bed_sheet_set", "duvet_cover_pillowcase_set", "duvet_comforter_set"]
+    },
+    {
+      "canonical_key": "fabric_gsm",
+      "group": "fabric_quality",
+      "ar": "كثافة النسيج (GSM)",
+      "am": "የጨርቅ ክብደት (GSM)",
+      "en": "Fabric Weight (GSM)",
+      "definition_ar": "وزن القماش بالجرام لكل متر مربع (g/m²) لقياس السماكة والامتصاصية في المناشف والأرواب والبطانيات والألحفة والستائر.",
+      "data_type": "measurement",
+      "unit_key": "g/m2",
+      "allowed_unit_dimension": "areal_density",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": "recommended for bath_hand_towel, bathrobe, blanket_throw, and duvet_comforter_set",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-AREAL-DENSITY",
+      "example_values": ["250 g/m2", "400 g/m2", "500 g/m2", "600 g/m2", "700 g/m2"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["bath_hand_towel", "bathrobe", "blanket_throw", "ethiopian_gabi_home_throw", "duvet_comforter_set", "window_curtain_drape", "area_rug_carpet"]
+    },
+    {
+      "canonical_key": "piece_count",
+      "group": "packaging_set",
+      "ar": "عدد القطع في الطقم",
+      "am": "በስብስቡ ውስጥ ያሉ ክፍሎች ብዛት",
+      "en": "Piece Count",
+      "definition_ar": "العدد الإجمالي للقطع المادية المضمنة داخل العبوة أو الطقم.",
+      "data_type": "integer",
+      "unit_key": "pcs",
+      "allowed_unit_dimension": "count",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all sets and multi-packs",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-COUNT",
+      "example_values": [1, 2, 3, 4, 6, 7],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "decorative_cushion_cover", "window_curtain_drape", "bath_mat_doormat", "bath_hand_towel", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "filling_material",
+      "group": "materials",
+      "ar": "مادة الحشوة الداخلية",
+      "am": "የውስጥ ሙሌት ቁሳቁስ",
+      "en": "Filling Material",
+      "definition_ar": "المادة المستخدمة لحشو الألحفة والوسائد وواقيات المراتب المبطنة.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for duvet_comforter_set and sleeping_pillow",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-FILLING",
+      "example_values": ["Hollowfiber Polyester", "Microfiber Down Alternative", "Memory Foam", "Cotton Batting", "Duck/Goose Feather & Down"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "sleeping_pillow", "mattress_protector", "decorative_cushion_cover"]
+    },
+    {
+      "canonical_key": "fiber_composition_detail",
+      "group": "materials",
+      "ar": "نسبة تركيب الألياف",
+      "am": "የጨርቅ ቅንብር መቶኛ",
+      "en": "Fiber Composition (%)",
+      "definition_ar": "التفصيل المئوي الدقيق لمكونات النسيج (مثل 80% قطن / 20% بوليستر).",
+      "data_type": "string",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "free_validated",
+      "dictionary_ref": null,
+      "example_values": ["100% Cotton", "80% Cotton / 20% Polyester", "100% Polypropylene", "100% Microfiber Polyester"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "blanket_throw", "ethiopian_gabi_home_throw", "window_curtain_drape", "area_rug_carpet", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "weave_construction",
+      "group": "fabric_quality",
+      "ar": "نوع النسج",
+      "am": "የሽመና አይነት",
+      "en": "Weave / Construction Type",
+      "definition_ar": "طريقة نسج أو صناعة القماش (بيركال، ساتان، وافل، تيري، جاكار، أو نسج يدوي إثيوبي).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-WEAVE",
+      "example_values": ["Percale", "Sateen", "Terry", "Waffle", "Jacquard", "Handwoven (Shemma)", "Machine Woven", "Tufted / Shaggy"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["bed_sheet_set", "duvet_cover_pillowcase_set", "blanket_throw", "ethiopian_gabi_home_throw", "area_rug_carpet", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat"]
+    },
+    {
+      "canonical_key": "curtain_light_filtering",
+      "group": "functional_performance",
+      "ar": "درجة حجب الضوء (التعتيم)",
+      "am": "የብርሃን መከላከያ ደረጃ",
+      "en": "Light Filtering / Blackout Level",
+      "definition_ar": "مستوى حجب ضوء الشمس في ستائر النوافذ (تعتيم كامل، نصف تعتيم، شفاف).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for window_curtain_drape",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT11-LIGHT-FILTER",
+      "example_values": ["Blackout (90–100%)", "Room Darkening (70–85%)", "Light Filtering", "Sheer / Transparent"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["window_curtain_drape"]
+    },
+    {
+      "canonical_key": "curtain_header_style",
+      "group": "compatibility",
+      "ar": "طريقة تعليق الستارة",
+      "am": "የመጋረጃ መስቀያ አይነት",
+      "en": "Curtain Header / Hanging Style",
+      "definition_ar": "تصميم الجزء العلوي من الستارة لضمان التوافق مع قضيب أو مجرى الستارة المثبت لدى المشتري.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for window_curtain_drape and shower_curtain",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-CURTAIN-HEADER",
+      "example_values": ["Grommet / Eyelet Rings", "Rod Pocket", "Pencil Pleat Tape (Track Hooks)", "Tab Top", "Shower Hook Holes"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["window_curtain_drape", "shower_curtain"]
+    },
+    {
+      "canonical_key": "rug_pile_height",
+      "group": "fabric_quality",
+      "ar": "ارتفاع وبرة السجادة",
+      "am": "የምንጣፍ ፀጉር ቁመት",
+      "en": "Rug Pile Height",
+      "definition_ar": "تصنيف أو ارتفاع وبرة السجادة بالمليمتر (مسطح، منخفض، متوسط، مرتفع/شاجي).",
+      "data_type": "enum_reference",
+      "unit_key": "mm",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": "recommended for area_rug_carpet",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-PILE-HEIGHT",
+      "example_values": ["Flatweave (<5 mm)", "Low Pile (5–10 mm)", "Medium Pile (10–20 mm)", "High Pile / Shaggy (>25 mm)"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["area_rug_carpet", "bath_mat_doormat"]
+    },
+    {
+      "canonical_key": "anti_slip_backing",
+      "group": "functional_performance",
+      "ar": "قاعدة مانعة للانزلاق",
+      "am": "የማያንሸራትት የታችኛው ክፍል",
+      "en": "Anti-Slip Backing",
+      "definition_ar": "يوضح وجود طبقة مطاطية أو سيليكونية مانعة للانزلاق أسفل السجادة أو الدواسة.",
+      "data_type": "boolean",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for bath_mat_doormat; optional for area_rug_carpet",
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [true, false],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["bath_mat_doormat", "area_rug_carpet"]
+    },
+    {
+      "canonical_key": "waterproof_resistant",
+      "group": "functional_performance",
+      "ar": "مقاوم للماء / السوائل",
+      "am": "ውሃ የማያሳልፍ",
+      "en": "Waterproof / Water-Resistant",
+      "definition_ar": "يحدد ما إذا كان المنتج مزودًا بغشاء مقاوم للماء أو معالجًا لطرد السوائل والبقع.",
+      "data_type": "boolean",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for mattress_protector and shower_curtain",
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [true, false],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["mattress_protector", "shower_curtain", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "pillow_firmness",
+      "group": "functional_performance",
+      "ar": "درجة صلابة الوسادة",
+      "am": "የትራስ ጥንካሬ",
+      "en": "Pillow Firmness Level",
+      "definition_ar": "مستوى الدعم والمرونة لوسادة النوم.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT11-FIRMNESS",
+      "example_values": ["Soft", "Medium", "Firm"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["sleeping_pillow"]
+    },
+    {
+      "canonical_key": "closure_type",
+      "group": "construction",
+      "ar": "نوع الإغلاق",
+      "am": "የመዝጊያ አይነት",
+      "en": "Closure Type",
+      "definition_ar": "آلية إغلاق أغطية الألحفة والوسائد والكوشات.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-CLOSURE",
+      "example_values": ["Hidden Zipper", "Button Closure", "Envelope Fold", "Elastic Fitted Skirt"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_cover_pillowcase_set", "decorative_cushion_cover", "bed_sheet_set", "mattress_protector"]
+    },
+    {
+      "canonical_key": "pattern_style",
+      "group": "appearance_variant",
+      "ar": "النقش والتصميم",
+      "am": "ዲዛይን / ቅርጽ",
+      "en": "Pattern / Design",
+      "definition_ar": "النمط البصري للقماش (سادة، مخطط، هندسي، زهري، أو حاشية طيبيب إثيوبية).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-GLOBAL-PATTERNS",
+      "example_values": ["Solid / Plain", "Striped", "Geometric", "Floral", "Traditional Tibeb Border", "3D Printed"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "tablecloth_runner_placemat"]
+    },
+    {
+      "canonical_key": "shape",
+      "group": "sizing_dimensions",
+      "ar": "الشكل الهندسي",
+      "am": "ቅርጽ",
+      "en": "Shape",
+      "definition_ar": "الشكل الخارجي للسجاد ومفارش الطاولات والوسائد الزخرفية.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for area_rug_carpet and tablecloth_runner_placemat",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-GLOBAL-SHAPES",
+      "example_values": ["Rectangular", "Round", "Square", "Oval", "Runner"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["area_rug_carpet", "bath_mat_doormat", "tablecloth_runner_placemat", "decorative_cushion_cover"]
+    },
+    {
+      "canonical_key": "product_weight_kg",
+      "group": "dimensions_physical",
+      "ar": "وزن المنتج (كجم)",
+      "am": "የምርት ክብደት (ኪ.ግ)",
+      "en": "Product Weight (kg)",
+      "definition_ar": "الوزن الصافي للمنتج بالكيلوجرام (مهم جدًا للبطانيات الثقيلة في السوق الإثيوبي وحساب تكلفة الشحن للسجاد).",
+      "data_type": "measurement",
+      "unit_key": "kg",
+      "allowed_unit_dimension": "mass",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": "recommended for heavy blanket_throw and area_rug_carpet",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-MASS",
+      "example_values": ["2.5 kg", "4.0 kg", "6.0 kg", "12.0 kg"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["blanket_throw", "ethiopian_gabi_home_throw", "duvet_comforter_set", "area_rug_carpet"]
+    },
+    {
+      "canonical_key": "care_instructions",
+      "group": "care_maintenance",
+      "ar": "تعليمات الغسيل والعناية",
+      "am": "የማጠቢያ እና የእንክብካቤ መመሪያ",
+      "en": "Care & Washing Instructions",
+      "definition_ar": "إرشادات العناية القياسية لمنع الانكماش أو تلف النسيج.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT11-CARE",
+      "example_values": ["Machine Wash Cold (30°C)", "Hand Wash Only", "Dry Clean Only", "Do Not Bleach", "Tumble Dry Low", "Spot Clean Only"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "sleeping_pillow", "mattress_protector", "blanket_throw", "ethiopian_gabi_home_throw", "decorative_cushion_cover", "window_curtain_drape", "shower_curtain", "area_rug_carpet", "bath_mat_doormat", "bath_hand_towel", "bathrobe", "tablecloth_runner_placemat", "kitchen_linen_apron_mitt"]
+    },
+    {
+      "canonical_key": "country_of_origin",
+      "group": "origin_commercial",
+      "ar": "بلد الصنع",
+      "am": "የተመረተበት ሀገር",
+      "en": "Country of Origin",
+      "definition_ar": "بلد التصنيع الفعلي للمنسوج (إثيوبيا، تركيا، الهند، الصين، مصر) نظرًا لأهميته العالية لدى المستهلك الإثيوبي.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-GLOBAL-COUNTRIES",
+      "example_values": ["Ethiopia", "Turkey", "India", "China", "Egypt", "Pakistan"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["duvet_comforter_set", "bed_sheet_set", "duvet_cover_pillowcase_set", "blanket_throw", "ethiopian_gabi_home_throw", "window_curtain_drape", "area_rug_carpet", "bath_hand_towel", "tablecloth_runner_placemat"]
+    }
+  ],
+  "variant_rules": {
+    "purchasable_axes": [
+      "size (bed size / cm dimensions / apparel size for bathrobes)",
+      "color (commercial color)",
+      "piece_count (e.g. 2-pack vs 4-pack towels or cushion covers)",
+      "product_weight_kg (for heavy winter blankets sold in distinct weight tiers like 4kg vs 6kg vs 12kg)",
+      "pillow_firmness (Soft vs Medium vs Firm for identical sleeping pillow model)"
+    ],
+    "non_variant_specs": [
+      "material",
+      "thread_count",
+      "fabric_gsm",
+      "weave_construction",
+      "curtain_light_filtering",
+      "curtain_header_style",
+      "care_instructions",
+      "country_of_origin",
+      "merchant_price / stock_quantity / condition (Offer layer only)"
+    ],
+    "model_vs_variant_rule": "Different textile construction, weave, material family, or blackout rating MUST be separate Master Products (e.g., 100% Cotton Percale Sheet Set vs Microfiber Sheet Set; Sheer Curtain vs Blackout Curtain). Identical design/material offered in different bed sizes (90x190, 120x190, 150x190, 180x200 cm), colors, or pack counts are Variants under the same Master Product.",
+    "invalid_combination_prevention": "Only create explicitly stocked Size × Color × Piece Count combinations. Never cross-match filters across different Variants (e.g., a sheet set with White King and Beige Queen must NOT match White + Queen)."
+  },
+  "naming_rules": [
+    {
+      "product_type_group": "Bedding & Blankets (PT-11-000001..PT-11-000007)",
+      "pattern": "[Brand or Origin/Style] [Product Type] [Material] [Thread Count / GSM / Weight if key] - [Size + cm] - [Piece Count if set] - [Color]",
+      "example_ar": "طقم ملايات سرير قطن 100% (4 قطع) - مقاس 150×190 سم (كوين) - أبيض",
+      "example_en": "100% Cotton 4-Piece Bed Sheet Set - Queen (150x190 cm) - White",
+      "rules": [
+        "Always pair Western size labels (Twin/Queen/King) with explicit cm dimensions matching Ethiopian beds (90x190, 120x190, 150x190, 180x200 cm) to prevent returns.",
+        "Preserve authentic local terms like Gabi (ጋቢ) and Buluko (ቡሉኮ) in bilingual titles without misleadingly translating them as generic synthetic blankets.",
+        "Do not embed merchant name, price, or 'Free Delivery' inside the central Master Product title."
+      ]
+    },
+    {
+      "product_type_group": "Curtains & Carpets (PT-11-000009..PT-11-000012)",
+      "pattern": "[Brand/Origin] [Function/Style] [Product Type] [Material] - [Width x Length cm] - [Header/Feature] - [Color]",
+      "example_ar": "ستارة تعتيم تركية جاهزة (قطعتان) - 140×260 سم - حلقات معدنية - رمادي",
+      "example_en": "Turkish Blackout Ready-Made Curtain Set (2 Panels) - 140x260 cm - Eyelet - Gray",
+      "rules": [
+        "Specify exact Width × Length in cm and whether price/unit is per single panel or pair (2 panels)."
+      ]
+    },
+    {
+      "product_type_group": "Bath, Table & Kitchen Linens (PT-11-000013..PT-11-000016)",
+      "pattern": "[Brand] [Material] [GSM if towel/robe] [Product Type] - [Size / Dimensions] - [Piece Count] - [Color]",
+      "example_ar": "طقم مناشف استحمام قطن 600 GSM (4 قطع) - 70×140 سم - بيج",
+      "example_en": "100% Cotton 600 GSM Bath Towel Set (4 Pieces) - 70x140 cm - Beige",
+      "rules": [
+        "State GSM on bath towels and bathrobes when provided by the manufacturer; never fabricate GSM."
+      ]
+    }
+  ],
+  "brands_observed": [
+    {
+      "brand": "IKEA",
+      "manufacturer_if_known": "Inter IKEA Systems B.V.",
+      "sub_brands_or_aliases": ["إيكيا"],
+      "ethiopia_market_note": "Observed on Jiji Ethiopia across duvets, pillow covers, and home textiles."
+    },
+    {
+      "brand": "Adam Home",
+      "manufacturer_if_known": null,
+      "sub_brands_or_aliases": [],
+      "ethiopia_market_note": "Frequently listed across Jiji Ethiopia duvets, curtains, and carpets/rugs."
+    },
+    {
+      "brand": "Cotton House",
+      "manufacturer_if_known": null,
+      "sub_brands_or_aliases": [],
+      "ethiopia_market_note": "Observed bedding and duvet brand in Ethiopian retail listings."
+    },
+    {
+      "brand": "Truly Soft",
+      "manufacturer_if_known": null,
+      "sub_brands_or_aliases": [],
+      "ethiopia_market_note": "Observed microfiber duvet and comforter brand on Jiji Ethiopia."
+    },
+    {
+      "brand": "Dire Dawa Textile / Local Ethiopian Artisans",
+      "manufacturer_if_known": "Regional Ethiopian Textile Mills & Handloom Cooperatives",
+      "sub_brands_or_aliases": ["የድሬዳዋ ብርድ ልብስ", "Shemma / Handwoven Ethiopia"],
+      "ethiopia_market_note": "Strong local preference for Dire Dawa blankets and traditional handwoven cotton Gabi/Buluko home throws; unbranded artisan items must be supported cleanly."
+    }
+  ],
+  "tags": [
+    {
+      "canonical_key": "ethiopian_handwoven",
+      "ar": "منسوج يدويًا في إثيوبيا",
+      "am": "በእጅ የተሸመነ (ኢትዮጵያ)",
+      "en": "Ethiopian Handwoven",
+      "assignment_rule": "Assign when weave_construction == 'Handwoven (Shemma)' and country_of_origin == 'Ethiopia'."
+    },
+    {
+      "canonical_key": "blackout_curtain",
+      "ar": "تعتيم كامل (Blackout)",
+      "am": "ሙሉ ብርሃን ከልካይ (Blackout)",
+      "en": "Blackout",
+      "assignment_rule": "Auto-assign on window_curtain_drape when curtain_light_filtering == 'Blackout (90–100%)'."
+    },
+    {
+      "canonical_key": "waterproof_protection",
+      "ar": "مقاوم للماء",
+      "am": "ውሃ የማያሳልፍ",
+      "en": "Waterproof",
+      "assignment_rule": "Auto-assign when waterproof_resistant == true."
+    },
+    {
+      "canonical_key": "heavy_winter_warmth",
+      "ar": "دفء شتوي ثقيل",
+      "am": "ወፍራም የክረምት ብርድ ልብስ",
+      "en": "Heavy Winter Warmth",
+      "assignment_rule": "Auto-assign on blanket_throw / duvet_comforter_set when product_weight_kg >= 4.0 kg or fabric_gsm >= 500 g/m2."
+    },
+    {
+      "canonical_key": "turkish_home_textiles",
+      "ar": "منسوجات تركية",
+      "am": "የቱርክ ምርት",
+      "en": "Turkish Textiles",
+      "assignment_rule": "Auto-assign when country_of_origin == 'Turkey' (high-demand discovery cue in Ethiopia for carpets, curtains, and bedding)."
+    }
+  ],
+  "collections": [
+    {
+      "canonical_key": "addis_highland_winter_bedding",
+      "ar": "مفروشات وبطانيات الشتاء",
+      "am": "የክረምት ብርድ ልብሶች እና ኮንፈርተሮች",
+      "en": "Warm Winter Bedding & Heavy Blankets",
+      "mode": "automatic",
+      "rule_expression": "department_id == 'CAT-11' AND product_type IN ('PT-11-000001', 'PT-11-000006', 'PT-11-000007') AND tag == 'heavy_winter_warmth'"
+    },
+    {
+      "canonical_key": "ethiopian_traditional_home_textiles",
+      "ar": "المنسوجات المنزلية الإثيوبية التراثية",
+      "am": "ባህላዊ የኢትዮጵያ የቤት ጨርቆች",
+      "en": "Traditional Ethiopian Home Textiles",
+      "mode": "automatic",
+      "rule_expression": "department_id == 'CAT-11' AND (product_type == 'PT-11-000007' OR tag == 'ethiopian_handwoven')"
+    },
+    {
+      "canonical_key": "hotel_and_guest_bath_essentials",
+      "ar": "أساسيات الحمام الفندقية",
+      "am": "የሆቴል ደረጃ የመታጠቢያ ፎጣዎች",
+      "en": "Hotel-Quality Bath & Towel Essentials",
+      "mode": "automatic",
+      "rule_expression": "category_id == 'CAT-11-C0004' AND material INCLUDES '100% Cotton' AND fabric_gsm >= 500"
+    },
+    {
+      "canonical_key": "living_room_curtains_and_rugs",
+      "ar": "تنسيق غرف المعيشة: ستائر وسجاد",
+      "am": "የሳሎን መጋረጃዎች እና ምንጣፎች",
+      "en": "Living Room Curtains & Carpets",
+      "mode": "manual",
+      "rule_expression": "Curated seasonal showcase from CAT-11-C0002 and CAT-11-C0003."
+    }
+  ],
+  "keywords_and_synonyms": {
+    "keywords": [
+      {
+        "term_ar": "مفرش سرير",
+        "term_am": "የአልጋ ልብስ",
+        "term_en": "bedding set",
+        "scope_id": "CAT-11-C0001"
+      },
+      {
+        "term_ar": "بطانية",
+        "term_am": "ብርድ ልብስ",
+        "term_en": "blanket",
+        "scope_id": "PT-11-000006"
+      },
+      {
+        "term_ar": "غابي",
+        "term_am": "ጋቢ",
+        "term_en": "gabi blanket",
+        "scope_id": "PT-11-000007"
+      },
+      {
+        "term_ar": "تلبيسة لحاف",
+        "term_am": "የኮንፈርት መክተቻ",
+        "term_en": "duvet cover",
+        "scope_id": "PT-11-000003"
+      },
+      {
+        "term_ar": "ملاية سرير",
+        "term_am": "አንሶላ",
+        "term_en": "bed sheet",
+        "scope_id": "PT-11-000002"
+      },
+      {
+        "term_ar": "ستارة",
+        "term_am": "መጋረጃ",
+        "term_en": "curtain",
+        "scope_id": "CAT-11-C0002"
+      },
+      {
+        "term_ar": "سجادة",
+        "term_am": "ምንጣፍ",
+        "term_en": "carpet rug",
+        "scope_id": "CAT-11-C0003"
+      },
+      {
+        "term_ar": "منشفة",
+        "term_am": "ፎጣ",
+        "term_en": "towel",
+        "scope_id": "CAT-11-C0004"
+      }
+    ],
+    "synonyms": [
+      {
+        "canonical_term": "duvet_comforter_set",
+        "variants_ar": ["لحاف", "كوفرتة", "كونفرت", "مفرش سرير مبطن", "دوفية"],
+        "variants_am": ["ኮንፈርተር", "ዱቬት", "የአልጋ ልብስ"],
+        "variants_en": ["duvet", "comforter", "quilt", "bedding set"],
+        "context_scope": "CAT-11-S0001"
+      },
+      {
+        "canonical_term": "bed_sheet_set",
+        "variants_ar": ["ملاية", "شرشف سرير", "ملاءة مطاطية", "فرشة سرير"],
+        "variants_am": ["አንሶላ", "የፍራሽ ልብስ"],
+        "variants_en": ["bed sheet", "fitted sheet", "flat sheet", "bed linen"],
+        "context_scope": "CAT-11-S0002"
+      },
+      {
+        "canonical_term": "window_curtain_drape",
+        "variants_ar": ["ستارة", "برداية", "ستائر نوافذ", "شيفون وبلاك أوت"],
+        "variants_am": ["መጋረጃ", "የመስኮት መጋረጃ"],
+        "variants_en": ["curtain", "drape", "window panel", "blackout curtain"],
+        "context_scope": "CAT-11-C0002"
+      },
+      {
+        "canonical_term": "area_rug_carpet",
+        "variants_ar": ["سجادة", "زولية", "موكيت مقصوص", "بساط"],
+        "variants_am": ["ምንጣፍ", "ካርፔት"],
+        "variants_en": ["carpet", "area rug", "floor rug", "runner rug"],
+        "context_scope": "CAT-11-C0003"
+      },
+      {
+        "canonical_term": "bath_hand_towel",
+        "variants_ar": ["منشفة", "فوطة استحمام", "بشكير"],
+        "variants_am": ["ፎጣ", "የመታጠቢያ ፎጣ"],
+        "variants_en": ["bath towel", "hand towel", "washcloth", "bath sheet"],
+        "context_scope": "CAT-11-C0004"
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "relation_type": "bed_mattress_fitment",
+      "source_pt": "PT-11-000002 (bed_sheet_set) / PT-11-000005 (mattress_protector)",
+      "target_pt": "CAT-10 Mattress (90x190 / 120x190 / 150x190 / 180x200 cm)",
+      "matching_fields": ["width_cm", "length_cm", "mattress_pocket_depth_cm"],
+      "unknown_handling": "If cm dimensions or pocket depth are missing, mark fitment as 'unknown' and prompt buyer to verify mattress height before ordering."
+    },
+    {
+      "relation_type": "duvet_insert_to_cover_fitment",
+      "source_pt": "PT-11-000003 (duvet_cover_pillowcase_set)",
+      "target_pt": "PT-11-000001 (duvet_comforter_set) / PT-11-000004 (sleeping_pillow)",
+      "matching_fields": ["width_cm", "length_cm"],
+      "unknown_handling": "Require cm match within +/-5 cm tolerance; never match solely by 'Queen'/'King' label because US/EU/Turkish dimensions vary."
+    },
+    {
+      "relation_type": "curtain_to_rod_hardware_fitment",
+      "source_pt": "PT-11-000009 (window_curtain_drape)",
+      "target_pt": "CAT-12 Curtain Rod / Track Rail",
+      "matching_fields": ["curtain_header_style", "width_cm", "length_cm"],
+      "unknown_handling": "If curtain_header_style is unstated, mark hardware compatibility as 'unknown'."
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "topic": "Exclusion of Chemical Laundry Detergents & Fabric Softeners",
+      "regulation_or_authority": "Mutaz Marketplace Launch Scope — Excluded Group EX-06 (Chemical Cleaning Agents)",
+      "affected_pts": ["ALL_CAT-11"],
+      "handling_rule": "Hard-block laundry detergents, bleach, stain-remover sprays, and fabric softeners even if bundled with bedding or towels.",
+      "status": "strict_hard_block"
+    },
+    {
+      "topic": "Exclusion of Medical / Hospital Linens & Orthopedic Medical Devices",
+      "regulation_or_authority": "Mutaz Marketplace Launch Scope — Excluded Group EX-10 (Medical Supplies)",
+      "affected_pts": ["PT-11-000002", "PT-11-000004", "PT-11-000005"],
+      "handling_rule": "Block sterile surgical drapes, disposable hospital underpads/exam sheets, and prescription medical-grade orthopedic pillows.",
+      "status": "strict_hard_block"
+    },
+    {
+      "topic": "Exclusion of Tailoring, Sewing & Curtain Installation Services",
+      "regulation_or_authority": "Mutaz Marketplace Launch Scope — Excluded Group EX-12 (Services & Subscriptions)",
+      "affected_pts": ["PT-11-000009", "PT-11-000011"],
+      "handling_rule": "Only finished physical ready-made curtains and rugs with defined dimensions are permitted. Block custom on-site curtain tailoring/installation services (e.g., 'የመጋረጃ ስራዎች') and carpet cleaning services.",
+      "status": "strict_hard_block"
+    },
+    {
+      "topic": "Textile Labeling & Flammability / Fiber Transparency",
+      "regulation_or_authority": "Mutaz Marketplace Consumer Quality Policy",
+      "affected_pts": ["ALL_CAT-11"],
+      "handling_rule": "Require truthful material and fiber composition disclosure (never label 100% polyester microfiber as '100% Cotton') and clear washing care instructions.",
+      "status": "mandatory_attribute_check"
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_dept": "CAT-05 (Fashion / Apparel)",
+      "overlap_item": "Wearable Ethiopian Netela (ነጠላ), Habesha Kemis, Silk Nightwear Robes, Pajamas",
+      "owner_dept": "CAT-05",
+      "separation_rule": "Wearable clothing, traditional wearable Netela/Kuta/Kemis, and sleepwear belong to CAT-05. CAT-11 owns only home-use bedding/throws (heavy Gabi/Buluko blankets) and absorbent post-shower Bathrobes."
+    },
+    {
+      "other_dept": "CAT-10 (Furniture)",
+      "overlap_item": "Mattresses, Bed Frames, Sofa Sets, Majlis Wooden/Foam Seating Structures",
+      "owner_dept": "CAT-10",
+      "separation_rule": "Structural furniture and mattresses belong to CAT-10; CAT-11 owns only removable textile covers, mattress protectors, sheets, and cushions."
+    },
+    {
+      "other_dept": "CAT-12 (Home & Kitchen)",
+      "overlap_item": "Curtain Rods/Rails/Brackets, Laundry Drying Racks, Kitchenware/Cookware, Disposable Paper Napkins",
+      "owner_dept": "CAT-12",
+      "separation_rule": "Hard hardware (curtain rods, hooks, drying racks), cookware, and paper disposables belong to CAT-12; CAT-11 owns reusable fabric curtains, table linens, aprons, oven mitts, and kitchen towels."
+    },
+    {
+      "other_dept": "CAT-17 (Mother & Baby)",
+      "overlap_item": "Baby Crib Sheets, Swaddling & Receiving Blankets, Infant Hooded Towels, Nursing Pillows",
+      "owner_dept": "CAT-17",
+      "separation_rule": "All infant/toddler crib bedding and baby bath textiles are owned by CAT-17 due to distinct infant safety rules and crib dimensions."
+    },
+    {
+      "other_dept": "Excluded Groups EX-06 / EX-09 / EX-10 / EX-12",
+      "overlap_item": "Fabric Softeners/Detergents, Carpet Adhesive Tape/Glue, Hospital Medical Sheets, Curtain Installation & Tailoring Services",
+      "owner_dept": "EXCLUDED",
+      "separation_rule": "Hard-blocked at Product Type eligibility gate."
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-CAT11-01",
+      "scenario": "Merchant lists a 'King Size Bed Sheet Set' without cm dimensions (US King 193x203 cm vs Ethiopian/EU King 180x200 cm)",
+      "type_pos_neg": "positive",
+      "expected_behavior": "Require explicit width_cm and length_cm before publishing so buyers with 180x200 cm Ethiopian mattresses receive accurate fitment."
+    },
+    {
+      "case_id": "EC-CAT11-02",
+      "scenario": "Merchant lists 'Home and Office Curtain Blind Work / Installation Service (የመጋረጃ ስራዎች)'",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Reject under Excluded Group EX-12 (Services); only finished ready-made curtain panels with explicit dimensions are allowed."
+    },
+    {
+      "case_id": "EC-CAT11-03",
+      "scenario": "Merchant lists a lightweight traditional Ethiopian Netela shawl inside CAT-11 Bedding",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Reroute wearable Netela to CAT-05 (Fashion); keep only heavy multi-layer home blanket Gabi/Buluko in PT-11-000007."
+    },
+    {
+      "case_id": "EC-CAT11-04",
+      "scenario": "Merchant lists a Spring Mattress + Free Fitted Sheet bundle under CAT-11",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Primary item is a Mattress (CAT-10 Furniture); reroute bundle to CAT-10."
+    },
+    {
+      "case_id": "EC-CAT11-05",
+      "scenario": "Merchant lists Baby Crib Bumper & Swaddling Blanket Set under CAT-11",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Reroute to CAT-17 (Mother & Baby) per cross-department boundary."
+    },
+    {
+      "case_id": "EC-CAT11-06",
+      "scenario": "Buyer filters Size='King (180x200 cm)' AND Color='White' on a sheet set that only stocks White Queen and Gray King",
+      "type_pos_neg": "negative",
+      "expected_behavior": "MUST NOT return the product; variant filters evaluate strictly within the same Variant."
+    },
+    {
+      "case_id": "EC-CAT11-07",
+      "scenario": "Merchant lists Unbranded Handwoven Ethiopian Cotton Gabi without GTIN/barcode",
+      "type_pos_neg": "positive",
+      "expected_behavior": "Accept under PT-11-000007 with brand='Unbranded / Artisan' and gtin_exemption='handmade_artisan', requiring width_cm, length_cm, material, and color."
+    },
+    {
+      "case_id": "EC-CAT11-08",
+      "scenario": "Merchant lists 'Sterile Disposable Hospital Bed Sheets (Pack of 50)' or 'Towel Set + Liquid Fabric Softener Bottle'",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Hard-block under EX-10 (Medical Supplies) and EX-06 (Chemical Cleaning Agents)."
+    }
+  ]
+}

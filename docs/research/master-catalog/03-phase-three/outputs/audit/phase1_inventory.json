@@ -1,0 +1,31 @@
+{
+  "phase1_zip_sha256": "caff81f6885a440d5299f1ae6ec3f6d3c3363fc028040c3f1010e06de86ab732",
+  "total_files": 357,
+  "total_bytes": 7178988,
+  "by_extension": {
+    ".md": 198,
+    ".json": 39,
+    ".csv": 119,
+    ".py": 1
+  },
+  "actual_recounted_metrics": {
+    "departments": 20,
+    "categories_total": 288,
+    "product_types": 351,
+    "unique_attributes": 388,
+    "type_attribute_map_rows": 4977,
+    "resolved_type_attributes_rows": 4977,
+    "type_attr_byte_identical": true,
+    "brands": 181,
+    "tags": 130,
+    "collections": 81,
+    "keywords": 32,
+    "synonyms": 12,
+    "translations": 150,
+    "cross_department_overlap_pairs": 190,
+    "rbac_rules": 204,
+    "verified_sources": 256,
+    "dept_edge_case_rows_total": 155,
+    "qa_tests_json": 10
+  }
+}

@@ -1,0 +1,16 @@
+material_id,canonical_key,label_ar,label_am,label_en,applicable_departments,status
+MAT-001,cotton,قطن,ጥጥ,Cotton,ALL_TEXTILES,PROPOSED
+MAT-002,handwoven_shemma_cotton,قطن منسوج يدويًا (شيما),የእጅ ሸማ ጥጥ,Handwoven Ethiopian Cotton (Shemma),CAT-05;CAT-11,VERIFIED_EVIDENCE
+MAT-003,polyester,بوليستر,ፖሊስተር,Polyester,CAT-05;CAT-07;CAT-11,PROPOSED
+MAT-004,genuine_leather,جلد طبيعي,እውነተኛ ቆዳ,Genuine Leather,CAT-05;CAT-06;CAT-07;CAT-09;CAT-10,PROPOSED
+MAT-005,pu_faux_leather,جلد صناعي,ሰው ሰራሽ ቆዳ (PU),Faux / PU Leather,CAT-05;CAT-06;CAT-07;CAT-09;CAT-10,PROPOSED
+MAT-006,stainless_steel,ستانلس ستيل,አይዝጌ ብረት,Stainless Steel,CAT-04;CAT-08;CAT-12;CAT-13;CAT-19,PROPOSED
+MAT-007,aluminum,ألومنيوم,አልሙኒየም,Aluminum,CAT-01;CAT-02;CAT-07;CAT-12;CAT-13,PROPOSED
+MAT-008,solid_wanza_wood,خشب صلب (وانزا إثيوبي),የዋንዛ እንጨት,Solid Wood (Ethiopian Wanza),CAT-10;CAT-12,VERIFIED_EVIDENCE
+MAT-009,mdf_engineered_wood,خشب MDF,ኤምዲኤፍ (MDF),Engineered Wood / MDF,CAT-10,PROPOSED
+MAT-010,polycarbonate,بولي كربونات,ፖሊካርቦኔት,Polycarbonate (PC),CAT-01;CAT-07;CAT-13,PROPOSED
+MAT-011,tempered_glass,زجاج مقوى,ጠንካራ መስታወት,Tempered Glass,CAT-01;CAT-03;CAT-10;CAT-12,PROPOSED
+MAT-012,ceramic_clay,فخار / سيراميك,ሸክላ / ሴራሚክ,Ceramic / Ethiopian Clay,CAT-12;CAT-20,VERIFIED_EVIDENCE
+MAT-013,silicone,سيليكون,ሲሊኮን,Silicone,CAT-01;CAT-08;CAT-12;CAT-17,PROPOSED
+MAT-014,gold_18k_21k_24k,ذهب (18/21/24 قيراط),ወርቅ (18/21/24 ካራት),Precious Gold (18K/21K/24K),CAT-08,PROPOSED
+MAT-015,sterling_silver_925,فضة إسترلينية 925,925 ብር,Sterling Silver 925,CAT-08,PROPOSED

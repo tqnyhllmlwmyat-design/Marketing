@@ -1,0 +1,83 @@
+{
+  "department_id": "CAT-07",
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "attribute_id": "ATTR-07-003",
+        "axis": "color",
+        "applies_to": "ALL_CAT_07",
+        "rule": "Primary visual purchase option; exact colorway name preserved while mapped to central color dictionary."
+      },
+      {
+        "attribute_id": "ATTR-07-002",
+        "axis": "size_class",
+        "applies_to": [
+          "PT-07-000001",
+          "PT-07-000002",
+          "PT-07-000003",
+          "PT-07-000004",
+          "PT-07-000013",
+          "PT-07-000016"
+        ],
+        "rule": "Allowed when the same model line is offered in multiple sizes (e.g., 20\" Cabin vs 24\" Medium vs 28\" Large); each size variant carries its own height_cm, width_cm, depth_cm, capacity_liters, and empty_weight_kg."
+      },
+      {
+        "attribute_id": "ATTR-07-025",
+        "axis": "piece_count",
+        "applies_to": [
+          "PT-07-000005",
+          "PT-07-000014",
+          "PT-07-000016"
+        ],
+        "rule": "Allowed when identical set style is sold as 2-piece vs 3-piece luggage sets or 4-piece vs 6-piece packing cubes."
+      }
+    ],
+    "split_to_new_master_product_if": [
+      "Shell construction changes (Hard-Shell vs Soft-Shell).",
+      "Product type changes (e.g., Carry-On Suitcase vs Travel Backpack of the same brand collection).",
+      "Smart electronics/battery hardware differs (standard suitcase vs smart-battery suitcase).",
+      "Outer material changes fundamentally (e.g., Canvas vs Genuine Leather)."
+    ],
+    "cartesian_guardrail": "Never auto-generate Color x Size matrices; instantiate only combinations verified from manufacturer specs or active merchant offers.",
+    "offer_layer_separation": "Price (ETB/USD), stock quantity, merchant SKU, item condition (New/Used), city/region, and merchant warranty belong exclusively to the Offer layer—never encoded as variants.",
+    "cross_variant_filter_rule": "Facet queries MUST evaluate AND across attributes within the same variant and same offer (e.g., a master product with Variant A [Red, 20 in] and Variant B [Black, 28 in] MUST NOT match filter Color=Red AND Size=28 in)."
+  },
+  "naming_rules": {
+    "canonical_patterns": [
+      {
+        "scope": "Suitcases (PT-07-000001..000004)",
+        "pattern_en": "{Brand} {Model/Line} {Shell Construction} {Product Type} {Size Inch/cm} ({Capacity L}) - {Color}",
+        "example_en": "American Tourister Airconic 2.0 Hard-Shell Carry-On Suitcase 55 cm (35.5 L) - Black",
+        "example_ar": "أمريكان توريستر Airconic 2.0 حقيبة سفر كابين صلبة 55 سم (35.5 لتر) - أسود",
+        "example_am": "አሜሪካን ቱሪስተር Airconic 2.0 ጠንካራ የካቢን ሻንጣ 55 ሴ.ሜ (35.5 ሊትር) - ጥቁር",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "scope": "Laptop Backpacks & Briefcases (PT-07-000006, PT-07-000012)",
+        "pattern_en": "{Brand} {Model} {Max Laptop Size} {Product Type} - {Color}",
+        "example_en": "Lenovo ThinkBook 15.6 in Laptop Backpack - Gray",
+        "example_ar": "لينوفو ThinkBook حقيبة ظهر للابتوب 15.6 بوصة - رمادي",
+        "example_am": "ሌኖቮ ThinkBook 15.6 ኢንች የላፕቶፕ ቦርሳ - ግራጫ",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "scope": "Artisan / Local Leather Bags (PT-07-000009..000011)",
+        "pattern_en": "{Brand} {Model} {Outer Material} {Product Type} - {Color}",
+        "example_en": "ZAAF Legama Genuine Leather Backpack - Brown",
+        "example_ar": "زاف Legama حقيبة ظهر جلد طبيعي - بني",
+        "example_am": "ዛፍ Legama የተፈጥሮ ቆዳ የጀርባ ቦርሳ - ቡናማ",
+        "am_translation_status": "needs_native_review"
+      }
+    ],
+    "prohibited_title_tokens": [
+      "Prices (ETB/USD)",
+      "Free Delivery / ነጻ ዴሊቨሪ",
+      "Bulk prices",
+      "Dubai Imported",
+      "Original / Brand New (use Condition field)",
+      "Merchant phone numbers or store names"
+    ],
+    "model_code_preservation": "Preserve alphanumeric model codes (e.g., C-Lite, Airconic 2.0, Soundbox, ThinkBook, TSA007) verbatim across AR, AM, and EN titles.",
+    "unbranded_and_artisan_rule": "When a physical bag has no registered brand, set Brand = Unbranded (or Artisan/Workshop name after review) and omit 'Unbranded' from the display title prefix, leading with material and product type."
+  }
+}

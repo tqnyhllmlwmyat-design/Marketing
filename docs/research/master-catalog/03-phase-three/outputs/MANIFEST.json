@@ -1,0 +1,2585 @@
+{
+  "package": "MUTAZ_MASTER_CATALOG_PHASE3_REVIEW_CANDIDATE",
+  "status": "PARTIAL_REVIEW_CANDIDATE",
+  "generated_date": "2026-12-01",
+  "note": "SHA-256 of every file except MANIFEST.json; local candidate not approved",
+  "actual_counts": {
+    "phase2_files_verified": 403,
+    "departments": 20,
+    "categories_l2": 129,
+    "categories_l3": 159,
+    "product_types": 351,
+    "raw_attributes_recovered": 533,
+    "attributes_total": 497,
+    "attributes_active_candidate": 497,
+    "attributes_unbound_preserved": 0,
+    "new_attribute_ids": 109,
+    "bindings": 7623,
+    "bindings_needing_scope_review": 5101,
+    "filter_applicability_rows": 182,
+    "specialized_filters_with_bindings": 62,
+    "specialized_filters_total": 62,
+    "bad_filter_refs": 0,
+    "measurement_units": 43,
+    "unit_review_rows": 8,
+    "keywords": 912,
+    "types_with_keywords": 351,
+    "synonym_records": 501,
+    "legacy_synonyms_held": 136,
+    "canonical_synonyms": 351,
+    "translations": 2397,
+    "translations_missing_any": 0,
+    "tags": 130,
+    "tags_blank": 0,
+    "collections": 81,
+    "collections_blank": 0,
+    "external_mappings": 420,
+    "external_code_path_checked": 113,
+    "external_pending": 307,
+    "manufacturers": 13,
+    "models": 91,
+    "new_observed_models": 79,
+    "boundary_holds": 35,
+    "new_web_sources": 9,
+    "external_checked_departments": 20,
+    "curated_alias_candidates": 14,
+    "scope_explicit_bindings": 2522,
+    "tests": {
+      "attribute_shape": {
+        "PASS": 497,
+        "FAIL": 0
+      },
+      "functional": {
+        "PASS": 47,
+        "FAIL": 0
+      },
+      "integrity": {
+        "PASS": 37,
+        "FAIL": 0
+      },
+      "mutation": {
+        "PASS": 13,
+        "FAIL": 0
+      }
+    },
+    "edge_cases": {
+      "PASS_LOCAL_CONTRACT": 24,
+      "FAIL_LOCAL_CONTRACT": 0,
+      "NOT_RUN_PHASE3": 131
+    },
+    "staging": {
+      "department": 20,
+      "category": 288,
+      "product_type": 351,
+      "unit": 43,
+      "attribute": 497,
+      "filter": 68,
+      "department_filter": 182,
+      "binding": 7623,
+      "explicit_scope_binding": 2522,
+      "held_scope_binding": 5101,
+      "keyword": 912,
+      "translation": 2397,
+      "external_mapping": 420,
+      "reference_record": 22473
+    },
+    "phase2_source_registry_records_historical": 256
+  },
+  "files": [
+    {
+      "path": "EXECUTIVE_SUMMARY_AR.md",
+      "bytes": 3695,
+      "sha256": "e2e32adf95eefd083b8d95a892e73e6a41de964adb3809a615a2ad81859c548e"
+    },
+    {
+      "path": "README_AR.md",
+      "bytes": 3783,
+      "sha256": "196c5f3dc20d3b7f7e07b90cf9ef368bac7d54855efa944392e3f2bd73a692a5"
+    },
+    {
+      "path": "agent_registry.json",
+      "bytes": 4935,
+      "sha256": "2e90e026ad04a0e75aaea8f1b0a45c8655f39f98a6019fd2159fe93498c732a4"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-01.json",
+      "bytes": 133085,
+      "sha256": "4cf7e9e3fd2d2b67c377d669f8c0f378c216ed1ef84c621409d56ae21c71a4e3"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-02.json",
+      "bytes": 120453,
+      "sha256": "da262ed24578e70dbd1913af304a44d05596a281e1d2669784d79842e5575aa1"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-03.json",
+      "bytes": 91396,
+      "sha256": "bdd60453969bb66e478217f6573b3c3149fe0ac8804f02dfe105aec394b55729"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-04.json",
+      "bytes": 112052,
+      "sha256": "82447fd04620fbb7af464151d1abb10c4efe6ac96e7786935d2fdbfa45c4c3f0"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-05.json",
+      "bytes": 96063,
+      "sha256": "146fc59d31956016db2c5deda0c344700cf3bc6baf5f59f2c8c5d339b2fbf7dc"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-06.json",
+      "bytes": 99612,
+      "sha256": "d275247344058412dd37e493e3e0f3837850c854c153bcbc30ee0aaa98057872"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-07.json",
+      "bytes": 78998,
+      "sha256": "ee8fb9a625c8328e4341dae079f644f33b846976e3e9d7830d4e6377f0b83aa2"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-08.json",
+      "bytes": 94211,
+      "sha256": "165b838a2073df624a55bfe6122909c3c1081f9b3e93e7b9375b5c59f8553630"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-09.json",
+      "bytes": 83495,
+      "sha256": "0b72c1a48664f5292624a2042d7f9098f292a2f45bb430e7c17dbd35e1126aa9"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-10.json",
+      "bytes": 88424,
+      "sha256": "10727535bcd8be7fa79e13b74cdd456628a21b6a5077f72077a5660502d7ba7b"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-11.json",
+      "bytes": 86883,
+      "sha256": "456f9066d5e13fadcedf663ffe4c6a3511847c9ca276235e6caf52c767769541"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-12.json",
+      "bytes": 101390,
+      "sha256": "dfd0a2ac155c916b388f66cdc68c4017383fabcd49ec322d72fab9137543f6c8"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-13.json",
+      "bytes": 78087,
+      "sha256": "c2646b72b2b0474f451a4a63a3b2ada86eb6969639528bda14f34fde211dfcd7"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-14.json",
+      "bytes": 79804,
+      "sha256": "811068ef4226cbbfc630610a8ad7c9aea9e5ecbaa6d49d220a2a24ef8268a0ae"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-15.json",
+      "bytes": 69363,
+      "sha256": "c25bbd3cd371cf43c9cafc1f2b660f433a4ed77e3b492fb71b236470eda8f0bf"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-16.json",
+      "bytes": 79256,
+      "sha256": "e4667bb8f0dc61a6fe448e345fbe8a5c30cab91e0500e739996c63c298a56330"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-17.json",
+      "bytes": 69027,
+      "sha256": "634ef92491b98cd14a71f027b1e00dcc4db991be3501ff9460d8cdcf3734def8"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-18.json",
+      "bytes": 71793,
+      "sha256": "08a8288eac5f9a9da8cd6d8015b40eee9195a47c8ddd706d2ea47f2145c34529"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-19.json",
+      "bytes": 73849,
+      "sha256": "9d3004d61b653b371e635c4d4e932d350a9613cf609adbcbc3cfba987f035360"
+    },
+    {
+      "path": "audit/agents/phase1_subagent_outputs/CAT-20.json",
+      "bytes": 79920,
+      "sha256": "20adf33846da0c05116310d841e3ceebfb2f071fcb8afd9a71ad6a57cfc03b77"
+    },
+    {
+      "path": "audit/agents/track_B10_L/patch.json",
+      "bytes": 34380,
+      "sha256": "0abaa4e7b1ea979d51337b9b4fa4f96968116f065b89f39a4f17ead9bf04583b"
+    },
+    {
+      "path": "audit/agents/track_B1_C/patch.json",
+      "bytes": 62992,
+      "sha256": "2831f881d6eb798efa6cc55891520ff3e1618f18b474c553546051874c27ab9c"
+    },
+    {
+      "path": "audit/agents/track_B2_E/patch.json",
+      "bytes": 36026,
+      "sha256": "9eaa0a0ebefb0a39092095db553e34ef796a6660239b705469e6079d6913d79f"
+    },
+    {
+      "path": "audit/agents/track_B3_K/patch.json",
+      "bytes": 23483,
+      "sha256": "01cb50228cad1151d7b5282483d0edb610b540e3ac2306a65297a12d6d8e3b58"
+    },
+    {
+      "path": "audit/agents/track_B4_I/patch.json",
+      "bytes": 29298,
+      "sha256": "24889f0fd6e875ed916d9e48a885e974a0c6f429a6a1595c06fd04a93ab30867"
+    },
+    {
+      "path": "audit/agents/track_B5_G/patch.json",
+      "bytes": 28158,
+      "sha256": "d4ecc2404324d75bf234e10f34be3a484e1cc64ae6eaf153d1d2819b5f3c7157"
+    },
+    {
+      "path": "audit/agents/track_B6_F/patch.json",
+      "bytes": 24517,
+      "sha256": "142634ad57248bb9f586de147434a37e5f50b57d6052c478a08ba90ab3983cb7"
+    },
+    {
+      "path": "audit/agents/track_B7_D/patch.json",
+      "bytes": 87971,
+      "sha256": "c024da58d82c31e9fd8163e603e25406f066061ccefdead683a6af6d8f287e38"
+    },
+    {
+      "path": "audit/agents/track_B8_H/patch.json",
+      "bytes": 33286,
+      "sha256": "e0d6753f214bb402e66aa90a1798d81d212da136067a4e808e76353fd3a39e6a"
+    },
+    {
+      "path": "audit/agents/track_B9_J/patch.json",
+      "bytes": 29415,
+      "sha256": "b8713265a46723862a848f8959e2aa8b3b58d4b28bd8c15631106208b36c44fa"
+    },
+    {
+      "path": "audit/baseline_branch_comparison.md",
+      "bytes": 765,
+      "sha256": "8964ff3d88f66be800445088901857b4c8f5f1520091bd2f3e60b91004853e4f"
+    },
+    {
+      "path": "audit/department_coverage.csv",
+      "bytes": 1162,
+      "sha256": "c347569dec066f6774667cc1014200fef747e305d153a22e3db6a7b3ea3faff1"
+    },
+    {
+      "path": "audit/evidence_verification.csv",
+      "bytes": 41509,
+      "sha256": "276e1b4cb09799675ebcbac2844ba70c3522b1ff80d5a72129f9d5b0726a5ec3"
+    },
+    {
+      "path": "audit/file_review.csv",
+      "bytes": 43717,
+      "sha256": "a3407622e0b7ea462c0ce58cd47b31947644914aef0e9c9ca0ea1abef85b069c"
+    },
+    {
+      "path": "audit/findings.csv",
+      "bytes": 4653,
+      "sha256": "93708982208ab749a747930dd84143b2801cabe053623b538f771a433568346d"
+    },
+    {
+      "path": "audit/id_migrations.csv",
+      "bytes": 162,
+      "sha256": "490279139040f70fdda512ff2e7f9568551fa4429cebc40e0a81f1f18455f23e"
+    },
+    {
+      "path": "audit/phase1_inventory.json",
+      "bytes": 773,
+      "sha256": "be375ac2ca51ddb8cb2010e5b5e6e8abf5328a21dabe930ec566e4a1710e4587"
+    },
+    {
+      "path": "audit/record_changes.csv",
+      "bytes": 719,
+      "sha256": "ef504c28ada0ba4f5185c8b1d113549d264ae0443fdfe2fafa5f8a2df75a81f4"
+    },
+    {
+      "path": "audit/requirements_atomic.csv",
+      "bytes": 12924,
+      "sha256": "cacc7b4959bc4c0346484c9860f05c66efa89d21fdd67fd5a5943d89df2d1a94"
+    },
+    {
+      "path": "audit/requirements_coverage.csv",
+      "bytes": 10125,
+      "sha256": "95dfee7782f17c2c61f045fd71b0cafa7af50bdf347b9f7fa09ead5cdf0414f2"
+    },
+    {
+      "path": "baseline/approved_scope.json",
+      "bytes": 14365,
+      "sha256": "5253a3a8a52f10046c1a9be62b2f008dad0173fc2cba56f66cd3d6540c2bb8aa"
+    },
+    {
+      "path": "baseline/baseline_conflicts.md",
+      "bytes": 2180,
+      "sha256": "63c9ad16d744c04db169dede753dd99ea9485066f006125d1a70573af11e041a"
+    },
+    {
+      "path": "baseline/requirement_register.csv",
+      "bytes": 10406,
+      "sha256": "ca83aee7125a29d8f5c482e0fbd3e8df4390e74998a864e55e08a700a9736d0c"
+    },
+    {
+      "path": "baseline/traceability_matrix.csv",
+      "bytes": 21910,
+      "sha256": "4d27bbe2114d83870a6a91d0658035176ed86e98084c52e1b7b7305db26cf7d1"
+    },
+    {
+      "path": "common/ID_and_data_model.md",
+      "bytes": 2506,
+      "sha256": "533d0d336552a983803d1daf5687d3318e4b1ac6c00fe529caf96a27d832d225"
+    },
+    {
+      "path": "common/attribute_definitions.csv",
+      "bytes": 224945,
+      "sha256": "241deed5f1af3884abf190e9b16ed5730673940e1e0ab114680ceab0efa96749"
+    },
+    {
+      "path": "common/attribute_value_examples.csv",
+      "bytes": 111646,
+      "sha256": "b4af7175fd0695e79232e59899d452fa45dcd4493bd7d18ce720238f466eb2ad"
+    },
+    {
+      "path": "common/brands.csv",
+      "bytes": 24631,
+      "sha256": "fc9184093b5dc7c3fb5efe68a37d9e73e314eece8fd5d98fff8e58d090dd1267"
+    },
+    {
+      "path": "common/categories.csv",
+      "bytes": 96708,
+      "sha256": "fb0904dfdc5a8dd8ebd98257cecfcbd61905bad0a65af30dd527fa72d651e54b"
+    },
+    {
+      "path": "common/collections.json",
+      "bytes": 64066,
+      "sha256": "38e86af4f32b36b8cb392eb4f8db914de9c45dd8be3c0bb74262912b670ac6bb"
+    },
+    {
+      "path": "common/colors.csv",
+      "bytes": 1367,
+      "sha256": "d102251dfab6c0889d9cbadfb26ff33aa84f18978b99dc671006eafdef71aaf7"
+    },
+    {
+      "path": "common/compatibility_rules.json",
+      "bytes": 49676,
+      "sha256": "00c0291f8998292152674ceccf8842c34ecc9b7e121e680f84462c7c7ccdc873"
+    },
+    {
+      "path": "common/conditions.csv",
+      "bytes": 497,
+      "sha256": "5e470862358450398e63c498f63ab85667c0fa61e0895af6228fe7f0de6e0589"
+    },
+    {
+      "path": "common/countries.csv",
+      "bytes": 1200,
+      "sha256": "2f566ec1775b580399a822345e6a58358161f7a6aa089bbb7ed9399d4b0a3a05"
+    },
+    {
+      "path": "common/cross_department_overlap.csv",
+      "bytes": 44071,
+      "sha256": "98dbffce54d049e829dc206892b3d8c069d60aeca0db8b14880d25eba665df69"
+    },
+    {
+      "path": "common/departments.csv",
+      "bytes": 4227,
+      "sha256": "9e7fe30d8fc07ba11d47e4ca695f53898a8737b7ea46b5e8aefc976ce7ed357a"
+    },
+    {
+      "path": "common/dictionary_registry.csv",
+      "bytes": 11259,
+      "sha256": "76e63283aa6678cd9624dd21244e600b2ae2365263b5ec8d5d4b800872f1310d"
+    },
+    {
+      "path": "common/external_taxonomy_mappings.csv",
+      "bytes": 117708,
+      "sha256": "138572444bf88b5b817eedda73293d29aba5e092fda54b2d61711a5a0645ad1e"
+    },
+    {
+      "path": "common/filter_applicability.csv",
+      "bytes": 14750,
+      "sha256": "a606ee35ee3af2d9a7c9e1fb37848e59ebdc34f7a616a07d79f676327045e9f2"
+    },
+    {
+      "path": "common/filter_definitions.csv",
+      "bytes": 7997,
+      "sha256": "2a36424f8993b6acd22a97f9e76ec1b9edc2e15346d4dcf9f4ad1a70c080992b"
+    },
+    {
+      "path": "common/global_taxonomy.json",
+      "bytes": 267092,
+      "sha256": "2765a9bdd22d02d8ca87f3e7ff7882f08c070949e7d4a7a4429e278d51bdb559"
+    },
+    {
+      "path": "common/identifier_rules.json",
+      "bytes": 1473,
+      "sha256": "ddb28f8c98f96abb49f6484ff1365897dcd0d2a8ea3801eb3b86fee2213ed28a"
+    },
+    {
+      "path": "common/interface_contracts.md",
+      "bytes": 1578,
+      "sha256": "37953c3a81287400cc7d1377e7daaa43e988ba4f77ae77319db61de88de8a46f"
+    },
+    {
+      "path": "common/keywords.csv",
+      "bytes": 216957,
+      "sha256": "86bd4a5527503e7b9ba96ca67103e406d9f08e8327dabf0827d37534b4be3804"
+    },
+    {
+      "path": "common/manufacturers.csv",
+      "bytes": 2217,
+      "sha256": "c16d4f0fcb0b1efa4d0a4e6f9500ea68bd5e82eea1a2847a40d4fd7e24c178a7"
+    },
+    {
+      "path": "common/materials.csv",
+      "bytes": 1849,
+      "sha256": "e67497f635417cde6a17c4928ae403599e95383bcc302e90c8f6360fb54144c7"
+    },
+    {
+      "path": "common/measurement_units.csv",
+      "bytes": 5025,
+      "sha256": "9d0a105d434ab2ff71898275e6808a42e96d0621b197a1386a2d607898b80dab"
+    },
+    {
+      "path": "common/models.csv",
+      "bytes": 19768,
+      "sha256": "ac0adf3086ab36385d076fe6a523dac06d56e3c3a63c0f7a54964e154a37d3d8"
+    },
+    {
+      "path": "common/naming_rules.csv",
+      "bytes": 4542,
+      "sha256": "666ca6f5c3460ae2e373410e9957bebd6c1712a0fb63509f65cf913731f3b74e"
+    },
+    {
+      "path": "common/offer_and_merchant_mapping.md",
+      "bytes": 2959,
+      "sha256": "4a9a0ca2d57f462716c86ccb1716b99c09bb1aaf2f8c01689fbeadfaec654b5e"
+    },
+    {
+      "path": "common/product_types.csv",
+      "bytes": 125666,
+      "sha256": "eea9a56d3d438383aa5647f050c9fc6880400c1fb5e9c682a86e33ef49ed6430"
+    },
+    {
+      "path": "common/resolved_type_attributes.csv",
+      "bytes": 3825171,
+      "sha256": "f822bac01644150a4d1cb938128995d9f03dc0840e4a4006622b8fdd98ca1ee7"
+    },
+    {
+      "path": "common/roles_permissions.csv",
+      "bytes": 24534,
+      "sha256": "10585dddfad5405e9d26de17f14f18fb8ad4acb45e820e0a05cfbf0dc6af3a2b"
+    },
+    {
+      "path": "common/search_engine_mapping.csv",
+      "bytes": 5002,
+      "sha256": "f4e16f59bf3a284e49b0ceb2cc9be0d84951771e31f6952ee6ef0478bac45b27"
+    },
+    {
+      "path": "common/selling_units.csv",
+      "bytes": 620,
+      "sha256": "eee934c43e87f655df6b9e993ab9f476ff386865c8a6f52a9bd97549446f7906"
+    },
+    {
+      "path": "common/size_conversions.csv",
+      "bytes": 700,
+      "sha256": "d39be098ff99f855865d253db225f4a2ecee57f28b3e1e70b0a58d22bc0105c6"
+    },
+    {
+      "path": "common/size_systems.csv",
+      "bytes": 1735,
+      "sha256": "e91b8e4070bdd9321f0af3392568822b468f087b5622a60b420c168463f3365b"
+    },
+    {
+      "path": "common/sizes.csv",
+      "bytes": 1453,
+      "sha256": "a7f200d4fffff4658bd0b3ab8e43fcdc17ab4ab7b09cff3e521a90410b9c9986"
+    },
+    {
+      "path": "common/sort_definitions.csv",
+      "bytes": 1237,
+      "sha256": "cfcf9574297b677c76bd3abec0597bc018250ed16ffed1299418f470b517d806"
+    },
+    {
+      "path": "common/synonyms.csv",
+      "bytes": 199102,
+      "sha256": "0b64e24d1ed785a570e41e0b495a20d8dc7c555d0941fa0d07f9994362bf4250"
+    },
+    {
+      "path": "common/tags.csv",
+      "bytes": 42476,
+      "sha256": "4d37ae00f2353af3957d5c5159afc1c5d3b76272d28b4f061a201938a47aea0b"
+    },
+    {
+      "path": "common/translations.csv",
+      "bytes": 463438,
+      "sha256": "b6db1a859db56d5443e9206b33d80d21157810070dacda4d3f8dcb0ab93a4e02"
+    },
+    {
+      "path": "common/type_attribute_map.csv",
+      "bytes": 1132599,
+      "sha256": "cdb530eee03a0024994b12013f16bad7363a8816ade7e7afd40adfa05257fb0c"
+    },
+    {
+      "path": "common/validation_rules.json",
+      "bytes": 31248,
+      "sha256": "277cf498117a25ae59655871a6eb428b5e0c9156f1b1d460349e7256845cd057"
+    },
+    {
+      "path": "common/variant_rules.json",
+      "bytes": 48760,
+      "sha256": "a080f4dac374523fe79c888d68173434e378412a3850495cbca5b8ce0f10e68c"
+    },
+    {
+      "path": "delivery/approval_candidates.md",
+      "bytes": 377,
+      "sha256": "c27dea04d38251fabb8ee34377c0e3e0adf8dfb3b1fd708646ada677444a824a"
+    },
+    {
+      "path": "delivery/before_after.md",
+      "bytes": 425,
+      "sha256": "ea3114fff7b0af54acf59bb886bb5393cee8a563508644c363edb6b270c4faf3"
+    },
+    {
+      "path": "delivery/deferred_future_excluded.md",
+      "bytes": 1506,
+      "sha256": "251465a081f50a525b202768e66da3b9e6a11182bd26c8805631f5e2c1b27952"
+    },
+    {
+      "path": "delivery/github_handoff_draft.md",
+      "bytes": 429,
+      "sha256": "70d547205bcaeac7424783bf4dfe50f6fa0c3143f6415fc9958aa9152195901d"
+    },
+    {
+      "path": "delivery/import_order.md",
+      "bytes": 796,
+      "sha256": "176216e4d0d29a1c304f6a2b531c76780631cbc0128e5ff327c74668d1bb7964"
+    },
+    {
+      "path": "delivery/limitations.md",
+      "bytes": 424,
+      "sha256": "5e9ec00d17f44f75470ce39dee966616be1249935411322a187bba40fc40edde"
+    },
+    {
+      "path": "delivery/owner_decisions_required.md",
+      "bytes": 687,
+      "sha256": "45e44bd02fa964d7334dadaced6649495c6e21711cd528b2f66c9e6be647e12f"
+    },
+    {
+      "path": "departments/CAT-01/00_SPECIFICATION_AR.md",
+      "bytes": 24455,
+      "sha256": "0688d25355efb73af058aa2e39d98ed9df58a78ff7324774f288cf15b48027b4"
+    },
+    {
+      "path": "departments/CAT-01/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2059,
+      "sha256": "4d65545b533bbee73bc97b948f352a1a36c22240a3434855550991e4dd7dbbf5"
+    },
+    {
+      "path": "departments/CAT-01/02_PRODUCT_TYPES.csv",
+      "bytes": 13163,
+      "sha256": "71a55702c4f67754c3e69e505788d051be284932d8f101a9d77b747c4732be77"
+    },
+    {
+      "path": "departments/CAT-01/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 163905,
+      "sha256": "4f1ac2cae6bf6d3e93bdbf00f5458460a2e62286cab3ed8929d978e55f41b6bc"
+    },
+    {
+      "path": "departments/CAT-01/04_VARIANTS.json",
+      "bytes": 5429,
+      "sha256": "3df681eb8a2580ee34136d25c73dfc7e9c32ceee3610b709ec601cf89495b416"
+    },
+    {
+      "path": "departments/CAT-01/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "79f31e2db0ea9c940e44a9cc6f048cac328555d58062a918ca4113274773e13a"
+    },
+    {
+      "path": "departments/CAT-01/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "d0dd966d9b6232fb802473c2875bef288f861229c97a7bd261a6bda27db8d800"
+    },
+    {
+      "path": "departments/CAT-01/07_SEARCH_FILTER_SORT.md",
+      "bytes": 988,
+      "sha256": "c863e0b72a97556b994d44c1a4dbb5c829bd3d21fa91214f29fda56565f67883"
+    },
+    {
+      "path": "departments/CAT-01/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "5e1107f88fab0866dfe74dbe0657894d86e183cfe029ace1f311006e53befbca"
+    },
+    {
+      "path": "departments/CAT-01/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "151e78d0d924ebc2c5d6ede65a2477816a6ef1049762a0efbecccc80229c3397"
+    },
+    {
+      "path": "departments/CAT-01/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "d3ba87cef384630ec19d1fd67769c51efb3fa8e70df0e122af1552c13a578b15"
+    },
+    {
+      "path": "departments/CAT-01/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 4948,
+      "sha256": "4161878a92cb3c8a55a5dc25a87bf0c5b297b4aa6b040905cab384fc88f2e081"
+    },
+    {
+      "path": "departments/CAT-01/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3832,
+      "sha256": "2f85ee4a19a6ae36702da95eb632bf93c41fcffc9be10456b429ae5c128dd5d7"
+    },
+    {
+      "path": "departments/CAT-01/13_GAPS_AND_REVIEW.md",
+      "bytes": 2641,
+      "sha256": "1d328a204135987f9c6452d1f00c374362cf87ab46db19e27d303002a8f8bb9d"
+    },
+    {
+      "path": "departments/CAT-02/00_SPECIFICATION_AR.md",
+      "bytes": 18520,
+      "sha256": "832a553c781820e7eb2c61c306c5f493bf1c5d409d61d438c9ba051a8c285744"
+    },
+    {
+      "path": "departments/CAT-02/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2575,
+      "sha256": "8a933e69367b0008abdf53b624cb5f3524f83ce04111f3c1596d6efc7e382bac"
+    },
+    {
+      "path": "departments/CAT-02/02_PRODUCT_TYPES.csv",
+      "bytes": 9284,
+      "sha256": "7a82fbab7ef76a05110c9c409f58ee3c6562b7a15d68aba30a24214dc48dd74c"
+    },
+    {
+      "path": "departments/CAT-02/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 141078,
+      "sha256": "7c41e1ac9602ace40396bcaaf63dbc3a5bf38a0a88482f7d7aac6190ac0729ab"
+    },
+    {
+      "path": "departments/CAT-02/04_VARIANTS.json",
+      "bytes": 5109,
+      "sha256": "9e8c7b035bf54e6ce840dbee21aac0c130106e558b640223f05f44016023d950"
+    },
+    {
+      "path": "departments/CAT-02/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "d157e4755a9c5d2dffeae343687ff883cabe7b99e7f961daa9dea6a5238eb98f"
+    },
+    {
+      "path": "departments/CAT-02/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "47ef4b125b4112281db2fff2b07f7a8010cc80531d7a2592ae89363133b9e748"
+    },
+    {
+      "path": "departments/CAT-02/07_SEARCH_FILTER_SORT.md",
+      "bytes": 1001,
+      "sha256": "e8498eb49ffdff9f5e794b4f0fc4aff86046283a94ce323985bdb629a21e34e3"
+    },
+    {
+      "path": "departments/CAT-02/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "5cdead3e50e8cbb1b10823949012d20d329947b41f55e525a2b71cac0c5d8b67"
+    },
+    {
+      "path": "departments/CAT-02/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "d0520b21a25b033cc6922c9d5003b1922e12aab4f3bde3253859b793849a975b"
+    },
+    {
+      "path": "departments/CAT-02/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "16e3e746befa10cfbf4bf9620f1816b28928c58ae44a96958d5b8ce1e8a4ab00"
+    },
+    {
+      "path": "departments/CAT-02/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2790,
+      "sha256": "20503870c053e0a71537cb45a86b98a7a288d2a0f9cd3c1b4fedb97aa4d55c16"
+    },
+    {
+      "path": "departments/CAT-02/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3474,
+      "sha256": "966b10455b8d0d2f80784a4c80bd27daaf6a416238404eea33721351691f1afa"
+    },
+    {
+      "path": "departments/CAT-02/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "ad4d5fc3030f59d516af78663ac87093271784354bb462c9fb49c2781cf5868a"
+    },
+    {
+      "path": "departments/CAT-03/00_SPECIFICATION_AR.md",
+      "bytes": 15550,
+      "sha256": "7ecdb190e63e4ff950c3b298d11eff3b57b3ceaa97de602345710eb1f9091072"
+    },
+    {
+      "path": "departments/CAT-03/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 4692,
+      "sha256": "6be758014231d66f914f3f0b6d04413326d78e98ed67afdf3f194d5367539e18"
+    },
+    {
+      "path": "departments/CAT-03/02_PRODUCT_TYPES.csv",
+      "bytes": 4570,
+      "sha256": "4a32bbe30390cba45dcdc730151aa8289f7e2a855e0872dccdcfd5f4dcd2f9f1"
+    },
+    {
+      "path": "departments/CAT-03/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 134540,
+      "sha256": "79eebc698f8a8495e8166ddefbc65aa75a3b3ad72596a5922df6cdd1d306fa45"
+    },
+    {
+      "path": "departments/CAT-03/04_VARIANTS.json",
+      "bytes": 6107,
+      "sha256": "464eeeece9fa9fad8174f7a1bb040cb298b210e0b03d8d4de2fc081107d7409e"
+    },
+    {
+      "path": "departments/CAT-03/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "abff9cb110620439559abb2ef834f19fce54769cbfb5f7f455497144e4522bb3"
+    },
+    {
+      "path": "departments/CAT-03/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "eec1da3a4d024bbbc728ad99c1b1c28a87489c873235fab2d7a55f6ddb983f24"
+    },
+    {
+      "path": "departments/CAT-03/07_SEARCH_FILTER_SORT.md",
+      "bytes": 995,
+      "sha256": "076ff916059c2b2b9a605a7211218c1a375fb1936fa258ae068a064fef3dce97"
+    },
+    {
+      "path": "departments/CAT-03/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "762e255423485063b6e0e4000208b2c84990a80d42764e17a2d95d4f9c629cf0"
+    },
+    {
+      "path": "departments/CAT-03/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "bb1bdf718fc67156ba7e1b4bc42a054a86afa3c3d9a83a715d6adc094b5386c0"
+    },
+    {
+      "path": "departments/CAT-03/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "46dc00cdb0986ed5b4a01a94941d6ca4536082e521c906e8eca9d18bd9d6d9e0"
+    },
+    {
+      "path": "departments/CAT-03/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2364,
+      "sha256": "2da6eb6a91ab731a4e71fa7d5f9292b44d5d62232ca87cd391b773dc37ee57c0"
+    },
+    {
+      "path": "departments/CAT-03/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 4415,
+      "sha256": "14e7faf5a7a781af9d9a7ec50f5d1cfec6f834c427137250b2a09a1ed8926e88"
+    },
+    {
+      "path": "departments/CAT-03/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "56379b4bfd15477ab8d4b3a9e57073349e03de2ebef8227932251b70098efbe9"
+    },
+    {
+      "path": "departments/CAT-04/00_SPECIFICATION_AR.md",
+      "bytes": 14243,
+      "sha256": "8796e111c7dbfcfcc982755f08a63d959303439c6a7fab1fea690fe2eb3e2b94"
+    },
+    {
+      "path": "departments/CAT-04/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 3337,
+      "sha256": "d3ed121d9204ed4088b461c9910048009a7d2c5a2339ffff50eac488674cfc84"
+    },
+    {
+      "path": "departments/CAT-04/02_PRODUCT_TYPES.csv",
+      "bytes": 4022,
+      "sha256": "786daecc1b3417885f12e6df32b77bd14b726748f6ce94f39f07a9824f3be712"
+    },
+    {
+      "path": "departments/CAT-04/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 368014,
+      "sha256": "fb3223d65d31e1e28ec1fca9aee31df176dab90db7a2be2355128a649dcf7f41"
+    },
+    {
+      "path": "departments/CAT-04/04_VARIANTS.json",
+      "bytes": 3840,
+      "sha256": "039c6b16c2e9093af5552266bf5a332bb9293ee795591953bb99cf2d7d54cb43"
+    },
+    {
+      "path": "departments/CAT-04/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "936a8a7f5349e60fd7a8aab058386bf669913bf6443f38efd66133eea32d6b0e"
+    },
+    {
+      "path": "departments/CAT-04/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "ce0a0758af68166a7d3eff54d48584933680472914fd9893c10c3ff151b617c5"
+    },
+    {
+      "path": "departments/CAT-04/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "6b02d9d4b34b539153d22300726c0b6a5c208fa5d4f4c85afea7f2aa9cd01305"
+    },
+    {
+      "path": "departments/CAT-04/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "b56adbf0b3a79e14ed29329e826ecde333f6f19ef11da8150750364b8d0e9b57"
+    },
+    {
+      "path": "departments/CAT-04/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "32bf65a80a6c27a4c9db665dacdd0164f49a383b1f2914e3dfd0fc8c3256bc7d"
+    },
+    {
+      "path": "departments/CAT-04/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "9c1ed4916d0901aa8ce27be9bf630a620f532b72c3c2c29512435f3e2b091c4c"
+    },
+    {
+      "path": "departments/CAT-04/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2502,
+      "sha256": "77903f4653a1ec5e80a6c30936d95e4983d1808d79a3a5dfe1ad601124455bb0"
+    },
+    {
+      "path": "departments/CAT-04/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3503,
+      "sha256": "658a1472ad81230ec6f4ce33b9b152e663cbca59425aaaa6da8ace45c80f10be"
+    },
+    {
+      "path": "departments/CAT-04/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "2bdc8673c8aca2cbfc7e4db236ba50ddbcb2fc8afc7990369e87fe7b139c004d"
+    },
+    {
+      "path": "departments/CAT-05/00_SPECIFICATION_AR.md",
+      "bytes": 15998,
+      "sha256": "d92cb08fab24896867da6930d36df528932bf3febeaa163c88e1058dfe0dfa78"
+    },
+    {
+      "path": "departments/CAT-05/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2778,
+      "sha256": "84a0586f6adac18f4f712d26d13483b82e56b6faf956d9696b997c68e8f93154"
+    },
+    {
+      "path": "departments/CAT-05/02_PRODUCT_TYPES.csv",
+      "bytes": 6246,
+      "sha256": "bebe2fc9870a094dbb6ec38385ae4f9cf2ef2947306de3f9233dd062131ddd8c"
+    },
+    {
+      "path": "departments/CAT-05/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 311372,
+      "sha256": "07e322c414cc6c6c5c275285a188c7485ca2ee958f6795e8e443033bbdffb138"
+    },
+    {
+      "path": "departments/CAT-05/04_VARIANTS.json",
+      "bytes": 6344,
+      "sha256": "eee0a2790a3b7bd62453c3f5a62f37b8e84d54da301511e7a6162b63d6957362"
+    },
+    {
+      "path": "departments/CAT-05/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "00a39034990cf427bda6dafb6255432f9e430ff3bbd37b7a8070df81771064af"
+    },
+    {
+      "path": "departments/CAT-05/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "939fdcc9753054f3d477842f5eb582b9ec24a21bc06514dda565dbf194827d96"
+    },
+    {
+      "path": "departments/CAT-05/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "3b88514a260e4285b9b53c4156c30628363845b591d431fe538280e290a7a133"
+    },
+    {
+      "path": "departments/CAT-05/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "5f76142afc0f206ec10120610ce811745443a1f4055e517348f6001be009b8cd"
+    },
+    {
+      "path": "departments/CAT-05/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "23e99957d9ad49030a0a461fe25488d99b14a70253bded60b7560fff2715ebfc"
+    },
+    {
+      "path": "departments/CAT-05/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "22afa215f0b02f648301282346bf7da4f32d74ded254367af97d6b5b6eeb27f3"
+    },
+    {
+      "path": "departments/CAT-05/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2540,
+      "sha256": "8aa9e0dcedb14854db535f0253351a1913d9506724356931329ced1746a490b9"
+    },
+    {
+      "path": "departments/CAT-05/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2400,
+      "sha256": "18a229b9cca14303daf732e9974c1c79d041bb32f61d15f51953156a607134bf"
+    },
+    {
+      "path": "departments/CAT-05/13_GAPS_AND_REVIEW.md",
+      "bytes": 1290,
+      "sha256": "64e83672692fb9cc25178e3f88d6fb4205bcea872eeed48c19b3e1d51b48fcba"
+    },
+    {
+      "path": "departments/CAT-06/00_SPECIFICATION_AR.md",
+      "bytes": 14912,
+      "sha256": "3460bd7c417bf36cdc718d5e3edd31d1d87cdd73b9dc3c7b3c603ae842b5d07f"
+    },
+    {
+      "path": "departments/CAT-06/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2737,
+      "sha256": "8325c3dc039ee706ca60a4fe3de838b0d2878f907284f94b5b06f138dc8372f7"
+    },
+    {
+      "path": "departments/CAT-06/02_PRODUCT_TYPES.csv",
+      "bytes": 5352,
+      "sha256": "6d94cf972d5d9635e349f9bef8eb3101fb88d022e1621b1e0aeaba0b7868bd63"
+    },
+    {
+      "path": "departments/CAT-06/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 234835,
+      "sha256": "7734831be1f266424c73495911f5f8952bcb8a4e8555599cd7cb800fc56e5c1f"
+    },
+    {
+      "path": "departments/CAT-06/04_VARIANTS.json",
+      "bytes": 5651,
+      "sha256": "62a6658c69a4a5c9e347f573ec6c06551620f04339ffc31c7f77c420099702a7"
+    },
+    {
+      "path": "departments/CAT-06/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "2c31a2a2af3ec3fffce9b5adebab1a55852d16e05f5a0f1d90fb4e8e66af8b26"
+    },
+    {
+      "path": "departments/CAT-06/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "4979b40ee851161d4ea2ed5d80f691b068a7e00efc7c883b44ca3ea8193885ff"
+    },
+    {
+      "path": "departments/CAT-06/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "5702875c333877ddf7ac8b44c8568db45037ab94850d19f44442d540d5cdb7b4"
+    },
+    {
+      "path": "departments/CAT-06/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "8b20877b22baef19eca943009f6116da45446df20995a55b2db01c0e60a43cbe"
+    },
+    {
+      "path": "departments/CAT-06/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "9e426579516fb6f59abed766ab1da66da784e52e1f682aeb08255cdad19e65a7"
+    },
+    {
+      "path": "departments/CAT-06/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "42b8fb219a717d0b5dfb75844bec9af407ecb4f16dd3e4cf18a4edd599e2ed8a"
+    },
+    {
+      "path": "departments/CAT-06/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 5354,
+      "sha256": "f166f10884d6fcfa005c2d0ee61c30f9b8e5fb0386457c7f710c73926b0dc497"
+    },
+    {
+      "path": "departments/CAT-06/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 4789,
+      "sha256": "539068818908e3086598e4b29db16056f17796af5bc0e60511f1bb11ae773ffa"
+    },
+    {
+      "path": "departments/CAT-06/13_GAPS_AND_REVIEW.md",
+      "bytes": 1351,
+      "sha256": "271d063b5b2d0972e35db9b7dacc692eecb89f12b4dda0cd5b32d87a13e4054a"
+    },
+    {
+      "path": "departments/CAT-07/00_SPECIFICATION_AR.md",
+      "bytes": 14703,
+      "sha256": "cadd71cf24d61bd1bd0d5efa343159914f9531519c1034fe2e35e96313395786"
+    },
+    {
+      "path": "departments/CAT-07/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2722,
+      "sha256": "2259c8a87615309c1dfe9d0d02ec8910b1c28136cbbafb81eb50cb9c729816e3"
+    },
+    {
+      "path": "departments/CAT-07/02_PRODUCT_TYPES.csv",
+      "bytes": 5925,
+      "sha256": "1ec5fe8b89fab491126655642029c19cc9b9b1d1db48eac38353d341fb49000d"
+    },
+    {
+      "path": "departments/CAT-07/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 225530,
+      "sha256": "440a22b370c632bc1a0c529ff7f6af4015845dd353caf803be626b4f38606927"
+    },
+    {
+      "path": "departments/CAT-07/04_VARIANTS.json",
+      "bytes": 4537,
+      "sha256": "d4dc20225e643e51e27ec37bd724cc90da525b3c0826dc0326f78ccd782a5375"
+    },
+    {
+      "path": "departments/CAT-07/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "5fb30389d5cc90ba40113e7922fefb1daab0eca6e75713d7b8be4f979c10078e"
+    },
+    {
+      "path": "departments/CAT-07/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "984d9ef1627c2016c08f87e07559e7657eb9ceb2024cb3d63361bbf5b07de839"
+    },
+    {
+      "path": "departments/CAT-07/07_SEARCH_FILTER_SORT.md",
+      "bytes": 978,
+      "sha256": "b1a360190d7a5ac84b286c1f45b4139a6a0e4908bc12cc641ea1a3d87a8b1fa1"
+    },
+    {
+      "path": "departments/CAT-07/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "255f7ae106ca9febe1f84eb678bf6cb41cdbfe26685451b33187e5e32fdcbb15"
+    },
+    {
+      "path": "departments/CAT-07/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "c2d445062b55345b211728cdec14913f340812c1494d1d8089049f21045aeef1"
+    },
+    {
+      "path": "departments/CAT-07/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "935002b0e00ae5e47ee18dc5e6e3e969473e8a9558885228a10587fa9fd7bdc2"
+    },
+    {
+      "path": "departments/CAT-07/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2663,
+      "sha256": "64e2c5e0f99fe2c8d4f1fb952f3a51d7ec810cf13c19b4d122df669882622d84"
+    },
+    {
+      "path": "departments/CAT-07/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3794,
+      "sha256": "fdc0a8f4ebea1be85c5ef82c6c7cfd683be38e47bbe926cc5f542acf1554dc3f"
+    },
+    {
+      "path": "departments/CAT-07/13_GAPS_AND_REVIEW.md",
+      "bytes": 970,
+      "sha256": "4a47c44afb39a4cb81bc52eedbe6cbea4b276009dc38647a112bd439becd86e9"
+    },
+    {
+      "path": "departments/CAT-08/00_SPECIFICATION_AR.md",
+      "bytes": 13991,
+      "sha256": "2535f449b06f0b5bc8292c7065b6ab37a25265e742f322f1963ef557521392f3"
+    },
+    {
+      "path": "departments/CAT-08/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1822,
+      "sha256": "7125fffe2f32a02fa301fa87d8f52bffd8820bd907d83d09c71a2ec8eea6b945"
+    },
+    {
+      "path": "departments/CAT-08/02_PRODUCT_TYPES.csv",
+      "bytes": 6504,
+      "sha256": "ea02f8c2deecf9b291dfcfd3fa5c1d17a0ab074980286b6ee4a80e9cfb0baa68"
+    },
+    {
+      "path": "departments/CAT-08/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 142320,
+      "sha256": "f9a3142b2fa05520469fd4cc6991f242465506c884931c004e25dcac038b24ae"
+    },
+    {
+      "path": "departments/CAT-08/04_VARIANTS.json",
+      "bytes": 5859,
+      "sha256": "821eec62e97eb9f00ebac11388ad34e7ec3c48e10d0423193b12287338e3b37e"
+    },
+    {
+      "path": "departments/CAT-08/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "ee9bf3099dc30c40e5a6b576e59c8466d6cd69ad4b24b925e92373099c713e5e"
+    },
+    {
+      "path": "departments/CAT-08/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "a4a4b539c9c5f11f9967f628add42e017e98de9197a4147a880f3aaebc27610e"
+    },
+    {
+      "path": "departments/CAT-08/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "b7c1109c33b307ed5e931776ecc17796b12e0fa1a3cba2311043bb41360a01fe"
+    },
+    {
+      "path": "departments/CAT-08/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "12b73ad5d5f821cb5f8721c10e9304b1a1250a56d5e55a579d41f926720c06f4"
+    },
+    {
+      "path": "departments/CAT-08/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "b81222b5abc0f8e256a33073abe00bfde2229907c9233e35afa114e96d69cc64"
+    },
+    {
+      "path": "departments/CAT-08/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "2164c87b678cde0b3f5bb090b00a259d2c884b4d0495c410b342858abd7d3c7b"
+    },
+    {
+      "path": "departments/CAT-08/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 3629,
+      "sha256": "cb133a6b87fa15003e1df5abacc906609093002e4668ae5dfa3e0847ba18e32d"
+    },
+    {
+      "path": "departments/CAT-08/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2756,
+      "sha256": "eb054e2249a9c2b776a2392bb2ce0bf85e431d1cf09f6501599d2f9dc3c2d60a"
+    },
+    {
+      "path": "departments/CAT-08/13_GAPS_AND_REVIEW.md",
+      "bytes": 1288,
+      "sha256": "ce8afd36647d6d09a9fdf85c624dacaa3589d2627c4fbe196131c9916f9fd951"
+    },
+    {
+      "path": "departments/CAT-09/00_SPECIFICATION_AR.md",
+      "bytes": 12199,
+      "sha256": "1e4404f82328edfd215bf1edb18d3a7e22e6976e3b3445ef27861dd3cce45183"
+    },
+    {
+      "path": "departments/CAT-09/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2316,
+      "sha256": "8d71f64e81bbe1c40d883993b59be84b6f87b54348e6fccf296f2a07938bdab4"
+    },
+    {
+      "path": "departments/CAT-09/02_PRODUCT_TYPES.csv",
+      "bytes": 5529,
+      "sha256": "51acd525f7908eb928c110036a85dd0a4f1a0129c02c7ba52c9032a4e61e2ab5"
+    },
+    {
+      "path": "departments/CAT-09/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 99978,
+      "sha256": "3a66e60476358c2d4f9ad4aa5b63f03712f4485f092cb44a960d7c23bc32944b"
+    },
+    {
+      "path": "departments/CAT-09/04_VARIANTS.json",
+      "bytes": 5329,
+      "sha256": "efa868d41cbf7632390fd70bc0bfdf55e55cba50b3dcd25e74a0d3948f2b668a"
+    },
+    {
+      "path": "departments/CAT-09/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "db5ffc496ccb62dbfe050b98f1088ab62ad23597f4dc900ca0cc7223957cdfa4"
+    },
+    {
+      "path": "departments/CAT-09/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "b75ea05863dea67024cfa3279987d869aedd0344431e1595968187bf1fcbe42d"
+    },
+    {
+      "path": "departments/CAT-09/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "2d37f6ae9b2eb9c2f1eebb695401eeaa7a51ea326ef2727974fe0d313636e9ab"
+    },
+    {
+      "path": "departments/CAT-09/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "f6e1d6c57b4f160d347366f6ffe24b6784351fd3e5f1c89c3ff7fc6b29b748de"
+    },
+    {
+      "path": "departments/CAT-09/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "0ddca46f9c75a5862bacf6a099786962603a82273bff8a58a06d72d9f48d595c"
+    },
+    {
+      "path": "departments/CAT-09/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "1a8be6e7503bf39c0b1af4477159630f1693cc22b2566f1792dc52918a6b12dc"
+    },
+    {
+      "path": "departments/CAT-09/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2583,
+      "sha256": "e5d11e746f9d60c62f92fa2ec2adbcbfd135f920455317291b5afa172a97b902"
+    },
+    {
+      "path": "departments/CAT-09/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3502,
+      "sha256": "90557c618abb0fc5b581245232143b24ac545c67f2c014aaca1ade3db3081e89"
+    },
+    {
+      "path": "departments/CAT-09/13_GAPS_AND_REVIEW.md",
+      "bytes": 1279,
+      "sha256": "a233b493bfe18f005e4ade65327f704084047f313a5c957f62340c642b034215"
+    },
+    {
+      "path": "departments/CAT-10/00_SPECIFICATION_AR.md",
+      "bytes": 12341,
+      "sha256": "190ab0d465f803c4981475b6af6aba6097434d508bb34b269af9afd26c5589dc"
+    },
+    {
+      "path": "departments/CAT-10/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1735,
+      "sha256": "1d5cb13b36d6e5aaa77d2dec99721e00c1746d342c9eeac103ec4151ee6ea00c"
+    },
+    {
+      "path": "departments/CAT-10/02_PRODUCT_TYPES.csv",
+      "bytes": 5423,
+      "sha256": "19fe788577b882fb20c1fad9da0ace34910484589d5a134f63a22bd518971529"
+    },
+    {
+      "path": "departments/CAT-10/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 264247,
+      "sha256": "3553f9e98497055a10cf87ce5a79da54992d91d3f939be5bcaf8243d68bf1e07"
+    },
+    {
+      "path": "departments/CAT-10/04_VARIANTS.json",
+      "bytes": 4294,
+      "sha256": "e29f0ff6e655e6d06dc49a380b844747e4d48a8eab8be5cad400db7671b43ff5"
+    },
+    {
+      "path": "departments/CAT-10/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "81a50f9cf843098813cdbdc4e480bfd163da6afc9b65fbe4cb7a3449dc51ea18"
+    },
+    {
+      "path": "departments/CAT-10/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "b9fa24c341610372dcb2f1f58561e3c4eac570df457f99dccb4fb5d0dd90060b"
+    },
+    {
+      "path": "departments/CAT-10/07_SEARCH_FILTER_SORT.md",
+      "bytes": 984,
+      "sha256": "b8712ea7c755c00f5cc2085a05595bd77d0473084b1e2f3bda227bb628035975"
+    },
+    {
+      "path": "departments/CAT-10/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "d9edd8084412c31e9aeee88a229a52273811dfc2b3b9fed5031156806afd906c"
+    },
+    {
+      "path": "departments/CAT-10/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "31094e29a80bd748d5ce7e63d32c3261bfe6e184c4d8fa01a7fc80190b713c35"
+    },
+    {
+      "path": "departments/CAT-10/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "2ae8b485bfc5fb5f9eadf4730d2b180619a19e7243fe56bb1693069a807a06de"
+    },
+    {
+      "path": "departments/CAT-10/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2475,
+      "sha256": "371d3dc81135ccd4b64822d117b653cbf25d8946d48310b53bff9af5bf31ff63"
+    },
+    {
+      "path": "departments/CAT-10/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3505,
+      "sha256": "6cb12385035936ef368fc41c89ea3ce069c7cd33f7443f533306c5f380f291cc"
+    },
+    {
+      "path": "departments/CAT-10/13_GAPS_AND_REVIEW.md",
+      "bytes": 973,
+      "sha256": "a3364ffd57972ff48765cfb7ca9f8d18beebef12405acc54b56637c3875d0931"
+    },
+    {
+      "path": "departments/CAT-11/00_SPECIFICATION_AR.md",
+      "bytes": 17806,
+      "sha256": "8e8ddb460ba4129a4256a7a3f6318494cc140090f0ac4383a972ee4ae608247d"
+    },
+    {
+      "path": "departments/CAT-11/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1685,
+      "sha256": "8b5cf87e28342df9a0c537430b84c887d8750a04a9eba333eea604228283f493"
+    },
+    {
+      "path": "departments/CAT-11/02_PRODUCT_TYPES.csv",
+      "bytes": 9589,
+      "sha256": "284088231959d52c2a39f7622186542d942cdd7090429e53dd9ef4d919238c05"
+    },
+    {
+      "path": "departments/CAT-11/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 131527,
+      "sha256": "a3c761aa5301f1f0366b8fca5bf9bb3748f3ce60bf512f40b81c29df5088caf1"
+    },
+    {
+      "path": "departments/CAT-11/04_VARIANTS.json",
+      "bytes": 3515,
+      "sha256": "a5e74b3e5e364006705ba485612e31249c542c28c91a8f51f3988f361bab7c1e"
+    },
+    {
+      "path": "departments/CAT-11/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "09f20430d4767eabe763d04a88257a0b2abbb4cb23d85fbf2f3dd4e5d08a082a"
+    },
+    {
+      "path": "departments/CAT-11/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "cc6ea50b3cf6569fd1729d5b2e243777dfdec7524071f6f519158d1dc047fb7c"
+    },
+    {
+      "path": "departments/CAT-11/07_SEARCH_FILTER_SORT.md",
+      "bytes": 982,
+      "sha256": "3301bd6bee464725f74f2354248a000ae213eea3da752bbb9aecd9c664bce8f4"
+    },
+    {
+      "path": "departments/CAT-11/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "6500339fee67195e68eec424d12934fb1fda40e05b8649a250d3776cc026f80c"
+    },
+    {
+      "path": "departments/CAT-11/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "55f36d9569e023b925229673cbf61e84c7f1b6443e004edb5b220e1a83ced9d9"
+    },
+    {
+      "path": "departments/CAT-11/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "bfa609e9b372f941cdc7eacf7491883f006b68fb8594f44f92fbc71927cf8cc7"
+    },
+    {
+      "path": "departments/CAT-11/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 3449,
+      "sha256": "20e53e9dbb61dc2f71c96e61536cadc3e10c5b1e1d1c11b8315d5d68f189bac1"
+    },
+    {
+      "path": "departments/CAT-11/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 1862,
+      "sha256": "421f65e095ffd04a7a33ca86f2d087d576c4f9f790f975b552342527fab1c425"
+    },
+    {
+      "path": "departments/CAT-11/13_GAPS_AND_REVIEW.md",
+      "bytes": 2110,
+      "sha256": "0239f60f9eb1fc326344bf3204b44de872a98e569b2856b8969675eacf4f0075"
+    },
+    {
+      "path": "departments/CAT-12/00_SPECIFICATION_AR.md",
+      "bytes": 16317,
+      "sha256": "64656968ab79cbad72b7fac8ac595ed6a8a2f18648e50c5224ec095289f70ac8"
+    },
+    {
+      "path": "departments/CAT-12/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2379,
+      "sha256": "a5231602f3ba4f8a92a520ad0cc05a8f3ae915339cfb0be4e6ae8d07b64b8f62"
+    },
+    {
+      "path": "departments/CAT-12/02_PRODUCT_TYPES.csv",
+      "bytes": 8295,
+      "sha256": "f892e9bdd9b38c824e97fec6a5df25a820327a346abbefa5f6811940c7281600"
+    },
+    {
+      "path": "departments/CAT-12/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 135682,
+      "sha256": "d8b7d790b7a60ec2ab777db8a4c63c4ae87c089df2729796dcc4a47ec3ed15a7"
+    },
+    {
+      "path": "departments/CAT-12/04_VARIANTS.json",
+      "bytes": 4006,
+      "sha256": "ebda4aeb88c1f9a62843f1d9eeab6b3451f8d96cdce5b8e446cde76aee3acabf"
+    },
+    {
+      "path": "departments/CAT-12/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "745a039e87dc85b57e224b5f8c46231b55313a977238fdd59ee481cb825d2d62"
+    },
+    {
+      "path": "departments/CAT-12/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "899231725107b778c9626b1fb9a51a0031a65b9fd5544da921f75cf7bcaa1a4d"
+    },
+    {
+      "path": "departments/CAT-12/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "6a4fc49fb66b290f32f4832472f97e81564a3e31af04225ddbd6d3ed1f673219"
+    },
+    {
+      "path": "departments/CAT-12/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "8825a2f2a19c9b78a5e47deb068a932507e9cfaa32fd83865100d081fa6098d2"
+    },
+    {
+      "path": "departments/CAT-12/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "e881cfefd165c5c987a37ad4aa58bb74e311f6fac98ced8947839b931bd18eab"
+    },
+    {
+      "path": "departments/CAT-12/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "e98f0a78ed82b566f271c31c84b3107636cd2ab537f91fd12c06f70db38afa59"
+    },
+    {
+      "path": "departments/CAT-12/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2263,
+      "sha256": "18d97b1d20968f19476db3e63d3cc5d8b1d8716731435b3e673f8c38129bbd13"
+    },
+    {
+      "path": "departments/CAT-12/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 1807,
+      "sha256": "8a3d033264414978cc164523ccc8354927fc0d3c68873964f7310c52fc37bde2"
+    },
+    {
+      "path": "departments/CAT-12/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "1aeec6f053a9bcb449ab89a85e30672a81cedfd5719988cd90184cae8720d17f"
+    },
+    {
+      "path": "departments/CAT-13/00_SPECIFICATION_AR.md",
+      "bytes": 13849,
+      "sha256": "ed3637ac3ae821badaf70587fd16b85ca99fe8ae0c42f7b8b7a18a60f5928ff2"
+    },
+    {
+      "path": "departments/CAT-13/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 3729,
+      "sha256": "952356ac990801fddd0c7adb3447153ab6788922662ae0c823152a959a16f1d3"
+    },
+    {
+      "path": "departments/CAT-13/02_PRODUCT_TYPES.csv",
+      "bytes": 4557,
+      "sha256": "77176abbfdd3164562c6f12966facd4770f452885280da896f5dbb3501118fe4"
+    },
+    {
+      "path": "departments/CAT-13/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 125204,
+      "sha256": "d0ae78d71876ed750d355d490c28f81a8001a6189824d181997c1f97ca58582f"
+    },
+    {
+      "path": "departments/CAT-13/04_VARIANTS.json",
+      "bytes": 4434,
+      "sha256": "2d755dfb10fc8eab02d1425d333f1c0b043748803c71c3674f360d7cdeee683d"
+    },
+    {
+      "path": "departments/CAT-13/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "7b9b195cfed051cbcbbec5324e729c189e76081c1a794a7b3a02ac922839181f"
+    },
+    {
+      "path": "departments/CAT-13/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "a82cdbf70bf17b3b82f5158d5ce3a92c712ad800fc370166e4c2b52dc437b7fb"
+    },
+    {
+      "path": "departments/CAT-13/07_SEARCH_FILTER_SORT.md",
+      "bytes": 988,
+      "sha256": "82dc9027e0eb1b3ccba9c1e9080f1d57243639fd3d8a41da4612f6564d82cf94"
+    },
+    {
+      "path": "departments/CAT-13/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "104c8158073ed8d7b6610049785294a124276b9eb17d00096819df41ed2288e9"
+    },
+    {
+      "path": "departments/CAT-13/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "fbc05f94a711e808099a9d54f9ebd2569fd2859ddd80a1606c0c314800a66f90"
+    },
+    {
+      "path": "departments/CAT-13/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "2fdd94e446bf3e8fccc93a925ce4f56376ef18e20f8a905441e1515c3df30454"
+    },
+    {
+      "path": "departments/CAT-13/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 1701,
+      "sha256": "475969dedbeed29176d619f6456c98a13e34dd3147536b102d1322adbeddf72d"
+    },
+    {
+      "path": "departments/CAT-13/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2777,
+      "sha256": "24232db08aa2ce2cd252989d0beaa1502bed3c7f742ce23ee21ac8550ef5ebfd"
+    },
+    {
+      "path": "departments/CAT-13/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "bbfa24f6f6b9e7aae9c464a542732daefe148e4b195d1691798b49a6c332408d"
+    },
+    {
+      "path": "departments/CAT-14/00_SPECIFICATION_AR.md",
+      "bytes": 12520,
+      "sha256": "ea77dbda73ec476f164c3e9108af8510b4d292e105c317d4f3198bf88b9ff7ab"
+    },
+    {
+      "path": "departments/CAT-14/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2596,
+      "sha256": "7fe5ae543b15c9ff532053ab64336b79eb9677b9fd17be868dc27ef56d70523b"
+    },
+    {
+      "path": "departments/CAT-14/02_PRODUCT_TYPES.csv",
+      "bytes": 4041,
+      "sha256": "e084034fefbade851e64d688a122a3a81db2542e8a85f0fa25ee7d8d3a16e29b"
+    },
+    {
+      "path": "departments/CAT-14/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 268675,
+      "sha256": "21adb62649877c648b5ccf283ef80943cbc38afad67edaeb6f8caac323cf77fb"
+    },
+    {
+      "path": "departments/CAT-14/04_VARIANTS.json",
+      "bytes": 3246,
+      "sha256": "b055cebe97542914c4c8e8fa3b36a15959930ec2fcacdd3aeff68941db33b607"
+    },
+    {
+      "path": "departments/CAT-14/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "6a24e4a1e4239e01049b157f0bbb84007259c864a676a5ea014642f3c3702b48"
+    },
+    {
+      "path": "departments/CAT-14/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "17f63000b1926b128f49c3685f9ff74798d162e0837c0212e2b360820485ef11"
+    },
+    {
+      "path": "departments/CAT-14/07_SEARCH_FILTER_SORT.md",
+      "bytes": 1004,
+      "sha256": "f5c5a208d01bc7142fb1805d079c764e541227fb922d0eacc19acfae58ed190b"
+    },
+    {
+      "path": "departments/CAT-14/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "b980827ed498feb7be3b39bb534781707f9a8f89b470c0acba4770ac8982e6d3"
+    },
+    {
+      "path": "departments/CAT-14/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "1ab13d784d412f57f373c0d37ec3d8d2ccaf583a74decc10e87ab50cc3148670"
+    },
+    {
+      "path": "departments/CAT-14/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "70581c9de8e213424c75f9a73c9966f7ea12d42fd86169f47c6b5dfd61cbe146"
+    },
+    {
+      "path": "departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 1779,
+      "sha256": "5f2a8b4c82a992ed0207543646d390649ece062a01c4252cb55d608868885c00"
+    },
+    {
+      "path": "departments/CAT-14/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2245,
+      "sha256": "968862c4da5f40e9ba4ed40fb9d75b3837a091c2aefca97e71e4cda6a9c957eb"
+    },
+    {
+      "path": "departments/CAT-14/13_GAPS_AND_REVIEW.md",
+      "bytes": 878,
+      "sha256": "9d656f84811df0d90c65424434cde51abc3c714773bf6f4d5f9e7552359a9b69"
+    },
+    {
+      "path": "departments/CAT-15/00_SPECIFICATION_AR.md",
+      "bytes": 12851,
+      "sha256": "988ab6bc9e8758ec0c6c5d3a1f443e825e6613d54227b6bf6de7a8a668a500a2"
+    },
+    {
+      "path": "departments/CAT-15/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1998,
+      "sha256": "415175cb2bedca2e940f169606668f634a2c4758268005e621fbffd6569807ee"
+    },
+    {
+      "path": "departments/CAT-15/02_PRODUCT_TYPES.csv",
+      "bytes": 5673,
+      "sha256": "bbde724d4b085a97ba82bcd8ead8a5fd16a7ea91b619b19ea8cf5552f1fec1e1"
+    },
+    {
+      "path": "departments/CAT-15/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 222548,
+      "sha256": "c6841eec6ae5c0159d40fdfa06ff9803cb11a1b210d046894aca19611457799f"
+    },
+    {
+      "path": "departments/CAT-15/04_VARIANTS.json",
+      "bytes": 3647,
+      "sha256": "16c2b7fabc35c23a6d66196742844e69d5688659aa385d15f569157f53fff4cf"
+    },
+    {
+      "path": "departments/CAT-15/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "8cf179e5d61969871dd7b5568c3be0d9bd9774bad0b453c0e9275c765c66bb89"
+    },
+    {
+      "path": "departments/CAT-15/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "79ce3fbe5801dfe73ea0b4360bd5f50a78ad0af492daa861a16e2bb5157e8b59"
+    },
+    {
+      "path": "departments/CAT-15/07_SEARCH_FILTER_SORT.md",
+      "bytes": 999,
+      "sha256": "37e5b63cc4bc77875a565cac99fe3d314bf9e8dedc3eca01c842e1089ba4d40b"
+    },
+    {
+      "path": "departments/CAT-15/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "3faa1d599da1de2c960740e78cc844e00e6bd8822aa32ab2861363b2aaf9a82d"
+    },
+    {
+      "path": "departments/CAT-15/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "591f4bcc3738fcbc211443e1f64c62664a0e6304b52687e3060388b6b9d24ba7"
+    },
+    {
+      "path": "departments/CAT-15/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "38f29074b8b34ca3360c74d548565035e22039197370675d51b6e7b80a36c31c"
+    },
+    {
+      "path": "departments/CAT-15/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 1874,
+      "sha256": "bfe2deec7cd1633781134a591b29fe9e0bde09926112dfc3aaa0cb77609d29b5"
+    },
+    {
+      "path": "departments/CAT-15/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 1777,
+      "sha256": "929cd580e8bbafa8850993a54660a7034d7acf28b3657791a35c0a8b1f102b38"
+    },
+    {
+      "path": "departments/CAT-15/13_GAPS_AND_REVIEW.md",
+      "bytes": 1179,
+      "sha256": "46ba87cae22a1ee06297079d70f68008dfb898671b6dd80b048d35e100a54aaa"
+    },
+    {
+      "path": "departments/CAT-16/00_SPECIFICATION_AR.md",
+      "bytes": 15912,
+      "sha256": "a55ab4e02410ef318fbbf34b4124b0144e2fc2e028d83853357953103c5602b1"
+    },
+    {
+      "path": "departments/CAT-16/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 3038,
+      "sha256": "5a32103c7347667d9e2d7e4b805f2494baf4175b3ef74dc7586e3498b1d884c0"
+    },
+    {
+      "path": "departments/CAT-16/02_PRODUCT_TYPES.csv",
+      "bytes": 6120,
+      "sha256": "6e7723d379810bb3a2ac6ae787ae9449239981d08ed36b8b6363af36f4474364"
+    },
+    {
+      "path": "departments/CAT-16/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 204220,
+      "sha256": "f4fa6f3a9355adb4a5472bbc3be917c4e1a319ddb44979e6b496d204bfa2a56e"
+    },
+    {
+      "path": "departments/CAT-16/04_VARIANTS.json",
+      "bytes": 4272,
+      "sha256": "977246b26e39c230f6405e7165e55641c04003eb3eaa1d60f1c50068af955b32"
+    },
+    {
+      "path": "departments/CAT-16/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "5cbf1535aad63309793b47da4813a1c91d40438de4ec91946ac4ac2bbb456c57"
+    },
+    {
+      "path": "departments/CAT-16/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1107,
+      "sha256": "c88baa8988526987dae6277397c5ba0674a35cf6d1431321f28075eb28adf768"
+    },
+    {
+      "path": "departments/CAT-16/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "e3bfcf2e0ca0bc70c3f6585236a01e95d7f90f554306fb7528dd5ef67d743dfc"
+    },
+    {
+      "path": "departments/CAT-16/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "407ed11afbab52d06ebf1a3ebe9d2707b1b450cc5c5ed54f796788f9c9ae297c"
+    },
+    {
+      "path": "departments/CAT-16/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "ac933fe6c40ab9752839f02972276fde4f92875cc9bd51c9f020db95addb4715"
+    },
+    {
+      "path": "departments/CAT-16/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "4a5d75754763f5a45e91e8e78e984777596727563edeea0e4a370587b2c2e68c"
+    },
+    {
+      "path": "departments/CAT-16/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 4413,
+      "sha256": "3d16af3c4c316078f4cfcb40f2e5a5923b2cdc5961514c69847d9c1dc35c6f83"
+    },
+    {
+      "path": "departments/CAT-16/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2820,
+      "sha256": "3b5ee7cbf7847a3d3f9bfb22703531a629e009998265c412b81b7e80cef92df1"
+    },
+    {
+      "path": "departments/CAT-16/13_GAPS_AND_REVIEW.md",
+      "bytes": 1291,
+      "sha256": "7c8746d7d69e5c2bd2acc0a6efed316b40f0ce1cfc50c3a8e64a8e85e4482253"
+    },
+    {
+      "path": "departments/CAT-17/00_SPECIFICATION_AR.md",
+      "bytes": 14486,
+      "sha256": "c61c2e04270d26f212979b710af62d4b029de87a77a9f642ecced2091dc6bc74"
+    },
+    {
+      "path": "departments/CAT-17/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 2629,
+      "sha256": "4a74799f7c3a1dd52868808bb8a18304f244d7257d705e8f1857ed88ef5af119"
+    },
+    {
+      "path": "departments/CAT-17/02_PRODUCT_TYPES.csv",
+      "bytes": 6490,
+      "sha256": "6a39783c29fee3b72ca4cf9d2adeda1aa52933fe10ca8b3a669705c46a7da233"
+    },
+    {
+      "path": "departments/CAT-17/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 221286,
+      "sha256": "4a6d24b865631152d90fd4fb2b55fcce9149340f2d0c0f0bd4aa01ee838b41c9"
+    },
+    {
+      "path": "departments/CAT-17/04_VARIANTS.json",
+      "bytes": 3954,
+      "sha256": "0e1838fa5171ddff63294ba5b76db5b1f725687cc62b0882df25d9ee23533c3e"
+    },
+    {
+      "path": "departments/CAT-17/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "7ba9df25984c2e70ab1ab739900e86c6d3fc2c9ebe2f4ba3877acada87fdaeee"
+    },
+    {
+      "path": "departments/CAT-17/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "1a7b5b53224546cf81e0594f3f84e435524ed8426bebe652966840221a6db90b"
+    },
+    {
+      "path": "departments/CAT-17/07_SEARCH_FILTER_SORT.md",
+      "bytes": 980,
+      "sha256": "d106925bf9f56fce75c4c6c2f13db2c696ab2271b0336cc7989e966b88246c47"
+    },
+    {
+      "path": "departments/CAT-17/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "84680262570021b2c3b5219335ae2f82ddde277ef8785d2d6b348e893b438bf7"
+    },
+    {
+      "path": "departments/CAT-17/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "38f64c27480d846a3378afc23695dff795d6b34bee25438743335beb1d807873"
+    },
+    {
+      "path": "departments/CAT-17/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "4b9bc5ea03a0269af69bae7b0a209587a7eb656bd70c5686fc6d87141f964cc4"
+    },
+    {
+      "path": "departments/CAT-17/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2331,
+      "sha256": "39f13b2ce4907935b235ef49dec68994e1bf0e8a65a93f4b826300ac1171871f"
+    },
+    {
+      "path": "departments/CAT-17/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2745,
+      "sha256": "00c9dbc05c63b7019b9b6957a06c580c16116dbac3caebe3b2900c1230875350"
+    },
+    {
+      "path": "departments/CAT-17/13_GAPS_AND_REVIEW.md",
+      "bytes": 970,
+      "sha256": "d25291f4156f182423c0014f9a505e1ba82518b2f9e5c1bc6f6bdb3de3ffe9a4"
+    },
+    {
+      "path": "departments/CAT-18/00_SPECIFICATION_AR.md",
+      "bytes": 12554,
+      "sha256": "fd5b8dd400d9365cb3354004af079092a93d68e2ab43d90e9b5a6756ffceae1f"
+    },
+    {
+      "path": "departments/CAT-18/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1476,
+      "sha256": "c622437ff6ba8f001e132b95a20894d252ec73712aacce1300e6ccdf290d89ff"
+    },
+    {
+      "path": "departments/CAT-18/02_PRODUCT_TYPES.csv",
+      "bytes": 5640,
+      "sha256": "3f8b6ea753292f37a411e666099cc7d8e393bd82c410788b52a99d597e2ec4b1"
+    },
+    {
+      "path": "departments/CAT-18/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 111045,
+      "sha256": "baca0401a8575bb89c479a663c7085c0719472d68a9332ee802691b76ab77345"
+    },
+    {
+      "path": "departments/CAT-18/04_VARIANTS.json",
+      "bytes": 4331,
+      "sha256": "ec9c93cc22d9fa8370179b26906fa98a3cd5f94328dbf8cc94170ff33111c4a9"
+    },
+    {
+      "path": "departments/CAT-18/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "238967218fc1ee5c0cfa07597f783a0c09729ba50527c8d637e411be0483a5eb"
+    },
+    {
+      "path": "departments/CAT-18/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "5c0c2bcebea3266bab662db3d58057c2f649c15d9d417fe8e53909eb43d6a53f"
+    },
+    {
+      "path": "departments/CAT-18/07_SEARCH_FILTER_SORT.md",
+      "bytes": 1015,
+      "sha256": "70a3ad1e0b0291c87bbac7503e8c5b7b95a4f11d09e703265c86d8ebc7c7984a"
+    },
+    {
+      "path": "departments/CAT-18/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "608017d76c3227079ceb728fc9fe4db4b5dd5d8d201b863e882473a11d84b5eb"
+    },
+    {
+      "path": "departments/CAT-18/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "7c6b2b5c66a54c9633a36453ac855ccfb1020df32e324381d4fd44f0be17f3ab"
+    },
+    {
+      "path": "departments/CAT-18/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "e2928af0ed73c325f2ff1d6a2e8e1ca8f773f448a089c7a919d026f778017561"
+    },
+    {
+      "path": "departments/CAT-18/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2851,
+      "sha256": "f6e2b6c1441e988f58e1202373b8568e43a2d0fb069b9f01c79cec3188474013"
+    },
+    {
+      "path": "departments/CAT-18/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2033,
+      "sha256": "5951f2367a42fc9c10c6720a504e2cee00047bcac3c6bb4ea75177b3b92a548b"
+    },
+    {
+      "path": "departments/CAT-18/13_GAPS_AND_REVIEW.md",
+      "bytes": 1241,
+      "sha256": "e72cf824aa8fe31b3e577569dc7fc72dad1db5f6ae804974a24d7a199b03a6e5"
+    },
+    {
+      "path": "departments/CAT-19/00_SPECIFICATION_AR.md",
+      "bytes": 12006,
+      "sha256": "b67a5867cea1fde3f0469fbb750e30565e7da7f709eacae58b724d494e35c508"
+    },
+    {
+      "path": "departments/CAT-19/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1997,
+      "sha256": "f5d22f3435f07ffde6dba69f848a7fe385f1131af96cde20915babbed0966c5d"
+    },
+    {
+      "path": "departments/CAT-19/02_PRODUCT_TYPES.csv",
+      "bytes": 6282,
+      "sha256": "9b7d59b0dccc223a6bc8253c0a8e38ab8220e1b7cfb5e0623dc500edac8398d0"
+    },
+    {
+      "path": "departments/CAT-19/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 118117,
+      "sha256": "1b9cb432c7735602080f054fc48ddf6feda8cde3445ee72e4f45860ea0f077a5"
+    },
+    {
+      "path": "departments/CAT-19/04_VARIANTS.json",
+      "bytes": 4277,
+      "sha256": "593a6ab7d32487dc873ac0fbfeda565b6c5acd306cda92da2481ef6be677b39f"
+    },
+    {
+      "path": "departments/CAT-19/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "c26d9ba3fad086c332823b27d8a1b79cc520d4e080daff853f5d3a4411ebc9de"
+    },
+    {
+      "path": "departments/CAT-19/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "a89bb3b40b8e24499ce7f6162931dbdec5f949e7dfbaf07bb4dc0bef42a78549"
+    },
+    {
+      "path": "departments/CAT-19/07_SEARCH_FILTER_SORT.md",
+      "bytes": 997,
+      "sha256": "f7636a097cdec421efe4ccb2135190e1ae6ea5bb17f2409f270681a61968eeb9"
+    },
+    {
+      "path": "departments/CAT-19/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "f97ff654f90f17375a864ae8992e13d984c9b4658e2000cc51e12e59778a1da8"
+    },
+    {
+      "path": "departments/CAT-19/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "95aca600fda748a3f4faec72e0af4fe7a0bf7722ac707f846e8485122b16deaa"
+    },
+    {
+      "path": "departments/CAT-19/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "676337e81e5f6b3a684b5400099acfb52fe5ef7d2adc2388953c0cc96b696815"
+    },
+    {
+      "path": "departments/CAT-19/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 1985,
+      "sha256": "40d6a8f949681ebc5524e63324bd72324806260c82c616fe51b2ee29cf2448a6"
+    },
+    {
+      "path": "departments/CAT-19/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 3157,
+      "sha256": "68c680dd07ace472d6814448af1d8616292792804c4921ca939c000201a514b7"
+    },
+    {
+      "path": "departments/CAT-19/13_GAPS_AND_REVIEW.md",
+      "bytes": 1293,
+      "sha256": "d3c7c9ab1eeff7f01a3d35d35b39eeaa922f899d99a839df77506bd6d85020c8"
+    },
+    {
+      "path": "departments/CAT-20/00_SPECIFICATION_AR.md",
+      "bytes": 11855,
+      "sha256": "8f0215486eb9a9f5fdd7ab2e4d2bcc5ceeac40d85f99c1f02bdc761e893f12ae"
+    },
+    {
+      "path": "departments/CAT-20/01_SCOPE_AND_TAXONOMY.md",
+      "bytes": 1739,
+      "sha256": "310951440ba52315462c67860d4c16bc0080d199b736efd53133d3d5bae0ea97"
+    },
+    {
+      "path": "departments/CAT-20/02_PRODUCT_TYPES.csv",
+      "bytes": 5545,
+      "sha256": "419da794d93f03427e0affdeb7ffc8e6a47c6a32ce0701ef024938647d0d95a1"
+    },
+    {
+      "path": "departments/CAT-20/03_ATTRIBUTE_MATRIX.csv",
+      "bytes": 208781,
+      "sha256": "bd8326c4a93a8df9aa84fa9eb6cb04e1a8e5b55f950adacfab3b5ad43284478f"
+    },
+    {
+      "path": "departments/CAT-20/04_VARIANTS.json",
+      "bytes": 3678,
+      "sha256": "55a914e1e98821c75eb52938e5212a07bf6bbed6ed3e76ab60bf8f1f0a4eef32"
+    },
+    {
+      "path": "departments/CAT-20/05_MDM_AND_IDENTIFIERS.md",
+      "bytes": 936,
+      "sha256": "ba9b40b687a04a959437e462ed2309d1a7b63aa571b08f5242584029fa9dcd07"
+    },
+    {
+      "path": "departments/CAT-20/06_ORGANIZATION_AND_DISCOVERY.md",
+      "bytes": 1106,
+      "sha256": "185a808d9807627683d5378da725034ed47a5f1dfbf98e3fd0aa65ce4a67888e"
+    },
+    {
+      "path": "departments/CAT-20/07_SEARCH_FILTER_SORT.md",
+      "bytes": 990,
+      "sha256": "a55e039d76d6d049981bf14779ad37fb41b29469b6b91e60e750e313690378f5"
+    },
+    {
+      "path": "departments/CAT-20/08_LANGUAGE_CURRENCY.md",
+      "bytes": 803,
+      "sha256": "e067057e21579b9f5037011d27a67d59cc8f7b185d4b6cfb0be25047f9afe668"
+    },
+    {
+      "path": "departments/CAT-20/09_PERMISSIONS_AND_WORKFLOWS.md",
+      "bytes": 749,
+      "sha256": "f1616609418d48c7a581585615e80e1dd67a936044e2aad2f15cd7ae39d2786c"
+    },
+    {
+      "path": "departments/CAT-20/10_UI_AND_MERCHANT_INTEGRATION.md",
+      "bytes": 719,
+      "sha256": "5dd7d968ec64e160678a3e0f607fbe262d579831f4619c60a944431208db6f50"
+    },
+    {
+      "path": "departments/CAT-20/11_EDGE_CASES_AND_TESTS.csv",
+      "bytes": 2613,
+      "sha256": "c67cd09f945e04d64e10a0d3f9a9e312e23e0281a5b6847d470fa5c0459de9e1"
+    },
+    {
+      "path": "departments/CAT-20/12_SOURCE_AND_TRACEABILITY.csv",
+      "bytes": 2746,
+      "sha256": "4606843480b73e72ec24a27951b1f9ff0658f753e695099ab78aeec3c0f2fd1a"
+    },
+    {
+      "path": "departments/CAT-20/13_GAPS_AND_REVIEW.md",
+      "bytes": 914,
+      "sha256": "0ab69cdc14cfe5713e14b02c1a920ac15167c129996c224bf7ea638e13f522ab"
+    },
+    {
+      "path": "engine/build_staging.py",
+      "bytes": 5819,
+      "sha256": "cd368894dda0a98d1be9b0e469343505dd5cda8585b21da9ea23788166169c25"
+    },
+    {
+      "path": "engine/catalog_engine.py",
+      "bytes": 14935,
+      "sha256": "e58c40280d8b4705e346c82cbc59265085abd8e743c1ae9d770c5c57ac6d15f0"
+    },
+    {
+      "path": "engine/integrity.py",
+      "bytes": 4714,
+      "sha256": "55550de12716dddf71663e8a92a23de7ae4e5b7520d69a844418564af2b6fdf8"
+    },
+    {
+      "path": "examples/master_products.json",
+      "bytes": 1285,
+      "sha256": "becdb7bf9b970a1fd840b530271296a938af1fa6f7f6db56e90aac19e41ea96c"
+    },
+    {
+      "path": "examples/merchant_mappings.json",
+      "bytes": 1058,
+      "sha256": "61050df230ddf24da1581830dfe353312e1cf23a8a822330adabf74476b1c83d"
+    },
+    {
+      "path": "examples/merchant_offers.json",
+      "bytes": 1879,
+      "sha256": "4a6bb04b0655e84ee4990cf264a220c216404a47b7ba80002783865ff0624da6"
+    },
+    {
+      "path": "examples/rbac_and_sync_fixtures.json",
+      "bytes": 22123,
+      "sha256": "24573ce5c20dff9a609b1a1140e9f7a498f20c7b072b190e0365f343557082ae"
+    },
+    {
+      "path": "examples/search_test_fixtures.json",
+      "bytes": 11330,
+      "sha256": "54280446f73abacf480a2090d484b3450d9d5781ba324d4a53968c47f273e548"
+    },
+    {
+      "path": "examples/variants.json",
+      "bytes": 703,
+      "sha256": "590c598dda9df09934b4913533f43309222a67217dfa7d0bc8012e52665e713b"
+    },
+    {
+      "path": "execution_log.md",
+      "bytes": 1506,
+      "sha256": "34d76e17c35acab019bc7e85179d5dbac195ee8e73c1050d22acc105565a86b4"
+    },
+    {
+      "path": "phase3_audit/OPEN_REVIEW_AR.md",
+      "bytes": 5776,
+      "sha256": "5a637cb030173f4bebe725d6ffdd10aed45d8c9e70286df9b6c018e91a9c2f89"
+    },
+    {
+      "path": "phase3_audit/attribute_scope_review.csv",
+      "bytes": 19558,
+      "sha256": "fea2f3c281dfa3e079881c90f43df6c99fbeb935c5e88ea84ffe5e1f31724809"
+    },
+    {
+      "path": "phase3_audit/attribute_source_aliases.csv",
+      "bytes": 75941,
+      "sha256": "0a11399ddc153a2d30c7806e0964a49cc9373375d7bb044d64b9e6fbe6a56861"
+    },
+    {
+      "path": "phase3_audit/build_phase3.py",
+      "bytes": 46585,
+      "sha256": "65d7f41b8d60f0b19c1e2c8234f9f7e3eabeae47b09cdec33f5810c660c934e2"
+    },
+    {
+      "path": "phase3_audit/counts.json",
+      "bytes": 1925,
+      "sha256": "185a3d6e021bee482fa55921f93acae995eecbfefcd952c57cd43666ffe300cf"
+    },
+    {
+      "path": "phase3_audit/department_coverage.csv",
+      "bytes": 1025,
+      "sha256": "5863cbcccc074309830b7463c570faac8cbe9de29a9ef1dad7492f75e4ac164e"
+    },
+    {
+      "path": "phase3_audit/edge_case_status.csv",
+      "bytes": 26467,
+      "sha256": "1d4253a935913e6fc9e7eace6f87fe637df670be779b5643197c7e90b37cc45d"
+    },
+    {
+      "path": "phase3_audit/enrich.py",
+      "bytes": 9109,
+      "sha256": "a5589f8f15d835633628cfe0e968950e40ae5cccc71f5ce714d344c3050b99a0"
+    },
+    {
+      "path": "phase3_audit/explicit_scope_bindings.csv",
+      "bytes": 1236362,
+      "sha256": "66f4248036262b7347859304f30cfb8ebf859f3f28d409fe0715752665c30313"
+    },
+    {
+      "path": "phase3_audit/external_mapping_status.csv",
+      "bytes": 34324,
+      "sha256": "784a05c556a9509235911769d531717eb04c502059b08791a2f469674dd7265f"
+    },
+    {
+      "path": "phase3_audit/file_changes.csv",
+      "bytes": 84969,
+      "sha256": "3cbeb797acf31ef62c31c7bc593257bb7d8937443d119091a636b1e349b13dc8"
+    },
+    {
+      "path": "phase3_audit/filter_binding_coverage.csv",
+      "bytes": 4801,
+      "sha256": "498853ba85cf37457f5787d8224aaea3c0bc1701689b95fff6fdfd51b9cc96e7"
+    },
+    {
+      "path": "phase3_audit/held_scope_bindings.csv",
+      "bytes": 2589216,
+      "sha256": "2ffcb53cfbd8a3d44295c5053be905e495acec34264559d77570835694e9bc31"
+    },
+    {
+      "path": "phase3_audit/input_integrity.json",
+      "bytes": 378,
+      "sha256": "a6e0fb11c605a4ab40083a304dd3af36951c5567d17513537d43b1ffe84eb29b"
+    },
+    {
+      "path": "phase3_audit/legacy_filter_review.csv",
+      "bytes": 22079,
+      "sha256": "498d4ec037d543d77af85b96f5f1a7fcdae268043c2279776e58c1a764621ec5"
+    },
+    {
+      "path": "phase3_audit/local_to_central_aliases.csv",
+      "bytes": 6567,
+      "sha256": "508ffbd8726b7cbfa628819ccbf0ee436c2fc03847fb84497c95fc41c976276f"
+    },
+    {
+      "path": "phase3_audit/manufacturer_model_coverage.csv",
+      "bytes": 3471,
+      "sha256": "679ea828510b8835fa103aec8eb8ac50b18c698e2e0d387e7853247ce5c9e0bc"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/EXECUTIVE_SUMMARY_AR.md",
+      "bytes": 2421,
+      "sha256": "a78145b5f11ce182b4ca066aa7977d1d7342e14bb5731a333de8a27a2c7fd3a8"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/README_AR.md",
+      "bytes": 1015,
+      "sha256": "9815fae50a6f04d1fccbf6675f116c2724878555c40a34b1c87028806edc89f9"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/delivery/approval_candidates.md",
+      "bytes": 1496,
+      "sha256": "43250c9fad15ec46c94d1addabe36706ccd01b9f18bfd38dd9ccdbead64b0f60"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/delivery/before_after.md",
+      "bytes": 1404,
+      "sha256": "5ef6b24c95c2ce81f8f95b3f570db4efbdb497e92207e45da895bc189e8d64a0"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/delivery/import_order.md",
+      "bytes": 1273,
+      "sha256": "f18e4c7315373d39d0fa31ab09f00728d16ffdc8f4529cfa729ac588c0dd39a5"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/delivery/limitations.md",
+      "bytes": 1207,
+      "sha256": "d50247c29ca81c9174b4552e48bfde0d222e050009114a56c5b04db788088af7"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/delivery/owner_decisions_required.md",
+      "bytes": 914,
+      "sha256": "07977363ddcf8043324a9657d07e72ff840d5e85e3a6c2f8aa5fd02572747a8d"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/execution_log.md",
+      "bytes": 1606,
+      "sha256": "2f9994ede62262255e9cfde0f8b5667765d005ce75695ba1cf21b7286fa81841"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/actual_counts.json",
+      "bytes": 579,
+      "sha256": "b71dcc80059a9ba648d896a40ef39347e26e502baeb29a01f7f4393b563cd9ba"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/duplicates_and_conflicts.csv",
+      "bytes": 137,
+      "sha256": "7a117db7c52000237df84a45e5842f24ae33456bbf7d72d9badc5a649959c391"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/independent_review.md",
+      "bytes": 2241,
+      "sha256": "130e5e54968cc83dfe93ad3504bcc92a6bc242f934eaad4117b7a467e19a95cc"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/open_issues.csv",
+      "bytes": 1068,
+      "sha256": "e05514db441053fc0e5e0269be0d44048ecccd6697c6c20e064a35e28f5623e0"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/orphan_and_missing_refs.csv",
+      "bytes": 101,
+      "sha256": "7a844977dabebb9ca1258d514d85b43e9287b1c18741ed44ab195e0ab8f4c067"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/test_results.json",
+      "bytes": 3960,
+      "sha256": "235a7f4df2c11240a4b7fc731deaf76a6297b19df42e6cf88adb87ee180e75d3"
+    },
+    {
+      "path": "phase3_audit/phase2_historical/qa/validation_report.md",
+      "bytes": 2241,
+      "sha256": "130e5e54968cc83dfe93ad3504bcc92a6bc242f934eaad4117b7a467e19a95cc"
+    },
+    {
+      "path": "phase3_audit/phase2_manifest_original.json",
+      "bytes": 71429,
+      "sha256": "354f11544a4be4dd377a8be33420836f2ee0ea3b39dbf9438e37bd08b53d8009"
+    },
+    {
+      "path": "phase3_audit/pr_status_snapshot_historical.json",
+      "bytes": 3158,
+      "sha256": "a5a4030b5bdafd62286e97c1d6de771cc6da7c9c58bb6914ee49e459fe4584c3"
+    },
+    {
+      "path": "phase3_audit/product_scope_review.csv",
+      "bytes": 49707,
+      "sha256": "3dea32a3401cdf2fa9e82fac622633c1149b9d000931c6e7e144c358c3b0cad4"
+    },
+    {
+      "path": "phase3_audit/reference_manifest_original.json",
+      "bytes": 19884,
+      "sha256": "516314a275dbf73e9d95783cdc08aad1f524e1fa6d27c4473299c0dab9f7e3cb"
+    },
+    {
+      "path": "phase3_audit/restored_labels.csv",
+      "bytes": 19781,
+      "sha256": "a94e82deabf9b63819098ed7403f0817b5f78b9defadb233e589951d84f2bfac"
+    },
+    {
+      "path": "phase3_audit/synthetic_example_corrections.csv",
+      "bytes": 110,
+      "sha256": "dcb4b1e25c4a78b5e563d3ed824ab188b116760608c95b6a9e37df2a8831ca92"
+    },
+    {
+      "path": "phase3_audit/translations_missing.csv",
+      "bytes": 71,
+      "sha256": "c37b66f2abba61e843833cdedce0e087b09267765e8eb39dde076771a1124665"
+    },
+    {
+      "path": "phase3_audit/unbound_attributes.csv",
+      "bytes": 21,
+      "sha256": "7014dfd55d788fa439205190859f342510860ab0e0cc1251e099b9e47c5345f8"
+    },
+    {
+      "path": "phase3_audit/unit_review.csv",
+      "bytes": 553,
+      "sha256": "0871d943d8280d208d000ee3041ff51eb9492a31e3605264e4e5017e3bed91d6"
+    },
+    {
+      "path": "qa/actual_counts.json",
+      "bytes": 1925,
+      "sha256": "185a3d6e021bee482fa55921f93acae995eecbfefcd952c57cd43666ffe300cf"
+    },
+    {
+      "path": "qa/duplicates_and_conflicts.csv",
+      "bytes": 318,
+      "sha256": "2fb88e7ac99c26e57d2c6a0109b5b858d03b8cbe377ee89cc638999a4da91a85"
+    },
+    {
+      "path": "qa/independent_review.md",
+      "bytes": 559,
+      "sha256": "743a7658c7f5e64cdc540b9678605626ecf7d3f80b1efbd2212702ca531cf359"
+    },
+    {
+      "path": "qa/open_issues.csv",
+      "bytes": 1536,
+      "sha256": "0172d04ab3cfea6eff8f407e51aa25d29e980d162c07f2e25442fdff95e9f537"
+    },
+    {
+      "path": "qa/orphan_and_missing_refs.csv",
+      "bytes": 233,
+      "sha256": "32bd0665bc009f08e962333de22522d48b7b102d4e9493566765c2127bcf8843"
+    },
+    {
+      "path": "qa/phase3_edge_case_results.json",
+      "bytes": 3640,
+      "sha256": "86ca18ec64c6ffb7f191230c5b763ddcaba17e15c0550fa09c13184ecde2bf10"
+    },
+    {
+      "path": "qa/phase3_test_results.json",
+      "bytes": 202695,
+      "sha256": "8f7e30e985192acb178e4a769ee20366d3426a0259b2193300f6ca18725d2f6a"
+    },
+    {
+      "path": "qa/staging_import_counts.json",
+      "bytes": 323,
+      "sha256": "503892700960efbce9293479099d68768f372c933819f4ade8c142d721bc6244"
+    },
+    {
+      "path": "qa/test_results.json",
+      "bytes": 556,
+      "sha256": "c89c918af4c4ffcc01cdc041ce544a322ec0640310b38711095dff176bf07698"
+    },
+    {
+      "path": "qa/unverified_translations.csv",
+      "bytes": 225835,
+      "sha256": "3dfd3e10f27c7a9e0a356ca65c8c11505cd0502164c432835abf753db7c160f3"
+    },
+    {
+      "path": "qa/validation_report.md",
+      "bytes": 601,
+      "sha256": "02b83773501b23297e3a06080ceef77d19678fc61c4e308d9c9a080f6a546bd5"
+    },
+    {
+      "path": "qa/validation_script.py",
+      "bytes": 10956,
+      "sha256": "cf26788b0c2beb4cf08dcc68efd0fb2318d69ef4ac53ef84ed4b5e305635da2e"
+    },
+    {
+      "path": "reference_snapshot/.github/pull_request_template.md",
+      "bytes": 1025,
+      "sha256": "c6ff4c0b12f7f61ffb15b1fd169ca0c9dd5ec4adc3040441fbcf56f83a465f74"
+    },
+    {
+      "path": "reference_snapshot/AGENTS.md",
+      "bytes": 2328,
+      "sha256": "03e84d0eadcb8b45f9e10be474bb0a275cc0b2c8fb9a8b4c32acb8f011941247"
+    },
+    {
+      "path": "reference_snapshot/CHANGELOG.md",
+      "bytes": 6552,
+      "sha256": "3a4ae190db54fd18d39c11b21d684e9d0efc45708142fdcb0b6646e4773e595c"
+    },
+    {
+      "path": "reference_snapshot/PROJECT_PROTOCOL_AR.md",
+      "bytes": 30169,
+      "sha256": "d26e7fe1719fe19d934f1aa67430cc02e0e185131f74ba669fafdcd955ede0a1"
+    },
+    {
+      "path": "reference_snapshot/README.md",
+      "bytes": 4311,
+      "sha256": "f2719346919f342ff60056b74d6f7411210b071dc93806413141115c09546dd5"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/README.md",
+      "bytes": 9345,
+      "sha256": "19dd5b219e686faa68c9e99eab6e9e46d50a0542fb5d8ca6319ffebafb787aea"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md",
+      "bytes": 3027,
+      "sha256": "e5caa5d8fbf4076f739060de9d874c378dfaebbcbc8818870cde6010f690c9fb"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md",
+      "bytes": 3659,
+      "sha256": "726dc93f4e7390715ca2d7767e3861c671a1fc64234ec192a5dfee3abf020f3f"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md",
+      "bytes": 4253,
+      "sha256": "3352d4319c8035fa5628994f6cdb5ac9f0833be0e8ea6d3dc0f341d8ff74a84e"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md",
+      "bytes": 1427,
+      "sha256": "c8118418983c35f350bf7a9c2b82783d42ae5955a295867cc9636a5d4a6cffc4"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md",
+      "bytes": 1705,
+      "sha256": "d2e5de58ade694c66977786996f2eb60255c395771f7f6ec888b794d0b2bbd54"
+    },
+    {
+      "path": "reference_snapshot/archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md",
+      "bytes": 1484,
+      "sha256": "0e36348858ab5f4d4b5640389763598e805f6353de1634dbc31ceb878102ec8c"
+    },
+    {
+      "path": "reference_snapshot/docs/architecture/technologies/README.md",
+      "bytes": 1152,
+      "sha256": "2eb024cc2163b28d20aabc7b0b2b3f731cec7e2bc4ac573bdb21f92586f0a5fc"
+    },
+    {
+      "path": "reference_snapshot/docs/architecture/technologies/TECH-0001-sku-order-routing.md",
+      "bytes": 7509,
+      "sha256": "c6e87d0b51fa8272570ff62ef0e8897ba3705567d680f5eec5b95ca7aaa210bd"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0001-initial-reference-baseline.md",
+      "bytes": 2924,
+      "sha256": "07862835e959e7426898b75e7318ba7668fb659a7aaad9d811ed7d0fc0a51ae4"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0002-product-classification.md",
+      "bytes": 3695,
+      "sha256": "b2e77807e925a1d402c422f1a89e666d8a4b0faad58300c671ff8dfd15d9d8ac"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0003-search-filter-sort.md",
+      "bytes": 2825,
+      "sha256": "ef964ac6c506734f6a4451b6f6734bfc72cb22c6a0234f6975b1cea420d0c2ec"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0004-languages-currencies.md",
+      "bytes": 2644,
+      "sha256": "f404b6f37cd51fea6adc1d0ac4076e411163c2553d63fa3c6ff3ac24bc91a667"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0005-accounts-users-permissions.md",
+      "bytes": 2729,
+      "sha256": "55978845be0c8e720d32d95c92cf000fdc075f07d3e144f5e632796fd99c0824"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0006-central-product-catalog-mdm.md",
+      "bytes": 2654,
+      "sha256": "61c9194fbb4d2fb873fee58d6a0ca5dcef4c988466a73d3fa186653d20dab009"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0007-two-permanent-branches.md",
+      "bytes": 4725,
+      "sha256": "8cb73236ed4dfd51abf297ed5345e05c6ce5bb2f1eed023d5bc6f0bc2dbe74a3"
+    },
+    {
+      "path": "reference_snapshot/docs/decisions/ADR-0008-content-status-folders.md",
+      "bytes": 2443,
+      "sha256": "f2f4b417539e90af811d286446a68a6037e9e9d837f4d7f352573103e44709e7"
+    },
+    {
+      "path": "reference_snapshot/docs/governance/COMMUNICATION_PROTOCOL.md",
+      "bytes": 21869,
+      "sha256": "10452011f353cbf82a65fb77f81856046cd17f1ab24dfde091797cc16b064b84"
+    },
+    {
+      "path": "reference_snapshot/docs/governance/CONTENT_STATUS_POLICY.md",
+      "bytes": 7223,
+      "sha256": "d2c914546147a0ddd656e00ef5b7bf55215495b6b8e2384e01e90c42617cac47"
+    },
+    {
+      "path": "reference_snapshot/docs/governance/DOCUMENTATION_POLICY.md",
+      "bytes": 12207,
+      "sha256": "2586bdf2a8dffcb4358d51dc4349216038374eaafc77fa29eacb74af339b601c"
+    },
+    {
+      "path": "reference_snapshot/docs/reference/banks.md",
+      "bytes": 934,
+      "sha256": "c3b3bba9503b94a860bde9fc7753b5dc15b9e457ba7d4c4a4b377d97c46efd56"
+    },
+    {
+      "path": "reference_snapshot/docs/reference/geography.md",
+      "bytes": 1350,
+      "sha256": "b7150cd83285834c4c60ce8f63c9f582c2e071bdbe948ad09de0ebbcb0c07d9a"
+    },
+    {
+      "path": "reference_snapshot/docs/reference/logistics.md",
+      "bytes": 1155,
+      "sha256": "814fc07b2072a0082e142f78f430cebc5a6b5089cb7c112a037677b0aa3a5c7b"
+    },
+    {
+      "path": "reference_snapshot/docs/reference/wallets.md",
+      "bytes": 878,
+      "sha256": "32b1eea8360e466e7f9fd3ac31b15c4409e4bec6d140551dcf8cfe9ec07982cf"
+    },
+    {
+      "path": "reference_snapshot/docs/releases/DOC-0008.md",
+      "bytes": 2643,
+      "sha256": "4c0b707dec79541c77903eae7ab59ed844b0bd41aad70565c77600380af49d19"
+    },
+    {
+      "path": "reference_snapshot/docs/releases/DOC-0009.md",
+      "bytes": 2512,
+      "sha256": "577d6683e0e80434d70bd9c74cad8aaff8cbc42a8404f3e3d04c9b05e1b15e32"
+    },
+    {
+      "path": "reference_snapshot/docs/releases/DOC-0010.md",
+      "bytes": 2595,
+      "sha256": "b534800a6a628e1ae8fd640f933b22b6898c37308ef0faed244e6bdc15584c4b"
+    },
+    {
+      "path": "reference_snapshot/docs/releases/DOC-0011.md",
+      "bytes": 2465,
+      "sha256": "a4f255e7770b55155df409fe0adfc9dfbdde7dfae0d98a017d8ecf3c9ffa239c"
+    },
+    {
+      "path": "reference_snapshot/docs/requirements/accounts-users-permissions.md",
+      "bytes": 11038,
+      "sha256": "d89d703e162994b030096e4e53c6ac20b9c5531e365e0ef92c67e8df54ab08cf"
+    },
+    {
+      "path": "reference_snapshot/docs/requirements/central-product-catalog-mdm.md",
+      "bytes": 7128,
+      "sha256": "fb983b6c9f283b749abac66df5066427ce5398b96dbbbcaf8dbf248e41bb2df9"
+    },
+    {
+      "path": "reference_snapshot/docs/requirements/languages-currencies.md",
+      "bytes": 4749,
+      "sha256": "82157bd4df4fb3ce10870afe277290798427e8be08ffeb1a285c6decd417c2be"
+    },
+    {
+      "path": "reference_snapshot/docs/requirements/product-classification.md",
+      "bytes": 10757,
+      "sha256": "0d77a901e88362768b0ef44aa66b399849a48084ff654cf2fea290249d1e4a47"
+    },
+    {
+      "path": "reference_snapshot/docs/requirements/search-filter-sort.md",
+      "bytes": 16894,
+      "sha256": "e2e881abef3ee5647c726f2cab6734689d3d0bca5d9faf2b90eedf821ff3737f"
+    },
+    {
+      "path": "reference_snapshot/docs/research/ethiopia-provider-coverage-preliminary-2026-11-30.md",
+      "bytes": 13999,
+      "sha256": "0205bef93a22b63e1a4d41f2a1faf59b677c837a50d58a745ed11299c472c519"
+    },
+    {
+      "path": "reference_snapshot/مؤجل/README.md",
+      "bytes": 3116,
+      "sha256": "d344b97761a2f06edb033d167aa2eb88f2ad996cf9ee4c0709540ea0dab8bde5"
+    },
+    {
+      "path": "reference_snapshot/مستبعد/README.md",
+      "bytes": 2718,
+      "sha256": "442163f42bd85a0cb1fa4e2087946a3fe8900c32351b21905f1c91abf567f12e"
+    },
+    {
+      "path": "reference_snapshot/مستقبلي/README.md",
+      "bytes": 2904,
+      "sha256": "35bee6bbec80668aeb5043fe2b6d734a247bcdcb7a39bb68447051dc3bee1746"
+    },
+    {
+      "path": "reference_snapshot/معتمد/README.md",
+      "bytes": 3096,
+      "sha256": "c5dcbfadd73b3a4fde161c01d638012a5aa4a611ed6cdd07f6c0c7c1b761f839"
+    },
+    {
+      "path": "research/coverage_matrix.csv",
+      "bytes": 1430,
+      "sha256": "e813fd9a365767730ea79350902a7fbe3bb36d3a98657e780c8d28788fc7cef2"
+    },
+    {
+      "path": "research/ethiopia_market_evidence.md",
+      "bytes": 1384,
+      "sha256": "155c9af5bb4672c87f283458f350f0651dad53cd10cb5a5ba1df9d96224be0a2"
+    },
+    {
+      "path": "research/marketplace_comparison.md",
+      "bytes": 1973,
+      "sha256": "94588a6af56dc67929823b9ad2b5fc8c4214626e7d7e5e794b1dbb194f71da13"
+    },
+    {
+      "path": "research/methodology.md",
+      "bytes": 1247,
+      "sha256": "ecbfb2df30215a3aea77427332936944b76957c52c61e26c9b2280e119486949"
+    },
+    {
+      "path": "research/phase3_web_evidence.csv",
+      "bytes": 2177,
+      "sha256": "57726ddb68b02240a260bce4b29406b4d647c97cb1452a3e58b472fc9a397ddd"
+    },
+    {
+      "path": "research/regulatory_gaps.md",
+      "bytes": 2666,
+      "sha256": "1a290c2b47b3c9c1fccf965e5142802d9b851f87963ae3c821fcb54e5491faa7"
+    },
+    {
+      "path": "research/source_registry.csv",
+      "bytes": 113116,
+      "sha256": "cbd9870251c233887a457cfc1304cb5e0c29155900245d89d268387e5bf20e15"
+    },
+    {
+      "path": "schemas/JSON_schemas/global_taxonomy.schema.json",
+      "bytes": 1020,
+      "sha256": "a1cf5f0d6b8b25bf11e7fc26648bcab20013833ef41edc4628fd58474ff96d37"
+    },
+    {
+      "path": "schemas/JSON_schemas/master_product.schema.json",
+      "bytes": 1175,
+      "sha256": "c1f98295fb2f1384cbbf28187099b27d17cd689c9e24f51d73cf8972d151fc54"
+    },
+    {
+      "path": "schemas/JSON_schemas/merchant_offer.schema.json",
+      "bytes": 1141,
+      "sha256": "5e04b1205fde9f943fd286fe439e7be15c1844da78bdd98af0c7ac0086b11929"
+    },
+    {
+      "path": "schemas/JSON_schemas/variant_rules.schema.json",
+      "bytes": 439,
+      "sha256": "558907214f831f5a1b10d5b08ea8630813e8d1ea3c58fe5def8b74aa61c59b2d"
+    },
+    {
+      "path": "schemas/data_contract.md",
+      "bytes": 5178,
+      "sha256": "04862aade90ed6aa0cd4a62851dd461e3a077aaeb893d08c0140fba7967cd855"
+    },
+    {
+      "path": "staging/MUTAZ_PHASE3_STAGING.sqlite",
+      "bytes": 31526912,
+      "sha256": "20aeef6ddc4437e60746928d6923895b35db15784c128c5e538984509a5aeba3"
+    },
+    {
+      "path": "staging/README_AR.md",
+      "bytes": 484,
+      "sha256": "20ab4fdf468783595265e83c0b49c68b1a317cbb603b7a340bffe2bc097cb630"
+    },
+    {
+      "path": "tests/run_phase2_tests.py",
+      "bytes": 9738,
+      "sha256": "659f12b21bec87b5870e165c9f6a32958d9a190a26ce627e3a6f11a722bbde99"
+    },
+    {
+      "path": "tests/run_phase3_edge_cases.py",
+      "bytes": 6093,
+      "sha256": "42aa27fa2a326867b7dcf9a5b7e8f6defcab2bc5c3fc243158961c7695437797"
+    },
+    {
+      "path": "tests/run_phase3_tests.py",
+      "bytes": 9810,
+      "sha256": "7ea5f47e6fe99ed3b6ef818749598a897ad4a9dbe9e84fe52d4d1ee75cb32d90"
+    },
+    {
+      "path": "verify_package.py",
+      "bytes": 547,
+      "sha256": "8718b1ca0196507cb2910b3e82d4ccbcef9de0e7bf4a48168903c76a13909fb6"
+    }
+  ]
+}

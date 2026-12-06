@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "PASS_LOCAL_CONTRACT": 24,
+    "FAIL_LOCAL_CONTRACT": 0,
+    "NOT_RUN_PHASE3": 131
+  },
+  "cases": {
+    "EC-CAT01-02": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Red 64 + Blue 128; incompatible pair absent"
+    },
+    "EC-CAT01-03": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "25000 Addis + 35000 Dire Dawa; no cross-offer match"
+    },
+    "EC-CAT01-04": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Explicit product facts classified as excluded; no text auto-classification claim"
+    },
+    "EC-CAT01-05": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Hazardous battery classification supplied as fact, rejected; not an independent IATA certification"
+    },
+    "EC-CAT01-07": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Unapproved refurbished condition held"
+    },
+    "TST-06-002": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Per-variant intersection"
+    },
+    "TST-06-004": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Medical fact rejects footwear offer; no legal classification certification"
+    },
+    "TST-06-012": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Excluded adhesive/paint facts"
+    },
+    "EC-07-008": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Synthetic scoped cross-variant negative; original expected cell blank, this is a proposed assertion"
+    },
+    "EC-08-008": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Gold size 6 vs silver size 8; original expected cell blank, proposed assertion"
+    },
+    "EC-09-008": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Red 105 vs black 115; original expected cell blank, proposed assertion"
+    },
+    "TST-10-003": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Medical flag; original expected cell blank, proposed assertion"
+    },
+    "EC-CAT11-06": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "White Queen vs Gray King; no match"
+    },
+    "EC-CAT11-08": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Excluded medical or liquid chemical components flagged"
+    },
+    "EDGE-15-004": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Medical fact blocks; original expected cell blank, proposed assertion"
+    },
+    "TST-16-001": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Digital voucher/service blocked"
+    },
+    "EC-17-007": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Cross-variant test; original expected cell blank, proposed assertion"
+    },
+    "EC-18-003": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Digital book/access service blocked; proposed assertion"
+    },
+    "EC-18-005": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Invalid ISBN and edition mismatch; proposed assertion"
+    },
+    "EC-18-008": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "A4 80 vs A3 100; proposed assertion"
+    },
+    "EC-19-003": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Medical fact blocks; proposed assertion"
+    },
+    "TST-20-003": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Digital gift card/PDF fact blocks; proposed assertion"
+    },
+    "TST-20-005": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Service fact blocks; proposed assertion"
+    },
+    "TST-20-007": {
+      "status": "PASS_LOCAL_CONTRACT",
+      "evidence": "Proposed assertion: no unauthorized specialized filter"
+    }
+  },
+  "note": "Synthetic prototype only; original missing expected results are proposed assertions"
+}

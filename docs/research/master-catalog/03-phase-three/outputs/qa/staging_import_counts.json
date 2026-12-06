@@ -1,0 +1,16 @@
+{
+  "department": 20,
+  "category": 288,
+  "product_type": 351,
+  "unit": 43,
+  "attribute": 497,
+  "filter": 68,
+  "department_filter": 182,
+  "binding": 7623,
+  "explicit_scope_binding": 2522,
+  "held_scope_binding": 5101,
+  "keyword": 912,
+  "translation": 2397,
+  "external_mapping": 420,
+  "reference_record": 22473
+}

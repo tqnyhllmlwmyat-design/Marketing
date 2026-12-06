@@ -1,0 +1,2 @@
+ref_type,entity_id,details
+tested_internal_fk,ALL_TESTED,No unresolved references in tested categories/product types/attributes/units/filter bindings/rule IDs; see phase3_test_results.json. Not a claim about all domain references.

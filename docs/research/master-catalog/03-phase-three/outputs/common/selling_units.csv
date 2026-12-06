@@ -1,0 +1,6 @@
+selling_unit_id,canonical_key,label_ar,label_am,label_en,definition,status
+SU-001,piece,قطعة,ፍሬ / ቁራጭ,Piece / Each,1 unit,APPROVED_BASELINE
+SU-002,pair,زوج,ጥንድ,Pair,"2 matched items (shoes, earrings, gloves, socks)",APPROVED_BASELINE
+SU-003,set,طقم / مجموعة,ስብስብ,Set / Kit,Coordinated multi-piece set (piece_count required),APPROVED_BASELINE
+SU-004,pack,عبوة / حزمة,ፓኬት,Pack / Bundle,Multi-pack of identical items (pack_qty required),PROPOSED
+SU-005,box,صندوق / علبة,ሳጥን,Box / Ream,"Boxed quantity (e.g. 500-sheet A4 ream, 12-pen box)",PROPOSED

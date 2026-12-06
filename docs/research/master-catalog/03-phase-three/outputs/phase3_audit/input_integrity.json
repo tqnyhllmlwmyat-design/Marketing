@@ -1,0 +1,9 @@
+{
+  "verified_phase2_files": 403,
+  "phase2_zip_sha256": "bddbe5596f0d5654b226dc80d8bb755a58a759293e5f32ccca9025af54986cb0",
+  "snapshot_source": "local supplied phase2 kit; not live",
+  "result": "PASS",
+  "reference_files_verified": 42,
+  "reference_head": "8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c",
+  "reference_note": "Offline exact bytes verified; no live remote query"
+}

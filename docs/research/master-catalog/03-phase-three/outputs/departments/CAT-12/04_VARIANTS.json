@@ -1,0 +1,99 @@
+{
+  "department_id": "CAT-12",
+  "variant_rules": {
+    "principles": [
+      "Buyable variant axes within a single master product are limited to Capacity (L/ml or Cini cup count), Diameter (cm), Piece Count, Tier Count, and Color.",
+      "Never auto-generate Cartesian products across incompatible sizes and colors; instantiate only merchant/OEM-verified SKUs.",
+      "Single-variant exact matching applies: filtering Capacity=1.5L AND Color=Black must match a single variant carrying both values."
+    ],
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Cookware & Bakeware (PT-12-000001..000006)",
+        "axes": [
+          "ATTR-12-003 (Capacity)",
+          "ATTR-12-007 (Diameter)",
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-009 (Cini Cup Capacity)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Food Storage & Thermoses (PT-12-000009..000011)",
+        "axes": [
+          "ATTR-12-003 (Capacity)",
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Tableware & Coffee Ceremony (PT-12-000012..000014)",
+        "axes": [
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-009 (Cini Cup Capacity)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Organizers, Cleaning & Decor (PT-12-000015..000018)",
+        "axes": [
+          "ATTR-12-017 (Tiers)",
+          "ATTR-12-021 (Color)"
+        ]
+      }
+    ],
+    "separate_master_product_triggers": [
+      "Different primary material (e.g., Stainless Steel Pot vs Ceramic Pot vs Clay Dist).",
+      "Manual/stovetop vs electric version (electric version routes to CAT-04).",
+      "Different cleaning mechanism (360° Spin Mop vs Twist Mop)."
+    ]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Canonical master title format: [Brand or Traditional/Artisan] [Material] [Product Type] [Key Spec: Capacity/Diameter/Piece Count] — strictly NO price, NO 'Top Quality/High Quality' hype, NO merchant contact, NO delivery claims.",
+      "Preserve Ethiopian cultural terms verbatim alongside transliterations (Jebena / ጀበና, Rekebot / ረከቦት, Cini / ሲኒ, Mitad / ምጣድ, Dist / ድስት)."
+    ],
+    "templates_by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-12-000001",
+          "PT-12-000002"
+        ],
+        "pattern_en": "{Brand} {Material} {Item_Type} - {Capacity_or_Diameter}, {Piece_Count}",
+        "pattern_ar": "{Item_Type_AR} {Brand} {Material_AR} - {Capacity_or_Diameter}، {Piece_Count}",
+        "pattern_am": "{Brand} {Material_AM} {Item_Type_AM} - {Capacity_or_Diameter}፣ {Piece_Count}",
+        "amharic_status": "needs_native_review",
+        "example_en": "Momcoc Ceramic Non-Stick Frying Pan Set - 3 pcs",
+        "source_ids": [
+          "SRC-12-05"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-12-000005",
+          "PT-12-000014"
+        ],
+        "pattern_en": "Traditional Ethiopian {Material} {Item_Type} - {Cup_Capacity}, {Dimensions}",
+        "pattern_ar": "{Item_Type_AR} إثيوبي تقليدي {Material_AR} - سعة {Cup_Capacity}",
+        "pattern_am": "ባህላዊ የኢትዮጵያ {Material_AM} {Item_Type_AM} - {Cup_Capacity}",
+        "amharic_status": "needs_native_review",
+        "example_en": "Traditional Ethiopian Bronze Rekebot Coffee Ceremony Stand - 8 Cups, 30x30 cm",
+        "source_ids": [
+          "SRC-12-07"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-12-000017"
+        ],
+        "pattern_en": "{Brand} {Mechanism} {Item_Type} with {Bucket_Material} Bucket",
+        "pattern_ar": "{Item_Type_AR} {Brand} {Mechanism_AR}",
+        "pattern_am": "{Brand} {Mechanism_AM} {Item_Type_AM}",
+        "amharic_status": "needs_native_review",
+        "example_en": "King 360° Pedal Spin Microfiber Mop with Stainless Steel Spin Bucket",
+        "source_ids": [
+          "SRC-12-09"
+        ]
+      }
+    ]
+  }
+}

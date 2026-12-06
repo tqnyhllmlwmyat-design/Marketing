@@ -1,0 +1,2398 @@
+translation_id,entity_id,entity_type,am,status
+TR-00001,CAT-01,department,ሞባይል ስልኮች እና ታብሌቶች,needs_native_review
+TR-00002,CAT-02,department,ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ,needs_native_review
+TR-00003,CAT-03,department,ኤሌክትሮኒክስ,needs_native_review
+TR-00004,CAT-04,department,የቤት ዕቃዎች (ኤሌክትሪክ),needs_native_review
+TR-00005,CAT-05,department,ልብሶች እና ፋሽን,needs_native_review
+TR-00006,CAT-06,department,ጫማዎች,needs_native_review
+TR-00007,CAT-07,department,ቦርሳዎች እና የጉዞ ዕቃዎች,needs_native_review
+TR-00008,CAT-08,department,ሰዓቶች እና ጌጣጌጦች,needs_native_review
+TR-00009,CAT-09,department,የግል መለዋወጫዎች,needs_native_review
+TR-00010,CAT-10,department,የቤት ዕቃዎች (ፈርኒቸር),needs_native_review
+TR-00011,CAT-11,department,የቤት ጨርቃጨርቅ እና ምንጣፎች,needs_native_review
+TR-00012,CAT-12,department,የቤት እና የኩሽና ዕቃዎች,needs_native_review
+TR-00013,CAT-13,department,መሳሪያዎች እና መገልገያዎች,needs_native_review
+TR-00014,CAT-14,department,መኪኖች እና መለዋወጫዎች,needs_native_review
+TR-00015,CAT-15,department,ስፖርት እና የአካል ብቃት,needs_native_review
+TR-00016,CAT-16,department,መጫወቻዎች እና መዝናኛ,needs_native_review
+TR-00017,CAT-17,department,እናቶች እና ሕፃናት,needs_native_review
+TR-00018,CAT-18,department,መጻሕፍት እና የጽሕፈት መሳሪያዎች,needs_native_review
+TR-00019,CAT-19,department,የግል እንክብካቤ መሳሪያዎች,needs_native_review
+TR-00020,CAT-20,department,ስጦታዎች እና አጋጣሚዎች,needs_native_review
+TR-00021,CAT-01-C0001,category,ስማርት ስልኮች,needs_native_review
+TR-00022,CAT-01-C0002,category,መሰረታዊ ተንቀሳቃሽ ስልኮች,needs_native_review
+TR-00023,CAT-01-C0003,category,ታብሌቶች እና ኢ-ሪደሮች,needs_native_review
+TR-00024,CAT-01-C0004,category,ቻርጀሮች፣ ኬብሎች እና ፓወር ባንኮች,needs_native_review
+TR-00025,CAT-01-S0001,category,ቻርጀሮች እና የኃይል አስማሚዎች,needs_native_review
+TR-00026,CAT-01-S0002,category,ፓወር ባንኮች,needs_native_review
+TR-00027,CAT-01-S0003,category,የቻርጅ እና የዳታ ኬብሎች,needs_native_review
+TR-00028,CAT-01-C0005,category,የስልክ መከላከያዎች እና ሽፋኖች,needs_native_review
+TR-00029,CAT-01-S0004,category,ኬሶች እና ሽፋኖች,needs_native_review
+TR-00030,CAT-01-S0005,category,የስክሪን እና የካሜራ ሌንስ መከላከያዎች,needs_native_review
+TR-00031,CAT-01-C0006,category,የስልክ እና የታብሌት ተጨማሪ ዕቃዎች,needs_native_review
+TR-00032,CAT-01-C0007,category,የስልክ እና የታብሌት መለዋወጫ ክፍሎች,needs_native_review
+TR-00033,CAT-02-C0001,category,ላፕቶፖች እና ተንቀሳቃሽ ዎርክስቴሽኖች,needs_native_review
+TR-00034,CAT-02-S0001,category,የጌሚንግ ላፕቶፖች እና ሞባይል ዎርክስቴሽኖች,needs_native_review
+TR-00035,CAT-02-S0002,category,የቢዝነስ እና የዕለት ተዕለት ላፕቶፖች,needs_native_review
+TR-00036,CAT-02-C0002,category,ዴስክቶፕ ኮምፒውተሮች፣ ኦል-ኢን-ዋን እና ሰርቨሮች,needs_native_review
+TR-00037,CAT-02-S0003,category,ኦል-ኢን-ዋን እና ሚኒ ፒሲ ኮምፒውተሮች,needs_native_review
+TR-00038,CAT-02-S0004,category,ዴስክቶፕ ዎርክስቴሽኖች እና ሰርቨሮች,needs_native_review
+TR-00039,CAT-02-C0003,category,የኮምፒውተር ሞኒተሮች,needs_native_review
+TR-00040,CAT-02-C0004,category,የውስጥ ኮምፒውተር ክፍሎች,needs_native_review
+TR-00041,CAT-02-S0005,category,ፕሮሰሰሮች፣ ማዘርቦርዶች እና ግራፊክስ ካርዶች,needs_native_review
+TR-00042,CAT-02-S0006,category,ራም ሜሞሪ፣ ፓወር ሰፕላይ፣ ኬዝ እና ማቀዝቀዣ,needs_native_review
+TR-00043,CAT-02-C0005,category,የማከማቻ መሳሪያዎች (ስቶሬጅ),needs_native_review
+TR-00044,CAT-02-C0006,category,የኔትወርክ እና የግንኙነት መሳሪያዎች,needs_native_review
+TR-00045,CAT-02-C0007,category,ፕሪንተሮች እና ስካነሮች,needs_native_review
+TR-00046,CAT-02-C0008,category,የኮምፒውተር መለዋወጫዎች፣ ዶኪንግ ስቴሽኖች እና ቻርጀሮች,needs_native_review
+TR-00047,CAT-03-C0001,category,ቴሌቪዥኖች እና የቤት ቪዲዮ ማሳያዎች,needs_native_review
+TR-00048,CAT-03-S0001,category,ስማርት፣ LED፣ QLED እና OLED ቴሌቪዥኖች,needs_native_review
+TR-00049,CAT-03-S0002,category,የቴሌቪዥን ስትሪሚንግ ቦክሶች እና ዲኮደሮች,needs_native_review
+TR-00050,CAT-03-S0003,category,የቴሌቪዥን መስቀያዎች እና ሪሞት ኮንትሮሎች,needs_native_review
+TR-00051,CAT-03-C0002,category,ፕሮጀክተሮች እና የፕሮጀክሽን መሳሪያዎች,needs_native_review
+TR-00052,CAT-03-S0004,category,የቤት እና የቢሮ ፕሮጀክተሮች,needs_native_review
+TR-00053,CAT-03-S0005,category,የፕሮጀክተር ስክሪኖች እና መስቀያዎች,needs_native_review
+TR-00054,CAT-03-C0003,category,የጆሮ ማዳመጫዎች እና የግል ድምጽ መሳሪያዎች,needs_native_review
+TR-00055,CAT-03-S0006,category,በጆሮ ላይ የሚደረጉ ሄድፎኖች,needs_native_review
+TR-00056,CAT-03-S0007,category,ገመድ አልባ እና ባለገመድ ኢርባድስ,needs_native_review
+TR-00057,CAT-03-C0004,category,ስፒከሮች፣ ሳውንድባሮች እና የቤት ድምጽ ሲስተሞች,needs_native_review
+TR-00058,CAT-03-S0008,category,ተንቀሳቃሽ ብሉቱዝ ስፒከሮች,needs_native_review
+TR-00059,CAT-03-S0009,category,ሳውንድባሮች እና የቤት ቲያትር ሲስተሞች,needs_native_review
+TR-00060,CAT-03-S0010,category,አምፕሊፋየሮች እና የPA ድምጽ ሲስተሞች,needs_native_review
+TR-00061,CAT-03-C0005,category,ማይክሮፎኖች እና የድምጽ መቅረጫ መሳሪያዎች,needs_native_review
+TR-00062,CAT-03-S0011,category,ገመድ አልባ እና የቪሎግ ማይክሮፎኖች,needs_native_review
+TR-00063,CAT-03-S0012,category,የስቱዲዮ ማይክሮፎኖች እና የድምጽ መቅረጫዎች,needs_native_review
+TR-00064,CAT-03-C0006,category,ካሜራዎች፣ ሌንሶች እና የፎቶግራፍ መሳሪያዎች,needs_native_review
+TR-00065,CAT-03-S0013,category,ዲጂታል፣ ሚረርለስ እና DSLR ካሜራዎች,needs_native_review
+TR-00066,CAT-03-S0014,category,የካሜራ ሌንሶች እና አዳፕተሮች,needs_native_review
+TR-00067,CAT-03-S0015,category,የስቱዲዮ መብራቶች፣ ፍላሾች፣ ትራይፖዶች እና ጂምባሎች,needs_native_review
+TR-00068,CAT-03-C0007,category,የደህንነት እና የሲሲቲቪ ካሜራዎች,needs_native_review
+TR-00069,CAT-03-S0016,category,የIP፣ አናሎግ፣ ዋይፋይ እና ሶላር ሲሲቲቪ ካሜራዎች,needs_native_review
+TR-00070,CAT-03-S0017,category,የNVR/DVR መቅረጫዎች እና ሙሉ የሲሲቲቪ ኪቶች,needs_native_review
+TR-00071,CAT-03-C0008,category,የኃይል መከላከያዎች እና የድምጽ/ቪዲዮ ገመዶች,needs_native_review
+TR-00072,CAT-03-S0018,category,የቮልቴጅ መቆጣጠሪያዎች (ስታብላይዘር) እና ዲቫይደሮች,needs_native_review
+TR-00073,CAT-03-S0019,category,HDMI፣ ኦፕቲካል እና የድምጽ/ቪዲዮ ገመዶች,needs_native_review
+TR-00074,CAT-04-C0001,category,ማቀዝቀዣዎች እና ፍሪዘሮች,needs_native_review
+TR-00075,CAT-04-S0001,category,ፍሪጆች (ማቀዝቀዣዎች),needs_native_review
+TR-00076,CAT-04-S0002,category,ዲፕ ፍሪዘሮች,needs_native_review
+TR-00077,CAT-04-C0002,category,የልብስ ማጠቢያ እና ማድረቂያ ማሽኖች,needs_native_review
+TR-00078,CAT-04-S0003,category,የልብስ ማጠቢያ ማሽኖች,needs_native_review
+TR-00079,CAT-04-S0004,category,የልብስ ማድረቂያ ማሽኖች,needs_native_review
+TR-00080,CAT-04-C0003,category,ትላልቅ የማብሰያ እና የዕቃ ማጠቢያ ማሽኖች,needs_native_review
+TR-00081,CAT-04-S0005,category,ምድጃዎች እና ኦቨኖች,needs_native_review
+TR-00082,CAT-04-S0006,category,የዕቃ ማጠቢያ ማሽኖች,needs_native_review
+TR-00083,CAT-04-C0004,category,አነስተኛ የኤሌክትሪክ ማእድ ቤት ዕቃዎች,needs_native_review
+TR-00084,CAT-04-S0007,category,የኤሌክትሪክ ምጣድ እና ተንቀሳቃሽ ስቶቮች,needs_native_review
+TR-00085,CAT-04-S0008,category,ብሌንደሮች እና የምግብ መፍጫዎች,needs_native_review
+TR-00086,CAT-04-S0009,category,የኤሌክትሪክ ማንቆርቆሪያዎች እና የቡና ማሽኖች,needs_native_review
+TR-00087,CAT-04-S0010,category,ማይክሮዌቭ፣ ኤር ፍራየር እና አነስተኛ ኦቨኖች,needs_native_review
+TR-00088,CAT-04-C0005,category,የአየር ማቀዝቀዣ፣ ማሞቂያ እና የአየር ማናፈሻ ዕቃዎች,needs_native_review
+TR-00089,CAT-04-S0011,category,ኤር ኮንዲሽነሮች እና የአየር ማቀዝቀዣዎች,needs_native_review
+TR-00090,CAT-04-S0012,category,ፋኖች እና የአየር ማጣሪያዎች,needs_native_review
+TR-00091,CAT-04-S0013,category,የክፍል ማሞቂያዎች እና የኤሌክትሪክ ውሃ ማሞቂያዎች,needs_native_review
+TR-00092,CAT-04-C0006,category,የጽዳት፣ የልብስ መተኮሻ እና የውሃ ማከፋፈያ ዕቃዎች,needs_native_review
+TR-00093,CAT-04-S0014,category,ቫክዩም ክሊነሮች (የአቧራ ማጽጃዎች),needs_native_review
+TR-00094,CAT-04-S0015,category,የልብስ ካውያዎች እና የእንፋሎት መተኮሻዎች,needs_native_review
+TR-00095,CAT-04-S0016,category,የኤሌክትሪክ ውሃ ማቀዝቀዣ እና ማከፋፈያዎች,needs_native_review
+TR-00096,CAT-05-C0001,category,የወንዶች ልብስ,needs_native_review
+TR-00097,CAT-05-S0001,category,የወንዶች ሸሚዞችና ቲሸርቶች,needs_native_review
+TR-00098,CAT-05-S0002,category,የወንዶች ሱሪዎችና ቁምጣዎች,needs_native_review
+TR-00099,CAT-05-S0003,category,የወንዶች ሱፍና ኮቶች,needs_native_review
+TR-00100,CAT-05-C0002,category,የሴቶች ልብስ,needs_native_review
+TR-00101,CAT-05-S0004,category,የሴቶች ሸሚዞችና ቶፖች,needs_native_review
+TR-00102,CAT-05-S0005,category,የሴቶች ቀሚሶች,needs_native_review
+TR-00103,CAT-05-S0006,category,የሴቶች ሱሪዎችና ጉርዶች,needs_native_review
+TR-00104,CAT-05-C0003,category,የልጆች ልብስ (ከ2–14 ዓመት),needs_native_review
+TR-00105,CAT-05-S0007,category,የልጆች ዕለታዊና የበዓል ልብሶች,needs_native_review
+TR-00106,CAT-05-S0008,category,የትምህርት ቤት ዩኒፎርም,needs_native_review
+TR-00107,CAT-05-C0004,category,የኢትዮጵያ የባህል ልብሶች,needs_native_review
+TR-00108,CAT-05-S0009,category,ሀበሻ ቀሚስ፣ ዙርያና ሽፎን,needs_native_review
+TR-00109,CAT-05-S0010,category,የወንዶች የባህል ልብስና ካባ,needs_native_review
+TR-00110,CAT-05-S0011,category,ነጠላና ጋቢ,needs_native_review
+TR-00111,CAT-05-C0005,category,ጨዋና ባህላዊ አልባሳት,needs_native_review
+TR-00112,CAT-05-C0006,category,የስፖርትና ዕለታዊ ልብሶች,needs_native_review
+TR-00113,CAT-05-C0007,category,ጃኬቶች፣ ኮቶችና ሹራቦች,needs_native_review
+TR-00114,CAT-05-C0008,category,የውስጥ ልብሶች፣ የመኝታ ልብሶችና ካልሲዎች,needs_native_review
+TR-00115,CAT-06-C0001,category,የወንዶች ጫማዎች,needs_native_review
+TR-00116,CAT-06-S0001,category,የወንዶች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-00117,CAT-06-S0002,category,የወንዶች መደበኛ እና ሎፈር ጫማዎች,needs_native_review
+TR-00118,CAT-06-S0003,category,የወንዶች ቦት ጫማዎች,needs_native_review
+TR-00119,CAT-06-S0004,category,የወንዶች ሰንደል እና ስሊፐር,needs_native_review
+TR-00120,CAT-06-C0002,category,የሴቶች ጫማዎች,needs_native_review
+TR-00121,CAT-06-S0005,category,የሴቶች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-00122,CAT-06-S0006,category,የሴቶች ባለ ተረከዝ ጫማዎች,needs_native_review
+TR-00123,CAT-06-S0007,category,የሴቶች ጠፍጣፋ እና ሎፈር ጫማዎች,needs_native_review
+TR-00124,CAT-06-S0008,category,የሴቶች ቦት ጫማዎች,needs_native_review
+TR-00125,CAT-06-S0009,category,የሴቶች ሰንደል እና ስሊፐር,needs_native_review
+TR-00126,CAT-06-C0003,category,የልጆች እና የህፃናት ጫማዎች,needs_native_review
+TR-00127,CAT-06-S0010,category,የህፃናት የመጀመሪያ እርምጃ ጫማዎች,needs_native_review
+TR-00128,CAT-06-S0011,category,የልጆች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-00129,CAT-06-S0012,category,የልጆች የትምህርት ቤት ጫማዎች,needs_native_review
+TR-00130,CAT-06-S0013,category,የልጆች ሰንደል እና ቦት ጫማዎች,needs_native_review
+TR-00131,CAT-06-C0004,category,የስፖርት ጫማዎች,needs_native_review
+TR-00132,CAT-06-C0005,category,የስራ እና የደህንነት ጫማዎች,needs_native_review
+TR-00133,CAT-06-C0006,category,ኬሚካል ያልሆኑ የጫማ መለዋወጫዎች,needs_native_review
+TR-00134,CAT-07-C0001,category,የጉዞ ሻንጣዎች,needs_native_review
+TR-00135,CAT-07-S0001,category,የአውሮፕላን ካቢን ሻንጣዎች,needs_native_review
+TR-00136,CAT-07-S0002,category,መካከለኛ እና ትልቅ የጉዞ ሻንጣዎች,needs_native_review
+TR-00137,CAT-07-S0003,category,የጉዞ ሻንጣ ስብስቦች,needs_native_review
+TR-00138,CAT-07-C0002,category,የጀርባ ቦርሳዎች,needs_native_review
+TR-00139,CAT-07-S0004,category,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳዎች,needs_native_review
+TR-00140,CAT-07-S0005,category,የጉዞ የጀርባ ቦርሳዎች,needs_native_review
+TR-00141,CAT-07-S0006,category,የዕለት ተዕለት እና የትምህርት ቤት ቦርሳዎች,needs_native_review
+TR-00142,CAT-07-C0003,category,የእጅ እና የትከሻ ቦርሳዎች,needs_native_review
+TR-00143,CAT-07-S0007,category,የእጅ፣ የትከሻ እና ቶት ቦርሳዎች,needs_native_review
+TR-00144,CAT-07-S0008,category,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳዎች,needs_native_review
+TR-00145,CAT-07-C0004,category,የቢሮ እና የላፕቶፕ ቦርሳዎች,needs_native_review
+TR-00146,CAT-07-C0005,category,የጉዞ እና የጂም ዳፍል ቦርሳዎች,needs_native_review
+TR-00147,CAT-07-C0006,category,የጉዞ ማደራጃዎች እና ባዶ የመጸዳጃ ቦርሳዎች,needs_native_review
+TR-00148,CAT-07-S0009,category,የልብስ ማደራጃ ኪዩቦች እና ባዶ የጉዞ ኪሶች,needs_native_review
+TR-00149,CAT-07-S0010,category,የሱፍ ልብስ ቦርሳዎች እና የፓስፖርት መያዣዎች,needs_native_review
+TR-00150,CAT-07-C0007,category,የሻንጣ መለዋወጫዎች እና መቆለፊያዎች,needs_native_review
+TR-00151,CAT-08-C0001,category,የእጅ ሰዓቶች,needs_native_review
+TR-00152,CAT-08-S0001,category,አናሎግ እና ክላሲክ ሰዓቶች,needs_native_review
+TR-00153,CAT-08-S0002,category,ሜካኒካል እና አውቶማቲክ ሰዓቶች,needs_native_review
+TR-00154,CAT-08-S0003,category,ዲጂታል፣ ስፖርት እና ክሮኖግራፍ ሰዓቶች,needs_native_review
+TR-00155,CAT-08-C0002,category,የሰዓት ማሰሪያዎች እና ሳጥኖች,needs_native_review
+TR-00156,CAT-08-C0003,category,ቀለበቶች,needs_native_review
+TR-00157,CAT-08-C0004,category,የአንገት ሐብሎች እና ማንጠልጠያዎች,needs_native_review
+TR-00158,CAT-08-C0005,category,አምባሮች እና የእግር ጌጦች,needs_native_review
+TR-00159,CAT-08-C0006,category,የጆሮ ጌጦች,needs_native_review
+TR-00160,CAT-08-C0007,category,የጌጣጌጥ ስብስቦች,needs_native_review
+TR-00161,CAT-08-C0008,category,ብሮቾች እና የጌጣጌጥ ማስቀመጫዎች,needs_native_review
+TR-00162,CAT-09-C0001,category,የፀሐይ መነጽሮች እና የሕክምና ያልሆኑ የመነጽር ክፈፎች,needs_native_review
+TR-00163,CAT-09-S0001,category,የፀሐይ መነጽሮች,needs_native_review
+TR-00164,CAT-09-S0002,category,የሕክምና ያልሆኑ የመነጽር ክፈፎች እና ሰማያዊ ብርሃን መከላከያ መነጽሮች,needs_native_review
+TR-00165,CAT-09-C0002,category,ቀበቶዎች እና የወገብ መለዋወጫዎች,needs_native_review
+TR-00166,CAT-09-C0003,category,የኪስ ቦርሳዎች እና የካርድ መያዣዎች,needs_native_review
+TR-00167,CAT-09-C0004,category,ሻርፖች፣ ሻሎች እና ክራባቶች,needs_native_review
+TR-00168,CAT-09-S0003,category,ሻርፖች እና ሻሎች,needs_native_review
+TR-00169,CAT-09-S0004,category,ክራባቶች፣ ቦውታዮች እና የኪስ መሐረቦች,needs_native_review
+TR-00170,CAT-09-C0005,category,ኮፍያዎች እና የራስ መሸፈኛዎች,needs_native_review
+TR-00171,CAT-09-C0006,category,የዕለት ተዕለት እና የፋሽን ጓንቶች,needs_native_review
+TR-00172,CAT-09-C0007,category,የግል ጃንጥላዎች,needs_native_review
+TR-00173,CAT-09-C0008,category,የኤሌክትሪክ ያልሆኑ የፀጉር መለዋወጫዎች,needs_native_review
+TR-00174,CAT-09-C0009,category,የመደበኛ ልብስ ማጌጫዎች እና የቁልፍ ሰንሰለቶች,needs_native_review
+TR-00175,CAT-10-C0001,category,የሳሎን ዕቃዎች,needs_native_review
+TR-00176,CAT-10-S0001,category,ሶፋዎች እና የሳሎን ወንበሮች,needs_native_review
+TR-00177,CAT-10-S0002,category,የሳሎን ጠረጴዛዎች፣ የቲቪ ማስቀመጫ እና መደርደሪያዎች,needs_native_review
+TR-00178,CAT-10-C0002,category,የመኝታ ቤት ዕቃዎች,needs_native_review
+TR-00179,CAT-10-S0003,category,አልጋዎች እና ፍራሾች,needs_native_review
+TR-00180,CAT-10-S0004,category,የመኝታ ቤት ቁምሳጥኖች እና ኮሞዲኖዎች,needs_native_review
+TR-00181,CAT-10-C0003,category,የመመገቢያ ክፍል ዕቃዎች,needs_native_review
+TR-00182,CAT-10-C0004,category,የቢሮ ዕቃዎች,needs_native_review
+TR-00183,CAT-10-C0005,category,የውጪ እና የበረንዳ ዕቃዎች,needs_native_review
+TR-00184,CAT-10-C0006,category,የመግቢያ እና የማከማቻ ካቢኔቶች,needs_native_review
+TR-00185,CAT-11-C0001,category,የአልጋ ልብሶች እና ብርድ ልብሶች,needs_native_review
+TR-00186,CAT-11-S0001,category,ኮንፈርተሮች እና ብርድ ልብሶች,needs_native_review
+TR-00187,CAT-11-S0002,category,አንሶላዎች፣ የኮንፈርት መክተቻዎች እና የፍራሽ መከላከያዎች,needs_native_review
+TR-00188,CAT-11-S0003,category,ትራሶች እና የትራስ ልብሶች,needs_native_review
+TR-00189,CAT-11-C0002,category,መጋረጃዎች,needs_native_review
+TR-00190,CAT-11-C0003,category,ምንጣፎች,needs_native_review
+TR-00191,CAT-11-C0004,category,የመታጠቢያ ፎጣዎች እና ጨርቆች,needs_native_review
+TR-00192,CAT-11-C0005,category,የጠረጴዛ እና የኩሽና ጨርቆች,needs_native_review
+TR-00193,CAT-12-C0001,category,ኤሌክትሪክ ያልሆኑ የማብሰያ እና የመጋገሪያ ዕቃዎች,needs_native_review
+TR-00194,CAT-12-S0001,category,ባህላዊ የኢትዮጵያ የማብሰያ ዕቃዎች (ጀበና፣ ምጣድ እና ድስት),needs_native_review
+TR-00195,CAT-12-S0002,category,ድስቶች፣ መጥበሻዎች፣ ፕሬዠር ኩከር እና የመጋገሪያ ትሪዎች,needs_native_review
+TR-00196,CAT-12-C0002,category,የኩሽና መገልገያዎች እና ቢላዎች,needs_native_review
+TR-00197,CAT-12-C0003,category,የምግብ ማስቀመጫ ዕቃዎች፣ ቴርሞስ እና የውሃ ጠርሙሶች,needs_native_review
+TR-00198,CAT-12-C0004,category,የመመገቢያ ዕቃዎች እና የቡና ሥነ-ሥርዓት ዕቃዎች,needs_native_review
+TR-00199,CAT-12-S0003,category,የኢትዮጵያ የቡና ሥነ-ሥርዓት ዕቃዎች (ረከቦት እና ሲኒ),needs_native_review
+TR-00200,CAT-12-S0004,category,ሳህኖች፣ ጎድጓዳ ሳህኖች፣ ብርጭቆዎች እና ማንኪያ ሹካ,needs_native_review
+TR-00201,CAT-12-C0005,category,የኩሽና እና የቤት ማደራጃዎች,needs_native_review
+TR-00202,CAT-12-C0006,category,ኤሌክትሪክ ያልሆኑ የጽዳት መሳሪያዎች,needs_native_review
+TR-00203,CAT-12-C0007,category,የቤት ማስጌጫዎች፣ ሰዓቶች፣ ፍሬሞች እና መስተዋቶች,needs_native_review
+TR-00204,CAT-13-C0001,category,የእጅ መሳሪያዎች እና የመሳሪያ ሳጥኖች,needs_native_review
+TR-00205,CAT-13-S0001,category,መፍቻዎች፣ ዊንች፣ ፕላየር እና መዶሻዎች,needs_native_review
+TR-00206,CAT-13-S0002,category,የእጅ መጋዞች፣ መቁረጫዎች እና የመሳሪያ ሳጥኖች,needs_native_review
+TR-00207,CAT-13-C0002,category,የኤሌክትሪክ እና ባትሪ መሳሪያዎች,needs_native_review
+TR-00208,CAT-13-S0003,category,ድሪሎች እና ሃመር ድሪሎች,needs_native_review
+TR-00209,CAT-13-S0004,category,ግራይንደሮች፣ የኤሌክትሪክ መጋዞች እና ሳንደሮች,needs_native_review
+TR-00210,CAT-13-S0005,category,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና ባትሪዎች,needs_native_review
+TR-00211,CAT-13-C0003,category,የመለኪያ እና የኤሌክትሪክ መፈተሻ መሳሪያዎች,needs_native_review
+TR-00212,CAT-13-S0006,category,የመለኪያ ሜትሮች እና ሌዘር ሌቭሎች,needs_native_review
+TR-00213,CAT-13-S0007,category,ዲጂታል መልቲሜትሮች እና የቮልቴጅ ቴስተሮች,needs_native_review
+TR-00214,CAT-13-C0004,category,ቁልፎች፣ ማጠፊያዎች እና ማሰሪያዎች (ሃርድዌር),needs_native_review
+TR-00215,CAT-13-S0008,category,ቁልፎች እና የበር ማጠፊያዎች,needs_native_review
+TR-00216,CAT-13-S0009,category,ብሎኖች፣ ሚስማሮች እና ማሰሪያዎች,needs_native_review
+TR-00217,CAT-13-C0005,category,መሰላሎች እና የዎርክሾፕ መሳሪያዎች,needs_native_review
+TR-00218,CAT-13-S0010,category,የአሉሚኒየም እና ፋይበርግላስ መሰላሎች,needs_native_review
+TR-00219,CAT-13-S0011,category,የዎርክሾፕ ጠረጴዛዎች፣ ቫይሶች እና ትሮሊዎች,needs_native_review
+TR-00220,CAT-13-C0006,category,የደህንነት መሳሪያዎችና መከላከያ እቃዎች (PPE),needs_native_review
+TR-00221,CAT-13-S0012,category,የደህንነት ሄልሜቶች እና መነጽሮች,needs_native_review
+TR-00222,CAT-13-S0013,category,የደህንነት ጓንቶች እና አንጸባራቂ ቬስቶች,needs_native_review
+TR-00223,CAT-13-C0007,category,የአትክልት ስራ የእጅ እና የኤሌክትሪክ መሳሪያዎች,needs_native_review
+TR-00224,CAT-13-S0014,category,የአትክልት መቀሶች፣ አካፋዎች እና የኤሌክትሪክ መቁረጫዎች,needs_native_review
+TR-00225,CAT-14-C0001,category,የመኪና መለዋወጫ ዕቃዎች,needs_native_review
+TR-00226,CAT-14-S0001,category,የፍሬን መለዋወጫዎች,needs_native_review
+TR-00227,CAT-14-S0002,category,ፊልተሮች፣ ስፓርክ ፕላጎች እና ቤልቶች,needs_native_review
+TR-00228,CAT-14-S0003,category,የመኪና መብራቶች እና የመስታወት መጥረጊያዎች,needs_native_review
+TR-00229,CAT-14-S0004,category,የመኪና አካል እና መስታወቶች,needs_native_review
+TR-00230,CAT-14-C0002,category,ጎማዎች እና ሪሞች,needs_native_review
+TR-00231,CAT-14-S0005,category,የመኪና እና ሞተርሳይክል ጎማዎች,needs_native_review
+TR-00232,CAT-14-S0006,category,ሪሞች (Alloy & Steel Wheels),needs_native_review
+TR-00233,CAT-14-C0003,category,የመኪና ኤሌክትሮኒክስ እና መመርመሪያዎች,needs_native_review
+TR-00234,CAT-14-S0007,category,የመኪና ኦዲዮ እና ስክሪኖች,needs_native_review
+TR-00235,CAT-14-S0008,category,የመኪና ዳሽ ካም እና የኋላ ካሜራዎች,needs_native_review
+TR-00236,CAT-14-S0009,category,OBD-II መመርመሪያዎች እና የጎማ ንፋስ መሙያዎች,needs_native_review
+TR-00237,CAT-14-C0004,category,የመኪና ውስጣዊ እና ውጫዊ ጌጦች,needs_native_review
+TR-00238,CAT-14-S0010,category,የመኪና ውስጣዊ መለዋወጫዎች,needs_native_review
+TR-00239,CAT-14-S0011,category,የመኪና ውጫዊ ሽፋኖች እና የጣሪያ መሸከሚያዎች,needs_native_review
+TR-00240,CAT-14-C0005,category,የሞተርሳይክል መለዋወጫዎች እና ሄልሜቶች,needs_native_review
+TR-00241,CAT-15-C0001,category,የቤት ጂምና የጥንካሬ መሣሪያዎች,needs_native_review
+TR-00242,CAT-15-S0001,category,ዳምቤል፣ ባርቤልና ኬትልቤል,needs_native_review
+TR-00243,CAT-15-S0002,category,የአካል ብቃት ቤንች፣ ፑል-አፕ ባርና ላስቲክ,needs_native_review
+TR-00244,CAT-15-C0002,category,የካርዲዮ ማሽኖች,needs_native_review
+TR-00245,CAT-15-C0003,category,ዮጋና ፒላቴስ,needs_native_review
+TR-00246,CAT-15-C0004,category,የቡድን ስፖርቶች,needs_native_review
+TR-00247,CAT-15-C0005,category,የራኬት ስፖርቶች,needs_native_review
+TR-00248,CAT-15-C0006,category,ብስክሌትና ቁሳቁሶች,needs_native_review
+TR-00249,CAT-15-C0007,category,የካምፒንግና የእግር ጉዞ ቁሳቁሶች,needs_native_review
+TR-00250,CAT-15-S0003,category,የጉዞ ድንኳኖችና የመኝታ ከረጢቶች,needs_native_review
+TR-00251,CAT-15-S0004,category,የእግር ጉዞ ዘንጎችና የውሃ ጠርሙሶች,needs_native_review
+TR-00252,CAT-16-C0001,category,የልጆች መጫወቻዎች,needs_native_review
+TR-00253,CAT-16-S0001,category,የግንባታ ብሎኮች,needs_native_review
+TR-00254,CAT-16-S0002,category,አሻንጉሊቶች እና የታሸጉ መጫወቻዎች,needs_native_review
+TR-00255,CAT-16-S0003,category,ትምህርታዊ እና STEM መጫወቻዎች,needs_native_review
+TR-00256,CAT-16-S0004,category,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,needs_native_review
+TR-00257,CAT-16-S0005,category,የልጆች የሚጋለቡ መኪኖች እና ስኩተር,needs_native_review
+TR-00258,CAT-16-C0002,category,የቦርድ ጨዋታዎች፣ እንቆቅልሾች እና ካርታዎች,needs_native_review
+TR-00259,CAT-16-S0006,category,የቦርድ እና ባህላዊ ጨዋታዎች (ገበጣ / ቼዝ),needs_native_review
+TR-00260,CAT-16-S0007,category,እንቆቅልሾች እና ሩቢክስ ኪዩብ,needs_native_review
+TR-00261,CAT-16-S0008,category,የካርታ ጨዋታዎች,needs_native_review
+TR-00262,CAT-16-C0003,category,የቪዲዮ ጌም ኮንሶሎች እና አካላዊ ዲስኮች,needs_native_review
+TR-00263,CAT-16-S0009,category,የቪዲዮ ጌም ኮንሶሎች,needs_native_review
+TR-00264,CAT-16-S0010,category,የጌም መቆጣጠሪያዎች እና ቪአር መነጽሮች,needs_native_review
+TR-00265,CAT-16-S0011,category,አካላዊ የቪዲዮ ጌም ዲስኮች እና ካርትሬጆች,needs_native_review
+TR-00266,CAT-16-C0004,category,የሙዚቃ መሳሪያዎች,needs_native_review
+TR-00267,CAT-16-S0012,category,ዘመናዊ የሙዚቃ መሳሪያዎች (ጊታር፣ ኪቦርድ),needs_native_review
+TR-00268,CAT-16-S0013,category,ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያዎች (ክራር፣ ማሲንቆ),needs_native_review
+TR-00269,CAT-16-C0005,category,የቤት ውስጥ እና የውጪ መዝናኛ ጨዋታዎች,needs_native_review
+TR-00270,CAT-17-C0001,category,የህፃናት ጉዞ እና መጓጓዣ ዕቃዎች,needs_native_review
+TR-00271,CAT-17-S0001,category,የህፃናት ጋሪዎች,needs_native_review
+TR-00272,CAT-17-S0002,category,የህፃናት የመኪና ወንበሮች,needs_native_review
+TR-00273,CAT-17-S0003,category,የህፃናት ማዘያዎች እና የዳይፐር ቦርሳዎች,needs_native_review
+TR-00274,CAT-17-C0002,category,የህፃናት መኝታ ቤት ዕቃዎች,needs_native_review
+TR-00275,CAT-17-S0004,category,የህፃናት አልጋዎች እና የዳይፐር መቀየሪያ ጠረጴዛዎች,needs_native_review
+TR-00276,CAT-17-S0005,category,የህፃናት አልጋ ልብሶች እና የህፃናት መቆጣጠሪያዎች,needs_native_review
+TR-00277,CAT-17-C0003,category,የህፃናት መመገቢያ ዕቃዎች,needs_native_review
+TR-00278,CAT-17-S0006,category,የህፃናት ጡጦዎች እና የመጠጫ ኩባያዎች,needs_native_review
+TR-00279,CAT-17-S0007,category,የህፃናት መመገቢያ ወንበሮች እና የጡጦ ማሞቂያ/ማምከኛዎች,needs_native_review
+TR-00280,CAT-17-C0004,category,የህፃናት እና የእርግዝና ልብሶች,needs_native_review
+TR-00281,CAT-17-S0008,category,የህፃናት ልብሶች (0–24 ወር),needs_native_review
+TR-00282,CAT-17-S0009,category,የእርግዝና እና የጡት ማጥቢያ ልብሶች,needs_native_review
+TR-00283,CAT-17-C0005,category,የህፃናት መታጠቢያ ገንዳዎች እና ድጋፎች,needs_native_review
+TR-00284,CAT-17-C0006,category,የህፃናት የቤት ውስጥ ደህንነት መሳሪያዎች,needs_native_review
+TR-00285,CAT-18-C0001,category,የታተሙ መጽሐፍት,needs_native_review
+TR-00286,CAT-18-S0001,category,የትምህርት መማሪያ መጽሐፍት,needs_native_review
+TR-00287,CAT-18-S0002,category,ልብ ወለዶች እና አጠቃላይ መጽሐፍት,needs_native_review
+TR-00288,CAT-18-C0002,category,ደብተሮች፣ ወረቀት እና ማስታወሻዎች,needs_native_review
+TR-00289,CAT-18-C0003,category,የጽሕፈት መሣሪያዎች,needs_native_review
+TR-00290,CAT-18-C0004,category,ፋይሎች እና የሰነድ ማደራጃዎች,needs_native_review
+TR-00291,CAT-18-C0005,category,የቢሮ እና የትምህርት ቤት ቁሳቁሶች,needs_native_review
+TR-00292,CAT-19-C0001,category,የኤሌክትሪክ የፀጉር ማስዋቢያ መሳሪያዎች,needs_native_review
+TR-00293,CAT-19-S0001,category,የፀጉር ማድረቂያዎች,needs_native_review
+TR-00294,CAT-19-S0002,category,የፀጉር ማስተካከያ እና መጠምዘዣ መሳሪያዎች,needs_native_review
+TR-00295,CAT-19-C0002,category,የፀጉር እና የፂም መቁረጫ እና መላጫ መሳሪያዎች,needs_native_review
+TR-00296,CAT-19-S0003,category,የኤሌክትሪክ ቶንዶስ እና መላጫዎች,needs_native_review
+TR-00297,CAT-19-S0004,category,የእጅ መላጫዎች፣ ምላጮች እና ኤፒሌተሮች,needs_native_review
+TR-00298,CAT-19-C0003,category,የፀጉር፣ የጥፍር እና የእጅ እንክብካቤ መሳሪያዎች,needs_native_review
+TR-00299,CAT-19-C0004,category,የአፍ እንክብካቤ መሳሪያዎች,needs_native_review
+TR-00300,CAT-19-C0005,category,የመታጠቢያ፣ የእጅ ማሳጅ እና የግል ሚዛን መሳሪያዎች,needs_native_review
+TR-00301,CAT-20-C0001,category,የስጦታ መጠቅለያ እና ማሸጊያ,needs_native_review
+TR-00302,CAT-20-C0002,category,የመልካም ምኞት ካርዶች እና የጥሪ ወረቀቶች,needs_native_review
+TR-00303,CAT-20-C0003,category,የድግስ እና የበዓል ዕቃዎች,needs_native_review
+TR-00304,CAT-20-S0001,category,ፊኛዎች እና የድግስ ማስጌጫዎች,needs_native_review
+TR-00305,CAT-20-S0002,category,የድግስ ጠረጴዛ ዕቃዎች እና የሰርግ ማስጌጫዎች,needs_native_review
+TR-00306,CAT-20-C0004,category,የስጦታ ስብስቦች፣ ቅርሶች እና ሽልማቶች,needs_native_review
+TR-00307,CAT-20-S0003,category,የተዘጋጁ የስጦታ ስብስቦች,needs_native_review
+TR-00308,CAT-20-S0004,category,ባህላዊ ቅርሶች፣ የመታሰቢያ ዕቃዎች እና ዋንጫዎች,needs_native_review
+TR-00309,PT-01-000001,product_type,ስማርት ስልክ,needs_native_review
+TR-00310,PT-01-000002,product_type,የሚታጠፍ ስማርት ስልክ,needs_native_review
+TR-00311,PT-01-000003,product_type,ባለቁልፍ መሰረታዊ ስልክ,needs_native_review
+TR-00312,PT-01-000004,product_type,ታብሌት,needs_native_review
+TR-00313,PT-01-000005,product_type,የኤሌክትሮኒክስ መጽሐፍ አንባቢ,needs_native_review
+TR-00314,PT-01-000006,product_type,የግድግዳ ቻርጀር,needs_native_review
+TR-00315,PT-01-000007,product_type,የመኪና ስልክ ቻርጀር,needs_native_review
+TR-00316,PT-01-000008,product_type,ሽቦ አልባ ቻርጀር,needs_native_review
+TR-00317,PT-01-000009,product_type,ፓወር ባንክ,needs_native_review
+TR-00318,PT-01-000010,product_type,የቻርጅ እና ዳታ ኬብል,needs_native_review
+TR-00319,PT-01-000011,product_type,የስልክ ኬስ,needs_native_review
+TR-00320,PT-01-000012,product_type,የታብሌት ኬስ እና ሽፋን,needs_native_review
+TR-00321,PT-01-000013,product_type,የስክሪን መከላከያ,needs_native_review
+TR-00322,PT-01-000014,product_type,የስልክ ካሜራ ሌንስ መከላከያ,needs_native_review
+TR-00323,PT-01-000015,product_type,የስልክ እና የታብሌት መያዣ,needs_native_review
+TR-00324,PT-01-000016,product_type,ስታይለስ እስክሪብቶ,needs_native_review
+TR-00325,PT-01-000017,product_type,የስልክ ጂምባል እና ሴልፊ ስቲክ,needs_native_review
+TR-00326,PT-01-000018,product_type,የስልክ OTG እና ፖርት አስማሚ,needs_native_review
+TR-00327,PT-01-000019,product_type,የስልክ እና የታብሌት መለዋወጫ ስክሪን,needs_native_review
+TR-00328,PT-01-000020,product_type,የተረጋገጠ የስልክ መለዋወጫ ባትሪ,needs_native_review
+TR-00329,PT-01-000021,product_type,የስልክ ፍሌክስ ኬብል እና የቻርጅ ፖርት ክፍል,needs_native_review
+TR-00330,PT-02-000001,product_type,መደበኛ ወይም የቢዝነስ ላፕቶፕ,needs_native_review
+TR-00331,PT-02-000002,product_type,የጌሚንግ ላፕቶፕ ወይም ሞባይል ዎርክስቴሽን,needs_native_review
+TR-00332,PT-02-000003,product_type,ዴስክቶፕ ታወር ኮምፒውተር,needs_native_review
+TR-00333,PT-02-000004,product_type,ኦል-ኢን-ዋን ዴስክቶፕ ኮምፒውተር,needs_native_review
+TR-00334,PT-02-000005,product_type,ሚኒ ፒሲ ወይም ቲን ክላይንት,needs_native_review
+TR-00335,PT-02-000006,product_type,ሰርቨር ወይም ዴስክቶፕ ዎርክስቴሽን,needs_native_review
+TR-00336,PT-02-000007,product_type,የኮምፒውተር ሞኒተር,needs_native_review
+TR-00337,PT-02-000008,product_type,የኮምፒውተር ፕሮሰሰር (CPU),needs_native_review
+TR-00338,PT-02-000009,product_type,ግራፊክስ ካርድ (GPU),needs_native_review
+TR-00339,PT-02-000010,product_type,ማዘርቦርድ (Motherboard),needs_native_review
+TR-00340,PT-02-000011,product_type,ራም ሜሞሪ ሞጁል (RAM),needs_native_review
+TR-00341,PT-02-000012,product_type,የኮምፒውተር ፓወር ሰፕላይ (PSU),needs_native_review
+TR-00342,PT-02-000013,product_type,የኮምፒውተር ኬዝ ወይም የአየር ማቀዝቀዣ,needs_native_review
+TR-00343,PT-02-000014,product_type,የውስጥ ማከማቻ ድራይቭ (SSD / HDD),needs_native_review
+TR-00344,PT-02-000015,product_type,የውጭ ሃርድ ድራይቭ ወይም ፍላሽ ዲስክ,needs_native_review
+TR-00345,PT-02-000016,product_type,ዋይፋይ ራውተር፣ ሜሽ ሲስተም ወይም 4G/5G ሞደም,needs_native_review
+TR-00346,PT-02-000017,product_type,ኔትወርክ ስዊች ወይም ዋየርለስ አክሰስ ፖይንት,needs_native_review
+TR-00347,PT-02-000018,product_type,ፕሪንተር (ሌዘር፣ ኢንክጄት ወይም ቴርማል),needs_native_review
+TR-00348,PT-02-000019,product_type,ዶክመንት ስካነር,needs_native_review
+TR-00349,PT-02-000020,product_type,ኪቦርድ፣ ማውስ፣ ዶኪንግ ስቴሽን ወይም የላፕቶፕ ቻርጀር,needs_native_review
+TR-00350,PT-03-000001,product_type,ቴሌቪዥን,needs_native_review
+TR-00351,PT-03-000002,product_type,አንድሮይድ ቲቪ ቦክስ / ስትሪሚንግ መሳሪያ,needs_native_review
+TR-00352,PT-03-000003,product_type,ዲጂታል ሳተላይት ሪሲቨር / ዲኮደር,needs_native_review
+TR-00353,PT-03-000004,product_type,የቴሌቪዥን ግድግዳ መስቀያ (VESA),needs_native_review
+TR-00354,PT-03-000005,product_type,የቴሌቪዥን ሪሞት ኮንትሮል,needs_native_review
+TR-00355,PT-03-000006,product_type,ፕሮጀክተር,needs_native_review
+TR-00356,PT-03-000007,product_type,የፕሮጀክተር ስክሪን,needs_native_review
+TR-00357,PT-03-000008,product_type,ሄድፎን,needs_native_review
+TR-00358,PT-03-000009,product_type,ኢርባድስ / የጆሮ ማዳመጫ,needs_native_review
+TR-00359,PT-03-000010,product_type,ተንቀሳቃሽ ብሉቱዝ ስፒከር,needs_native_review
+TR-00360,PT-03-000011,product_type,ሳውንድባር / የቤት ቲያትር ሲስተም,needs_native_review
+TR-00361,PT-03-000012,product_type,አምፕሊፋየር / የPA ስፒከር,needs_native_review
+TR-00362,PT-03-000013,product_type,ማይክሮፎን,needs_native_review
+TR-00363,PT-03-000014,product_type,የድምጽ ኢንተርፌስ / ድምጽ መቅረጫ,needs_native_review
+TR-00364,PT-03-000015,product_type,ዲጂታል ካሜራ (ሚረርለስ/DSLR/አክሽን),needs_native_review
+TR-00365,PT-03-000016,product_type,የካሜራ ሌንስ / የሌንስ አዳፕተር,needs_native_review
+TR-00366,PT-03-000017,product_type,የፎቶ መብራት / ፍላሽ / ትራይፖድ / ጂምባል,needs_native_review
+TR-00367,PT-03-000018,product_type,የደህንነት ሲሲቲቪ ካሜራ,needs_native_review
+TR-00368,PT-03-000019,product_type,NVR/DVR መቅረጫ ወይም ሙሉ የሲሲቲቪ ኪት,needs_native_review
+TR-00369,PT-03-000020,product_type,የቮልቴጅ ስታብላይዘር (AVR) / የኃይል ዲቫይደር,needs_native_review
+TR-00370,PT-03-000021,product_type,የድምጽ እና ቪዲዮ ገመድ / አዳፕተር,needs_native_review
+TR-00371,PT-04-000001,product_type,የቤት ፍሪጅ,needs_native_review
+TR-00372,PT-04-000002,product_type,ዲፕ ፍሪዘር,needs_native_review
+TR-00373,PT-04-000003,product_type,የልብስ ማጠቢያ ማሽን,needs_native_review
+TR-00374,PT-04-000004,product_type,የልብስ ማድረቂያ ማሽን,needs_native_review
+TR-00375,PT-04-000005,product_type,ምድጃ እና ኦቨን,needs_native_review
+TR-00376,PT-04-000006,product_type,አብሮገነብ ስቶቭ (ሆብ),needs_native_review
+TR-00377,PT-04-000007,product_type,የዕቃ ማጠቢያ ማሽን,needs_native_review
+TR-00378,PT-04-000008,product_type,የኤሌክትሪክ እንጀራ ምጣድ,needs_native_review
+TR-00379,PT-04-000009,product_type,ተንቀሳቃሽ የኤሌክትሪክ ስቶቭ,needs_native_review
+TR-00380,PT-04-000010,product_type,ማይክሮዌቭ ኦቨን,needs_native_review
+TR-00381,PT-04-000011,product_type,ኤር ፍራየር / የጠረጴዛ ኦቨን,needs_native_review
+TR-00382,PT-04-000012,product_type,ብሌንደር / ጁሰር / የምግብ መፍጫ,needs_native_review
+TR-00383,PT-04-000013,product_type,የኤሌክትሪክ ውሃ ማፍያ (ኬትል),needs_native_review
+TR-00384,PT-04-000014,product_type,የኤሌክትሪክ ቡና ማፍያ ማሽን,needs_native_review
+TR-00385,PT-04-000015,product_type,ኤር ኮንዲሽነር (ኤሲ),needs_native_review
+TR-00386,PT-04-000016,product_type,ፋን / የአየር ማቀዝቀዣ,needs_native_review
+TR-00387,PT-04-000017,product_type,የኤሌክትሪክ ክፍል ማሞቂያ,needs_native_review
+TR-00388,PT-04-000018,product_type,የኤሌክትሪክ ውሃ ማሞቂያ (ቦይለር),needs_native_review
+TR-00389,PT-04-000019,product_type,ቫክዩም ክሊነር,needs_native_review
+TR-00390,PT-04-000020,product_type,የልብስ ካውያ / የእንፋሎት መተኮሻ,needs_native_review
+TR-00391,PT-04-000021,product_type,የኤሌክትሪክ ውሃ ማከፋፈያ,needs_native_review
+TR-00392,PT-05-000001,product_type,ቲሸርት,needs_native_review
+TR-00393,PT-05-000002,product_type,ሸሚዝ,needs_native_review
+TR-00394,PT-05-000003,product_type,ፖሎ ቲሸርት,needs_native_review
+TR-00395,PT-05-000004,product_type,የሴቶች ብላውዝና ቶፕ,needs_native_review
+TR-00396,PT-05-000005,product_type,ጂንስ ሱሪ,needs_native_review
+TR-00397,PT-05-000006,product_type,የጨርቅ ሱሪ,needs_native_review
+TR-00398,PT-05-000007,product_type,ቁምጣ,needs_native_review
+TR-00399,PT-05-000008,product_type,ዘመናዊ ቀሚስ,needs_native_review
+TR-00400,PT-05-000009,product_type,ጉርድ,needs_native_review
+TR-00401,PT-05-000010,product_type,ሱፍና ብሌዘር,needs_native_review
+TR-00402,PT-05-000011,product_type,ጃኬትና ኮት,needs_native_review
+TR-00403,PT-05-000012,product_type,ሹራብና ሁዲ,needs_native_review
+TR-00404,PT-05-000013,product_type,የስፖርት ቱታና ማልያ,needs_native_review
+TR-00405,PT-05-000014,product_type,ሀበሻ ቀሚስ / ዙርያ / ሽፎን,needs_native_review
+TR-00406,PT-05-000015,product_type,የወንዶች የባህል ልብስና ካባ,needs_native_review
+TR-00407,PT-05-000016,product_type,ነጠላ እና ጋቢ,needs_native_review
+TR-00408,PT-05-000017,product_type,አባያና ካፍታን,needs_native_review
+TR-00409,PT-05-000018,product_type,የውስጥ ልብስ፣ ፒጃማና ካልሲ,needs_native_review
+TR-00410,PT-05-000019,product_type,የትምህርት ቤት ዩኒፎርምና የልጆች ስብስብ,needs_native_review
+TR-00411,PT-06-000001,product_type,ስኒከር ጫማ,needs_native_review
+TR-00412,PT-06-000002,product_type,መደበኛ የቆዳ ጫማ,needs_native_review
+TR-00413,PT-06-000003,product_type,ሎፈር ጫማ,needs_native_review
+TR-00414,PT-06-000004,product_type,ባለ ተረከዝ ጫማ,needs_native_review
+TR-00415,PT-06-000005,product_type,ጠፍጣፋ ጫማ,needs_native_review
+TR-00416,PT-06-000006,product_type,ቦት ጫማ,needs_native_review
+TR-00417,PT-06-000007,product_type,ሰንደል ጫማ,needs_native_review
+TR-00418,PT-06-000008,product_type,የቤት ስሊፐር እና ክሎግ,needs_native_review
+TR-00419,PT-06-000009,product_type,የሩጫ እና የስፖርት ጫማ,needs_native_review
+TR-00420,PT-06-000010,product_type,የሜዳ እና የኳስ ጫማ,needs_native_review
+TR-00421,PT-06-000011,product_type,የደህንነት ቦት ጫማ,needs_native_review
+TR-00422,PT-06-000012,product_type,ዝቅተኛ የደህንነት ጫማ,needs_native_review
+TR-00423,PT-06-000013,product_type,የልጆች የትምህርት ቤት ጫማ,needs_native_review
+TR-00424,PT-06-000014,product_type,የህፃናት የመጀመሪያ እርምጃ ጫማ,needs_native_review
+TR-00425,PT-06-000015,product_type,የጫማ ውስጥ ምቹ ሶል (ሕክምናዊ ያልሆነ),needs_native_review
+TR-00426,PT-06-000016,product_type,የጫማ ማሰሪያ፣ ቅርጽ መጠበቂያ እና የዝናብ መሸፈኛ,needs_native_review
+TR-00427,PT-07-000001,product_type,ጠንካራ የካቢን ጉዞ ሻንጣ,needs_native_review
+TR-00428,PT-07-000002,product_type,ጨርቅ የካቢን ጉዞ ሻንጣ,needs_native_review
+TR-00429,PT-07-000003,product_type,ጠንካራ ትልቅ የጉዞ ሻንጣ,needs_native_review
+TR-00430,PT-07-000004,product_type,ጨርቅ ትልቅ የጉዞ ሻንጣ,needs_native_review
+TR-00431,PT-07-000005,product_type,ባለብዙ ቁራጭ የጉዞ ሻንጣ ስብስብ,needs_native_review
+TR-00432,PT-07-000006,product_type,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳ,needs_native_review
+TR-00433,PT-07-000007,product_type,የጉዞ የጀርባ ቦርሳ,needs_native_review
+TR-00434,PT-07-000008,product_type,የዕለት ተዕለት እና የትምህርት ቤት የጀርባ ቦርሳ,needs_native_review
+TR-00435,PT-07-000009,product_type,የእጅ እና የትከሻ ቦርሳ,needs_native_review
+TR-00436,PT-07-000010,product_type,ቶት እና የገበያ ቦርሳ,needs_native_review
+TR-00437,PT-07-000011,product_type,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳ,needs_native_review
+TR-00438,PT-07-000012,product_type,የቢሮ እና የላፕቶፕ መያዣ ቦርሳ,needs_native_review
+TR-00439,PT-07-000013,product_type,የጉዞ እና የጂም ዳፍል ቦርሳ,needs_native_review
+TR-00440,PT-07-000014,product_type,የጉዞ ማደራጃ ኪዩቦች,needs_native_review
+TR-00441,PT-07-000015,product_type,ባዶ የጉዞ ኪስ፣ የሱፍ ቦርሳ እና የፓስፖርት መያዣ,needs_native_review
+TR-00442,PT-07-000016,product_type,የሻንጣ መቆለፊያ፣ መለያ ታግ፣ ቀበቶ እና ሽፋን,needs_native_review
+TR-00443,PT-08-000001,product_type,አናሎግ ኳርትዝ የእጅ ሰዓት,needs_native_review
+TR-00444,PT-08-000002,product_type,ሜካኒካል ወይም አውቶማቲክ የእጅ ሰዓት,needs_native_review
+TR-00445,PT-08-000003,product_type,ዲጂታል ወይም ድብልቅ የስፖርት ሰዓት,needs_native_review
+TR-00446,PT-08-000004,product_type,ክሮኖግራፍ የእጅ ሰዓት,needs_native_review
+TR-00447,PT-08-000005,product_type,ተለዋጭ የሰዓት ማሰሪያ,needs_native_review
+TR-00448,PT-08-000006,product_type,የሰዓት ሳጥን ወይም ማዞሪያ,needs_native_review
+TR-00449,PT-08-000007,product_type,ቀለበት,needs_native_review
+TR-00450,PT-08-000008,product_type,የአንገት ሐብል ወይም ሰንሰለት,needs_native_review
+TR-00451,PT-08-000009,product_type,ማንጠልጠያ እና መስቀል,needs_native_review
+TR-00452,PT-08-000010,product_type,አምባር,needs_native_review
+TR-00453,PT-08-000011,product_type,የጆሮ ጌጥ,needs_native_review
+TR-00454,PT-08-000012,product_type,የእግር ጌጥ,needs_native_review
+TR-00455,PT-08-000013,product_type,ሙሉ የጌጣጌጥ ስብስብ,needs_native_review
+TR-00456,PT-08-000014,product_type,የጌጣጌጥ ብሮች,needs_native_review
+TR-00457,PT-08-000015,product_type,የጌጣጌጥ ሳጥን እና ማደራጃ,needs_native_review
+TR-00458,PT-09-000001,product_type,የፀሐይ መነጽር,needs_native_review
+TR-00459,PT-09-000002,product_type,የሕክምና ያልሆነ የመነጽር ክፈፍ,needs_native_review
+TR-00460,PT-09-000003,product_type,ሰማያዊ ብርሃን መከላከያ መነጽር (ያለ ሕክምና ኃይል),needs_native_review
+TR-00461,PT-09-000004,product_type,ቀበቶ (ቆዳ / ጨርቅ / አውቶማቲክ),needs_native_review
+TR-00462,PT-09-000005,product_type,የሱሪ ማንጠልጠያ እና የቀበቶ ዘለበት,needs_native_review
+TR-00463,PT-09-000006,product_type,የኪስ ቦርሳ,needs_native_review
+TR-00464,PT-09-000007,product_type,የካርድ መያዣ እና የገንዘብ ክሊፕ,needs_native_review
+TR-00465,PT-09-000008,product_type,ሻርፕ ወይም ሻል,needs_native_review
+TR-00466,PT-09-000009,product_type,ክራባት፣ ቦውታይ ወይም የኪስ መሐረብ,needs_native_review
+TR-00467,PT-09-000010,product_type,ኮፍያ / ካፕ,needs_native_review
+TR-00468,PT-09-000011,product_type,የተሸመነ ኮፍያ (ቢኒ / ኩፊ),needs_native_review
+TR-00469,PT-09-000012,product_type,የፋሽን ወይም የብርድ ጓንት,needs_native_review
+TR-00470,PT-09-000013,product_type,የግል ጃንጥላ (የዝናብ / የፀሐይ),needs_native_review
+TR-00471,PT-09-000014,product_type,የኤሌክትሪክ ያልሆነ የፀጉር መያዣ,needs_native_review
+TR-00472,PT-09-000015,product_type,ካፍሊንክ እና የክራባት ክሊፕ,needs_native_review
+TR-00473,PT-09-000016,product_type,የቁልፍ ሰንሰለት,needs_native_review
+TR-00474,PT-10-000001,product_type,ሶፋ እና የሶፋ ስብስብ,needs_native_review
+TR-00475,PT-10-000002,product_type,የሳሎን ነጠላ ወንበር,needs_native_review
+TR-00476,PT-10-000003,product_type,የቡና / የሳሎን ጠረጴዛ,needs_native_review
+TR-00477,PT-10-000004,product_type,የቲቪ ማስቀመጫ,needs_native_review
+TR-00478,PT-10-000005,product_type,የመጽሐፍ መደርደሪያ,needs_native_review
+TR-00479,PT-10-000006,product_type,አልጋ,needs_native_review
+TR-00480,PT-10-000007,product_type,ፍራሽ,needs_native_review
+TR-00481,PT-10-000008,product_type,ቁምሳጥን,needs_native_review
+TR-00482,PT-10-000009,product_type,ኮሞዲኖ / የአልጋ ጎን ጠረጴዛ,needs_native_review
+TR-00483,PT-10-000010,product_type,የመሳቢያ ሳጥን እና መዋቢያ ጠረጴዛ,needs_native_review
+TR-00484,PT-10-000011,product_type,የምግብ ጠረጴዛ,needs_native_review
+TR-00485,PT-10-000012,product_type,የምግብ እና የባር ወንበር,needs_native_review
+TR-00486,PT-10-000013,product_type,የቢሮ እና የጥናት ጠረጴዛ,needs_native_review
+TR-00487,PT-10-000014,product_type,የቢሮ ወንበር,needs_native_review
+TR-00488,PT-10-000015,product_type,የቢሮ ፋይል ካቢኔት,needs_native_review
+TR-00489,PT-10-000016,product_type,የውጪ እና የበረንዳ ጠረጴዛ እና ወንበር,needs_native_review
+TR-00490,PT-10-000017,product_type,የጫማ ካቢኔት እና የመግቢያ ወንበር,needs_native_review
+TR-00491,PT-10-000018,product_type,የማከማቻ ካቢኔት እና ቡፌ,needs_native_review
+TR-00492,PT-11-000001,product_type,ኮንፈርተር / የአልጋ ልብስ ስብስብ,needs_native_review
+TR-00493,PT-11-000002,product_type,አንሶላ / የአንሶላ ስብስብ,needs_native_review
+TR-00494,PT-11-000003,product_type,የኮንፈርት መክተቻ እና የትራስ ልብስ,needs_native_review
+TR-00495,PT-11-000004,product_type,የመኝታ ትራስ,needs_native_review
+TR-00496,PT-11-000005,product_type,የፍራሽ መከላከያ,needs_native_review
+TR-00497,PT-11-000006,product_type,ብርድ ልብስ,needs_native_review
+TR-00498,PT-11-000007,product_type,ጋቢ / ቡሉኮ (የቤት መሸፈኛ),needs_native_review
+TR-00499,PT-11-000008,product_type,የጌጥ ትራስ እና የሶፋ ትራስ ሽፋን,needs_native_review
+TR-00500,PT-11-000009,product_type,የመስኮት መጋረጃ,needs_native_review
+TR-00501,PT-11-000010,product_type,የሻወር ቤት መጋረጃ,needs_native_review
+TR-00502,PT-11-000011,product_type,የክፍል ምንጣፍ,needs_native_review
+TR-00503,PT-11-000012,product_type,የመታጠቢያ ቤት እና የበር ምንጣፍ,needs_native_review
+TR-00504,PT-11-000013,product_type,የመታጠቢያ እና የእጅ ፎጣ,needs_native_review
+TR-00505,PT-11-000014,product_type,የመታጠቢያ ጋውን (ባዝሮብ),needs_native_review
+TR-00506,PT-11-000015,product_type,የጠረጴዛ ልብስ እና ማስጌጫ,needs_native_review
+TR-00507,PT-11-000016,product_type,የኩሽና ፎጣ፣ አፕሮን እና የምድጃ ጓንት,needs_native_review
+TR-00508,PT-12-000001,product_type,ድስት ወይም የድስት ሴት,needs_native_review
+TR-00509,PT-12-000002,product_type,መጥበሻ (Frying Pan / Wok),needs_native_review
+TR-00510,PT-12-000003,product_type,ማኑዋል ፕሬዠር ኩከር,needs_native_review
+TR-00511,PT-12-000004,product_type,የመጋገሪያ ትሪ ወይም ፎርም,needs_native_review
+TR-00512,PT-12-000005,product_type,የሸክላ ጀበና,needs_native_review
+TR-00513,PT-12-000006,product_type,ማኑዋል ምጣድ ወይም የሸክላ ድስት,needs_native_review
+TR-00514,PT-12-000007,product_type,የኩሽና ቢላ ወይም የቢላ ሴት,needs_native_review
+TR-00515,PT-12-000008,product_type,የምግብ ማዘጋጃ ዕቃዎች (መፈቅፈቂያ፣ ጭልፋ፣ መምቻ),needs_native_review
+TR-00516,PT-12-000009,product_type,የምግብ ማስቀመጫ፣ የቅመም ዕቃ ወይም የእህል ማከማቻ,needs_native_review
+TR-00517,PT-12-000010,product_type,ቴርሞስ (Flask) ወይም የውሃ ጠርሙስ,needs_native_review
+TR-00518,PT-12-000011,product_type,የምሳ ዕቃ (Lunch Box),needs_native_review
+TR-00519,PT-12-000012,product_type,የመመገቢያ ሳህኖች እና ጎድጓዳ ሳህኖች,needs_native_review
+TR-00520,PT-12-000013,product_type,ብርጭቆዎች፣ ኩባያዎች፣ ትሪዎች እና ማንኪያ ሹካ,needs_native_review
+TR-00521,PT-12-000014,product_type,ረከቦት እና የቡና ሲኒ ሴት,needs_native_review
+TR-00522,PT-12-000015,product_type,የሳህን ማድረቂያ ራክ ወይም የኩሽና ማደራጃ,needs_native_review
+TR-00523,PT-12-000016,product_type,መጥረጊያ፣ አቧራ ማንሻ እና ማስቀመጫ,needs_native_review
+TR-00524,PT-12-000017,product_type,መወልወያ (Spin/Twist Mop) እና ባልዲ,needs_native_review
+TR-00525,PT-12-000018,product_type,የአበባ ማስቀመጫ፣ የግድግዳ ሰዓት፣ ፍሬም ወይም መስተዋት,needs_native_review
+TR-00526,PT-13-000001,product_type,መፍቻ እና ሶኬት ሴት,needs_native_review
+TR-00527,PT-13-000002,product_type,ስክሩድራይቨር፣ መዶሻ እና ፕላየር,needs_native_review
+TR-00528,PT-13-000003,product_type,የእጅ መጋዝ ወይም መቁረጫ,needs_native_review
+TR-00529,PT-13-000004,product_type,የመሳሪያ ሳጥን / ቱልቦክስ,needs_native_review
+TR-00530,PT-13-000005,product_type,ድሪል / ሃመር ድሪል (ባለገመድ ወይም ቻርጄብል),needs_native_review
+TR-00531,PT-13-000006,product_type,አንግል ግራይንደር,needs_native_review
+TR-00532,PT-13-000007,product_type,የኤሌክትሪክ መጋዝ (ሰርኩላር / ጂግሶው),needs_native_review
+TR-00533,PT-13-000008,product_type,ሳንደር ወይም የኤሌክትሪክ ሙቀት ማውጫ (Heat Gun),needs_native_review
+TR-00534,PT-13-000009,product_type,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና የመሳሪያ ባትሪ ፓክ,needs_native_review
+TR-00535,PT-13-000010,product_type,የመለኪያ ሜትር / ሌዘር ሌቭል,needs_native_review
+TR-00536,PT-13-000011,product_type,ዲጂታል መልቲሜትር / የቮልቴጅ ቴስተር,needs_native_review
+TR-00537,PT-13-000012,product_type,ቁልፍ / የበር ቁልፍ / ማጠፊያ,needs_native_review
+TR-00538,PT-13-000013,product_type,ብሎኖች፣ ሚስማሮች እና የግድግዳ ማሰሪያዎች,needs_native_review
+TR-00539,PT-13-000014,product_type,የአሉሚኒየም ወይም ፋይበርግላስ መሰላል,needs_native_review
+TR-00540,PT-13-000015,product_type,የዎርክሾፕ ጠረጴዛ / ቫይስ / የእጅ ትሮሊ,needs_native_review
+TR-00541,PT-13-000016,product_type,የደህንነት ሄልሜት / መነጽር / የብየዳ መከላከያ,needs_native_review
+TR-00542,PT-13-000017,product_type,የደህንነት ጓንት እና አንጸባራቂ ቬስት,needs_native_review
+TR-00543,PT-13-000018,product_type,የአትክልት ስራ መሳሪያ (የእጅ / የኤሌክትሪክ),needs_native_review
+TR-00544,PT-14-000001,product_type,የፍሬን ፓድ እና ዲስክ,needs_native_review
+TR-00545,PT-14-000002,product_type,ደረቅ የመኪና ፊልተር,needs_native_review
+TR-00546,PT-14-000003,product_type,ስፓርክ ፕላግ / ኢግኒሽን ኮይል,needs_native_review
+TR-00547,PT-14-000004,product_type,የሞተር ቤልት (Serpentine/Timing),needs_native_review
+TR-00548,PT-14-000005,product_type,የመኪና መብራት / አምፖል,needs_native_review
+TR-00549,PT-14-000006,product_type,የመስታወት መጥረጊያ (Wiper Blade),needs_native_review
+TR-00550,PT-14-000007,product_type,የመኪና ጎን መስታወት / የአካል ክፍል,needs_native_review
+TR-00551,PT-14-000008,product_type,የሞተር፣ ራድአተር እና ክላች መለዋወጫ,needs_native_review
+TR-00552,PT-14-000009,product_type,የመኪና ጎማ,needs_native_review
+TR-00553,PT-14-000010,product_type,የመኪና ሪም,needs_native_review
+TR-00554,PT-14-000011,product_type,የመኪና ስቴሪዮ / አንድሮይድ ስክሪን,needs_native_review
+TR-00555,PT-14-000012,product_type,የመኪና ዳሽ ካም / የኋላ ካሜራ,needs_native_review
+TR-00556,PT-14-000013,product_type,OBD-II የመኪና መመርመሪያ,needs_native_review
+TR-00557,PT-14-000014,product_type,የመኪና ጎማ ንፋስ መሙያ,needs_native_review
+TR-00558,PT-14-000015,product_type,የመኪና ወንበር ልብስ እና የወለል ምንጣፍ,needs_native_review
+TR-00559,PT-14-000016,product_type,የመኪና ሽፋን / የፀሐይ መከላከያ / የጣሪያ መሸከሚያ,needs_native_review
+TR-00560,PT-14-000017,product_type,የሞተርሳይክል መለዋወጫ,needs_native_review
+TR-00561,PT-14-000018,product_type,የሞተርሳይክል ሄልሜት,needs_native_review
+TR-00562,PT-15-000001,product_type,ዳምቤል,needs_native_review
+TR-00563,PT-15-000002,product_type,ባርቤልና የክብደት ሳህኖች,needs_native_review
+TR-00564,PT-15-000003,product_type,ኬትልቤል,needs_native_review
+TR-00565,PT-15-000004,product_type,የአካል ብቃት ቤንች,needs_native_review
+TR-00566,PT-15-000005,product_type,ፑል-አፕ ባርና የመለጠጥ ላስቲክ,needs_native_review
+TR-00567,PT-15-000006,product_type,ትሬድሚል (የመሮጫ ማሽን),needs_native_review
+TR-00568,PT-15-000007,product_type,የቤት ውስጥ ብስክሌትና ኤሊፕቲካል,needs_native_review
+TR-00569,PT-15-000008,product_type,የዝላይ ገመድ,needs_native_review
+TR-00570,PT-15-000009,product_type,የዮጋ ምንጣፍና ብሎክ,needs_native_review
+TR-00571,PT-15-000010,product_type,የእግር ኳስ፣ የቅርጫት ኳስና የመረብ ኳስ,needs_native_review
+TR-00572,PT-15-000011,product_type,የስፖርት መረቦችና የኳስ ፓምፕ,needs_native_review
+TR-00573,PT-15-000012,product_type,የቴኒስና ባድሚንተን ራኬት,needs_native_review
+TR-00574,PT-15-000013,product_type,ብስክሌት,needs_native_review
+TR-00575,PT-15-000014,product_type,የብስክሌት ሄልሜት፣ ፓምፕና መብራት,needs_native_review
+TR-00576,PT-15-000015,product_type,የጉዞ ድንኳን,needs_native_review
+TR-00577,PT-15-000016,product_type,የመስክ መኝታ ከረጢትና ምንጣፍ,needs_native_review
+TR-00578,PT-15-000017,product_type,የእግር ጉዞ ዘንግና የስፖርት ውሃ ጠርሙስ,needs_native_review
+TR-00579,PT-16-000001,product_type,የግንባታ ብሎክ ስብስብ,needs_native_review
+TR-00580,PT-16-000002,product_type,አሻንጉሊት እና የአሻንጉሊት ቤት,needs_native_review
+TR-00581,PT-16-000003,product_type,የአክሽን ምስሎች,needs_native_review
+TR-00582,PT-16-000004,product_type,የታሸጉ አሻንጉሊቶች (ቴዲ ድብ),needs_native_review
+TR-00583,PT-16-000005,product_type,ትምህርታዊ እና STEM መጫወቻ,needs_native_review
+TR-00584,PT-16-000006,product_type,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,needs_native_review
+TR-00585,PT-16-000007,product_type,የመኪና እና ባቡር መጫወቻዎች,needs_native_review
+TR-00586,PT-16-000008,product_type,የልጆች የሚጋለብ መኪና፣ ትራይሲክል እና ስኩተር,needs_native_review
+TR-00587,PT-16-000009,product_type,የቦርድ ጨዋታ (ገበጣ፣ ቼዝ፣ ሞኖፖሊ),needs_native_review
+TR-00588,PT-16-000010,product_type,እንቆቅልሽ (ፓዝል) እና ሩቢክስ ኪዩብ,needs_native_review
+TR-00589,PT-16-000011,product_type,የካርታ ጨዋታዎች,needs_native_review
+TR-00590,PT-16-000012,product_type,የቪዲዮ ጌም ኮንሶል,needs_native_review
+TR-00591,PT-16-000013,product_type,የጌም መቆጣጠሪያ እና ቪአር ሄድሴት,needs_native_review
+TR-00592,PT-16-000014,product_type,አካላዊ የቪዲዮ ጌም ዲስክ / ካርትሬጅ,needs_native_review
+TR-00593,PT-16-000015,product_type,ዘመናዊ የሙዚቃ መሳሪያ,needs_native_review
+TR-00594,PT-16-000016,product_type,ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያ (ክራር / ማሲንቆ / በገና / ከበሮ / ዋሽንት),needs_native_review
+TR-00595,PT-16-000017,product_type,የልጆች ድንኳን እና ዳርት ቦርድ,needs_native_review
+TR-00596,PT-17-000001,product_type,የህፃናት ጋሪ,needs_native_review
+TR-00597,PT-17-000002,product_type,ሙሉ የህፃናት ጋሪ እና መኪና ወንበር ስብስብ,needs_native_review
+TR-00598,PT-17-000003,product_type,የህፃናት የመኪና ወንበር,needs_native_review
+TR-00599,PT-17-000004,product_type,የህፃናት ማዘያ,needs_native_review
+TR-00600,PT-17-000005,product_type,የህፃናት ዳይፐር እና የእናቶች ቦርሳ,needs_native_review
+TR-00601,PT-17-000006,product_type,የህፃናት አልጋ,needs_native_review
+TR-00602,PT-17-000007,product_type,ተጣጣፊ የህፃናት አልጋ እና ባሲኔት,needs_native_review
+TR-00603,PT-17-000008,product_type,የዳይፐር መቀየሪያ ጠረጴዛ እና ምንጣፍ,needs_native_review
+TR-00604,PT-17-000009,product_type,የህፃናት አልጋ ልብስ እና መጠቅለያ,needs_native_review
+TR-00605,PT-17-000010,product_type,የህፃናት መቆጣጠሪያ ካሜራ እና ድምፅ,needs_native_review
+TR-00606,PT-17-000011,product_type,BPA የሌለው የህፃናት ጡጦ እና ኩባያ,needs_native_review
+TR-00607,PT-17-000012,product_type,የህፃናት መመገቢያ ወንበር,needs_native_review
+TR-00608,PT-17-000013,product_type,የህፃናት ጡጦ ማሞቂያ እና ማምከኛ,needs_native_review
+TR-00609,PT-17-000014,product_type,የህፃናት ልብስ እና የአራስ ስብስብ (0–24 ወር),needs_native_review
+TR-00610,PT-17-000015,product_type,የእርግዝና እና የጡት ማጥቢያ ልብስ,needs_native_review
+TR-00611,PT-17-000016,product_type,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ እና መረብ,needs_native_review
+TR-00612,PT-17-000017,product_type,የህፃናት ደህንነት በር እና የአልጋ አጥር,needs_native_review
+TR-00613,PT-18-000001,product_type,የልብ ወለድ መጽሐፍ,needs_native_review
+TR-00614,PT-18-000002,product_type,ኢ-ልብ ወለድ እና የራስ ልማት መጽሐፍ,needs_native_review
+TR-00615,PT-18-000003,product_type,የትምህርት መማሪያ መጽሐፍ,needs_native_review
+TR-00616,PT-18-000004,product_type,ሃይማኖታዊ መጽሐፍ,needs_native_review
+TR-00617,PT-18-000005,product_type,የልጆች መጽሐፍ,needs_native_review
+TR-00618,PT-18-000006,product_type,መዝገበ ቃላት እና ማጣቀሻ መጽሐፍ,needs_native_review
+TR-00619,PT-18-000007,product_type,ደብተር እና ማስታወሻ ደብተር,needs_native_review
+TR-00620,PT-18-000008,product_type,ዳየሪ እና የጊዜ ሰሌዳ ማስታወሻ,needs_native_review
+TR-00621,PT-18-000009,product_type,የፎቶኮፒ እና የፕሪንተር ወረቀት,needs_native_review
+TR-00622,PT-18-000010,product_type,እስክሪብቶ (ቦልፖይንት / ጄል),needs_native_review
+TR-00623,PT-18-000011,product_type,እርሳስ እና የእንጨት ቀለም እርሳስ,needs_native_review
+TR-00624,PT-18-000012,product_type,ማርከር እና ሃይላይተር,needs_native_review
+TR-00625,PT-18-000013,product_type,ፋይል እና የሰነድ ማህደር,needs_native_review
+TR-00626,PT-18-000014,product_type,ስቴፕለር፣ መበሻ፣ መቀስ እና የወረቀት መቁረጫ,needs_native_review
+TR-00627,PT-18-000015,product_type,ካልኩሌተር እና የጂኦሜትሪ ስብስብ,needs_native_review
+TR-00628,PT-18-000016,product_type,ነጭ ሰሌዳ እና የእርሳስ መያዣ,needs_native_review
+TR-00629,PT-19-000001,product_type,የኤሌክትሪክ የፀጉር ማድረቂያ,needs_native_review
+TR-00630,PT-19-000002,product_type,የፀጉር ማስተካከያ (ፍላት አይረን),needs_native_review
+TR-00631,PT-19-000003,product_type,የፀጉር መጠምዘዣ ወይም ሙቅ ብሩሽ,needs_native_review
+TR-00632,PT-19-000004,product_type,የፀጉር መቁረጫ ማሽን (ቶንዶስ),needs_native_review
+TR-00633,PT-19-000005,product_type,የፂም እና የአፍንጫ ማስተካከያ (ትሪመር),needs_native_review
+TR-00634,PT-19-000006,product_type,የኤሌክትሪክ መላጫ (ሮታሪ / ፎይል),needs_native_review
+TR-00635,PT-19-000007,product_type,የእጅ መላጫ እና ተለዋጭ ምላጮች,needs_native_review
+TR-00636,PT-19-000008,product_type,የኤሌክትሪክ ፀጉር ነቃይ (ኤፒሌተር),needs_native_review
+TR-00637,PT-19-000009,product_type,የፀጉር ብሩሽ እና ማበጠሪያ,needs_native_review
+TR-00638,PT-19-000010,product_type,የጥፍር መቁረጫ እና የማኒኪዩር/ፔዲኪዩር መሳሪያ ስብስብ,needs_native_review
+TR-00639,PT-19-000011,product_type,መቆንጠጫ፣ የፀጉር መቀስ እና የመዋቢያ መስታወት,needs_native_review
+TR-00640,PT-19-000012,product_type,የኤሌክትሪክ የጥርስ ብሩሽ እና ተለዋጭ ራሶች,needs_native_review
+TR-00641,PT-19-000013,product_type,የእጅ የጥርስ ብሩሽ እና የምላስ ማጽጃ,needs_native_review
+TR-00642,PT-19-000014,product_type,የውሃ የጥርስ ማጽጃ (ዎተር ፍሎሰር),needs_native_review
+TR-00643,PT-19-000015,product_type,የእጅ ማሳጅ ሮለር እና የመታጠቢያ ስፖንጅ/ብሩሽ,needs_native_review
+TR-00644,PT-19-000016,product_type,የግል የክብደት ሚዛን (ዲጂታል / መደበኛ),needs_native_review
+TR-00645,PT-20-000001,product_type,የስጦታ ሳጥን እና ቅርጫት,needs_native_review
+TR-00646,PT-20-000002,product_type,የስጦታ ቦርሳ (ከረጢት),needs_native_review
+TR-00647,PT-20-000003,product_type,የስጦታ መጠቅለያ ወረቀት,needs_native_review
+TR-00648,PT-20-000004,product_type,የስጦታ ሪባን፣ ቦው እና መለያ ታግ,needs_native_review
+TR-00649,PT-20-000005,product_type,የመልካም ምኞት ካርድ,needs_native_review
+TR-00650,PT-20-000006,product_type,የሰርግ እና የድግስ ጥሪ ካርድ,needs_native_review
+TR-00651,PT-20-000007,product_type,የድግስ ፊኛዎች,needs_native_review
+TR-00652,PT-20-000008,product_type,የድግስ ባነሮች እና ማስጌጫዎች,needs_native_review
+TR-00653,PT-20-000009,product_type,የኬክ ማስጌጫ እና የልደት ሻማዎች,needs_native_review
+TR-00654,PT-20-000010,product_type,ለአንድ ጊዜ የሚውሉ የድግስ ሳህኖች እና ኩባያዎች,needs_native_review
+TR-00655,PT-20-000011,product_type,የሰርግ እና የድግስ ጠረጴዛ ማስጌጫ,needs_native_review
+TR-00656,PT-20-000012,product_type,የተዘጋጀ የስጦታ ቅርጫት / ስብስብ,needs_native_review
+TR-00657,PT-20-000013,product_type,የኢትዮጵያ ባህላዊ ቅርስ እና የእጅ ሥራ ስጦታ,needs_native_review
+TR-00658,PT-20-000014,product_type,ዋንጫ፣ የክብር ሽልማት እና ሜዳሊያ,needs_native_review
+TR-00659,PT-20-000015,product_type,የሰርግ እና የድግስ የእንግዳ ስጦታዎች,needs_native_review
+TR-00660,ATTR-0001,attribute,ብራንድ,needs_native_review
+TR-00661,ATTR-0002,attribute,የምርት ሁኔታ,needs_native_review
+TR-00662,ATTR-0003,attribute,ቀለም,needs_native_review
+TR-00663,ATTR-0004,attribute,ቁሳቁስ,needs_native_review
+TR-00664,ATTR-0005,attribute,የተመረተበት ሀገር,needs_native_review
+TR-00665,ATTR-0006,attribute,GTIN ባርኮድ,needs_native_review
+TR-00666,ATTR-0007,attribute,የአምራች ሞዴል ቁጥር,needs_native_review
+TR-00667,ATTR-0008,attribute,የውስጥ ማከማቻ አቅም,needs_native_review
+TR-00668,ATTR-0009,attribute,ራም (RAM),needs_native_review
+TR-00669,ATTR-0010,attribute,ኦፕሬቲንግ ሲስተም,needs_native_review
+TR-00670,ATTR-0011,attribute,የክልል ስሪት,needs_native_review
+TR-00671,ATTR-0012,attribute,የሲም ካርድ ውቅር,needs_native_review
+TR-00672,ATTR-0013,attribute,የአምራች ሞዴል ቁጥር,needs_native_review
+TR-00673,ATTR-0014,attribute,የኔትወርክ ትውልድ,needs_native_review
+TR-00674,ATTR-0015,attribute,የሚደገፉ የኔትወርክ ባንዶች,needs_native_review
+TR-00675,ATTR-0016,attribute,የኔትወርክ መቆለፊያ ሁኔታ,needs_native_review
+TR-00676,ATTR-0017,attribute,የኢትዮጵያ ኮሙኒኬሽን ባለሥልጣን የቴክኒክ ብቃት ቁጥር,needs_native_review
+TR-00677,ATTR-0018,attribute,የስክሪን መጠን,needs_native_review
+TR-00678,ATTR-0019,attribute,የስክሪን ቴክኖሎጂ,needs_native_review
+TR-00679,ATTR-0020,attribute,የስክሪን ሪፍሬሽ ሬት,needs_native_review
+TR-00680,ATTR-0021,attribute,የመታጠፍ አይነት,needs_native_review
+TR-00681,ATTR-0022,attribute,የውሃ እና አቧራ መከላከያ ደረጃ,needs_native_review
+TR-00682,ATTR-0023,attribute,ፕሮሰሰር (ቺፕሴት),needs_native_review
+TR-00683,ATTR-0024,attribute,የኋላ ካሜራ ሜጋፒክስል,needs_native_review
+TR-00684,ATTR-0025,attribute,የሚሞሪ ካርድ (microSD) ድጋፍ,needs_native_review
+TR-00685,ATTR-0026,attribute,የባትሪ አቅም (mAh),needs_native_review
+TR-00686,ATTR-0027,attribute,የባትሪ ኃይል (Wh),needs_native_review
+TR-00687,ATTR-0028,attribute,ከፍተኛ የቻርጅ ኃይል (W),needs_native_review
+TR-00688,ATTR-0029,attribute,ፈጣን ቻርጅ ፕሮቶኮል,needs_native_review
+TR-00689,ATTR-0030,attribute,ከ MagSafe ጋር ተኳሃኝ,needs_native_review
+TR-00690,ATTR-0031,attribute,የግንኙነት ፖርት አይነት,needs_native_review
+TR-00691,ATTR-0032,attribute,የኬብል ርዝመት,needs_native_review
+TR-00692,ATTR-0033,attribute,የኤሌክትሪክ መሰኪያ አይነት,needs_native_review
+TR-00693,ATTR-0034,attribute,ተኳሃኝ የመሳሪያ ሞዴሎች,needs_native_review
+TR-00694,ATTR-0035,attribute,የኬስ ቁሳቁስ,needs_native_review
+TR-00695,ATTR-0036,attribute,የመከላከያ ቁሳቁስ,needs_native_review
+TR-00696,ATTR-0037,attribute,የመለዋወጫ ጥራት ደረጃ,needs_native_review
+TR-00697,ATTR-0038,attribute,የስታይለስ ፕሮቶኮል,needs_native_review
+TR-00698,ATTR-0039,attribute,የመጫኛ ቦታ,needs_native_review
+TR-00699,ATTR-0040,attribute,የዋስትና አይነት,needs_native_review
+TR-00700,ATTR-0041,attribute,ፕሮሰሰር (CPU),needs_native_review
+TR-00701,ATTR-0042,attribute,ዓይነት,needs_native_review
+TR-00702,ATTR-0043,attribute,ጥራት (ሪዞሉሽን),needs_native_review
+TR-00703,ATTR-0044,attribute,መጠን,needs_native_review
+TR-00704,ATTR-0045,attribute,ግንኙነት,needs_native_review
+TR-00705,ATTR-0046,attribute,የማሳያ ቴክኖሎጂ,needs_native_review
+TR-00706,ATTR-0047,attribute,የሪፍሬሽ መጠን (Hz),needs_native_review
+TR-00707,ATTR-0048,attribute,ስማርት ቲቪ ሲስተም,needs_native_review
+TR-00708,ATTR-0049,attribute,የHDR ድጋፍ,needs_native_review
+TR-00709,ATTR-0050,attribute,የHDMI ፖርት ብዛት እና ቨርዥን,needs_native_review
+TR-00710,ATTR-0051,attribute,HDMI ARC/eARC ድጋፍ,needs_native_review
+TR-00711,ATTR-0052,attribute,የVESA ግድግዳ መስቀያ መለኪያ,needs_native_review
+TR-00712,ATTR-0053,attribute,ከፍተኛ የክብደት ችሎታ (ኪ.ግ),needs_native_review
+TR-00713,ATTR-0054,attribute,የብርሃን ጥንካሬ (ANSI Lumens),needs_native_review
+TR-00714,ATTR-0055,attribute,የፕሮጀክሽን ርቀት ሬሾ (Throw Ratio),needs_native_review
+TR-00715,ATTR-0056,attribute,የድምጽ ቻናሎች,needs_native_review
+TR-00716,ATTR-0057,attribute,የድምጽ ኃይል (ዋት RMS),needs_native_review
+TR-00717,ATTR-0058,attribute,የድምጽ ማፈኛ (ANC/ENC),needs_native_review
+TR-00718,ATTR-0059,attribute,የድራይቨር መጠን (ሚ.ሜ),needs_native_review
+TR-00719,ATTR-0060,attribute,የውሃ እና አቧራ መቋቋም ደረጃ (IP),needs_native_review
+TR-00720,ATTR-0061,attribute,የካሜራ ሴንሰር መጠን,needs_native_review
+TR-00721,ATTR-0062,attribute,የሌንስ ማውንት ዓይነት,needs_native_review
+TR-00722,ATTR-0063,attribute,ፎካል ሌንግዝ እና አፐርቸር,needs_native_review
+TR-00723,ATTR-0064,attribute,የካሜራ ኪት አማራጭ,needs_native_review
+TR-00724,ATTR-0065,attribute,የሌሊት ዕይታ ዓይነት እና ርቀት,needs_native_review
+TR-00725,ATTR-0066,attribute,የቻናል ብዛት,needs_native_review
+TR-00726,ATTR-0067,attribute,የኤሌክትሪክ ቮልቴጅ እና ፍሪኩዌንሲ,needs_native_review
+TR-00727,ATTR-0068,attribute,የኤሌክትሪክ ሶኬት ዓይነት,needs_native_review
+TR-00728,ATTR-0069,attribute,የኢትዮጵያ ኮሙኒኬሽን ባለስልጣን (ECA) ፈቃድ ያስፈልገዋል,needs_native_review
+TR-00729,ATTR-0070,attribute,የስታብላይዘር አቅም (VA) እና የሶኬት ብዛት,needs_native_review
+TR-00730,ATTR-0071,attribute,ዓይነት,needs_native_review
+TR-00731,ATTR-0072,attribute,መጠን (ሊትር),needs_native_review
+TR-00732,ATTR-0073,attribute,የመሸከም አቅም (ኪ.ግ),needs_native_review
+TR-00733,ATTR-0074,attribute,የማቀዝቀዝ አቅም (BTU/h),needs_native_review
+TR-00734,ATTR-0075,attribute,የዕቃ ብዛት አቅም,needs_native_review
+TR-00735,ATTR-0076,attribute,የኤሌክትሪክ ኃይል (ዋት),needs_native_review
+TR-00736,ATTR-0077,attribute,ቮልቴጅ (V),needs_native_review
+TR-00737,ATTR-0078,attribute,ፍሪኩዌንሲ (Hz),needs_native_review
+TR-00738,ATTR-0079,attribute,የኃይል ቆጣቢነት ደረጃ,needs_native_review
+TR-00739,ATTR-0080,attribute,የመገጣጠሚያ ዓይነት,needs_native_review
+TR-00740,ATTR-0081,attribute,መጠን (ስፋት × ጥልቀት × ቁመት),needs_native_review
+TR-00741,ATTR-0082,attribute,የተጣራ ክብደት (ኪ.ግ),needs_native_review
+TR-00742,ATTR-0083,attribute,ዓመታዊ የኃይል ፍጆታ (kWh/ዓመት),needs_native_review
+TR-00743,ATTR-0084,attribute,የድምፅ መጠን (dB),needs_native_review
+TR-00744,ATTR-0085,attribute,የኮምፕረሰር / ሞተር ቴክኖሎጂ,needs_native_review
+TR-00745,ATTR-0086,attribute,በረዶ ማቅለጫ ሲስተም,needs_native_review
+TR-00746,ATTR-0087,attribute,የአየር ንብረት ክላስ,needs_native_review
+TR-00747,ATTR-0088,attribute,የማቀዝቀዣ ጋዝ ዓይነት,needs_native_review
+TR-00748,ATTR-0089,attribute,ከፍተኛ የመጭመቂያ ፍጥነት (RPM),needs_native_review
+TR-00749,ATTR-0090,attribute,የማብሰያ ዓይኖች ብዛት,needs_native_review
+TR-00750,ATTR-0091,attribute,የኃይል ምንጭ,needs_native_review
+TR-00751,ATTR-0092,attribute,የምጣድ ስፋት ዲያሜትር (ሴ.ሜ),needs_native_review
+TR-00752,ATTR-0093,attribute,የምጣድ ማሞቂያ ቴክኖሎጂ,needs_native_review
+TR-00753,ATTR-0094,attribute,መቆጣጠሪያ ዓይነት,needs_native_review
+TR-00754,ATTR-0095,attribute,የአካል / ውስጣዊ ቁሳቁስ,needs_native_review
+TR-00755,ATTR-0096,attribute,የባትሪ አቅም (Wh),needs_native_review
+TR-00756,ATTR-0097,attribute,ቀለም,needs_native_review
+TR-00757,ATTR-0098,attribute,ስማርት ግንኙነት,needs_native_review
+TR-00758,ATTR-0099,attribute,የኤሌክትሪክ ፍሰት (አምፔር),needs_native_review
+TR-00759,ATTR-0100,attribute,ጾታ,needs_native_review
+TR-00760,ATTR-0101,attribute,መጠን,needs_native_review
+TR-00761,ATTR-0102,attribute,ዋና ቀለም,needs_native_review
+TR-00762,ATTR-0103,attribute,የእይታ ቀለም ስም,needs_native_review
+TR-00763,ATTR-0104,attribute,የሚገዛ ቀለም አማራጭ,needs_native_review
+TR-00764,ATTR-0105,attribute,የመጠን ስርዓት,needs_native_review
+TR-00765,ATTR-0106,attribute,የመጠን ዓይነት,needs_native_review
+TR-00766,ATTR-0107,attribute,የዕድሜ ክልል,needs_native_review
+TR-00767,ATTR-0108,attribute,የደረት ዙሪያ (ሴ.ሜ),needs_native_review
+TR-00768,ATTR-0109,attribute,የወገብ ዙሪያ (ሴ.ሜ),needs_native_review
+TR-00769,ATTR-0110,attribute,የዳሌ ዙሪያ (ሴ.ሜ),needs_native_review
+TR-00770,ATTR-0111,attribute,የእግር ውስጣዊ ርዝመት (ሴ.ሜ),needs_native_review
+TR-00771,ATTR-0112,attribute,የልብሱ ርዝመት (ሴ.ሜ),needs_native_review
+TR-00772,ATTR-0113,attribute,ዋና ጨርቅ,needs_native_review
+TR-00773,ATTR-0114,attribute,የጨርቅ ውህደት (%),needs_native_review
+TR-00774,ATTR-0115,attribute,የጨርቅ ክብደት (GSM),needs_native_review
+TR-00775,ATTR-0116,attribute,ቅርጽና መገጣጠም,needs_native_review
+TR-00776,ATTR-0117,attribute,የእጅጌ ርዝመት,needs_native_review
+TR-00777,ATTR-0118,attribute,የአንገት ቅርጽ,needs_native_review
+TR-00778,ATTR-0119,attribute,መዝጊያ ዓይነት,needs_native_review
+TR-00779,ATTR-0120,attribute,ንድፍ,needs_native_review
+TR-00780,ATTR-0121,attribute,የጥበብ / ጥልፍ ዓይነት,needs_native_review
+TR-00781,ATTR-0122,attribute,የጨርቅ ድርብ ብዛት,needs_native_review
+TR-00782,ATTR-0123,attribute,የእንክብካቤ መመሪያ,needs_native_review
+TR-00783,ATTR-0124,attribute,በስብስብ ውስጥ ያሉ ቁራጮች ብዛት,needs_native_review
+TR-00784,ATTR-0125,attribute,የተመረተበት ሀገር,needs_native_review
+TR-00785,ATTR-0126,attribute,አጋጣሚ / አጠቃቀም,needs_native_review
+TR-00786,ATTR-0127,attribute,በልዩ መጠን የሚሰፋ,needs_native_review
+TR-00787,ATTR-0128,attribute,የእግር ርዝመት (ሴ.ሜ),needs_native_review
+TR-00788,ATTR-0129,attribute,የጫማ ስፋት,needs_native_review
+TR-00789,ATTR-0130,attribute,ዋና ቀለም,needs_native_review
+TR-00790,ATTR-0131,attribute,ሁለተኛ ቀለም,needs_native_review
+TR-00791,ATTR-0132,attribute,የላይኛው ቁሳቁስ,needs_native_review
+TR-00792,ATTR-0133,attribute,የውስጥ ሽፋን ቁሳቁስ,needs_native_review
+TR-00793,ATTR-0134,attribute,የውስጥ ሶል ቁሳቁስ,needs_native_review
+TR-00794,ATTR-0135,attribute,የውጪ ሶል ቁሳቁስ,needs_native_review
+TR-00795,ATTR-0136,attribute,የጫማ ጫፍ ቅርጽ,needs_native_review
+TR-00796,ATTR-0137,attribute,የተረከዝ ከፍታ (ሴ.ሜ),needs_native_review
+TR-00797,ATTR-0138,attribute,የተረከዝ ዓይነት,needs_native_review
+TR-00798,ATTR-0139,attribute,የጫማ አንገት ከፍታ,needs_native_review
+TR-00799,ATTR-0140,attribute,የአጠቃቀም ዓላማ,needs_native_review
+TR-00800,ATTR-0141,attribute,ውሃ መቋቋም,needs_native_review
+TR-00801,ATTR-0142,attribute,መንሸራተት መከላከያ,needs_native_review
+TR-00802,ATTR-0143,attribute,መከላከያ የጣት ጫፍ,needs_native_review
+TR-00803,ATTR-0144,attribute,የደህንነት መስፈርት ደረጃ,needs_native_review
+TR-00804,ATTR-0145,attribute,ወቅታዊ ተስማሚነት,needs_native_review
+TR-00805,ATTR-0146,attribute,የምቾት ባህሪ (ሕክምናዊ ያልሆነ),needs_native_review
+TR-00806,ATTR-0147,attribute,የጥንድ ክብደት (ግራም),needs_native_review
+TR-00807,ATTR-0148,attribute,ዓይነት,needs_native_review
+TR-00808,ATTR-0149,attribute,መጠን,needs_native_review
+TR-00809,ATTR-0150,attribute,ይዘት (ሊትር),needs_native_review
+TR-00810,ATTR-0151,attribute,ቁመት (ሴ.ሜ),needs_native_review
+TR-00811,ATTR-0152,attribute,ስፋት (ሴ.ሜ),needs_native_review
+TR-00812,ATTR-0153,attribute,ጥልቀት (ሴ.ሜ),needs_native_review
+TR-00813,ATTR-0154,attribute,የሻንጣ መጠን (ኢንች),needs_native_review
+TR-00814,ATTR-0155,attribute,ባዶ ክብደት (ኪ.ግ),needs_native_review
+TR-00815,ATTR-0156,attribute,ውጫዊ ቁሳቁስ,needs_native_review
+TR-00816,ATTR-0157,attribute,የቅርጽ አወቃቀር,needs_native_review
+TR-00817,ATTR-0158,attribute,የጎማ ዓይነት,needs_native_review
+TR-00818,ATTR-0159,attribute,የመቆለፊያ ዓይነት,needs_native_review
+TR-00819,ATTR-0160,attribute,ሊሰፋ የሚችል,needs_native_review
+TR-00820,ATTR-0161,attribute,የአውሮፕላን ካቢን ተስማሚነት,needs_native_review
+TR-00821,ATTR-0162,attribute,ከፍተኛ የላፕቶፕ መጠን (ኢንች),needs_native_review
+TR-00822,ATTR-0163,attribute,ውሃ መቋቋም,needs_native_review
+TR-00823,ATTR-0164,attribute,እጀታ እና ማንጠልጠያ,needs_native_review
+TR-00824,ATTR-0165,attribute,ተጣጣፊ,needs_native_review
+TR-00825,ATTR-0166,attribute,የUSB ወደብ ወይም ስማርት ኤሌክትሮኒክስ,needs_native_review
+TR-00826,ATTR-0167,attribute,ተነቃይ ባትሪ ማረጋገጫ (Wh),needs_native_review
+TR-00827,ATTR-0168,attribute,የRFID መከላከያ,needs_native_review
+TR-00828,ATTR-0169,attribute,የቁራጮች ብዛት,needs_native_review
+TR-00829,ATTR-0170,attribute,የታለመ ጾታ,needs_native_review
+TR-00830,ATTR-0171,attribute,ዓይነት,needs_native_review
+TR-00831,ATTR-0172,attribute,ቁሳቁስ,needs_native_review
+TR-00832,ATTR-0173,attribute,የሰዓት እንቅስቃሴ ዓይነት,needs_native_review
+TR-00833,ATTR-0174,attribute,የማሳያ ዓይነት,needs_native_review
+TR-00834,ATTR-0175,attribute,የሰዓት ቀለበት ስፋት (ሚ.ሜ),needs_native_review
+TR-00835,ATTR-0176,attribute,የሰዓት ውፍረት (ሚ.ሜ),needs_native_review
+TR-00836,ATTR-0177,attribute,ከጫፍ እስከ ጫፍ ርዝመት (ሚ.ሜ),needs_native_review
+TR-00837,ATTR-0178,attribute,የማሰሪያ ስፋት (ሚ.ሜ),needs_native_review
+TR-00838,ATTR-0179,attribute,የውሃ መቋቋም ደረጃ,needs_native_review
+TR-00839,ATTR-0180,attribute,የሰዓት መስታወት ዓይነት,needs_native_review
+TR-00840,ATTR-0181,attribute,የሰዓት ማሰሪያ ቁሳቁስ,needs_native_review
+TR-00841,ATTR-0182,attribute,የመዝጊያ ዓይነት,needs_native_review
+TR-00842,ATTR-0183,attribute,የእጅ አንጓ መጠን ክልል (ሚ.ሜ),needs_native_review
+TR-00843,ATTR-0184,attribute,ተጨማሪ የሰዓት ተግባራት,needs_native_review
+TR-00844,ATTR-0185,attribute,የከበረ ብረት ካራት / ጥራት,needs_native_review
+TR-00845,ATTR-0186,attribute,ሽፋን እና አጨራረስ,needs_native_review
+TR-00846,ATTR-0187,attribute,ክብደት (ግራም),needs_native_review
+TR-00847,ATTR-0188,attribute,የቀለበት መጠን,needs_native_review
+TR-00848,ATTR-0189,attribute,የሰንሰለት / አምባር ርዝመት (ሴ.ሜ),needs_native_review
+TR-00849,ATTR-0190,attribute,የከበረ ድንጋይ ዓይነት,needs_native_review
+TR-00850,ATTR-0191,attribute,የድንጋይ ክብደት (ካራት),needs_native_review
+TR-00851,ATTR-0192,attribute,የአልማዝ ደረጃ (GIA 4Cs),needs_native_review
+TR-00852,ATTR-0193,attribute,የጥራት ማህተም እና የኦሪጂናልነት ማረጋገጫ,needs_native_review
+TR-00853,ATTR-0194,attribute,ዋና ቀለም / የሰዓት ፊት ቀለም,needs_native_review
+TR-00854,ATTR-0195,attribute,የቁራጮች / ክፍሎች ብዛት,needs_native_review
+TR-00855,ATTR-0196,attribute,የፍሬም ቁሳቁስ,needs_native_review
+TR-00856,ATTR-0197,attribute,የጨርቅ / ሌዘር ሽፋን,needs_native_review
+TR-00857,ATTR-0198,attribute,የውጫዊ ገጽታ ሽፋን,needs_native_review
+TR-00858,ATTR-0199,attribute,ርዝመት (ሴ.ሜ),needs_native_review
+TR-00859,ATTR-0200,attribute,ስፋት / ጥልቀት (ሴ.ሜ),needs_native_review
+TR-00860,ATTR-0201,attribute,ቁመት (ሴ.ሜ),needs_native_review
+TR-00861,ATTR-0202,attribute,ጠቅላላ መጠን (ርዝመት×ስፋት×ቁመት ሴ.ሜ),needs_native_review
+TR-00862,ATTR-0203,attribute,የዕቃው ክብደት (ኪ.ግ),needs_native_review
+TR-00863,ATTR-0204,attribute,መገጣጠም ይፈልጋል,needs_native_review
+TR-00864,ATTR-0205,attribute,የመቀመጫ ብዛት,needs_native_review
+TR-00865,ATTR-0206,attribute,መደበኛ የአልጋ / ፍራሽ መጠን,needs_native_review
+TR-00866,ATTR-0207,attribute,የፍራሽ ውፍረት (ሴ.ሜ),needs_native_review
+TR-00867,ATTR-0208,attribute,የፍራሽ ዓይነት,needs_native_review
+TR-00868,ATTR-0209,attribute,የመቀመጫ ከፍታ (ሴ.ሜ),needs_native_review
+TR-00869,ATTR-0210,attribute,የሚደገፈው ከፍተኛ የቲቪ መጠን (ኢንች),needs_native_review
+TR-00870,ATTR-0211,attribute,የመሳቢያዎች፣ በሮች እና መደርደሪያዎች ብዛት,needs_native_review
+TR-00871,ATTR-0212,attribute,ምቹ የማስተካከያ ባህሪያት,needs_native_review
+TR-00872,ATTR-0213,attribute,የአየር ንብረት እና የፀሐይ መቋቋም,needs_native_review
+TR-00873,ATTR-0214,attribute,የመገልበጥ መከላከያ ግድግዳ ማያያዣ,needs_native_review
+TR-00874,ATTR-0215,attribute,የእንጨት ዓይነት / የቦርድ ደረጃ,needs_native_review
+TR-00875,ATTR-0216,attribute,የሚታጠፍ / የሚዘረጋ ዘዴ,needs_native_review
+TR-00876,ATTR-0217,attribute,የጥቅል ሳጥኖች ብዛት እና የመላኪያ መጠን,needs_native_review
+TR-00877,ATTR-0218,attribute,መጠን,needs_native_review
+TR-00878,ATTR-0219,attribute,ርዝመት (ሴ.ሜ),needs_native_review
+TR-00879,ATTR-0220,attribute,የፍራሽ ጥልቀት (ሴ.ሜ),needs_native_review
+TR-00880,ATTR-0221,attribute,የክር ብዛት (Thread Count),needs_native_review
+TR-00881,ATTR-0222,attribute,የጨርቅ ክብደት (GSM),needs_native_review
+TR-00882,ATTR-0223,attribute,የውስጥ ሙሌት ቁሳቁስ,needs_native_review
+TR-00883,ATTR-0224,attribute,የጨርቅ ቅንብር መቶኛ,needs_native_review
+TR-00884,ATTR-0225,attribute,የሽመና አይነት,needs_native_review
+TR-00885,ATTR-0226,attribute,የብርሃን መከላከያ ደረጃ,needs_native_review
+TR-00886,ATTR-0227,attribute,የመጋረጃ መስቀያ አይነት,needs_native_review
+TR-00887,ATTR-0228,attribute,የምንጣፍ ፀጉር ቁመት,needs_native_review
+TR-00888,ATTR-0229,attribute,የማያንሸራትት የታችኛው ክፍል,needs_native_review
+TR-00889,ATTR-0230,attribute,ውሃ የማያሳልፍ,needs_native_review
+TR-00890,ATTR-0231,attribute,የትራስ ጥንካሬ,needs_native_review
+TR-00891,ATTR-0232,attribute,ዲዛይን / ቅርጽ,needs_native_review
+TR-00892,ATTR-0233,attribute,ቅርጽ,needs_native_review
+TR-00893,ATTR-0234,attribute,የምርት ክብደት (ኪ.ግ),needs_native_review
+TR-00894,ATTR-0235,attribute,የማጠቢያ እና የእንክብካቤ መመሪያ,needs_native_review
+TR-00895,ATTR-0236,attribute,ዓይነት,needs_native_review
+TR-00896,ATTR-0237,attribute,ኃይል (ዋት / ቮልት),needs_native_review
+TR-00897,ATTR-0238,attribute,አገልግሎት / አጠቃቀም,needs_native_review
+TR-00898,ATTR-0239,attribute,የኃይል ምንጭ,needs_native_review
+TR-00899,ATTR-0240,attribute,የኤሌክትሪክ ቮልቴጅ እና ፍሪኩዌንሲ,needs_native_review
+TR-00900,ATTR-0241,attribute,የሶኬት ዓይነት,needs_native_review
+TR-00901,ATTR-0242,attribute,የሞተር ዓይነት,needs_native_review
+TR-00902,ATTR-0243,attribute,ያለ ጭነት ፍጥነት (RPM),needs_native_review
+TR-00903,ATTR-0244,attribute,ከፍተኛ ቶርክ (Nm),needs_native_review
+TR-00904,ATTR-0245,attribute,የቻክ ዓይነት እና መጠን,needs_native_review
+TR-00905,ATTR-0246,attribute,የዲስክ ወይም የምላጭ ዲያሜትር (ሚ.ሜ),needs_native_review
+TR-00906,ATTR-0247,attribute,የስፒንድል ክር (Spindle Thread),needs_native_review
+TR-00907,ATTR-0248,attribute,የባትሪ ፕላትፎርም እና በሳጥኑ ውስጥ መኖሩ,needs_native_review
+TR-00908,ATTR-0249,attribute,የባትሪ ዓይነት እና አቅም መግለጫ,needs_native_review
+TR-00909,ATTR-0250,attribute,ከፍተኛ የመበሳት መጠን (እንጨት/ብረት/ኮንክሪት),needs_native_review
+TR-00910,ATTR-0251,attribute,የተሰራበት ቁስ,needs_native_review
+TR-00911,ATTR-0252,attribute,መጠን (ሚ.ሜ / ኢንች / ሜትር),needs_native_review
+TR-00912,ATTR-0253,attribute,የመለኪያ ርቀት እና ትክክለኛነት,needs_native_review
+TR-00913,ATTR-0254,attribute,የኤሌክትሪክ ደህንነት ደረጃ (CAT),needs_native_review
+TR-00914,ATTR-0255,attribute,የደረጃ ብዛት እና ቁመት (ሜትር),needs_native_review
+TR-00915,ATTR-0256,attribute,የደህንነት መስፈርት (EN/ANSI),needs_native_review
+TR-00916,ATTR-0257,attribute,የቁልፍ አሰራር,needs_native_review
+TR-00917,ATTR-0258,attribute,ክብደት (ኪ.ግ),needs_native_review
+TR-00918,ATTR-0259,attribute,የስራ ደረጃ,needs_native_review
+TR-00919,ATTR-0260,attribute,የመኪና ብራንድ,needs_native_review
+TR-00920,ATTR-0261,attribute,የመኪና ሞዴል,needs_native_review
+TR-00921,ATTR-0262,attribute,የተመረተበት ዓመት,needs_native_review
+TR-00922,ATTR-0263,attribute,ሞተር / ትሪም,needs_native_review
+TR-00923,ATTR-0264,attribute,የቻሲስ ኮድ,needs_native_review
+TR-00924,ATTR-0265,attribute,የተሽከርካሪ ዓይነት,needs_native_review
+TR-00925,ATTR-0266,attribute,የመለዋወጫ ደረጃ (ኦሪጅናል / አፍተርማርኬት),needs_native_review
+TR-00926,ATTR-0267,attribute,የኦሪጅናል ክፍል ቁጥር (OEM),needs_native_review
+TR-00927,ATTR-0268,attribute,የሚገጠምበት ቦታ,needs_native_review
+TR-00928,ATTR-0269,attribute,የተስማሚነት ዓይነት,needs_native_review
+TR-00929,ATTR-0270,attribute,የጎማ ስፋት (ሚ.ሜ),needs_native_review
+TR-00930,ATTR-0271,attribute,የጎማ ጎን ቁመት (%),needs_native_review
+TR-00931,ATTR-0272,attribute,የሪም ዲያሜትር (ኢንች),needs_native_review
+TR-00932,ATTR-0273,attribute,የጎማ ጭነት መለኪያ (Load Index),needs_native_review
+TR-00933,ATTR-0274,attribute,የጎማ ፍጥነት ምልክት,needs_native_review
+TR-00934,ATTR-0275,attribute,የጎማ ዓይነት (Radial/AT/MT),needs_native_review
+TR-00935,ATTR-0276,attribute,የሪም ቦልት ፓተርን (PCD),needs_native_review
+TR-00936,ATTR-0277,attribute,የአምፖል ሶኬት ኮድ,needs_native_review
+TR-00937,ATTR-0278,attribute,የሚሰራበት ቮልቴጅ (DC),needs_native_review
+TR-00938,ATTR-0279,attribute,የመጥረጊያ ርዝመት (ኢንች),needs_native_review
+TR-00939,ATTR-0280,attribute,የቪዲዮ / ስክሪን ጥራት,needs_native_review
+TR-00940,ATTR-0281,attribute,የግንኙነት ዓይነት,needs_native_review
+TR-00941,ATTR-0282,attribute,የጎማ የተመረተበት ዓመት (DOT),needs_native_review
+TR-00942,ATTR-0283,attribute,የሄልሜት መጠን,needs_native_review
+TR-00943,ATTR-0284,attribute,የሄልሜት የደህንነት ሰርተፊኬት,needs_native_review
+TR-00944,ATTR-0285,attribute,የስፖርት ዓይነት,needs_native_review
+TR-00945,ATTR-0286,attribute,መጠን,needs_native_review
+TR-00946,ATTR-0287,attribute,አጠቃቀም,needs_native_review
+TR-00947,ATTR-0288,attribute,የዕቃው የተጣራ ክብደት (ኪ.ግ),needs_native_review
+TR-00948,ATTR-0289,attribute,ከፍተኛ የተጠቃሚ ክብደት መጠን (ኪ.ግ),needs_native_review
+TR-00949,ATTR-0290,attribute,ከፍተኛ አጠቃላይ የጭነት አቅም (ኪ.ግ),needs_native_review
+TR-00950,ATTR-0291,attribute,ልኬቶች (ርዝመት×ስፋት×ቁመት ሴ.ሜ),needs_native_review
+TR-00951,ATTR-0292,attribute,ተጣጣፊ,needs_native_review
+TR-00952,ATTR-0293,attribute,የሞተር ኃይል (HP),needs_native_review
+TR-00953,ATTR-0294,attribute,የኤሌክትሪክ ቮልቴጅና ፍሪኩዌንሲ,needs_native_review
+TR-00954,ATTR-0295,attribute,ከፍተኛ ፍጥነትና ቁልቁለት,needs_native_review
+TR-00955,ATTR-0296,attribute,የሚስተካከል ክብደት,needs_native_review
+TR-00956,ATTR-0297,attribute,የባርቤል ዲያሜትር (ሚ.ሜ),needs_native_review
+TR-00957,ATTR-0298,attribute,የመቋቋም ደረጃ / ስርዓት,needs_native_review
+TR-00958,ATTR-0299,attribute,የምንጣፍ ውፍረት (ሚ.ሜ),needs_native_review
+TR-00959,ATTR-0300,attribute,የአየር ግፊት / የቫልቭ ዓይነት,needs_native_review
+TR-00960,ATTR-0301,attribute,የብስክሌት ጎማ መጠን (ኢንች),needs_native_review
+TR-00961,ATTR-0302,attribute,የጊር ብዛትና የፍሬን ዓይነት,needs_native_review
+TR-00962,ATTR-0303,attribute,የውሃ መከላከያ / የሙቀት መጠን,needs_native_review
+TR-00963,ATTR-0304,attribute,የደህንነት መስፈርት,needs_native_review
+TR-00964,ATTR-0305,attribute,የቁራጮች ብዛት,needs_native_review
+TR-00965,ATTR-0306,attribute,የጠርሙስ መጠን (ሚ.ሊ),needs_native_review
+TR-00966,ATTR-0307,attribute,ዓይነት,needs_native_review
+TR-00967,ATTR-0308,attribute,ተስማሚ ዕድሜ,needs_native_review
+TR-00968,ATTR-0309,attribute,ዝቅተኛው ዕድሜ (በወራት),needs_native_review
+TR-00969,ATTR-0310,attribute,የመታነቅ አደጋ ማስጠንቀቂያ (ትናንሽ ክፍሎች),needs_native_review
+TR-00970,ATTR-0311,attribute,የመጫወቻ ደህንነት መስፈርት,needs_native_review
+TR-00971,ATTR-0312,attribute,የተጫዋቾች ብዛት,needs_native_review
+TR-00972,ATTR-0313,attribute,የጨዋታ ጊዜ (ደቂቃ),needs_native_review
+TR-00973,ATTR-0314,attribute,ባትሪዎች ተካትተዋል,needs_native_review
+TR-00974,ATTR-0315,attribute,ገመድ አልባ ግንኙነት,needs_native_review
+TR-00975,ATTR-0316,attribute,የጌም መድረክ,needs_native_review
+TR-00976,ATTR-0317,attribute,የማከማቻ አቅም (GB),needs_native_review
+TR-00977,ATTR-0318,attribute,አካላዊ ሚዲያ ቅርጸት,needs_native_review
+TR-00978,ATTR-0319,attribute,የክልል ኮድ,needs_native_review
+TR-00979,ATTR-0320,attribute,የጌም የዕድሜ ደረጃ (PEGI / ESRB),needs_native_review
+TR-00980,ATTR-0321,attribute,የመሳሪያ ዓይነት (አኮስቲክ / ኤሌክትሪክ),needs_native_review
+TR-00981,ATTR-0322,attribute,የገመድ ወይም የቁልፍ ብዛት,needs_native_review
+TR-00982,ATTR-0323,attribute,የጨዋታ ቋንቋ,needs_native_review
+TR-00983,ATTR-0324,attribute,ከፍተኛው የተሳፋሪ ክብደት (ኪ.ግ),needs_native_review
+TR-00984,ATTR-0325,attribute,መጠን (ሴ.ሜ),needs_native_review
+TR-00985,ATTR-0326,attribute,ክብደት (ግራም),needs_native_review
+TR-00986,ATTR-0327,attribute,ዓይነት,needs_native_review
+TR-00987,ATTR-0328,attribute,ከፍተኛ የልጅ ክብደት (ኪ.ግ),needs_native_review
+TR-00988,ATTR-0329,attribute,የልጅ ቁመት ክልል (ሴ.ሜ),needs_native_review
+TR-00989,ATTR-0330,attribute,የደህንነት መስፈርት,needs_native_review
+TR-00990,ATTR-0331,attribute,የደህንነት ቀበቶ ዓይነት,needs_native_review
+TR-00991,ATTR-0332,attribute,የISOFIX መገጣጠሚያ,needs_native_review
+TR-00992,ATTR-0333,attribute,የመኪና ወንበር አቅጣጫ,needs_native_review
+TR-00993,ATTR-0334,attribute,ከBPA ነፃ,needs_native_review
+TR-00994,ATTR-0335,attribute,የጡጦ መጠን (ሚሊ ሊትር),needs_native_review
+TR-00995,ATTR-0336,attribute,የጡጦ ጫፍ ፍሰት መጠን,needs_native_review
+TR-00996,ATTR-0337,attribute,የሚይዘው የጡጦ ብዛት,needs_native_review
+TR-00997,ATTR-0338,attribute,የኤሌክትሪክ ኃይል እና ቮልቴጅ,needs_native_review
+TR-00998,ATTR-0339,attribute,የመደገፊያ ማስተካከያ ደረጃዎች,needs_native_review
+TR-00999,ATTR-0340,attribute,የደህንነት በር ስፋት ክልል (ሴ.ሜ),needs_native_review
+TR-01000,ATTR-0341,attribute,የግንኙነት ቴክኖሎጂ,needs_native_review
+TR-01001,ATTR-0342,attribute,ከምግብ፣ ኮስሜቲክስ እና ህክምና ዕቃ ነፃ መሆኑን ማረጋገጫ,needs_native_review
+TR-01002,ATTR-0343,attribute,ዘርፍ / ዓይነት,needs_native_review
+TR-01003,ATTR-0344,attribute,ቋንቋ,needs_native_review
+TR-01004,ATTR-0345,attribute,ደራሲ,needs_native_review
+TR-01005,ATTR-0346,attribute,መጠን እንደ ዓይነቱ,needs_native_review
+TR-01006,ATTR-0347,attribute,ISBN-13 መለያ ቁጥር,needs_native_review
+TR-01007,ATTR-0348,attribute,ISBN-10 (ቀድሞ),needs_native_review
+TR-01008,ATTR-0349,attribute,አሳታሚ,needs_native_review
+TR-01009,ATTR-0350,attribute,እትም እና የህትመት ዓመት,needs_native_review
+TR-01010,ATTR-0351,attribute,የሽፋን ዓይነት,needs_native_review
+TR-01011,ATTR-0352,attribute,የገጾች / ወረቀቶች ብዛት,needs_native_review
+TR-01012,ATTR-0353,attribute,የክፍል ደረጃ,needs_native_review
+TR-01013,ATTR-0354,attribute,የወረቀት ውፍረት (GSM),needs_native_review
+TR-01014,ATTR-0355,attribute,የወረቀት መስመር ዓይነት,needs_native_review
+TR-01015,ATTR-0356,attribute,የቀለም ዓይነት,needs_native_review
+TR-01016,ATTR-0357,attribute,የጫፍ ስፋት (ሚ.ሜ),needs_native_review
+TR-01017,ATTR-0358,attribute,የእርሳስ ደረጃ,needs_native_review
+TR-01018,ATTR-0359,attribute,በጥቅል ውስጥ ያለው ብዛት,needs_native_review
+TR-01019,ATTR-0360,attribute,የማርከር ቀለም ዓይነት,needs_native_review
+TR-01020,ATTR-0361,attribute,የፋይል ቀለበት እና ስፋት,needs_native_review
+TR-01021,ATTR-0362,attribute,ተኳሃኝ የስቴፕል መጠን,needs_native_review
+TR-01022,ATTR-0363,attribute,ከፍተኛ የወረቀት አቅም,needs_native_review
+TR-01023,ATTR-0364,attribute,የካልኩሌተር ዓይነት እና ተግባራት ብዛት,needs_native_review
+TR-01024,ATTR-0365,attribute,የካልኩሌተር የኃይል ምንጭ,needs_native_review
+TR-01025,ATTR-0366,attribute,የሰሌዳ ወለል (ማግኔቲክ / መደበኛ),needs_native_review
+TR-01026,ATTR-0367,attribute,የተሰራበት ቁሳቁስ,needs_native_review
+TR-01027,ATTR-0368,attribute,የቀን መቁጠሪያ ሥርዓት,needs_native_review
+TR-01028,ATTR-0369,attribute,በዓል / አጋጣሚ,needs_native_review
+TR-01029,ATTR-0370,attribute,ተቀባይ,needs_native_review
+TR-01030,ATTR-0371,attribute,ዓይነት,needs_native_review
+TR-01031,ATTR-0372,attribute,ቀለም እና ንድፍ,needs_native_review
+TR-01032,ATTR-0373,attribute,የመጠን ደረጃ,needs_native_review
+TR-01033,ATTR-0374,attribute,የታተመው ጽሑፍ ቋንቋ,needs_native_review
+TR-01034,ATTR-0375,attribute,ፖስታ ያካትታል,needs_native_review
+TR-01035,ATTR-0376,attribute,የተጻፈው መልዕክት,needs_native_review
+TR-01036,ATTR-0377,attribute,የፊኛ መጠን ሲነፋ (ኢንች),needs_native_review
+TR-01037,ATTR-0378,attribute,የመንፋት ዘዴ,needs_native_review
+TR-01038,ATTR-0379,attribute,ለምግብ ንክኪ ደህንነቱ የተጠበቀ,needs_native_review
+TR-01039,ATTR-0380,attribute,የእንግዶች ብዛት,needs_native_review
+TR-01040,ATTR-0381,attribute,በስብስቡ ውስጥ የተካተቱ ዕቃዎች ዝርዝር,needs_native_review
+TR-01041,ATTR-0382,attribute,ከተከለከሉ ዕቃዎች ነፃ መሆኑ የተረጋገጠ,needs_native_review
+TR-01042,ATTR-0383,attribute,ባህላዊ የመነሻ ክልል / ቅርስ,needs_native_review
+TR-01043,ATTR-0384,attribute,በእጅ የተሰራ,needs_native_review
+TR-01044,ATTR-0385,attribute,የመታነቅ ማስጠንቀቂያ እና የዕድሜ ገደብ,needs_native_review
+TR-01045,ATTR-0386,attribute,ለስጦታ ዝግጁ የሆነ ማሸጊያ,needs_native_review
+TR-01046,ATTR-0387,attribute,በድጋሚ ጥቅም ላይ የሚውል / ለአንድ ጊዜ,needs_native_review
+TR-01047,ATTR-0388,attribute,የዕቃው ክብደት (ግራም),needs_native_review
+TR-01048,CLR-001,color,ጥቁር,needs_native_review
+TR-01049,CLR-002,color,ነጭ,needs_native_review
+TR-01050,CLR-003,color,ግራጫ,needs_native_review
+TR-01051,CLR-004,color,ብር,needs_native_review
+TR-01052,CLR-005,color,ወርቃማ,needs_native_review
+TR-01053,CLR-006,color,ሰማያዊ,needs_native_review
+TR-01054,CLR-007,color,ጥቁር ሰማያዊ,needs_native_review
+TR-01055,CLR-008,color,ቀይ,needs_native_review
+TR-01056,CLR-009,color,አረንጓዴ,needs_native_review
+TR-01057,CLR-010,color,ቢጫ,needs_native_review
+TR-01058,CLR-011,color,ብርቱካናማ,needs_native_review
+TR-01059,CLR-012,color,ቡናማ,needs_native_review
+TR-01060,CLR-013,color,ክሬም/ቤዥ,needs_native_review
+TR-01061,CLR-014,color,ሮዝ,needs_native_review
+TR-01062,CLR-015,color,ወይንጠጅ,needs_native_review
+TR-01063,CLR-016,color,ባለብዙ ቀለም,needs_native_review
+TR-01064,CLR-017,color,ግልጽ,needs_native_review
+TR-01065,MAT-001,material,ጥጥ,needs_native_review
+TR-01066,MAT-002,material,የእጅ ሸማ ጥጥ,needs_native_review
+TR-01067,MAT-003,material,ፖሊስተር,needs_native_review
+TR-01068,MAT-004,material,እውነተኛ ቆዳ,needs_native_review
+TR-01069,MAT-005,material,ሰው ሰራሽ ቆዳ (PU),needs_native_review
+TR-01070,MAT-006,material,አይዝጌ ብረት,needs_native_review
+TR-01071,MAT-007,material,አልሙኒየም,needs_native_review
+TR-01072,MAT-008,material,የዋንዛ እንጨት,needs_native_review
+TR-01073,MAT-009,material,ኤምዲኤፍ (MDF),needs_native_review
+TR-01074,MAT-010,material,ፖሊካርቦኔት,needs_native_review
+TR-01075,MAT-011,material,ጠንካራ መስታወት,needs_native_review
+TR-01076,MAT-012,material,ሸክላ / ሴራሚክ,needs_native_review
+TR-01077,MAT-013,material,ሲሊኮን,needs_native_review
+TR-01078,MAT-014,material,ወርቅ (18/21/24 ካራት),needs_native_review
+TR-01079,MAT-015,material,925 ብር,needs_native_review
+TR-01080,TAG-0001,tag,5G የሚደግፍ,needs_native_review
+TR-01081,TAG-0002,tag,ባለሁለት ሲም,needs_native_review
+TR-01082,TAG-0003,tag,eSIM የሚደግፍ,needs_native_review
+TR-01083,TAG-0004,tag,eSIM ብቻ (ፊዚካል ሲም የለውም),needs_native_review
+TR-01084,TAG-0005,tag,ፈጣን ቻርጅ,needs_native_review
+TR-01085,TAG-0006,tag,ከ MagSafe ጋር ተኳሃኝ,needs_native_review
+TR-01086,TAG-0007,tag,GaN ቴክኖሎጂ,needs_native_review
+TR-01087,TAG-0008,tag,ለኢትዮጵያ ሶኬት ተስማሚ,needs_native_review
+TR-01088,TAG-0009,tag,የባትሪ ኃይል እስከ 100 Wh — የመጓጓዣ ግምገማ ያስፈልጋል,needs_native_review
+TR-01089,TAG-0010,tag,ለጌሚንግ ተስማሚ,needs_native_review
+TR-01090,TAG-0011,tag,ለቢዝነስ እና ድርጅቶች,needs_native_review
+TR-01091,TAG-0012,tag,ለተማሪዎች ተስማሚ,needs_native_review
+TR-01092,TAG-0013,tag,ለዲዛይነሮች እና ፈጣሪዎች,needs_native_review
+TR-01093,TAG-0014,tag,ዋይፋይ 6 እና ከዚያ በላይ,needs_native_review
+TR-01094,TAG-0015,tag,በECA የተረጋገጠ,needs_native_review
+TR-01095,TAG-0016,tag,ለሽያጭ ነጥብ (POS) ተስማሚ,needs_native_review
+TR-01096,TAG-0017,tag,የማይጨመር የተበየደ ራም,needs_native_review
+TR-01097,TAG-0018,tag,ለኢትዮጵያ 220V ዝግጁ,needs_native_review
+TR-01098,TAG-0019,tag,በECA የተረጋገጠ ገመድ አልባ,needs_native_review
+TR-01099,TAG-0020,tag,ለኮንቴንት ክሬተሮች,needs_native_review
+TR-01100,TAG-0021,tag,የቤት ሲኒማ,needs_native_review
+TR-01101,TAG-0022,tag,በሶላር የሚሰራ ሲሲቲቪ,needs_native_review
+TR-01102,TAG-0023,tag,ውሃ እና አቧራ የሚቋቋም,needs_native_review
+TR-01103,TAG-0024,tag,ንቁ የድምጽ ማፈኛ (ANC),needs_native_review
+TR-01104,TAG-0025,tag,የኤሌክትሪክ መዋዠቅ መከላከያ,needs_native_review
+TR-01105,TAG-0026,tag,ለኢትዮጵያ 220V 50Hz ተስማሚ,needs_native_review
+TR-01106,TAG-0027,tag,የኢትዮጵያ ማእድ ቤት አስፈላጊዎች,needs_native_review
+TR-01107,TAG-0028,tag,ኃይል ቆጣቢ ኢንቨርተር,needs_native_review
+TR-01108,TAG-0029,tag,መብራት ሲጠፋ ቅዝቃዜ የሚይዝ,needs_native_review
+TR-01109,TAG-0030,tag,ለሞቃታማ አየር ንብረት ተስማሚ,needs_native_review
+TR-01110,TAG-0031,tag,አብሮገነብ የማእድ ቤት ዕቃዎች,needs_native_review
+TR-01111,TAG-0032,tag,ለአነስተኛ ቤቶች ተስማሚ,needs_native_review
+TR-01112,TAG-0033,tag,ለትልቅ ቤተሰብ ተስማሚ,needs_native_review
+TR-01113,TAG-0034,tag,በኢትዮጵያ የተመረተ,needs_native_review
+TR-01114,TAG-0035,tag,በእጅ የተሸመነ ሸማ,needs_native_review
+TR-01115,TAG-0036,tag,በትዕዛዝ የሚሰፋ,needs_native_review
+TR-01116,TAG-0037,tag,ለሰርግና ለክብረ በዓል,needs_native_review
+TR-01117,TAG-0038,tag,ለጥምቀት፣ መስቀልና ገና,needs_native_review
+TR-01118,TAG-0039,tag,ለክረምት ወቅት,needs_native_review
+TR-01119,TAG-0040,tag,ጨዋ አለባበስ,needs_native_review
+TR-01120,TAG-0041,tag,በኢትዮጵያ የተሰራ ቆዳ,needs_native_review
+TR-01121,TAG-0042,tag,ለክረምት ዝናብ ተስማሚ,needs_native_review
+TR-01122,TAG-0043,tag,ለትምህርት ቤት ዩኒፎርም,needs_native_review
+TR-01123,TAG-0044,tag,የተረጋገጠ የደህንነት ጫፍ,needs_native_review
+TR-01124,TAG-0045,tag,ያለ ማሰሪያ ቀላል ጫማ,needs_native_review
+TR-01125,TAG-0046,tag,ሰፊ ቅርጽ ያለው,needs_native_review
+TR-01126,TAG-0047,tag,የማያንሸራትት የልጆች ጫማ,needs_native_review
+TR-01127,TAG-0048,tag,ለኢትዮጵያ አየር መንገድ ካቢን ተስማሚ,needs_native_review
+TR-01128,TAG-0049,tag,የTSA መቆለፊያ ያለው,needs_native_review
+TR-01129,TAG-0050,tag,ጸረ-ስርቆት,needs_native_review
+TR-01130,TAG-0051,tag,ተጣጣፊ,needs_native_review
+TR-01131,TAG-0052,tag,በእጅ የተሰራ የኢትዮጵያ ቆዳ,needs_native_review
+TR-01132,TAG-0053,tag,እጅግ ቀላል ክብደት,needs_native_review
+TR-01133,TAG-0054,tag,ውሃ የማያስገባ,needs_native_review
+TR-01134,TAG-0055,tag,ማህተም ያለው የከበረ ጌጣጌጥ,needs_native_review
+TR-01135,TAG-0056,tag,የማይዝግ እና ቀለም የማይለቅ,needs_native_review
+TR-01136,TAG-0057,tag,የሰርግ እና የእጮኝነት ጌጣጌጥ,needs_native_review
+TR-01137,TAG-0058,tag,የኢትዮጵያ ባህላዊ ጌጣጌጥ,needs_native_review
+TR-01138,TAG-0059,tag,ውሃ የሚቋቋም የስፖርት ሰዓት,needs_native_review
+TR-01139,TAG-0060,tag,በፀሐይ የሚሰራ ሰዓት,needs_native_review
+TR-01140,TAG-0061,tag,የማይቧጨር ሰፋየር መስታወት,needs_native_review
+TR-01141,TAG-0062,tag,የተረጋገጠ የከበረ ድንጋይ,needs_native_review
+TR-01142,TAG-0063,tag,UV400 መከላከያ,needs_native_review
+TR-01143,TAG-0064,tag,ፖላራይዝድ,needs_native_review
+TR-01144,TAG-0065,tag,ሰማያዊ ብርሃን መከላከያ,needs_native_review
+TR-01145,TAG-0066,tag,RFID መከላከያ,needs_native_review
+TR-01146,TAG-0067,tag,የኢትዮጵያ ቆዳ ምርት,needs_native_review
+TR-01147,TAG-0068,tag,የክረምት ወቅት,needs_native_review
+TR-01148,TAG-0069,tag,መደበኛ እና የቢሮ,needs_native_review
+TR-01149,TAG-0070,tag,ለስጦታ ተስማሚ,needs_native_review
+TR-01150,TAG-0071,tag,ቦታ ቆጣቢ,needs_native_review
+TR-01151,TAG-0072,tag,የዋንዛ እንጨት,needs_native_review
+TR-01152,TAG-0073,tag,የቤት ቢሮ,needs_native_review
+TR-01153,TAG-0074,tag,መገጣጠም የማይፈልግ,needs_native_review
+TR-01154,TAG-0075,tag,በሳጥን የሚላክ,needs_native_review
+TR-01155,TAG-0076,tag,ለካፌ እና ሬስቶራንት ተስማሚ,needs_native_review
+TR-01156,TAG-0077,tag,ተጨማሪ ማከማቻ ያለው,needs_native_review
+TR-01157,TAG-0078,tag,በእጅ የተሸመነ (ኢትዮጵያ),needs_native_review
+TR-01158,TAG-0079,tag,ሙሉ ብርሃን ከልካይ (Blackout),needs_native_review
+TR-01159,TAG-0080,tag,ውሃ የማያሳልፍ,needs_native_review
+TR-01160,TAG-0081,tag,ወፍራም የክረምት ብርድ ልብስ,needs_native_review
+TR-01161,TAG-0082,tag,የቱርክ ምርት,needs_native_review
+TR-01162,TAG-0083,tag,የኢትዮጵያ የቡና ሥነ-ሥርዓት,needs_native_review
+TR-01163,TAG-0084,tag,ለኢንዳክሽን ምድጃ ተስማሚ,needs_native_review
+TR-01164,TAG-0085,tag,ለምግብ ደህንነቱ የተረጋገጠ,needs_native_review
+TR-01165,TAG-0086,tag,በእጅ የተሰራ የኢትዮጵያ ዕደ-ጥበብ,needs_native_review
+TR-01166,TAG-0087,tag,ቦታ ቆጣቢ የኩሽና ማደራጃ,needs_native_review
+TR-01167,TAG-0088,tag,በቀላሉ የሚሰበር,needs_native_review
+TR-01168,TAG-0089,tag,ለኢትዮጵያ 220V ዝግጁ,needs_native_review
+TR-01169,TAG-0090,tag,ብራሽለስ ሞተር,needs_native_review
+TR-01170,TAG-0091,tag,ባትሪ የሌለው (Body Only),needs_native_review
+TR-01171,TAG-0092,tag,የተረጋገጠ የደህንነት መሳሪያ,needs_native_review
+TR-01172,TAG-0093,tag,ለከባድ ግንባታ ስራ,needs_native_review
+TR-01173,TAG-0094,tag,ኦሪጅናል መለዋወጫ,needs_native_review
+TR-01174,TAG-0095,tag,ለኤሌክትሪክ መኪናዎች ተስማሚ,needs_native_review
+TR-01175,TAG-0096,tag,ለ4x4 እና አስቸጋሪ መንገዶች,needs_native_review
+TR-01176,TAG-0097,tag,ለሁሉም መኪናዎች የሚሆን,needs_native_review
+TR-01177,TAG-0098,tag,የመንገድ ደህንነት አስፈላጊዎች,needs_native_review
+TR-01178,TAG-0099,tag,ተጣጣፊና ቦታ ቆጣቢ,needs_native_review
+TR-01179,TAG-0100,tag,ለጂምና ለከባድ አገልግሎት,needs_native_review
+TR-01180,TAG-0101,tag,ውሃ የማያስገባ,needs_native_review
+TR-01181,TAG-0102,tag,ከባድ ጭነት,needs_native_review
+TR-01182,TAG-0103,tag,የኢትዮጵያ ባህላዊ ቅርስ,needs_native_review
+TR-01183,TAG-0104,tag,ትምህርታዊ STEM,needs_native_review
+TR-01184,TAG-0105,tag,የቤተሰብ የጋራ ጨዋታ,needs_native_review
+TR-01185,TAG-0106,tag,ያለ ስክሪን ጨዋታ,needs_native_review
+TR-01186,TAG-0107,tag,ትናንሽ ክፍሎች አሉት (3+ ዓመት),needs_native_review
+TR-01187,TAG-0108,tag,ከBPA ነፃ,needs_native_review
+TR-01188,TAG-0109,tag,ISOFIX / i-Size ተስማሚ,needs_native_review
+TR-01189,TAG-0110,tag,ተጣጣፊ እና ቦታ ቆጣቢ,needs_native_review
+TR-01190,TAG-0111,tag,ለአራስ ህፃናት ተስማሚ (0+),needs_native_review
+TR-01191,TAG-0112,tag,ለኢትዮጵያ 220V ኤሌክትሪክ ተስማሚ,needs_native_review
+TR-01192,TAG-0113,tag,የኢትዮጵያ ትምህርት ሥርዓተ ትምህርት,needs_native_review
+TR-01193,TAG-0114,tag,ለፈተና የተፈቀደ,needs_native_review
+TR-01194,TAG-0115,tag,ወደ ትምህርት ቤት መመለሻ,needs_native_review
+TR-01195,TAG-0116,tag,የቢሮ ዕቃዎች በጥቅል,needs_native_review
+TR-01196,TAG-0117,tag,የኢትዮጵያ ቀን መቁጠሪያ,needs_native_review
+TR-01197,TAG-0118,tag,ለኢትዮጵያ 220V ኤሌክትሪክ ተስማሚ,needs_native_review
+TR-01198,TAG-0119,tag,ውሃ የማያስገባ (እርጥብ እና ደረቅ),needs_native_review
+TR-01199,TAG-0120,tag,ለፀጉር ቤት (ፕሮፌሽናል),needs_native_review
+TR-01200,TAG-0121,tag,በUSB የሚሞላ,needs_native_review
+TR-01201,TAG-0122,tag,ለጥርስ ብሬስ ተስማሚ,needs_native_review
+TR-01202,TAG-0123,tag,ያለ ኤሌክትሪክ (የእጅ),needs_native_review
+TR-01203,TAG-0124,tag,የሰርግ ስጦታዎች,needs_native_review
+TR-01204,TAG-0125,tag,እንቁጣጣሽ,needs_native_review
+TR-01205,TAG-0126,tag,የዒድ በዓል,needs_native_review
+TR-01206,TAG-0127,tag,ገና፣ ፋሲካ እና ጥምቀት,needs_native_review
+TR-01207,TAG-0128,tag,የምረቃ ስጦታዎች,needs_native_review
+TR-01208,TAG-0129,tag,የኢትዮጵያ የእጅ ሥራ ቅርስ,needs_native_review
+TR-01209,TAG-0130,tag,የድርጅት ስጦታዎች,needs_native_review
+TR-01210,COL-0001,collection,ምርጥ ባለሁለት ሲም ስማርት ስልኮች,needs_native_review
+TR-01211,COL-0002,collection,5G ስማርት ስልኮች,needs_native_review
+TR-01212,COL-0003,collection,ለትምህርት እና ለሥራ ታብሌቶች,needs_native_review
+TR-01213,COL-0004,collection,ፈጣን ቻርጅ መሣሪያዎች,needs_native_review
+TR-01214,COL-0005,collection,የፍላግሺፕ ስልኮች መከላከያ,needs_native_review
+TR-01215,COL-0006,collection,የቢሮ እና የድርጅት ኮምፒውተሮች,needs_native_review
+TR-01216,COL-0007,collection,ከፍተኛ አፈጻጸም የጌሚንግ ዕቃዎች,needs_native_review
+TR-01217,COL-0008,collection,በኢትዮጵያ የተረጋገጡ የኔትወርክ መሳሪያዎች,needs_native_review
+TR-01218,COL-0009,collection,ለዩኒቨርሲቲ እና ፕሮግራሚንግ አስፈላጊዎች,needs_native_review
+TR-01219,COL-0010,collection,የቤት ሲኒማ ስብስብ,needs_native_review
+TR-01220,COL-0011,collection,የኮንቴንት ክሬተር እና ፖድካስት ስቱዲዮ,needs_native_review
+TR-01221,COL-0012,collection,የቤት እና ንግድ የሲሲቲቪ ደህንነት,needs_native_review
+TR-01222,COL-0013,collection,ለኢትዮጵያ ኤሌክትሮኒክስ የኃይል መከላከያ,needs_native_review
+TR-01223,COL-0014,collection,ምርጥ ገመድ አልባ ድምጽ እና ጉዞ,needs_native_review
+TR-01224,COL-0015,collection,ዘመናዊ የኢትዮጵያ ማእድ ቤት ስብስብ,needs_native_review
+TR-01225,COL-0016,collection,ኃይል ቆጣቢ ኢንቨርተር ዕቃዎች,needs_native_review
+TR-01226,COL-0017,collection,የአዲስ ቤት አስፈላጊ ዕቃዎች,needs_native_review
+TR-01227,COL-0018,collection,የሙቀት ወቅት ማቀዝቀዣዎች,needs_native_review
+TR-01228,COL-0019,collection,የልብስ ማጠቢያ እና መተኮሻ ስብስብ,needs_native_review
+TR-01229,COL-0020,collection,የኢትዮጵያ የበዓላትና የሰርግ የባህል ልብሶች,needs_native_review
+TR-01230,COL-0021,collection,የክረምት ወቅት ልብሶች,needs_native_review
+TR-01231,COL-0022,collection,ወደ ትምህርት ቤት — ዩኒፎርም,needs_native_review
+TR-01232,COL-0023,collection,ጨዋ አልባሳትና አባያ,needs_native_review
+TR-01233,COL-0024,collection,በኢትዮጵያ የተመረቱ ፋሽኖች,needs_native_review
+TR-01234,COL-0025,collection,የኢትዮጵያ የተፈጥሮ ቆዳ ጫማዎች,needs_native_review
+TR-01235,COL-0026,collection,ወደ ትምህርት ቤት — የተማሪዎች ጫማዎች,needs_native_review
+TR-01236,COL-0027,collection,የክረምት ዝናብ ጫማዎች,needs_native_review
+TR-01237,COL-0028,collection,የስራ ቦታ እና የደህንነት ጫማዎች,needs_native_review
+TR-01238,COL-0029,collection,የኢትዮጵያ አየር መንገድ ካቢን ቦርሳዎች,needs_native_review
+TR-01239,COL-0030,collection,የቢሮ፣ የላፕቶፕ እና የዩኒቨርሲቲ ቦርሳዎች,needs_native_review
+TR-01240,COL-0031,collection,የኢትዮጵያ የተፈጥሮ ቆዳ ቦርሳዎች,needs_native_review
+TR-01241,COL-0032,collection,የጉዞ ማደራጃ እና ደህንነት መሳሪያዎች,needs_native_review
+TR-01242,COL-0033,collection,የሜካኒካል እና አውቶማቲክ ሰዓቶች ስብስብ,needs_native_review
+TR-01243,COL-0034,collection,የሰርግ እና የአሸንዳ ጌጣጌጦች,needs_native_review
+TR-01244,COL-0035,collection,ማህተም ያለው 18K/21K/24K ወርቅ,needs_native_review
+TR-01245,COL-0036,collection,የዕለት ተዕለት ውሃ የሚቋቋሙ ሰዓቶች,needs_native_review
+TR-01246,COL-0037,collection,የሰዓት እና የጌጣጌጥ ስጦታዎች,needs_native_review
+TR-01247,COL-0038,collection,የፀሐይ መከላከያ ምርጫዎች,needs_native_review
+TR-01248,COL-0039,collection,የክረምት እና የብርድ መለዋወጫዎች,needs_native_review
+TR-01249,COL-0040,collection,የኢትዮጵያ ንጹህ ቆዳ መለዋወጫዎች,needs_native_review
+TR-01250,COL-0041,collection,የመደበኛ ልብስ እና ቢሮ መለዋወጫዎች,needs_native_review
+TR-01251,COL-0042,collection,ለኮንዶሚኒየም እና አነስተኛ ቤቶች,needs_native_review
+TR-01252,COL-0043,collection,ምቹ የቤት ቢሮ ዕቃዎች,needs_native_review
+TR-01253,COL-0044,collection,በኢትዮጵያ የተሰሩ የዋንዛ ዕቃዎች,needs_native_review
+TR-01254,COL-0045,collection,የመኝታ ቤት ዋና ዕቃዎች,needs_native_review
+TR-01255,COL-0046,collection,የክረምት ብርድ ልብሶች እና ኮንፈርተሮች,needs_native_review
+TR-01256,COL-0047,collection,ባህላዊ የኢትዮጵያ የቤት ጨርቆች,needs_native_review
+TR-01257,COL-0048,collection,የሆቴል ደረጃ የመታጠቢያ ፎጣዎች,needs_native_review
+TR-01258,COL-0049,collection,የሳሎን መጋረጃዎች እና ምንጣፎች,needs_native_review
+TR-01259,COL-0050,collection,ባህላዊ የኢትዮጵያ ቡና ዕቃዎች,needs_native_review
+TR-01260,COL-0051,collection,የስቴንለስ ስቲል የኩሽና ዕቃዎች,needs_native_review
+TR-01261,COL-0052,collection,ለአዲስ ቤት የሚሆኑ የኩሽና እና የጽዳት ዕቃዎች,needs_native_review
+TR-01262,COL-0053,collection,የግንባታ እና ኮንስትራክሽን መሳሪያዎች,needs_native_review
+TR-01263,COL-0054,collection,የቤት ውስጥ ጥገና መሳሪያዎች,needs_native_review
+TR-01264,COL-0055,collection,የስራ ቦታ ደህንነት መሳሪያዎች,needs_native_review
+TR-01265,COL-0056,collection,የ20V ቻርጄብል መሳሪያዎች ስብስብ,needs_native_review
+TR-01266,COL-0057,collection,የቶዮታ መለዋወጫዎች ስብስብ,needs_native_review
+TR-01267,COL-0058,collection,የሱዙኪ ዲዛየር እና ስዊፍት መለዋወጫዎች,needs_native_review
+TR-01268,COL-0059,collection,የኤሌክትሪክ መኪና መለዋወጫዎች,needs_native_review
+TR-01269,COL-0060,collection,የመኪና ኤሌክትሮኒክስ እና ዳሽ ካም,needs_native_review
+TR-01270,COL-0061,collection,የቤት ውስጥ ጂም ቁሳቁሶች,needs_native_review
+TR-01271,COL-0062,collection,የእግር ኳስ መሣሪያዎች,needs_native_review
+TR-01272,COL-0063,collection,የጉዞና ካምፒንግ ቁሳቁሶች,needs_native_review
+TR-01273,COL-0064,collection,የኢትዮጵያ ባህላዊ ጨዋታዎች እና መሳሪያዎች,needs_native_review
+TR-01274,COL-0065,collection,ትምህርታዊ የልጆች መጫወቻዎች,needs_native_review
+TR-01275,COL-0066,collection,የቪዲዮ ጌም ኮንሶሎች እና መለዋወጫዎች,needs_native_review
+TR-01276,COL-0067,collection,የአራስ ህፃን መሰረታዊ ዕቃዎች (0–6 ወር),needs_native_review
+TR-01277,COL-0068,collection,ደህንነቱ የተጠበቀ የህፃናት ጉዞ,needs_native_review
+TR-01278,COL-0069,collection,ከBPA ነፃ የመመገቢያ እና ማምከኛ ዕቃዎች,needs_native_review
+TR-01279,COL-0070,collection,የትምህርት ቤት ዝግጅት ስብስብ,needs_native_review
+TR-01280,COL-0071,collection,የትምህርት እና የዩኒቨርሲቲ መጽሐፍት,needs_native_review
+TR-01281,COL-0072,collection,የኢትዮጵያ ቋንቋዎች መጽሐፍት,needs_native_review
+TR-01282,COL-0073,collection,የቢሮ እና የድርጅት ቁሳቁሶች,needs_native_review
+TR-01283,COL-0074,collection,የወንዶች የፂም እና የፀጉር እንክብካቤ,needs_native_review
+TR-01284,COL-0075,collection,የቤት ውስጥ የፀጉር ማስዋቢያ መሳሪያዎች,needs_native_review
+TR-01285,COL-0076,collection,ዘመናዊ የጥርስ እና የአፍ እንክብካቤ መሳሪያዎች,needs_native_review
+TR-01286,COL-0077,collection,ያለ ገመድ የሚሰሩ የግል መሳሪያዎች,needs_native_review
+TR-01287,COL-0078,collection,የኢትዮጵያ በዓላት እና እንቁጣጣሽ,needs_native_review
+TR-01288,COL-0079,collection,ከሁሉም ክፍሎች የተመረጡ ስጦታዎች,needs_native_review
+TR-01289,COL-0080,collection,የሰርግ እና የእጮኝነት ዕቃዎች,needs_native_review
+TR-01290,COL-0081,collection,ኦሪጅናል የኢትዮጵያ ባህላዊ ቅርሶች,needs_native_review
+TR-01291,KW-000001,keyword,የሳሎን ዕቃዎች,needs_native_review
+TR-01292,KW-000002,keyword,ኤል ቅርጽ ሶፋ,needs_native_review
+TR-01293,KW-000003,keyword,አረቢያን መጅሊስ,needs_native_review
+TR-01294,KW-000004,keyword,የቡና ጠረጴዛ,needs_native_review
+TR-01295,KW-000005,keyword,የቲቪ ማስቀመጫ,needs_native_review
+TR-01296,KW-000006,keyword,የዋንዛ እንጨት አልጋ,needs_native_review
+TR-01297,KW-000007,keyword,ተደራራቢ አልጋ,needs_native_review
+TR-01298,KW-000008,keyword,ቀስተ ዳመና ሬይንቦው ፎም ፍራሽ,needs_native_review
+TR-01299,KW-000009,keyword,ባለ 3 በር ቁምሳጥን,needs_native_review
+TR-01300,KW-000010,keyword,3F ፊንፊኔ የምግብ ጠረጴዛ ስብስብ,needs_native_review
+TR-01301,KW-000011,keyword,ምቹ የቢሮ ወንበር,needs_native_review
+TR-01302,KW-000012,keyword,MDF የጥናት ጠረጴዛ,needs_native_review
+TR-01303,KW-000013,keyword,የበረንዳ ራታን ጠረጴዛ እና ወንበር,needs_native_review
+TR-01304,KW-000014,keyword,የኮንዶሚኒየም የወጥ ቤት ካቢኔት,needs_native_review
+TR-01305,KW-000015,keyword,የስጦታ ሳጥን,needs_native_review
+TR-01306,KW-000016,keyword,የስጦታ ከረጢት,needs_native_review
+TR-01307,KW-000017,keyword,የስጦታ መጠቅለያ ወረቀት እና ሪባን,needs_native_review
+TR-01308,KW-000018,keyword,የእንቁጣጣሽ የመልካም ምኞት ካርድ,needs_native_review
+TR-01309,KW-000019,keyword,የጥምቀት፣ ገና እና ፋሲካ ካርድ,needs_native_review
+TR-01310,KW-000020,keyword,የዒድ እና የመስቀል በዓል ካርድ,needs_native_review
+TR-01311,KW-000021,keyword,የሰርግ ጥሪ ካርድ,needs_native_review
+TR-01312,KW-000022,keyword,የድግስ ፊኛዎች ስብስብ,needs_native_review
+TR-01313,KW-000023,keyword,የልደት ባነር እና ማስጌጫ,needs_native_review
+TR-01314,KW-000024,keyword,የኬክ ማስጌጫ ቶፐር,needs_native_review
+TR-01315,KW-000025,keyword,የድግስ ወረቀት ሳህን እና ኩባያ,needs_native_review
+TR-01316,KW-000026,keyword,ባህላዊ የመሶብ ቅርስ ስጦታ,needs_native_review
+TR-01317,KW-000027,keyword,የምረቃ ዋንጫ እና የክብር ሽልማት,needs_native_review
+TR-01318,KW-000028,keyword,የሰርግ የእንግዳ ስጦታ,needs_native_review
+TR-01319,KW-000029,keyword,ሞባይል,needs_native_review
+TR-01320,KW-000030,keyword,ስማርት ስልክ,needs_native_review
+TR-01321,KW-000031,keyword,የሚታጠፍ ስልክ,needs_native_review
+TR-01322,KW-000032,keyword,ባለቁልፍ ስልክ,needs_native_review
+TR-01323,KW-000033,keyword,ታብሌት,needs_native_review
+TR-01324,KW-000034,keyword,ፓወር ባንክ,needs_native_review
+TR-01325,KW-000035,keyword,ፈጣን ቻርጀር,needs_native_review
+TR-01326,KW-000036,keyword,የስልክ ኬስ,needs_native_review
+TR-01327,KW-000037,keyword,የስክሪን ፕሮቴክተር,needs_native_review
+TR-01328,KW-000038,keyword,የስልክ ስክሪን መለዋወጫ,needs_native_review
+TR-01329,KW-000039,keyword,ሽቦ አልባ ቻርጀር,needs_native_review
+TR-01330,KW-000040,keyword,ታይፕ-ሲ ቻርጅ ኬብል,needs_native_review
+TR-01331,KW-000041,keyword,የመኪና ስልክ መያዣ,needs_native_review
+TR-01332,KW-000042,keyword,የስልክ ጂምባል እና ሴልፊ ስቲክ,needs_native_review
+TR-01333,KW-000043,keyword,የስልክ ባትሪ መለዋወጫ,needs_native_review
+TR-01334,KW-000044,keyword,የአልጋ ልብስ,needs_native_review
+TR-01335,KW-000045,keyword,ብርድ ልብስ,needs_native_review
+TR-01336,KW-000046,keyword,ጋቢ,needs_native_review
+TR-01337,KW-000047,keyword,የኮንፈርት መክተቻ,needs_native_review
+TR-01338,KW-000048,keyword,አንሶላ,needs_native_review
+TR-01339,KW-000049,keyword,መጋረጃ,needs_native_review
+TR-01340,KW-000050,keyword,ምንጣፍ,needs_native_review
+TR-01341,KW-000051,keyword,ፎጣ,needs_native_review
+TR-01342,KW-000052,keyword,የመኝታ ትራስ,needs_native_review
+TR-01343,KW-000053,keyword,ውሃ የማያሳልፍ የፍራሽ መከላከያ,needs_native_review
+TR-01344,KW-000054,keyword,የመጅሊስ እና ሶፋ ትራስ ሽፋን,needs_native_review
+TR-01345,KW-000055,keyword,የሻወር ቤት መጋረጃ,needs_native_review
+TR-01346,KW-000056,keyword,የመታጠቢያ ቤት ምንጣፍ,needs_native_review
+TR-01347,KW-000057,keyword,የመታጠቢያ ጋውን,needs_native_review
+TR-01348,KW-000058,keyword,የጠረጴዛ ልብስ,needs_native_review
+TR-01349,KW-000059,keyword,ላፕቶፕ,needs_native_review
+TR-01350,KW-000060,keyword,የጌሚንግ ላፕቶፕ,needs_native_review
+TR-01351,KW-000061,keyword,የቢዝነስ ላፕቶፕ,needs_native_review
+TR-01352,KW-000062,keyword,ዴስክቶፕ ኮምፒውተር,needs_native_review
+TR-01353,KW-000063,keyword,ኦል ኢን ዋን ኮምፒውተር,needs_native_review
+TR-01354,KW-000064,keyword,የኮምፒውተር ሞኒተር,needs_native_review
+TR-01355,KW-000065,keyword,ፕሮሰሰር,needs_native_review
+TR-01356,KW-000066,keyword,ግራፊክስ ካርድ,needs_native_review
+TR-01357,KW-000067,keyword,ማዘርቦርድ,needs_native_review
+TR-01358,KW-000068,keyword,ራም ሜሞሪ,needs_native_review
+TR-01359,KW-000069,keyword,ኤስኤስዲ ስቶሬጅ,needs_native_review
+TR-01360,KW-000070,keyword,ዋይፋይ ራውተር,needs_native_review
+TR-01361,KW-000071,keyword,ኔትወርክ ስዊች,needs_native_review
+TR-01362,KW-000072,keyword,ሌዘር ፕሪንተር,needs_native_review
+TR-01363,KW-000073,keyword,ድስት,needs_native_review
+TR-01364,KW-000074,keyword,መጥበሻ,needs_native_review
+TR-01365,KW-000075,keyword,ፕሬዠር ኩከር,needs_native_review
+TR-01366,KW-000076,keyword,የሸክላ ጀበና,needs_native_review
+TR-01367,KW-000077,keyword,ማኑዋል ምጣድ,needs_native_review
+TR-01368,KW-000078,keyword,የኩሽና ቢላ,needs_native_review
+TR-01369,KW-000079,keyword,የምግብ ማስቀመጫ,needs_native_review
+TR-01370,KW-000080,keyword,ቴርሞስ,needs_native_review
+TR-01371,KW-000081,keyword,የምሳ ዕቃ,needs_native_review
+TR-01372,KW-000082,keyword,የመመገቢያ ሳህኖች,needs_native_review
+TR-01373,KW-000083,keyword,ረከቦት እና ሲኒ,needs_native_review
+TR-01374,KW-000084,keyword,የሳህን ማድረቂያ ራክ,needs_native_review
+TR-01375,KW-000085,keyword,መጥረጊያ እና አቧራ ማንሻ,needs_native_review
+TR-01376,KW-000086,keyword,መወልወያ እና ባልዲ,needs_native_review
+TR-01377,KW-000087,keyword,ስማርት ቴሌቪዥን 4K,needs_native_review
+TR-01378,KW-000088,keyword,OLED ቴሌቪዥን,needs_native_review
+TR-01379,KW-000089,keyword,አንድሮይድ ቲቪ ቦክስ,needs_native_review
+TR-01380,KW-000090,keyword,የቴሌቪዥን መስቀያ,needs_native_review
+TR-01381,KW-000091,keyword,ፕሮጀክተር,needs_native_review
+TR-01382,KW-000092,keyword,የጆሮ ማዳመጫ ANC,needs_native_review
+TR-01383,KW-000093,keyword,ገመድ አልባ ኢርባድስ,needs_native_review
+TR-01384,KW-000094,keyword,ብሉቱዝ ስፒከር,needs_native_review
+TR-01385,KW-000095,keyword,ሳውንድባር,needs_native_review
+TR-01386,KW-000096,keyword,ገመድ አልባ ማይክሮፎን,needs_native_review
+TR-01387,KW-000097,keyword,ዲጂታል ካሜራ,needs_native_review
+TR-01388,KW-000098,keyword,የደህንነት ሲሲቲቪ ካሜራ,needs_native_review
+TR-01389,KW-000099,keyword,ስታብላይዘር (AVR),needs_native_review
+TR-01390,KW-000100,keyword,HDMI ገመድ,needs_native_review
+TR-01391,KW-000101,keyword,መፍቻ ሴት,needs_native_review
+TR-01392,KW-000102,keyword,የመሳሪያ ሳጥን,needs_native_review
+TR-01393,KW-000103,keyword,ቻርጄብል ድሪል,needs_native_review
+TR-01394,KW-000104,keyword,ሃመር ድሪል,needs_native_review
+TR-01395,KW-000105,keyword,አንግል ግራይንደር,needs_native_review
+TR-01396,KW-000106,keyword,የእንጨት መቁረጫ ማሽን,needs_native_review
+TR-01397,KW-000107,keyword,ሌዘር ሌቭል,needs_native_review
+TR-01398,KW-000108,keyword,ዲጂታል መልቲሜትር,needs_native_review
+TR-01399,KW-000109,keyword,የበር ቁልፍ,needs_native_review
+TR-01400,KW-000110,keyword,የአሉሚኒየም መሰላል,needs_native_review
+TR-01401,KW-000111,keyword,የደህንነት ሄልሜት,needs_native_review
+TR-01402,KW-000112,keyword,የደህንነት ጓንት,needs_native_review
+TR-01403,KW-000113,keyword,የቤት ፍሪጅ,needs_native_review
+TR-01404,KW-000114,keyword,ዲፕ ፍሪዘር,needs_native_review
+TR-01405,KW-000115,keyword,አውቶማቲክ የልብስ ማጠቢያ ማሽን,needs_native_review
+TR-01406,KW-000116,keyword,የኤሌክትሪክ ምድጃ እና ኦቨን,needs_native_review
+TR-01407,KW-000117,keyword,የዕቃ ማጠቢያ ማሽን,needs_native_review
+TR-01408,KW-000118,keyword,የኤሌክትሪክ እንጀራ ምጣድ,needs_native_review
+TR-01409,KW-000119,keyword,ማይክሮዌቭ ኦቨን,needs_native_review
+TR-01410,KW-000120,keyword,ኤር ፍራየር,needs_native_review
+TR-01411,KW-000121,keyword,ብሌንደር እና የቅመም መፍጫ,needs_native_review
+TR-01412,KW-000122,keyword,የኤሌክትሪክ ውሃ ማፍያ,needs_native_review
+TR-01413,KW-000123,keyword,ስፕሊት ኤር ኮንዲሽነር,needs_native_review
+TR-01414,KW-000124,keyword,ቫክዩም ክሊነር,needs_native_review
+TR-01415,KW-000125,keyword,የእንፋሎት ካውያ,needs_native_review
+TR-01416,KW-000126,keyword,የውሃ ማከፋፈያ,needs_native_review
+TR-01417,KW-000127,keyword,የመኪና ፍሬን ፓድ,needs_native_review
+TR-01418,KW-000128,keyword,የመኪና አየር ፊልተር,needs_native_review
+TR-01419,KW-000129,keyword,ስፓርክ ፕላግ,needs_native_review
+TR-01420,KW-000130,keyword,የመኪና የፊት መብራት,needs_native_review
+TR-01421,KW-000131,keyword,የመስታወት መጥረጊያ,needs_native_review
+TR-01422,KW-000132,keyword,የጎን መስታወት እና ፓራወልት,needs_native_review
+TR-01423,KW-000133,keyword,የመኪና ጎማ,needs_native_review
+TR-01424,KW-000134,keyword,የመኪና ሪም,needs_native_review
+TR-01425,KW-000135,keyword,የመኪና አንድሮይድ ስክሪን,needs_native_review
+TR-01426,KW-000136,keyword,የመኪና ዳሽ ካም,needs_native_review
+TR-01427,KW-000137,keyword,OBD2 የመኪና መመርመሪያ,needs_native_review
+TR-01428,KW-000138,keyword,12V የጎማ ንፋስ መሙያ,needs_native_review
+TR-01429,KW-000139,keyword,የመኪና ወንበር ልብስ,needs_native_review
+TR-01430,KW-000140,keyword,የሞተርሳይክል ሄልሜት,needs_native_review
+TR-01431,KW-000141,keyword,"['ሀበሻ ቀሚስ', 'የባህል ቀሚስ', 'የኢትዮጵያ የባህል ልብስ']",needs_native_review
+TR-01432,KW-000142,keyword,"['ነጠላ', 'የባህል ነጠላ']",needs_native_review
+TR-01433,KW-000143,keyword,"['ጋቢ', 'የጥጥ ጋቢ']",needs_native_review
+TR-01434,KW-000144,keyword,"['ጥበብ', 'ጥልፍ', 'ሸማ', 'ፈትል']",needs_native_review
+TR-01435,KW-000145,keyword,"['የወንዶች የባህል ልብስ', 'ኩታና ሱሪ', 'ካባ']",needs_native_review
+TR-01436,KW-000146,keyword,"['አባያ', 'ካፍታን', 'ጨዋ ልብስ']",needs_native_review
+TR-01437,KW-000147,keyword,"['የወንዶች ሱፍ', 'ሙሉ ሱፍ', 'ብሌዘር', 'አምባሳደር ሱፍ']",needs_native_review
+TR-01438,KW-000148,keyword,"['ጂንስ ሱሪ', 'የጨርቅ ሱሪ', 'ቺኖ ሱሪ']",needs_native_review
+TR-01439,KW-000149,keyword,"['ቲሸርት', 'ፖሎ ቲሸርት', 'ሸሚዝ', 'ብላውዝ']",needs_native_review
+TR-01440,KW-000150,keyword,"['ጃኬት', 'የዝናብ ኮት', 'ሹራብ', 'ሁዲ']",needs_native_review
+TR-01441,KW-000151,keyword,"['የስፖርት ቱታ', 'ትራክስ', 'የእግር ኳስ ማልያ', 'የኢትዮጵያ ብሔራዊ ቡድን ማልያ']",needs_native_review
+TR-01442,KW-000152,keyword,"['የትምህርት ቤት ዩኒፎርም', 'የልጆች ልብስ', 'የልጆች ሱፍ']",needs_native_review
+TR-01443,KW-000153,keyword,"['ትሬድሚል', 'የመሮጫ ማሽን', 'የቤት ትሬድሚል']",needs_native_review
+TR-01444,KW-000154,keyword,"['ዳምቤል', 'ባርቤል', 'የክብደት ሳህን', 'ኬትልቤል']",needs_native_review
+TR-01445,KW-000155,keyword,"['የአካል ብቃት ቤንች', 'ፑል-አፕ ባር', 'የመለጠጥ ላስቲክ', 'የቤት ጂም']",needs_native_review
+TR-01446,KW-000156,keyword,"['የቤት ውስጥ ብስክሌት', 'ኤሊፕቲካል', 'የዝላይ ገመድ']",needs_native_review
+TR-01447,KW-000157,keyword,"['የዮጋ ምንጣፍ', 'የስፖርት ምንጣፍ', 'የፒላቴስ ምንጣፍ']",needs_native_review
+TR-01448,KW-000158,keyword,"['እግር ኳስ', 'የቅርጫት ኳስ', 'የመረብ ኳስ', 'የኳስ ፓምፕ']",needs_native_review
+TR-01449,KW-000159,keyword,"['የቴኒስ ራኬት', 'የባድሚንተን ራኬት', 'የጠረጴዛ ቴኒስ']",needs_native_review
+TR-01450,KW-000160,keyword,"['ብስክሌት', 'የተራራ ብስክሌት', 'የብስክሌት ሄልሜት', 'የብስክሌት ፓምፕ']",needs_native_review
+TR-01451,KW-000161,keyword,"['የጉዞ ድንኳን', 'መስክ ድንኳን', 'የካምፒንግ ድንኳን']",needs_native_review
+TR-01452,KW-000162,keyword,"['የመስክ መኝታ ከረጢት', 'የመኝታ ቦርሳ', 'የካምፒንግ ምንጣፍ']",needs_native_review
+TR-01453,KW-000163,keyword,"['የእግር ጉዞ ዘንግ', 'የስፖርት ውሃ ጠርሙስ']",needs_native_review
+TR-01454,KW-000164,keyword,"['የስፖርት ኮኖች', 'የቅልጥፍና መሰላል', 'የእግር ኳስ ልምምድ']",needs_native_review
+TR-01455,KW-000165,keyword,ጫማ,needs_native_review
+TR-01456,KW-000166,keyword,ስኒከር ጫማ,needs_native_review
+TR-01457,KW-000167,keyword,መደበኛ የቆዳ ጫማ,needs_native_review
+TR-01458,KW-000168,keyword,አንበሳ ጫማ,needs_native_review
+TR-01459,KW-000169,keyword,ጥቁር አባይ ጫማ,needs_native_review
+TR-01460,KW-000170,keyword,ሶል ሬብልስ ጫማ,needs_native_review
+TR-01461,KW-000171,keyword,የደህንነት ጫማ,needs_native_review
+TR-01462,KW-000172,keyword,ባለ ተረከዝ ጫማ,needs_native_review
+TR-01463,KW-000173,keyword,ሰንደል እና ስሊፐር,needs_native_review
+TR-01464,KW-000174,keyword,የልጆች የትምህርት ቤት ጫማ,needs_native_review
+TR-01465,KW-000175,keyword,የሩጫ ጫማ,needs_native_review
+TR-01466,KW-000176,keyword,ሎፈር ጫማ,needs_native_review
+TR-01467,KW-000177,keyword,የዝናብ የጫማ መሸፈኛ,needs_native_review
+TR-01468,KW-000178,keyword,የልጆች መጫወቻ,needs_native_review
+TR-01469,KW-000179,keyword,ገበጣ ጨዋታ,needs_native_review
+TR-01470,KW-000180,keyword,ፕሌይስቴሽን ኮንሶል,needs_native_review
+TR-01471,KW-000181,keyword,ኤክስቦክስ ኮንሶል,needs_native_review
+TR-01472,KW-000182,keyword,የግንባታ ብሎኮች,needs_native_review
+TR-01473,KW-000183,keyword,ትምህርታዊ መጫወቻ,needs_native_review
+TR-01474,KW-000184,keyword,ቴዲ ድብ እና የታሸጉ መጫወቻዎች,needs_native_review
+TR-01475,KW-000185,keyword,በሪሞት የሚሰራ መኪና,needs_native_review
+TR-01476,KW-000186,keyword,የልጆች ትራይሲክል እና ስኩተር,needs_native_review
+TR-01477,KW-000187,keyword,ፓዝል እና ሩቢክስ ኪዩብ,needs_native_review
+TR-01478,KW-000188,keyword,ክራር,needs_native_review
+TR-01479,KW-000189,keyword,ማሲንቆ,needs_native_review
+TR-01480,KW-000190,keyword,ጊታር እና ኪቦርድ,needs_native_review
+TR-01481,KW-000191,keyword,የጉዞ ሻንጣ,needs_native_review
+TR-01482,KW-000192,keyword,የካቢን ሻንጣ,needs_native_review
+TR-01483,KW-000193,keyword,ትልቅ የጉዞ ሻንጣ,needs_native_review
+TR-01484,KW-000194,keyword,የሻንጣ ስብስብ,needs_native_review
+TR-01485,KW-000195,keyword,የላፕቶፕ ቦርሳ,needs_native_review
+TR-01486,KW-000196,keyword,የጉዞ የጀርባ ቦርሳ,needs_native_review
+TR-01487,KW-000197,keyword,የትምህርት ቤት ቦርሳ,needs_native_review
+TR-01488,KW-000198,keyword,የቆዳ የእጅ ቦርሳ,needs_native_review
+TR-01489,KW-000199,keyword,ቶት ቦርሳ,needs_native_review
+TR-01490,KW-000200,keyword,ክሮስቦዲ ቦርሳ,needs_native_review
+TR-01491,KW-000201,keyword,የቢሮ ቦርሳ,needs_native_review
+TR-01492,KW-000202,keyword,ተጣጣፊ የጉዞ ቦርሳ,needs_native_review
+TR-01493,KW-000203,keyword,የጉዞ ማደራጃ ኪዩቦች,needs_native_review
+TR-01494,KW-000204,keyword,የTSA ሻንጣ መቆለፊያ,needs_native_review
+TR-01495,KW-000205,keyword,የህፃናት ጋሪ,needs_native_review
+TR-01496,KW-000206,keyword,የህፃናት የመኪና ወንበር,needs_native_review
+TR-01497,KW-000207,keyword,የህፃናት ማዘያ,needs_native_review
+TR-01498,KW-000208,keyword,የህፃናት ዳይፐር ቦርሳ,needs_native_review
+TR-01499,KW-000209,keyword,የህፃናት አልጋ,needs_native_review
+TR-01500,KW-000210,keyword,ተጣጣፊ የህፃናት አልጋ,needs_native_review
+TR-01501,KW-000211,keyword,የህፃናት መቆጣጠሪያ,needs_native_review
+TR-01502,KW-000212,keyword,የህፃናት ጡጦ,needs_native_review
+TR-01503,KW-000213,keyword,የህፃናት መመገቢያ ወንበር,needs_native_review
+TR-01504,KW-000214,keyword,የህፃናት ጡጦ መቀቀያ,needs_native_review
+TR-01505,KW-000215,keyword,የአራስ ህፃናት ልብስ,needs_native_review
+TR-01506,KW-000216,keyword,የእርግዝና ልብስ,needs_native_review
+TR-01507,KW-000217,keyword,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ,needs_native_review
+TR-01508,KW-000218,keyword,የህፃናት ደህንነት በር,needs_native_review
+TR-01509,KW-000219,keyword,የወንዶች እና የሴቶች የእጅ ሰዓት,needs_native_review
+TR-01510,KW-000220,keyword,ካሲዮ ጂ-ሾክ ስፖርት ሰዓት,needs_native_review
+TR-01511,KW-000221,keyword,ሴይኮ አውቶማቲክ ሜካኒካል ሰዓት,needs_native_review
+TR-01512,KW-000222,keyword,ቲሶት ክሮኖግራፍ ሰዓት,needs_native_review
+TR-01513,KW-000223,keyword,ተለዋጭ የሰዓት ማሰሪያ,needs_native_review
+TR-01514,KW-000224,keyword,የሰዓት ማስቀመጫ ሳጥን,needs_native_review
+TR-01515,KW-000225,keyword,18K 21K 24K የወርቅ ቀለበት,needs_native_review
+TR-01516,KW-000226,keyword,የጋብቻ እና የእጮኝነት ቀለበት መራ,needs_native_review
+TR-01517,KW-000227,keyword,925 ብር የአንገት ሐብል,needs_native_review
+TR-01518,KW-000228,keyword,የኢትዮጵያ መስቀል ማንጠልጠያ,needs_native_review
+TR-01519,KW-000229,keyword,የማይዝግ ብረት አምባር,needs_native_review
+TR-01520,KW-000230,keyword,የጆሮ ጌጥ ጉትቻ,needs_native_review
+TR-01521,KW-000231,keyword,የሰርግ እና የአሸንዳ ባህላዊ ጌጣጌጥ ስብስብ,needs_native_review
+TR-01522,KW-000232,keyword,የታተሙ መጽሐፍት ISBN,needs_native_review
+TR-01523,KW-000233,keyword,የትምህርት መማሪያ መጽሐፍት,needs_native_review
+TR-01524,KW-000234,keyword,የአማርኛ እና የኦሮምኛ ልብ ወለድ መጽሐፍት,needs_native_review
+TR-01525,KW-000235,keyword,ሃይማኖታዊ መጽሐፍት,needs_native_review
+TR-01526,KW-000236,keyword,የአማርኛ እንግሊዝኛ መዝገበ ቃላት,needs_native_review
+TR-01527,KW-000237,keyword,የትምህርት ቤት ደብተር,needs_native_review
+TR-01528,KW-000238,keyword,ዳየሪ እና የኢትዮጵያ ቀን መቁጠሪያ ማስታወሻ,needs_native_review
+TR-01529,KW-000239,keyword,A4 A3 የፎቶኮፒ እና ካኪ ወረቀት,needs_native_review
+TR-01530,KW-000240,keyword,እስክሪብቶ ቦልፖይንት,needs_native_review
+TR-01531,KW-000241,keyword,የነጭ ሰሌዳ ማርከር እና ሃይላይተር,needs_native_review
+TR-01532,KW-000242,keyword,ቦክስ ፋይል እና የሰነድ ማህደር,needs_native_review
+TR-01533,KW-000243,keyword,ስቴፕለር፣ መበሻ እና የወረቀት መቁረጫ,needs_native_review
+TR-01534,KW-000244,keyword,ሳይንቲፊክ ካልኩሌተር እና የጂኦሜትሪ ስብስብ,needs_native_review
+TR-01535,KW-000245,keyword,የግል መለዋወጫዎች,needs_native_review
+TR-01536,KW-000246,keyword,የፀሐይ መነጽር UV400,needs_native_review
+TR-01537,KW-000247,keyword,ፖላራይዝድ የፀሐይ መነጽር,needs_native_review
+TR-01538,KW-000248,keyword,የመነጽር ክፈፍ,needs_native_review
+TR-01539,KW-000249,keyword,ብሉ ከት መነጽር,needs_native_review
+TR-01540,KW-000250,keyword,የቆዳ ቀበቶ,needs_native_review
+TR-01541,KW-000251,keyword,አውቶማቲክ ቀበቶ,needs_native_review
+TR-01542,KW-000252,keyword,የኪስ ቦርሳ,needs_native_review
+TR-01543,KW-000253,keyword,የካርድ መያዣ,needs_native_review
+TR-01544,KW-000254,keyword,ሻርፕ እና ሻል,needs_native_review
+TR-01545,KW-000255,keyword,ክራባት እና ቦውታይ,needs_native_review
+TR-01546,KW-000256,keyword,ኮፍያ እና ካፕ,needs_native_review
+TR-01547,KW-000257,keyword,የዝናብ እና የፀሐይ ጃንጥላ,needs_native_review
+TR-01548,KW-000258,keyword,የፀጉር መያዣ,needs_native_review
+TR-01549,KW-000259,keyword,የግል እንክብካቤ መሳሪያዎች,needs_native_review
+TR-01550,KW-000260,keyword,የፀጉር ማድረቂያ,needs_native_review
+TR-01551,KW-000261,keyword,የፀጉር ማስተካከያ ፍላት አይረን,needs_native_review
+TR-01552,KW-000262,keyword,የፀጉር መጠምዘዣ,needs_native_review
+TR-01553,KW-000263,keyword,የፀጉር ቶንዶስ,needs_native_review
+TR-01554,KW-000264,keyword,የፂም ማስተካከያ,needs_native_review
+TR-01555,KW-000265,keyword,የኤሌክትሪክ መላጫ,needs_native_review
+TR-01556,KW-000266,keyword,የእጅ መላጫ እና ምላጭ,needs_native_review
+TR-01557,KW-000267,keyword,ኤፒሌተር,needs_native_review
+TR-01558,KW-000268,keyword,የፀጉር ብሩሽ እና ማበጠሪያ,needs_native_review
+TR-01559,KW-000269,keyword,የጥፍር መቁረጫ,needs_native_review
+TR-01560,KW-000270,keyword,የኤሌክትሪክ የጥርስ ብሩሽ,needs_native_review
+TR-01561,KW-000271,keyword,የውሃ የጥርስ ማጽጃ,needs_native_review
+TR-01562,KW-000272,keyword,ዲጂታል የግል ሚዛን,needs_native_review
+TR-01563,ATTR-0389,attribute,የማከማቻ መጠን (ስቶሬጅ),needs_native_review
+TR-01564,ATTR-0390,attribute,ግራፊክስ ካርድ (GPU),needs_native_review
+TR-01565,ATTR-0391,attribute,የማከማቻ ዓይነት,needs_native_review
+TR-01566,ATTR-0392,attribute,የራም ትውልድ (DDR),needs_native_review
+TR-01567,ATTR-0393,attribute,የፕሮሰሰር ሶኬት (CPU Socket),needs_native_review
+TR-01568,ATTR-0394,attribute,ቺፕሴት (Chipset),needs_native_review
+TR-01569,ATTR-0395,attribute,ፎርም ፋክተር (መጠን ቅርጽ),needs_native_review
+TR-01570,ATTR-0396,attribute,የግራፊክስ ሜሞሪ (VRAM),needs_native_review
+TR-01571,ATTR-0397,attribute,የስክሪን መጠን,needs_native_review
+TR-01572,ATTR-0398,attribute,የስክሪን ጥራት (Resolution),needs_native_review
+TR-01573,ATTR-0399,attribute,የፓነል ዓይነት,needs_native_review
+TR-01574,ATTR-0400,attribute,የማደስ ፍጥነት (Refresh Rate),needs_native_review
+TR-01575,ATTR-0401,attribute,ቀድሞ የተጫነ ኦፕሬቲንግ ሲስተም,needs_native_review
+TR-01576,ATTR-0402,attribute,የማከማቻ ኢንተርፌስ እና መጠን,needs_native_review
+TR-01577,ATTR-0403,attribute,የኃይል መጠን / ቻርጀር ዋት (W),needs_native_review
+TR-01578,ATTR-0404,attribute,የቻርጀር መሰኪያ ዓይነት,needs_native_review
+TR-01579,ATTR-0405,attribute,የኪቦርድ አቀማመጥ (ቋንቋ),needs_native_review
+TR-01580,ATTR-0406,attribute,የዋይፋይ ደረጃ (Wi-Fi Standard),needs_native_review
+TR-01581,ATTR-0407,attribute,የኢተርኔት ፖርቶች ብዛት እና ፍጥነት,needs_native_review
+TR-01582,ATTR-0408,attribute,የኢትዮጵያ ኮሙኒኬሽን ባለስልጣን (ECA) ታይፕ አፕሩቫል ሁኔታ,needs_native_review
+TR-01583,ATTR-0409,attribute,የህትመት ቴክኖሎጂ,needs_native_review
+TR-01584,ATTR-0410,attribute,የሚደገፉ ተግባራት,needs_native_review
+TR-01585,ATTR-0411,attribute,የመገናኛ ፖርቶች (I/O Ports),needs_native_review
+TR-01586,ATTR-0412,attribute,ክብደት,needs_native_review
+TR-01587,ATTR-0413,attribute,የኤሌክትሪክ ቮልቴጅ እና ፍሪኩዌንሲ (220-240V / 50Hz),needs_native_review
+TR-01588,ATTR-0414,attribute,የሶኬት ፕላግ ዓይነት,needs_native_review
+TR-01589,ATTR-0415,attribute,መጠን,needs_native_review
+TR-01590,ATTR-0416,attribute,ጾታ,needs_native_review
+TR-01591,ATTR-0417,attribute,ዓይነት,needs_native_review
+TR-01592,ATTR-0418,attribute,ቁሳቁስ,needs_native_review
+TR-01593,ATTR-0419,attribute,የሌንስ ስፋት,needs_native_review
+TR-01594,ATTR-0420,attribute,የድልድይ ስፋት,needs_native_review
+TR-01595,ATTR-0421,attribute,የክንድ ርዝመት,needs_native_review
+TR-01596,ATTR-0422,attribute,የUV መከላከያ ደረጃ,needs_native_review
+TR-01597,ATTR-0423,attribute,የብርሃን ማጣሪያ ደረጃ (ISO 12312-1),needs_native_review
+TR-01598,ATTR-0424,attribute,ፖላራይዝድ ሌንስ,needs_native_review
+TR-01599,ATTR-0425,attribute,የክፈፍ ቅርጽ,needs_native_review
+TR-01600,ATTR-0426,attribute,የሌንስ ቀለም,needs_native_review
+TR-01601,ATTR-0427,attribute,የቀበቶ ርዝመት,needs_native_review
+TR-01602,ATTR-0428,attribute,የቀበቶ ስፋት,needs_native_review
+TR-01603,ATTR-0429,attribute,የዘለበት ዓይነት,needs_native_review
+TR-01604,ATTR-0430,attribute,የካርድ መያዣ አቅም,needs_native_review
+TR-01605,ATTR-0431,attribute,የRFID መከላከያ,needs_native_review
+TR-01606,ATTR-0432,attribute,መጠን (ርዝመት × ስፋት),needs_native_review
+TR-01607,ATTR-0433,attribute,የራስ ዙሪያ / የኮፍያ መጠን,needs_native_review
+TR-01608,ATTR-0434,attribute,የኮፍያ ማስተካከያ ዓይነት,needs_native_review
+TR-01609,ATTR-0435,attribute,የጓንት መጠን,needs_native_review
+TR-01610,ATTR-0436,attribute,የጃንጥላ ስፋት እና የሽቦ ብዛት,needs_native_review
+TR-01611,ATTR-0437,attribute,የጃንጥላ መክፈቻ ዘዴ,needs_native_review
+TR-01612,ATTR-0438,attribute,በጥቅል ውስጥ ያለው ብዛት,needs_native_review
+TR-01613,ATTR-0439,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01614,ATTR-0440,attribute,ከፍተኛ የመሸከም አቅም (ኪ.ግ),needs_native_review
+TR-01615,ATTR-0441,attribute,ዓይነት,needs_native_review
+TR-01616,ATTR-0442,attribute,ቁሳቁስ (Material),needs_native_review
+TR-01617,ATTR-0443,attribute,አቅም (Capacity),needs_native_review
+TR-01618,ATTR-0444,attribute,ለምግብ ንክኪ ደህንነቱ የተረጋገጠ,needs_native_review
+TR-01619,ATTR-0445,attribute,ከምድጃ ዓይነቶች ጋር ተኳሃኝነት,needs_native_review
+TR-01620,ATTR-0446,attribute,የውስጥ ሽፋን (Non-Stick Coating),needs_native_review
+TR-01621,ATTR-0447,attribute,ዲያሜትር (ሴ.ሜ),needs_native_review
+TR-01622,ATTR-0448,attribute,የሲኒ አቅም (ብዛት),needs_native_review
+TR-01623,ATTR-0449,attribute,ክዳን አለው,needs_native_review
+TR-01624,ATTR-0450,attribute,ለማይክሮዌቭ ተስማሚ,needs_native_review
+TR-01625,ATTR-0451,attribute,በእቃ ማጠቢያ ማሽን የሚታጠብ,needs_native_review
+TR-01626,ATTR-0452,attribute,ሙቀት / ቅዝቃዜ የመያዝ ጊዜ (ሰዓት),needs_native_review
+TR-01627,ATTR-0453,attribute,ከBPA ነፃ,needs_native_review
+TR-01628,ATTR-0454,attribute,የማያፈስ (Airtight / Leakproof),needs_native_review
+TR-01629,ATTR-0455,attribute,የቢላ ስለት ርዝመት (ሴ.ሜ),needs_native_review
+TR-01630,ATTR-0456,attribute,የደረጃዎች ብዛት (Tiers),needs_native_review
+TR-01631,ATTR-0457,attribute,የማጽዳት እና የመጭመቅ ዘዴ,needs_native_review
+TR-01632,ATTR-0458,attribute,የመግጠሚያ ዘዴ (Mounting Type),needs_native_review
+TR-01633,ATTR-0459,attribute,መጠን (ርዝመት × ስፋት × ቁመት ሴ.ሜ),needs_native_review
+TR-01634,ATTR-0460,attribute,በቀላሉ የሚሰበር (Fragile),needs_native_review
+TR-01635,ATTR-0461,attribute,በእጅ የተሰራ ባህላዊ,needs_native_review
+TR-01636,ATTR-0462,attribute,ከፍተኛ የክብደት ችሎታ (ኪ.ግ),needs_native_review
+TR-01637,ATTR-0463,attribute,የኤሌክትሪክ ኃይል (ዋት),needs_native_review
+TR-01638,ATTR-0464,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01639,ATTR-0465,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01640,ATTR-0466,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01641,ATTR-0467,attribute,ተስማሚ ዕድሜ,needs_native_review
+TR-01642,ATTR-0468,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01643,ATTR-0469,attribute,ተጣጣፊ,needs_native_review
+TR-01644,ATTR-0470,attribute,መጠን (ርዝመት x ስፋት x ቁመት ሴ.ሜ),needs_native_review
+TR-01645,ATTR-0471,attribute,የቁራጮች ብዛት,needs_native_review
+TR-01646,ATTR-0472,attribute,ጾታ,needs_native_review
+TR-01647,ATTR-0473,attribute,ዓይነት,needs_native_review
+TR-01648,ATTR-0474,attribute,አጠቃቀም,needs_native_review
+TR-01649,ATTR-0475,attribute,ቮልቴጅ እና ፍሪኩዌንሲ,needs_native_review
+TR-01650,ATTR-0476,attribute,የሶኬት መሰኪያ ዓይነት,needs_native_review
+TR-01651,ATTR-0477,attribute,የኤሌክትሪክ ኃይል (ዋት),needs_native_review
+TR-01652,ATTR-0478,attribute,የባትሪ የስራ ጊዜ,needs_native_review
+TR-01653,ATTR-0479,attribute,ሙሉ የኃይል መሙያ ጊዜ,needs_native_review
+TR-01654,ATTR-0480,attribute,የውሃ መከላከያ ደረጃ (IPX),needs_native_review
+TR-01655,ATTR-0481,attribute,የመቁረጫ ርዝመት ክልል (ሚሜ),needs_native_review
+TR-01656,ATTR-0482,attribute,የምላጭ ቁሳቁስ,needs_native_review
+TR-01657,ATTR-0483,attribute,የተካተቱ ማበጠሪያዎች / ክፍሎች ብዛት,needs_native_review
+TR-01658,ATTR-0484,attribute,የመላጫ ራስ ዓይነት,needs_native_review
+TR-01659,ATTR-0485,attribute,የሙቀት ሳህን ቁሳቁስ,needs_native_review
+TR-01660,ATTR-0486,attribute,ከፍተኛ የሙቀት መጠን,needs_native_review
+TR-01661,ATTR-0487,attribute,አዮኒክ እና ቀዝቃዛ አየር ባህሪ,needs_native_review
+TR-01662,ATTR-0488,attribute,የጥርስ ብሩሽ ቴክኖሎጂ,needs_native_review
+TR-01663,ATTR-0489,attribute,የውሃ ታንክ አቅም,needs_native_review
+TR-01664,ATTR-0490,attribute,የብሩሽ ፀጉር ልስላሴ,needs_native_review
+TR-01665,ATTR-0491,attribute,ከፍተኛ የክብደት አቅም,needs_native_review
+TR-01666,ATTR-0492,attribute,የመሳሪያው ቁሳቁስ,needs_native_review
+TR-01667,ATTR-0493,attribute,በጥቅል ውስጥ ያለው ብዛት,needs_native_review
+TR-01668,ATTR-0494,attribute,ተኳሃኝ ሞዴሎች,needs_native_review
+TR-01669,ATTR-0495,attribute,ዋና ቁሳቁስ,needs_native_review
+TR-01670,ATTR-0496,attribute,መጠን (ርዝመት×ስፋት×ቁመት ሴ.ሜ),needs_native_review
+TR-01671,ATTR-0497,attribute,በጥቅል ውስጥ ያለው ብዛት,needs_native_review
+TR-01672,KW-000273,keyword,ሞባይል ስልኮች እና ታብሌቶች,needs_native_review
+TR-01673,KW-000274,keyword,ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ,needs_native_review
+TR-01674,KW-000275,keyword,ኤሌክትሮኒክስ,needs_native_review
+TR-01675,KW-000276,keyword,የቤት ዕቃዎች (ኤሌክትሪክ),needs_native_review
+TR-01676,KW-000277,keyword,ልብሶች እና ፋሽን,needs_native_review
+TR-01677,KW-000278,keyword,ጫማዎች,needs_native_review
+TR-01678,KW-000279,keyword,ቦርሳዎች እና የጉዞ ዕቃዎች,needs_native_review
+TR-01679,KW-000280,keyword,ሰዓቶች እና ጌጣጌጦች,needs_native_review
+TR-01680,KW-000281,keyword,የቤት ዕቃዎች (ፈርኒቸር),needs_native_review
+TR-01681,KW-000282,keyword,የቤት ጨርቃጨርቅ እና ምንጣፎች,needs_native_review
+TR-01682,KW-000283,keyword,የቤት እና የኩሽና ዕቃዎች,needs_native_review
+TR-01683,KW-000284,keyword,መሳሪያዎች እና መገልገያዎች,needs_native_review
+TR-01684,KW-000285,keyword,መኪኖች እና መለዋወጫዎች,needs_native_review
+TR-01685,KW-000286,keyword,ስፖርት እና የአካል ብቃት,needs_native_review
+TR-01686,KW-000287,keyword,መጫወቻዎች እና መዝናኛ,needs_native_review
+TR-01687,KW-000288,keyword,እናቶች እና ሕፃናት,needs_native_review
+TR-01688,KW-000289,keyword,መጻሕፍት እና የጽሕፈት መሳሪያዎች,needs_native_review
+TR-01689,KW-000290,keyword,ስጦታዎች እና አጋጣሚዎች,needs_native_review
+TR-01690,KW-000291,keyword,ስማርት ስልኮች,needs_native_review
+TR-01691,KW-000292,keyword,መሰረታዊ ተንቀሳቃሽ ስልኮች,needs_native_review
+TR-01692,KW-000293,keyword,ታብሌቶች እና ኢ-ሪደሮች,needs_native_review
+TR-01693,KW-000294,keyword,ቻርጀሮች፣ ኬብሎች እና ፓወር ባንኮች,needs_native_review
+TR-01694,KW-000295,keyword,ቻርጀሮች እና የኃይል አስማሚዎች,needs_native_review
+TR-01695,KW-000296,keyword,ፓወር ባንኮች,needs_native_review
+TR-01696,KW-000297,keyword,የቻርጅ እና የዳታ ኬብሎች,needs_native_review
+TR-01697,KW-000298,keyword,የስልክ መከላከያዎች እና ሽፋኖች,needs_native_review
+TR-01698,KW-000299,keyword,ኬሶች እና ሽፋኖች,needs_native_review
+TR-01699,KW-000300,keyword,የስክሪን እና የካሜራ ሌንስ መከላከያዎች,needs_native_review
+TR-01700,KW-000301,keyword,የስልክ እና የታብሌት ተጨማሪ ዕቃዎች,needs_native_review
+TR-01701,KW-000302,keyword,የስልክ እና የታብሌት መለዋወጫ ክፍሎች,needs_native_review
+TR-01702,KW-000303,keyword,ላፕቶፖች እና ተንቀሳቃሽ ዎርክስቴሽኖች,needs_native_review
+TR-01703,KW-000304,keyword,የጌሚንግ ላፕቶፖች እና ሞባይል ዎርክስቴሽኖች,needs_native_review
+TR-01704,KW-000305,keyword,የቢዝነስ እና የዕለት ተዕለት ላፕቶፖች,needs_native_review
+TR-01705,KW-000306,keyword,ዴስክቶፕ ኮምፒውተሮች፣ ኦል-ኢን-ዋን እና ሰርቨሮች,needs_native_review
+TR-01706,KW-000307,keyword,ኦል-ኢን-ዋን እና ሚኒ ፒሲ ኮምፒውተሮች,needs_native_review
+TR-01707,KW-000308,keyword,ዴስክቶፕ ዎርክስቴሽኖች እና ሰርቨሮች,needs_native_review
+TR-01708,KW-000309,keyword,የኮምፒውተር ሞኒተሮች,needs_native_review
+TR-01709,KW-000310,keyword,የውስጥ ኮምፒውተር ክፍሎች,needs_native_review
+TR-01710,KW-000311,keyword,ፕሮሰሰሮች፣ ማዘርቦርዶች እና ግራፊክስ ካርዶች,needs_native_review
+TR-01711,KW-000312,keyword,ራም ሜሞሪ፣ ፓወር ሰፕላይ፣ ኬዝ እና ማቀዝቀዣ,needs_native_review
+TR-01712,KW-000313,keyword,የማከማቻ መሳሪያዎች (ስቶሬጅ),needs_native_review
+TR-01713,KW-000314,keyword,የኔትወርክ እና የግንኙነት መሳሪያዎች,needs_native_review
+TR-01714,KW-000315,keyword,ፕሪንተሮች እና ስካነሮች,needs_native_review
+TR-01715,KW-000316,keyword,የኮምፒውተር መለዋወጫዎች፣ ዶኪንግ ስቴሽኖች እና ቻርጀሮች,needs_native_review
+TR-01716,KW-000317,keyword,ቴሌቪዥኖች እና የቤት ቪዲዮ ማሳያዎች,needs_native_review
+TR-01717,KW-000318,keyword,ስማርት፣ LED፣ QLED እና OLED ቴሌቪዥኖች,needs_native_review
+TR-01718,KW-000319,keyword,የቴሌቪዥን ስትሪሚንግ ቦክሶች እና ዲኮደሮች,needs_native_review
+TR-01719,KW-000320,keyword,የቴሌቪዥን መስቀያዎች እና ሪሞት ኮንትሮሎች,needs_native_review
+TR-01720,KW-000321,keyword,ፕሮጀክተሮች እና የፕሮጀክሽን መሳሪያዎች,needs_native_review
+TR-01721,KW-000322,keyword,የቤት እና የቢሮ ፕሮጀክተሮች,needs_native_review
+TR-01722,KW-000323,keyword,የፕሮጀክተር ስክሪኖች እና መስቀያዎች,needs_native_review
+TR-01723,KW-000324,keyword,የጆሮ ማዳመጫዎች እና የግል ድምጽ መሳሪያዎች,needs_native_review
+TR-01724,KW-000325,keyword,በጆሮ ላይ የሚደረጉ ሄድፎኖች,needs_native_review
+TR-01725,KW-000326,keyword,ገመድ አልባ እና ባለገመድ ኢርባድስ,needs_native_review
+TR-01726,KW-000327,keyword,ስፒከሮች፣ ሳውንድባሮች እና የቤት ድምጽ ሲስተሞች,needs_native_review
+TR-01727,KW-000328,keyword,ተንቀሳቃሽ ብሉቱዝ ስፒከሮች,needs_native_review
+TR-01728,KW-000329,keyword,ሳውንድባሮች እና የቤት ቲያትር ሲስተሞች,needs_native_review
+TR-01729,KW-000330,keyword,አምፕሊፋየሮች እና የPA ድምጽ ሲስተሞች,needs_native_review
+TR-01730,KW-000331,keyword,ማይክሮፎኖች እና የድምጽ መቅረጫ መሳሪያዎች,needs_native_review
+TR-01731,KW-000332,keyword,ገመድ አልባ እና የቪሎግ ማይክሮፎኖች,needs_native_review
+TR-01732,KW-000333,keyword,የስቱዲዮ ማይክሮፎኖች እና የድምጽ መቅረጫዎች,needs_native_review
+TR-01733,KW-000334,keyword,ካሜራዎች፣ ሌንሶች እና የፎቶግራፍ መሳሪያዎች,needs_native_review
+TR-01734,KW-000335,keyword,ዲጂታል፣ ሚረርለስ እና DSLR ካሜራዎች,needs_native_review
+TR-01735,KW-000336,keyword,የካሜራ ሌንሶች እና አዳፕተሮች,needs_native_review
+TR-01736,KW-000337,keyword,የስቱዲዮ መብራቶች፣ ፍላሾች፣ ትራይፖዶች እና ጂምባሎች,needs_native_review
+TR-01737,KW-000338,keyword,የደህንነት እና የሲሲቲቪ ካሜራዎች,needs_native_review
+TR-01738,KW-000339,keyword,የIP፣ አናሎግ፣ ዋይፋይ እና ሶላር ሲሲቲቪ ካሜራዎች,needs_native_review
+TR-01739,KW-000340,keyword,የNVR/DVR መቅረጫዎች እና ሙሉ የሲሲቲቪ ኪቶች,needs_native_review
+TR-01740,KW-000341,keyword,የኃይል መከላከያዎች እና የድምጽ/ቪዲዮ ገመዶች,needs_native_review
+TR-01741,KW-000342,keyword,የቮልቴጅ መቆጣጠሪያዎች (ስታብላይዘር) እና ዲቫይደሮች,needs_native_review
+TR-01742,KW-000343,keyword,HDMI፣ ኦፕቲካል እና የድምጽ/ቪዲዮ ገመዶች,needs_native_review
+TR-01743,KW-000344,keyword,ማቀዝቀዣዎች እና ፍሪዘሮች,needs_native_review
+TR-01744,KW-000345,keyword,ፍሪጆች (ማቀዝቀዣዎች),needs_native_review
+TR-01745,KW-000346,keyword,ዲፕ ፍሪዘሮች,needs_native_review
+TR-01746,KW-000347,keyword,የልብስ ማጠቢያ እና ማድረቂያ ማሽኖች,needs_native_review
+TR-01747,KW-000348,keyword,የልብስ ማጠቢያ ማሽኖች,needs_native_review
+TR-01748,KW-000349,keyword,የልብስ ማድረቂያ ማሽኖች,needs_native_review
+TR-01749,KW-000350,keyword,ትላልቅ የማብሰያ እና የዕቃ ማጠቢያ ማሽኖች,needs_native_review
+TR-01750,KW-000351,keyword,ምድጃዎች እና ኦቨኖች,needs_native_review
+TR-01751,KW-000352,keyword,የዕቃ ማጠቢያ ማሽኖች,needs_native_review
+TR-01752,KW-000353,keyword,አነስተኛ የኤሌክትሪክ ማእድ ቤት ዕቃዎች,needs_native_review
+TR-01753,KW-000354,keyword,የኤሌክትሪክ ምጣድ እና ተንቀሳቃሽ ስቶቮች,needs_native_review
+TR-01754,KW-000355,keyword,ብሌንደሮች እና የምግብ መፍጫዎች,needs_native_review
+TR-01755,KW-000356,keyword,የኤሌክትሪክ ማንቆርቆሪያዎች እና የቡና ማሽኖች,needs_native_review
+TR-01756,KW-000357,keyword,ማይክሮዌቭ፣ ኤር ፍራየር እና አነስተኛ ኦቨኖች,needs_native_review
+TR-01757,KW-000358,keyword,የአየር ማቀዝቀዣ፣ ማሞቂያ እና የአየር ማናፈሻ ዕቃዎች,needs_native_review
+TR-01758,KW-000359,keyword,ኤር ኮንዲሽነሮች እና የአየር ማቀዝቀዣዎች,needs_native_review
+TR-01759,KW-000360,keyword,ፋኖች እና የአየር ማጣሪያዎች,needs_native_review
+TR-01760,KW-000361,keyword,የክፍል ማሞቂያዎች እና የኤሌክትሪክ ውሃ ማሞቂያዎች,needs_native_review
+TR-01761,KW-000362,keyword,የጽዳት፣ የልብስ መተኮሻ እና የውሃ ማከፋፈያ ዕቃዎች,needs_native_review
+TR-01762,KW-000363,keyword,ቫክዩም ክሊነሮች (የአቧራ ማጽጃዎች),needs_native_review
+TR-01763,KW-000364,keyword,የልብስ ካውያዎች እና የእንፋሎት መተኮሻዎች,needs_native_review
+TR-01764,KW-000365,keyword,የኤሌክትሪክ ውሃ ማቀዝቀዣ እና ማከፋፈያዎች,needs_native_review
+TR-01765,KW-000366,keyword,የወንዶች ልብስ,needs_native_review
+TR-01766,KW-000367,keyword,የወንዶች ሸሚዞችና ቲሸርቶች,needs_native_review
+TR-01767,KW-000368,keyword,የወንዶች ሱሪዎችና ቁምጣዎች,needs_native_review
+TR-01768,KW-000369,keyword,የወንዶች ሱፍና ኮቶች,needs_native_review
+TR-01769,KW-000370,keyword,የሴቶች ልብስ,needs_native_review
+TR-01770,KW-000371,keyword,የሴቶች ሸሚዞችና ቶፖች,needs_native_review
+TR-01771,KW-000372,keyword,የሴቶች ቀሚሶች,needs_native_review
+TR-01772,KW-000373,keyword,የሴቶች ሱሪዎችና ጉርዶች,needs_native_review
+TR-01773,KW-000374,keyword,የልጆች ልብስ (ከ2–14 ዓመት),needs_native_review
+TR-01774,KW-000375,keyword,የልጆች ዕለታዊና የበዓል ልብሶች,needs_native_review
+TR-01775,KW-000376,keyword,የትምህርት ቤት ዩኒፎርም,needs_native_review
+TR-01776,KW-000377,keyword,የኢትዮጵያ የባህል ልብሶች,needs_native_review
+TR-01777,KW-000378,keyword,ሀበሻ ቀሚስ፣ ዙርያና ሽፎን,needs_native_review
+TR-01778,KW-000379,keyword,የወንዶች የባህል ልብስና ካባ,needs_native_review
+TR-01779,KW-000380,keyword,ነጠላና ጋቢ,needs_native_review
+TR-01780,KW-000381,keyword,ጨዋና ባህላዊ አልባሳት,needs_native_review
+TR-01781,KW-000382,keyword,የስፖርትና ዕለታዊ ልብሶች,needs_native_review
+TR-01782,KW-000383,keyword,ጃኬቶች፣ ኮቶችና ሹራቦች,needs_native_review
+TR-01783,KW-000384,keyword,የውስጥ ልብሶች፣ የመኝታ ልብሶችና ካልሲዎች,needs_native_review
+TR-01784,KW-000385,keyword,የወንዶች ጫማዎች,needs_native_review
+TR-01785,KW-000386,keyword,የወንዶች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-01786,KW-000387,keyword,የወንዶች መደበኛ እና ሎፈር ጫማዎች,needs_native_review
+TR-01787,KW-000388,keyword,የወንዶች ቦት ጫማዎች,needs_native_review
+TR-01788,KW-000389,keyword,የወንዶች ሰንደል እና ስሊፐር,needs_native_review
+TR-01789,KW-000390,keyword,የሴቶች ጫማዎች,needs_native_review
+TR-01790,KW-000391,keyword,የሴቶች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-01791,KW-000392,keyword,የሴቶች ባለ ተረከዝ ጫማዎች,needs_native_review
+TR-01792,KW-000393,keyword,የሴቶች ጠፍጣፋ እና ሎፈር ጫማዎች,needs_native_review
+TR-01793,KW-000394,keyword,የሴቶች ቦት ጫማዎች,needs_native_review
+TR-01794,KW-000395,keyword,የሴቶች ሰንደል እና ስሊፐር,needs_native_review
+TR-01795,KW-000396,keyword,የልጆች እና የህፃናት ጫማዎች,needs_native_review
+TR-01796,KW-000397,keyword,የህፃናት የመጀመሪያ እርምጃ ጫማዎች,needs_native_review
+TR-01797,KW-000398,keyword,የልጆች ስኒከርስ እና ዕለታዊ ጫማዎች,needs_native_review
+TR-01798,KW-000399,keyword,የልጆች የትምህርት ቤት ጫማዎች,needs_native_review
+TR-01799,KW-000400,keyword,የልጆች ሰንደል እና ቦት ጫማዎች,needs_native_review
+TR-01800,KW-000401,keyword,የስፖርት ጫማዎች,needs_native_review
+TR-01801,KW-000402,keyword,የስራ እና የደህንነት ጫማዎች,needs_native_review
+TR-01802,KW-000403,keyword,ኬሚካል ያልሆኑ የጫማ መለዋወጫዎች,needs_native_review
+TR-01803,KW-000404,keyword,የጉዞ ሻንጣዎች,needs_native_review
+TR-01804,KW-000405,keyword,የአውሮፕላን ካቢን ሻንጣዎች,needs_native_review
+TR-01805,KW-000406,keyword,መካከለኛ እና ትልቅ የጉዞ ሻንጣዎች,needs_native_review
+TR-01806,KW-000407,keyword,የጉዞ ሻንጣ ስብስቦች,needs_native_review
+TR-01807,KW-000408,keyword,የጀርባ ቦርሳዎች,needs_native_review
+TR-01808,KW-000409,keyword,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳዎች,needs_native_review
+TR-01809,KW-000410,keyword,የጉዞ የጀርባ ቦርሳዎች,needs_native_review
+TR-01810,KW-000411,keyword,የዕለት ተዕለት እና የትምህርት ቤት ቦርሳዎች,needs_native_review
+TR-01811,KW-000412,keyword,የእጅ እና የትከሻ ቦርሳዎች,needs_native_review
+TR-01812,KW-000413,keyword,የእጅ፣ የትከሻ እና ቶት ቦርሳዎች,needs_native_review
+TR-01813,KW-000414,keyword,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳዎች,needs_native_review
+TR-01814,KW-000415,keyword,የቢሮ እና የላፕቶፕ ቦርሳዎች,needs_native_review
+TR-01815,KW-000416,keyword,የጉዞ እና የጂም ዳፍል ቦርሳዎች,needs_native_review
+TR-01816,KW-000417,keyword,የጉዞ ማደራጃዎች እና ባዶ የመጸዳጃ ቦርሳዎች,needs_native_review
+TR-01817,KW-000418,keyword,የልብስ ማደራጃ ኪዩቦች እና ባዶ የጉዞ ኪሶች,needs_native_review
+TR-01818,KW-000419,keyword,የሱፍ ልብስ ቦርሳዎች እና የፓስፖርት መያዣዎች,needs_native_review
+TR-01819,KW-000420,keyword,የሻንጣ መለዋወጫዎች እና መቆለፊያዎች,needs_native_review
+TR-01820,KW-000421,keyword,የእጅ ሰዓቶች,needs_native_review
+TR-01821,KW-000422,keyword,አናሎግ እና ክላሲክ ሰዓቶች,needs_native_review
+TR-01822,KW-000423,keyword,ሜካኒካል እና አውቶማቲክ ሰዓቶች,needs_native_review
+TR-01823,KW-000424,keyword,ዲጂታል፣ ስፖርት እና ክሮኖግራፍ ሰዓቶች,needs_native_review
+TR-01824,KW-000425,keyword,የሰዓት ማሰሪያዎች እና ሳጥኖች,needs_native_review
+TR-01825,KW-000426,keyword,ቀለበቶች,needs_native_review
+TR-01826,KW-000427,keyword,የአንገት ሐብሎች እና ማንጠልጠያዎች,needs_native_review
+TR-01827,KW-000428,keyword,አምባሮች እና የእግር ጌጦች,needs_native_review
+TR-01828,KW-000429,keyword,የጆሮ ጌጦች,needs_native_review
+TR-01829,KW-000430,keyword,የጌጣጌጥ ስብስቦች,needs_native_review
+TR-01830,KW-000431,keyword,ብሮቾች እና የጌጣጌጥ ማስቀመጫዎች,needs_native_review
+TR-01831,KW-000432,keyword,የፀሐይ መነጽሮች እና የሕክምና ያልሆኑ የመነጽር ክፈፎች,needs_native_review
+TR-01832,KW-000433,keyword,የፀሐይ መነጽሮች,needs_native_review
+TR-01833,KW-000434,keyword,የሕክምና ያልሆኑ የመነጽር ክፈፎች እና ሰማያዊ ብርሃን መከላከያ መነጽሮች,needs_native_review
+TR-01834,KW-000435,keyword,ቀበቶዎች እና የወገብ መለዋወጫዎች,needs_native_review
+TR-01835,KW-000436,keyword,የኪስ ቦርሳዎች እና የካርድ መያዣዎች,needs_native_review
+TR-01836,KW-000437,keyword,ሻርፖች፣ ሻሎች እና ክራባቶች,needs_native_review
+TR-01837,KW-000438,keyword,ሻርፖች እና ሻሎች,needs_native_review
+TR-01838,KW-000439,keyword,ክራባቶች፣ ቦውታዮች እና የኪስ መሐረቦች,needs_native_review
+TR-01839,KW-000440,keyword,ኮፍያዎች እና የራስ መሸፈኛዎች,needs_native_review
+TR-01840,KW-000441,keyword,የዕለት ተዕለት እና የፋሽን ጓንቶች,needs_native_review
+TR-01841,KW-000442,keyword,የግል ጃንጥላዎች,needs_native_review
+TR-01842,KW-000443,keyword,የኤሌክትሪክ ያልሆኑ የፀጉር መለዋወጫዎች,needs_native_review
+TR-01843,KW-000444,keyword,የመደበኛ ልብስ ማጌጫዎች እና የቁልፍ ሰንሰለቶች,needs_native_review
+TR-01844,KW-000445,keyword,ሶፋዎች እና የሳሎን ወንበሮች,needs_native_review
+TR-01845,KW-000446,keyword,የሳሎን ጠረጴዛዎች፣ የቲቪ ማስቀመጫ እና መደርደሪያዎች,needs_native_review
+TR-01846,KW-000447,keyword,የመኝታ ቤት ዕቃዎች,needs_native_review
+TR-01847,KW-000448,keyword,አልጋዎች እና ፍራሾች,needs_native_review
+TR-01848,KW-000449,keyword,የመኝታ ቤት ቁምሳጥኖች እና ኮሞዲኖዎች,needs_native_review
+TR-01849,KW-000450,keyword,የመመገቢያ ክፍል ዕቃዎች,needs_native_review
+TR-01850,KW-000451,keyword,የቢሮ ዕቃዎች,needs_native_review
+TR-01851,KW-000452,keyword,የውጪ እና የበረንዳ ዕቃዎች,needs_native_review
+TR-01852,KW-000453,keyword,የመግቢያ እና የማከማቻ ካቢኔቶች,needs_native_review
+TR-01853,KW-000454,keyword,የአልጋ ልብሶች እና ብርድ ልብሶች,needs_native_review
+TR-01854,KW-000455,keyword,ኮንፈርተሮች እና ብርድ ልብሶች,needs_native_review
+TR-01855,KW-000456,keyword,አንሶላዎች፣ የኮንፈርት መክተቻዎች እና የፍራሽ መከላከያዎች,needs_native_review
+TR-01856,KW-000457,keyword,ትራሶች እና የትራስ ልብሶች,needs_native_review
+TR-01857,KW-000458,keyword,መጋረጃዎች,needs_native_review
+TR-01858,KW-000459,keyword,ምንጣፎች,needs_native_review
+TR-01859,KW-000460,keyword,የመታጠቢያ ፎጣዎች እና ጨርቆች,needs_native_review
+TR-01860,KW-000461,keyword,የጠረጴዛ እና የኩሽና ጨርቆች,needs_native_review
+TR-01861,KW-000462,keyword,ኤሌክትሪክ ያልሆኑ የማብሰያ እና የመጋገሪያ ዕቃዎች,needs_native_review
+TR-01862,KW-000463,keyword,ባህላዊ የኢትዮጵያ የማብሰያ ዕቃዎች (ጀበና፣ ምጣድ እና ድስት),needs_native_review
+TR-01863,KW-000464,keyword,ድስቶች፣ መጥበሻዎች፣ ፕሬዠር ኩከር እና የመጋገሪያ ትሪዎች,needs_native_review
+TR-01864,KW-000465,keyword,የኩሽና መገልገያዎች እና ቢላዎች,needs_native_review
+TR-01865,KW-000466,keyword,የምግብ ማስቀመጫ ዕቃዎች፣ ቴርሞስ እና የውሃ ጠርሙሶች,needs_native_review
+TR-01866,KW-000467,keyword,የመመገቢያ ዕቃዎች እና የቡና ሥነ-ሥርዓት ዕቃዎች,needs_native_review
+TR-01867,KW-000468,keyword,የኢትዮጵያ የቡና ሥነ-ሥርዓት ዕቃዎች (ረከቦት እና ሲኒ),needs_native_review
+TR-01868,KW-000469,keyword,ሳህኖች፣ ጎድጓዳ ሳህኖች፣ ብርጭቆዎች እና ማንኪያ ሹካ,needs_native_review
+TR-01869,KW-000470,keyword,የኩሽና እና የቤት ማደራጃዎች,needs_native_review
+TR-01870,KW-000471,keyword,ኤሌክትሪክ ያልሆኑ የጽዳት መሳሪያዎች,needs_native_review
+TR-01871,KW-000472,keyword,የቤት ማስጌጫዎች፣ ሰዓቶች፣ ፍሬሞች እና መስተዋቶች,needs_native_review
+TR-01872,KW-000473,keyword,የእጅ መሳሪያዎች እና የመሳሪያ ሳጥኖች,needs_native_review
+TR-01873,KW-000474,keyword,መፍቻዎች፣ ዊንች፣ ፕላየር እና መዶሻዎች,needs_native_review
+TR-01874,KW-000475,keyword,የእጅ መጋዞች፣ መቁረጫዎች እና የመሳሪያ ሳጥኖች,needs_native_review
+TR-01875,KW-000476,keyword,የኤሌክትሪክ እና ባትሪ መሳሪያዎች,needs_native_review
+TR-01876,KW-000477,keyword,ድሪሎች እና ሃመር ድሪሎች,needs_native_review
+TR-01877,KW-000478,keyword,ግራይንደሮች፣ የኤሌክትሪክ መጋዞች እና ሳንደሮች,needs_native_review
+TR-01878,KW-000479,keyword,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና ባትሪዎች,needs_native_review
+TR-01879,KW-000480,keyword,የመለኪያ እና የኤሌክትሪክ መፈተሻ መሳሪያዎች,needs_native_review
+TR-01880,KW-000481,keyword,የመለኪያ ሜትሮች እና ሌዘር ሌቭሎች,needs_native_review
+TR-01881,KW-000482,keyword,ዲጂታል መልቲሜትሮች እና የቮልቴጅ ቴስተሮች,needs_native_review
+TR-01882,KW-000483,keyword,ቁልፎች፣ ማጠፊያዎች እና ማሰሪያዎች (ሃርድዌር),needs_native_review
+TR-01883,KW-000484,keyword,ቁልፎች እና የበር ማጠፊያዎች,needs_native_review
+TR-01884,KW-000485,keyword,ብሎኖች፣ ሚስማሮች እና ማሰሪያዎች,needs_native_review
+TR-01885,KW-000486,keyword,መሰላሎች እና የዎርክሾፕ መሳሪያዎች,needs_native_review
+TR-01886,KW-000487,keyword,የአሉሚኒየም እና ፋይበርግላስ መሰላሎች,needs_native_review
+TR-01887,KW-000488,keyword,የዎርክሾፕ ጠረጴዛዎች፣ ቫይሶች እና ትሮሊዎች,needs_native_review
+TR-01888,KW-000489,keyword,የደህንነት መሳሪያዎችና መከላከያ እቃዎች (PPE),needs_native_review
+TR-01889,KW-000490,keyword,የደህንነት ሄልሜቶች እና መነጽሮች,needs_native_review
+TR-01890,KW-000491,keyword,የደህንነት ጓንቶች እና አንጸባራቂ ቬስቶች,needs_native_review
+TR-01891,KW-000492,keyword,የአትክልት ስራ የእጅ እና የኤሌክትሪክ መሳሪያዎች,needs_native_review
+TR-01892,KW-000493,keyword,የአትክልት መቀሶች፣ አካፋዎች እና የኤሌክትሪክ መቁረጫዎች,needs_native_review
+TR-01893,KW-000494,keyword,የመኪና መለዋወጫ ዕቃዎች,needs_native_review
+TR-01894,KW-000495,keyword,የፍሬን መለዋወጫዎች,needs_native_review
+TR-01895,KW-000496,keyword,ፊልተሮች፣ ስፓርክ ፕላጎች እና ቤልቶች,needs_native_review
+TR-01896,KW-000497,keyword,የመኪና መብራቶች እና የመስታወት መጥረጊያዎች,needs_native_review
+TR-01897,KW-000498,keyword,የመኪና አካል እና መስታወቶች,needs_native_review
+TR-01898,KW-000499,keyword,ጎማዎች እና ሪሞች,needs_native_review
+TR-01899,KW-000500,keyword,የመኪና እና ሞተርሳይክል ጎማዎች,needs_native_review
+TR-01900,KW-000501,keyword,ሪሞች (Alloy & Steel Wheels),needs_native_review
+TR-01901,KW-000502,keyword,የመኪና ኤሌክትሮኒክስ እና መመርመሪያዎች,needs_native_review
+TR-01902,KW-000503,keyword,የመኪና ኦዲዮ እና ስክሪኖች,needs_native_review
+TR-01903,KW-000504,keyword,የመኪና ዳሽ ካም እና የኋላ ካሜራዎች,needs_native_review
+TR-01904,KW-000505,keyword,OBD-II መመርመሪያዎች እና የጎማ ንፋስ መሙያዎች,needs_native_review
+TR-01905,KW-000506,keyword,የመኪና ውስጣዊ እና ውጫዊ ጌጦች,needs_native_review
+TR-01906,KW-000507,keyword,የመኪና ውስጣዊ መለዋወጫዎች,needs_native_review
+TR-01907,KW-000508,keyword,የመኪና ውጫዊ ሽፋኖች እና የጣሪያ መሸከሚያዎች,needs_native_review
+TR-01908,KW-000509,keyword,የሞተርሳይክል መለዋወጫዎች እና ሄልሜቶች,needs_native_review
+TR-01909,KW-000510,keyword,የቤት ጂምና የጥንካሬ መሣሪያዎች,needs_native_review
+TR-01910,KW-000511,keyword,ዳምቤል፣ ባርቤልና ኬትልቤል,needs_native_review
+TR-01911,KW-000512,keyword,የአካል ብቃት ቤንች፣ ፑል-አፕ ባርና ላስቲክ,needs_native_review
+TR-01912,KW-000513,keyword,የካርዲዮ ማሽኖች,needs_native_review
+TR-01913,KW-000514,keyword,ዮጋና ፒላቴስ,needs_native_review
+TR-01914,KW-000515,keyword,የቡድን ስፖርቶች,needs_native_review
+TR-01915,KW-000516,keyword,የራኬት ስፖርቶች,needs_native_review
+TR-01916,KW-000517,keyword,ብስክሌትና ቁሳቁሶች,needs_native_review
+TR-01917,KW-000518,keyword,የካምፒንግና የእግር ጉዞ ቁሳቁሶች,needs_native_review
+TR-01918,KW-000519,keyword,የጉዞ ድንኳኖችና የመኝታ ከረጢቶች,needs_native_review
+TR-01919,KW-000520,keyword,የእግር ጉዞ ዘንጎችና የውሃ ጠርሙሶች,needs_native_review
+TR-01920,KW-000521,keyword,የልጆች መጫወቻዎች,needs_native_review
+TR-01921,KW-000522,keyword,የግንባታ ብሎኮች,needs_native_review
+TR-01922,KW-000523,keyword,አሻንጉሊቶች እና የታሸጉ መጫወቻዎች,needs_native_review
+TR-01923,KW-000524,keyword,ትምህርታዊ እና STEM መጫወቻዎች,needs_native_review
+TR-01924,KW-000525,keyword,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,needs_native_review
+TR-01925,KW-000526,keyword,የልጆች የሚጋለቡ መኪኖች እና ስኩተር,needs_native_review
+TR-01926,KW-000527,keyword,የቦርድ ጨዋታዎች፣ እንቆቅልሾች እና ካርታዎች,needs_native_review
+TR-01927,KW-000528,keyword,የቦርድ እና ባህላዊ ጨዋታዎች (ገበጣ / ቼዝ),needs_native_review
+TR-01928,KW-000529,keyword,እንቆቅልሾች እና ሩቢክስ ኪዩብ,needs_native_review
+TR-01929,KW-000530,keyword,የካርታ ጨዋታዎች,needs_native_review
+TR-01930,KW-000531,keyword,የቪዲዮ ጌም ኮንሶሎች እና አካላዊ ዲስኮች,needs_native_review
+TR-01931,KW-000532,keyword,የቪዲዮ ጌም ኮንሶሎች,needs_native_review
+TR-01932,KW-000533,keyword,የጌም መቆጣጠሪያዎች እና ቪአር መነጽሮች,needs_native_review
+TR-01933,KW-000534,keyword,አካላዊ የቪዲዮ ጌም ዲስኮች እና ካርትሬጆች,needs_native_review
+TR-01934,KW-000535,keyword,የሙዚቃ መሳሪያዎች,needs_native_review
+TR-01935,KW-000536,keyword,ዘመናዊ የሙዚቃ መሳሪያዎች (ጊታር፣ ኪቦርድ),needs_native_review
+TR-01936,KW-000537,keyword,ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያዎች (ክራር፣ ማሲንቆ),needs_native_review
+TR-01937,KW-000538,keyword,የቤት ውስጥ እና የውጪ መዝናኛ ጨዋታዎች,needs_native_review
+TR-01938,KW-000539,keyword,የህፃናት ጉዞ እና መጓጓዣ ዕቃዎች,needs_native_review
+TR-01939,KW-000540,keyword,የህፃናት ጋሪዎች,needs_native_review
+TR-01940,KW-000541,keyword,የህፃናት የመኪና ወንበሮች,needs_native_review
+TR-01941,KW-000542,keyword,የህፃናት ማዘያዎች እና የዳይፐር ቦርሳዎች,needs_native_review
+TR-01942,KW-000543,keyword,የህፃናት መኝታ ቤት ዕቃዎች,needs_native_review
+TR-01943,KW-000544,keyword,የህፃናት አልጋዎች እና የዳይፐር መቀየሪያ ጠረጴዛዎች,needs_native_review
+TR-01944,KW-000545,keyword,የህፃናት አልጋ ልብሶች እና የህፃናት መቆጣጠሪያዎች,needs_native_review
+TR-01945,KW-000546,keyword,የህፃናት መመገቢያ ዕቃዎች,needs_native_review
+TR-01946,KW-000547,keyword,የህፃናት ጡጦዎች እና የመጠጫ ኩባያዎች,needs_native_review
+TR-01947,KW-000548,keyword,የህፃናት መመገቢያ ወንበሮች እና የጡጦ ማሞቂያ/ማምከኛዎች,needs_native_review
+TR-01948,KW-000549,keyword,የህፃናት እና የእርግዝና ልብሶች,needs_native_review
+TR-01949,KW-000550,keyword,የህፃናት ልብሶች (0–24 ወር),needs_native_review
+TR-01950,KW-000551,keyword,የእርግዝና እና የጡት ማጥቢያ ልብሶች,needs_native_review
+TR-01951,KW-000552,keyword,የህፃናት መታጠቢያ ገንዳዎች እና ድጋፎች,needs_native_review
+TR-01952,KW-000553,keyword,የህፃናት የቤት ውስጥ ደህንነት መሳሪያዎች,needs_native_review
+TR-01953,KW-000554,keyword,የታተሙ መጽሐፍት,needs_native_review
+TR-01954,KW-000555,keyword,የትምህርት መማሪያ መጽሐፍት,needs_native_review
+TR-01955,KW-000556,keyword,ልብ ወለዶች እና አጠቃላይ መጽሐፍት,needs_native_review
+TR-01956,KW-000557,keyword,ደብተሮች፣ ወረቀት እና ማስታወሻዎች,needs_native_review
+TR-01957,KW-000558,keyword,የጽሕፈት መሣሪያዎች,needs_native_review
+TR-01958,KW-000559,keyword,ፋይሎች እና የሰነድ ማደራጃዎች,needs_native_review
+TR-01959,KW-000560,keyword,የቢሮ እና የትምህርት ቤት ቁሳቁሶች,needs_native_review
+TR-01960,KW-000561,keyword,የኤሌክትሪክ የፀጉር ማስዋቢያ መሳሪያዎች,needs_native_review
+TR-01961,KW-000562,keyword,የፀጉር ማድረቂያዎች,needs_native_review
+TR-01962,KW-000563,keyword,የፀጉር ማስተካከያ እና መጠምዘዣ መሳሪያዎች,needs_native_review
+TR-01963,KW-000564,keyword,የፀጉር እና የፂም መቁረጫ እና መላጫ መሳሪያዎች,needs_native_review
+TR-01964,KW-000565,keyword,የኤሌክትሪክ ቶንዶስ እና መላጫዎች,needs_native_review
+TR-01965,KW-000566,keyword,የእጅ መላጫዎች፣ ምላጮች እና ኤፒሌተሮች,needs_native_review
+TR-01966,KW-000567,keyword,የፀጉር፣ የጥፍር እና የእጅ እንክብካቤ መሳሪያዎች,needs_native_review
+TR-01967,KW-000568,keyword,የአፍ እንክብካቤ መሳሪያዎች,needs_native_review
+TR-01968,KW-000569,keyword,የመታጠቢያ፣ የእጅ ማሳጅ እና የግል ሚዛን መሳሪያዎች,needs_native_review
+TR-01969,KW-000570,keyword,የስጦታ መጠቅለያ እና ማሸጊያ,needs_native_review
+TR-01970,KW-000571,keyword,የመልካም ምኞት ካርዶች እና የጥሪ ወረቀቶች,needs_native_review
+TR-01971,KW-000572,keyword,የድግስ እና የበዓል ዕቃዎች,needs_native_review
+TR-01972,KW-000573,keyword,ፊኛዎች እና የድግስ ማስጌጫዎች,needs_native_review
+TR-01973,KW-000574,keyword,የድግስ ጠረጴዛ ዕቃዎች እና የሰርግ ማስጌጫዎች,needs_native_review
+TR-01974,KW-000575,keyword,የስጦታ ስብስቦች፣ ቅርሶች እና ሽልማቶች,needs_native_review
+TR-01975,KW-000576,keyword,የተዘጋጁ የስጦታ ስብስቦች,needs_native_review
+TR-01976,KW-000577,keyword,ባህላዊ ቅርሶች፣ የመታሰቢያ ዕቃዎች እና ዋንጫዎች,needs_native_review
+TR-01977,KW-000578,keyword,የሚታጠፍ ስማርት ስልክ,needs_native_review
+TR-01978,KW-000579,keyword,ባለቁልፍ መሰረታዊ ስልክ,needs_native_review
+TR-01979,KW-000580,keyword,ታብሌት,needs_native_review
+TR-01980,KW-000581,keyword,የኤሌክትሮኒክስ መጽሐፍ አንባቢ,needs_native_review
+TR-01981,KW-000582,keyword,የግድግዳ ቻርጀር,needs_native_review
+TR-01982,KW-000583,keyword,የመኪና ስልክ ቻርጀር,needs_native_review
+TR-01983,KW-000584,keyword,ሽቦ አልባ ቻርጀር,needs_native_review
+TR-01984,KW-000585,keyword,የቻርጅ እና ዳታ ኬብል,needs_native_review
+TR-01985,KW-000586,keyword,የስልክ ኬስ,needs_native_review
+TR-01986,KW-000587,keyword,የታብሌት ኬስ እና ሽፋን,needs_native_review
+TR-01987,KW-000588,keyword,የስክሪን መከላከያ,needs_native_review
+TR-01988,KW-000589,keyword,የስልክ ካሜራ ሌንስ መከላከያ,needs_native_review
+TR-01989,KW-000590,keyword,የስልክ እና የታብሌት መያዣ,needs_native_review
+TR-01990,KW-000591,keyword,ስታይለስ እስክሪብቶ,needs_native_review
+TR-01991,KW-000592,keyword,የስልክ ጂምባል እና ሴልፊ ስቲክ,needs_native_review
+TR-01992,KW-000593,keyword,የስልክ OTG እና ፖርት አስማሚ,needs_native_review
+TR-01993,KW-000594,keyword,የስልክ እና የታብሌት መለዋወጫ ስክሪን,needs_native_review
+TR-01994,KW-000595,keyword,የተረጋገጠ የስልክ መለዋወጫ ባትሪ,needs_native_review
+TR-01995,KW-000596,keyword,የስልክ ፍሌክስ ኬብል እና የቻርጅ ፖርት ክፍል,needs_native_review
+TR-01996,KW-000597,keyword,መደበኛ ወይም የቢዝነስ ላፕቶፕ,needs_native_review
+TR-01997,KW-000598,keyword,የጌሚንግ ላፕቶፕ ወይም ሞባይል ዎርክስቴሽን,needs_native_review
+TR-01998,KW-000599,keyword,ዴስክቶፕ ታወር ኮምፒውተር,needs_native_review
+TR-01999,KW-000600,keyword,ኦል-ኢን-ዋን ዴስክቶፕ ኮምፒውተር,needs_native_review
+TR-02000,KW-000601,keyword,ሚኒ ፒሲ ወይም ቲን ክላይንት,needs_native_review
+TR-02001,KW-000602,keyword,ሰርቨር ወይም ዴስክቶፕ ዎርክስቴሽን,needs_native_review
+TR-02002,KW-000603,keyword,የኮምፒውተር ሞኒተር,needs_native_review
+TR-02003,KW-000604,keyword,የኮምፒውተር ፕሮሰሰር (CPU),needs_native_review
+TR-02004,KW-000605,keyword,ግራፊክስ ካርድ (GPU),needs_native_review
+TR-02005,KW-000606,keyword,ራም ሜሞሪ ሞጁል (RAM),needs_native_review
+TR-02006,KW-000607,keyword,የኮምፒውተር ፓወር ሰፕላይ (PSU),needs_native_review
+TR-02007,KW-000608,keyword,የኮምፒውተር ኬዝ ወይም የአየር ማቀዝቀዣ,needs_native_review
+TR-02008,KW-000609,keyword,የውስጥ ማከማቻ ድራይቭ (SSD / HDD),needs_native_review
+TR-02009,KW-000610,keyword,የውጭ ሃርድ ድራይቭ ወይም ፍላሽ ዲስክ,needs_native_review
+TR-02010,KW-000611,keyword,ዋይፋይ ራውተር፣ ሜሽ ሲስተም ወይም 4G/5G ሞደም,needs_native_review
+TR-02011,KW-000612,keyword,ኔትወርክ ስዊች ወይም ዋየርለስ አክሰስ ፖይንት,needs_native_review
+TR-02012,KW-000613,keyword,ፕሪንተር (ሌዘር፣ ኢንክጄት ወይም ቴርማል),needs_native_review
+TR-02013,KW-000614,keyword,ዶክመንት ስካነር,needs_native_review
+TR-02014,KW-000615,keyword,ኪቦርድ፣ ማውስ፣ ዶኪንግ ስቴሽን ወይም የላፕቶፕ ቻርጀር,needs_native_review
+TR-02015,KW-000616,keyword,ቴሌቪዥን,needs_native_review
+TR-02016,KW-000617,keyword,አንድሮይድ ቲቪ ቦክስ / ስትሪሚንግ መሳሪያ,needs_native_review
+TR-02017,KW-000618,keyword,ዲጂታል ሳተላይት ሪሲቨር / ዲኮደር,needs_native_review
+TR-02018,KW-000619,keyword,የቴሌቪዥን ግድግዳ መስቀያ (VESA),needs_native_review
+TR-02019,KW-000620,keyword,የቴሌቪዥን ሪሞት ኮንትሮል,needs_native_review
+TR-02020,KW-000621,keyword,ፕሮጀክተር,needs_native_review
+TR-02021,KW-000622,keyword,የፕሮጀክተር ስክሪን,needs_native_review
+TR-02022,KW-000623,keyword,ሄድፎን,needs_native_review
+TR-02023,KW-000624,keyword,ኢርባድስ / የጆሮ ማዳመጫ,needs_native_review
+TR-02024,KW-000625,keyword,ተንቀሳቃሽ ብሉቱዝ ስፒከር,needs_native_review
+TR-02025,KW-000626,keyword,ሳውንድባር / የቤት ቲያትር ሲስተም,needs_native_review
+TR-02026,KW-000627,keyword,አምፕሊፋየር / የPA ስፒከር,needs_native_review
+TR-02027,KW-000628,keyword,ማይክሮፎን,needs_native_review
+TR-02028,KW-000629,keyword,የድምጽ ኢንተርፌስ / ድምጽ መቅረጫ,needs_native_review
+TR-02029,KW-000630,keyword,ዲጂታል ካሜራ (ሚረርለስ/DSLR/አክሽን),needs_native_review
+TR-02030,KW-000631,keyword,የካሜራ ሌንስ / የሌንስ አዳፕተር,needs_native_review
+TR-02031,KW-000632,keyword,የፎቶ መብራት / ፍላሽ / ትራይፖድ / ጂምባል,needs_native_review
+TR-02032,KW-000633,keyword,NVR/DVR መቅረጫ ወይም ሙሉ የሲሲቲቪ ኪት,needs_native_review
+TR-02033,KW-000634,keyword,የቮልቴጅ ስታብላይዘር (AVR) / የኃይል ዲቫይደር,needs_native_review
+TR-02034,KW-000635,keyword,የድምጽ እና ቪዲዮ ገመድ / አዳፕተር,needs_native_review
+TR-02035,KW-000636,keyword,ዲፕ ፍሪዘር,needs_native_review
+TR-02036,KW-000637,keyword,የልብስ ማጠቢያ ማሽን,needs_native_review
+TR-02037,KW-000638,keyword,የልብስ ማድረቂያ ማሽን,needs_native_review
+TR-02038,KW-000639,keyword,ምድጃ እና ኦቨን,needs_native_review
+TR-02039,KW-000640,keyword,አብሮገነብ ስቶቭ (ሆብ),needs_native_review
+TR-02040,KW-000641,keyword,ተንቀሳቃሽ የኤሌክትሪክ ስቶቭ,needs_native_review
+TR-02041,KW-000642,keyword,ኤር ፍራየር / የጠረጴዛ ኦቨን,needs_native_review
+TR-02042,KW-000643,keyword,ብሌንደር / ጁሰር / የምግብ መፍጫ,needs_native_review
+TR-02043,KW-000644,keyword,የኤሌክትሪክ ቡና ማፍያ ማሽን,needs_native_review
+TR-02044,KW-000645,keyword,ኤር ኮንዲሽነር (ኤሲ),needs_native_review
+TR-02045,KW-000646,keyword,ፋን / የአየር ማቀዝቀዣ,needs_native_review
+TR-02046,KW-000647,keyword,የኤሌክትሪክ ክፍል ማሞቂያ,needs_native_review
+TR-02047,KW-000648,keyword,የኤሌክትሪክ ውሃ ማሞቂያ (ቦይለር),needs_native_review
+TR-02048,KW-000649,keyword,የልብስ ካውያ / የእንፋሎት መተኮሻ,needs_native_review
+TR-02049,KW-000650,keyword,የኤሌክትሪክ ውሃ ማከፋፈያ,needs_native_review
+TR-02050,KW-000651,keyword,ቲሸርት,needs_native_review
+TR-02051,KW-000652,keyword,ሸሚዝ,needs_native_review
+TR-02052,KW-000653,keyword,ፖሎ ቲሸርት,needs_native_review
+TR-02053,KW-000654,keyword,የሴቶች ብላውዝና ቶፕ,needs_native_review
+TR-02054,KW-000655,keyword,ጂንስ ሱሪ,needs_native_review
+TR-02055,KW-000656,keyword,የጨርቅ ሱሪ,needs_native_review
+TR-02056,KW-000657,keyword,ቁምጣ,needs_native_review
+TR-02057,KW-000658,keyword,ዘመናዊ ቀሚስ,needs_native_review
+TR-02058,KW-000659,keyword,ጉርድ,needs_native_review
+TR-02059,KW-000660,keyword,ሱፍና ብሌዘር,needs_native_review
+TR-02060,KW-000661,keyword,ጃኬትና ኮት,needs_native_review
+TR-02061,KW-000662,keyword,ሹራብና ሁዲ,needs_native_review
+TR-02062,KW-000663,keyword,የስፖርት ቱታና ማልያ,needs_native_review
+TR-02063,KW-000664,keyword,ሀበሻ ቀሚስ / ዙርያ / ሽፎን,needs_native_review
+TR-02064,KW-000665,keyword,የወንዶች የባህል ልብስና ካባ,needs_native_review
+TR-02065,KW-000666,keyword,ነጠላ እና ጋቢ,needs_native_review
+TR-02066,KW-000667,keyword,አባያና ካፍታን,needs_native_review
+TR-02067,KW-000668,keyword,የውስጥ ልብስ፣ ፒጃማና ካልሲ,needs_native_review
+TR-02068,KW-000669,keyword,የትምህርት ቤት ዩኒፎርምና የልጆች ስብስብ,needs_native_review
+TR-02069,KW-000670,keyword,ስኒከር ጫማ,needs_native_review
+TR-02070,KW-000671,keyword,መደበኛ የቆዳ ጫማ,needs_native_review
+TR-02071,KW-000672,keyword,ሎፈር ጫማ,needs_native_review
+TR-02072,KW-000673,keyword,ባለ ተረከዝ ጫማ,needs_native_review
+TR-02073,KW-000674,keyword,ጠፍጣፋ ጫማ,needs_native_review
+TR-02074,KW-000675,keyword,ቦት ጫማ,needs_native_review
+TR-02075,KW-000676,keyword,ሰንደል ጫማ,needs_native_review
+TR-02076,KW-000677,keyword,የቤት ስሊፐር እና ክሎግ,needs_native_review
+TR-02077,KW-000678,keyword,የሩጫ እና የስፖርት ጫማ,needs_native_review
+TR-02078,KW-000679,keyword,የሜዳ እና የኳስ ጫማ,needs_native_review
+TR-02079,KW-000680,keyword,የደህንነት ቦት ጫማ,needs_native_review
+TR-02080,KW-000681,keyword,ዝቅተኛ የደህንነት ጫማ,needs_native_review
+TR-02081,KW-000682,keyword,የልጆች የትምህርት ቤት ጫማ,needs_native_review
+TR-02082,KW-000683,keyword,የህፃናት የመጀመሪያ እርምጃ ጫማ,needs_native_review
+TR-02083,KW-000684,keyword,የጫማ ውስጥ ምቹ ሶል (ሕክምናዊ ያልሆነ),needs_native_review
+TR-02084,KW-000685,keyword,የጫማ ማሰሪያ፣ ቅርጽ መጠበቂያ እና የዝናብ መሸፈኛ,needs_native_review
+TR-02085,KW-000686,keyword,ጠንካራ የካቢን ጉዞ ሻንጣ,needs_native_review
+TR-02086,KW-000687,keyword,ጨርቅ የካቢን ጉዞ ሻንጣ,needs_native_review
+TR-02087,KW-000688,keyword,ጠንካራ ትልቅ የጉዞ ሻንጣ,needs_native_review
+TR-02088,KW-000689,keyword,ጨርቅ ትልቅ የጉዞ ሻንጣ,needs_native_review
+TR-02089,KW-000690,keyword,ባለብዙ ቁራጭ የጉዞ ሻንጣ ስብስብ,needs_native_review
+TR-02090,KW-000691,keyword,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳ,needs_native_review
+TR-02091,KW-000692,keyword,የጉዞ የጀርባ ቦርሳ,needs_native_review
+TR-02092,KW-000693,keyword,የዕለት ተዕለት እና የትምህርት ቤት የጀርባ ቦርሳ,needs_native_review
+TR-02093,KW-000694,keyword,የእጅ እና የትከሻ ቦርሳ,needs_native_review
+TR-02094,KW-000695,keyword,ቶት እና የገበያ ቦርሳ,needs_native_review
+TR-02095,KW-000696,keyword,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳ,needs_native_review
+TR-02096,KW-000697,keyword,የቢሮ እና የላፕቶፕ መያዣ ቦርሳ,needs_native_review
+TR-02097,KW-000698,keyword,የጉዞ እና የጂም ዳፍል ቦርሳ,needs_native_review
+TR-02098,KW-000699,keyword,የጉዞ ማደራጃ ኪዩቦች,needs_native_review
+TR-02099,KW-000700,keyword,ባዶ የጉዞ ኪስ፣ የሱፍ ቦርሳ እና የፓስፖርት መያዣ,needs_native_review
+TR-02100,KW-000701,keyword,የሻንጣ መቆለፊያ፣ መለያ ታግ፣ ቀበቶ እና ሽፋን,needs_native_review
+TR-02101,KW-000702,keyword,አናሎግ ኳርትዝ የእጅ ሰዓት,needs_native_review
+TR-02102,KW-000703,keyword,ሜካኒካል ወይም አውቶማቲክ የእጅ ሰዓት,needs_native_review
+TR-02103,KW-000704,keyword,ዲጂታል ወይም ድብልቅ የስፖርት ሰዓት,needs_native_review
+TR-02104,KW-000705,keyword,ክሮኖግራፍ የእጅ ሰዓት,needs_native_review
+TR-02105,KW-000706,keyword,ተለዋጭ የሰዓት ማሰሪያ,needs_native_review
+TR-02106,KW-000707,keyword,የሰዓት ሳጥን ወይም ማዞሪያ,needs_native_review
+TR-02107,KW-000708,keyword,ቀለበት,needs_native_review
+TR-02108,KW-000709,keyword,የአንገት ሐብል ወይም ሰንሰለት,needs_native_review
+TR-02109,KW-000710,keyword,ማንጠልጠያ እና መስቀል,needs_native_review
+TR-02110,KW-000711,keyword,አምባር,needs_native_review
+TR-02111,KW-000712,keyword,የጆሮ ጌጥ,needs_native_review
+TR-02112,KW-000713,keyword,የእግር ጌጥ,needs_native_review
+TR-02113,KW-000714,keyword,ሙሉ የጌጣጌጥ ስብስብ,needs_native_review
+TR-02114,KW-000715,keyword,የጌጣጌጥ ብሮች,needs_native_review
+TR-02115,KW-000716,keyword,የጌጣጌጥ ሳጥን እና ማደራጃ,needs_native_review
+TR-02116,KW-000717,keyword,የፀሐይ መነጽር,needs_native_review
+TR-02117,KW-000718,keyword,የሕክምና ያልሆነ የመነጽር ክፈፍ,needs_native_review
+TR-02118,KW-000719,keyword,ሰማያዊ ብርሃን መከላከያ መነጽር (ያለ ሕክምና ኃይል),needs_native_review
+TR-02119,KW-000720,keyword,ቀበቶ (ቆዳ / ጨርቅ / አውቶማቲክ),needs_native_review
+TR-02120,KW-000721,keyword,የሱሪ ማንጠልጠያ እና የቀበቶ ዘለበት,needs_native_review
+TR-02121,KW-000722,keyword,የካርድ መያዣ እና የገንዘብ ክሊፕ,needs_native_review
+TR-02122,KW-000723,keyword,ሻርፕ ወይም ሻል,needs_native_review
+TR-02123,KW-000724,keyword,ክራባት፣ ቦውታይ ወይም የኪስ መሐረብ,needs_native_review
+TR-02124,KW-000725,keyword,ኮፍያ / ካፕ,needs_native_review
+TR-02125,KW-000726,keyword,የተሸመነ ኮፍያ (ቢኒ / ኩፊ),needs_native_review
+TR-02126,KW-000727,keyword,የፋሽን ወይም የብርድ ጓንት,needs_native_review
+TR-02127,KW-000728,keyword,የግል ጃንጥላ (የዝናብ / የፀሐይ),needs_native_review
+TR-02128,KW-000729,keyword,የኤሌክትሪክ ያልሆነ የፀጉር መያዣ,needs_native_review
+TR-02129,KW-000730,keyword,ካፍሊንክ እና የክራባት ክሊፕ,needs_native_review
+TR-02130,KW-000731,keyword,የቁልፍ ሰንሰለት,needs_native_review
+TR-02131,KW-000732,keyword,ሶፋ እና የሶፋ ስብስብ,needs_native_review
+TR-02132,KW-000733,keyword,የሳሎን ነጠላ ወንበር,needs_native_review
+TR-02133,KW-000734,keyword,የቡና / የሳሎን ጠረጴዛ,needs_native_review
+TR-02134,KW-000735,keyword,የቲቪ ማስቀመጫ,needs_native_review
+TR-02135,KW-000736,keyword,የመጽሐፍ መደርደሪያ,needs_native_review
+TR-02136,KW-000737,keyword,አልጋ,needs_native_review
+TR-02137,KW-000738,keyword,ፍራሽ,needs_native_review
+TR-02138,KW-000739,keyword,ቁምሳጥን,needs_native_review
+TR-02139,KW-000740,keyword,ኮሞዲኖ / የአልጋ ጎን ጠረጴዛ,needs_native_review
+TR-02140,KW-000741,keyword,የመሳቢያ ሳጥን እና መዋቢያ ጠረጴዛ,needs_native_review
+TR-02141,KW-000742,keyword,የምግብ ጠረጴዛ,needs_native_review
+TR-02142,KW-000743,keyword,የምግብ እና የባር ወንበር,needs_native_review
+TR-02143,KW-000744,keyword,የቢሮ እና የጥናት ጠረጴዛ,needs_native_review
+TR-02144,KW-000745,keyword,የቢሮ ወንበር,needs_native_review
+TR-02145,KW-000746,keyword,የቢሮ ፋይል ካቢኔት,needs_native_review
+TR-02146,KW-000747,keyword,የውጪ እና የበረንዳ ጠረጴዛ እና ወንበር,needs_native_review
+TR-02147,KW-000748,keyword,የጫማ ካቢኔት እና የመግቢያ ወንበር,needs_native_review
+TR-02148,KW-000749,keyword,የማከማቻ ካቢኔት እና ቡፌ,needs_native_review
+TR-02149,KW-000750,keyword,ኮንፈርተር / የአልጋ ልብስ ስብስብ,needs_native_review
+TR-02150,KW-000751,keyword,አንሶላ / የአንሶላ ስብስብ,needs_native_review
+TR-02151,KW-000752,keyword,የኮንፈርት መክተቻ እና የትራስ ልብስ,needs_native_review
+TR-02152,KW-000753,keyword,የፍራሽ መከላከያ,needs_native_review
+TR-02153,KW-000754,keyword,ብርድ ልብስ,needs_native_review
+TR-02154,KW-000755,keyword,ጋቢ / ቡሉኮ (የቤት መሸፈኛ),needs_native_review
+TR-02155,KW-000756,keyword,የጌጥ ትራስ እና የሶፋ ትራስ ሽፋን,needs_native_review
+TR-02156,KW-000757,keyword,የመስኮት መጋረጃ,needs_native_review
+TR-02157,KW-000758,keyword,የሻወር ቤት መጋረጃ,needs_native_review
+TR-02158,KW-000759,keyword,የክፍል ምንጣፍ,needs_native_review
+TR-02159,KW-000760,keyword,የመታጠቢያ ቤት እና የበር ምንጣፍ,needs_native_review
+TR-02160,KW-000761,keyword,የመታጠቢያ እና የእጅ ፎጣ,needs_native_review
+TR-02161,KW-000762,keyword,የመታጠቢያ ጋውን (ባዝሮብ),needs_native_review
+TR-02162,KW-000763,keyword,የጠረጴዛ ልብስ እና ማስጌጫ,needs_native_review
+TR-02163,KW-000764,keyword,የኩሽና ፎጣ፣ አፕሮን እና የምድጃ ጓንት,needs_native_review
+TR-02164,KW-000765,keyword,ድስት ወይም የድስት ሴት,needs_native_review
+TR-02165,KW-000766,keyword,መጥበሻ (Frying Pan / Wok),needs_native_review
+TR-02166,KW-000767,keyword,ማኑዋል ፕሬዠር ኩከር,needs_native_review
+TR-02167,KW-000768,keyword,የመጋገሪያ ትሪ ወይም ፎርም,needs_native_review
+TR-02168,KW-000769,keyword,የሸክላ ጀበና,needs_native_review
+TR-02169,KW-000770,keyword,ማኑዋል ምጣድ ወይም የሸክላ ድስት,needs_native_review
+TR-02170,KW-000771,keyword,የኩሽና ቢላ ወይም የቢላ ሴት,needs_native_review
+TR-02171,KW-000772,keyword,የምግብ ማዘጋጃ ዕቃዎች (መፈቅፈቂያ፣ ጭልፋ፣ መምቻ),needs_native_review
+TR-02172,KW-000773,keyword,የምግብ ማስቀመጫ፣ የቅመም ዕቃ ወይም የእህል ማከማቻ,needs_native_review
+TR-02173,KW-000774,keyword,ቴርሞስ (Flask) ወይም የውሃ ጠርሙስ,needs_native_review
+TR-02174,KW-000775,keyword,የምሳ ዕቃ (Lunch Box),needs_native_review
+TR-02175,KW-000776,keyword,የመመገቢያ ሳህኖች እና ጎድጓዳ ሳህኖች,needs_native_review
+TR-02176,KW-000777,keyword,ብርጭቆዎች፣ ኩባያዎች፣ ትሪዎች እና ማንኪያ ሹካ,needs_native_review
+TR-02177,KW-000778,keyword,ረከቦት እና የቡና ሲኒ ሴት,needs_native_review
+TR-02178,KW-000779,keyword,የሳህን ማድረቂያ ራክ ወይም የኩሽና ማደራጃ,needs_native_review
+TR-02179,KW-000780,keyword,መጥረጊያ፣ አቧራ ማንሻ እና ማስቀመጫ,needs_native_review
+TR-02180,KW-000781,keyword,መወልወያ (Spin/Twist Mop) እና ባልዲ,needs_native_review
+TR-02181,KW-000782,keyword,የአበባ ማስቀመጫ፣ የግድግዳ ሰዓት፣ ፍሬም ወይም መስተዋት,needs_native_review
+TR-02182,KW-000783,keyword,ስክሩድራይቨር፣ መዶሻ እና ፕላየር,needs_native_review
+TR-02183,KW-000784,keyword,የእጅ መጋዝ ወይም መቁረጫ,needs_native_review
+TR-02184,KW-000785,keyword,የመሳሪያ ሳጥን / ቱልቦክስ,needs_native_review
+TR-02185,KW-000786,keyword,ድሪል / ሃመር ድሪል (ባለገመድ ወይም ቻርጄብል),needs_native_review
+TR-02186,KW-000787,keyword,የኤሌክትሪክ መጋዝ (ሰርኩላር / ጂግሶው),needs_native_review
+TR-02187,KW-000788,keyword,ሳንደር ወይም የኤሌክትሪክ ሙቀት ማውጫ (Heat Gun),needs_native_review
+TR-02188,KW-000789,keyword,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና የመሳሪያ ባትሪ ፓክ,needs_native_review
+TR-02189,KW-000790,keyword,የመለኪያ ሜትር / ሌዘር ሌቭል,needs_native_review
+TR-02190,KW-000791,keyword,ዲጂታል መልቲሜትር / የቮልቴጅ ቴስተር,needs_native_review
+TR-02191,KW-000792,keyword,ቁልፍ / የበር ቁልፍ / ማጠፊያ,needs_native_review
+TR-02192,KW-000793,keyword,ብሎኖች፣ ሚስማሮች እና የግድግዳ ማሰሪያዎች,needs_native_review
+TR-02193,KW-000794,keyword,የአሉሚኒየም ወይም ፋይበርግላስ መሰላል,needs_native_review
+TR-02194,KW-000795,keyword,የዎርክሾፕ ጠረጴዛ / ቫይስ / የእጅ ትሮሊ,needs_native_review
+TR-02195,KW-000796,keyword,የደህንነት ሄልሜት / መነጽር / የብየዳ መከላከያ,needs_native_review
+TR-02196,KW-000797,keyword,የደህንነት ጓንት እና አንጸባራቂ ቬስት,needs_native_review
+TR-02197,KW-000798,keyword,የአትክልት ስራ መሳሪያ (የእጅ / የኤሌክትሪክ),needs_native_review
+TR-02198,KW-000799,keyword,የፍሬን ፓድ እና ዲስክ,needs_native_review
+TR-02199,KW-000800,keyword,ደረቅ የመኪና ፊልተር,needs_native_review
+TR-02200,KW-000801,keyword,ስፓርክ ፕላግ / ኢግኒሽን ኮይል,needs_native_review
+TR-02201,KW-000802,keyword,የሞተር ቤልት (Serpentine/Timing),needs_native_review
+TR-02202,KW-000803,keyword,የመኪና መብራት / አምፖል,needs_native_review
+TR-02203,KW-000804,keyword,የመስታወት መጥረጊያ (Wiper Blade),needs_native_review
+TR-02204,KW-000805,keyword,የመኪና ጎን መስታወት / የአካል ክፍል,needs_native_review
+TR-02205,KW-000806,keyword,የሞተር፣ ራድአተር እና ክላች መለዋወጫ,needs_native_review
+TR-02206,KW-000807,keyword,የመኪና ጎማ,needs_native_review
+TR-02207,KW-000808,keyword,የመኪና ሪም,needs_native_review
+TR-02208,KW-000809,keyword,የመኪና ስቴሪዮ / አንድሮይድ ስክሪን,needs_native_review
+TR-02209,KW-000810,keyword,የመኪና ዳሽ ካም / የኋላ ካሜራ,needs_native_review
+TR-02210,KW-000811,keyword,OBD-II የመኪና መመርመሪያ,needs_native_review
+TR-02211,KW-000812,keyword,የመኪና ጎማ ንፋስ መሙያ,needs_native_review
+TR-02212,KW-000813,keyword,የመኪና ወንበር ልብስ እና የወለል ምንጣፍ,needs_native_review
+TR-02213,KW-000814,keyword,የመኪና ሽፋን / የፀሐይ መከላከያ / የጣሪያ መሸከሚያ,needs_native_review
+TR-02214,KW-000815,keyword,የሞተርሳይክል መለዋወጫ,needs_native_review
+TR-02215,KW-000816,keyword,ዳምቤል,needs_native_review
+TR-02216,KW-000817,keyword,ባርቤልና የክብደት ሳህኖች,needs_native_review
+TR-02217,KW-000818,keyword,ኬትልቤል,needs_native_review
+TR-02218,KW-000819,keyword,የአካል ብቃት ቤንች,needs_native_review
+TR-02219,KW-000820,keyword,ፑል-አፕ ባርና የመለጠጥ ላስቲክ,needs_native_review
+TR-02220,KW-000821,keyword,ትሬድሚል (የመሮጫ ማሽን),needs_native_review
+TR-02221,KW-000822,keyword,የቤት ውስጥ ብስክሌትና ኤሊፕቲካል,needs_native_review
+TR-02222,KW-000823,keyword,የዝላይ ገመድ,needs_native_review
+TR-02223,KW-000824,keyword,የዮጋ ምንጣፍና ብሎክ,needs_native_review
+TR-02224,KW-000825,keyword,የእግር ኳስ፣ የቅርጫት ኳስና የመረብ ኳስ,needs_native_review
+TR-02225,KW-000826,keyword,የስፖርት መረቦችና የኳስ ፓምፕ,needs_native_review
+TR-02226,KW-000827,keyword,የቴኒስና ባድሚንተን ራኬት,needs_native_review
+TR-02227,KW-000828,keyword,ብስክሌት,needs_native_review
+TR-02228,KW-000829,keyword,የብስክሌት ሄልሜት፣ ፓምፕና መብራት,needs_native_review
+TR-02229,KW-000830,keyword,የጉዞ ድንኳን,needs_native_review
+TR-02230,KW-000831,keyword,የመስክ መኝታ ከረጢትና ምንጣፍ,needs_native_review
+TR-02231,KW-000832,keyword,የእግር ጉዞ ዘንግና የስፖርት ውሃ ጠርሙስ,needs_native_review
+TR-02232,KW-000833,keyword,የግንባታ ብሎክ ስብስብ,needs_native_review
+TR-02233,KW-000834,keyword,አሻንጉሊት እና የአሻንጉሊት ቤት,needs_native_review
+TR-02234,KW-000835,keyword,የአክሽን ምስሎች,needs_native_review
+TR-02235,KW-000836,keyword,የታሸጉ አሻንጉሊቶች (ቴዲ ድብ),needs_native_review
+TR-02236,KW-000837,keyword,ትምህርታዊ እና STEM መጫወቻ,needs_native_review
+TR-02237,KW-000838,keyword,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,needs_native_review
+TR-02238,KW-000839,keyword,የመኪና እና ባቡር መጫወቻዎች,needs_native_review
+TR-02239,KW-000840,keyword,የልጆች የሚጋለብ መኪና፣ ትራይሲክል እና ስኩተር,needs_native_review
+TR-02240,KW-000841,keyword,የቦርድ ጨዋታ (ገበጣ፣ ቼዝ፣ ሞኖፖሊ),needs_native_review
+TR-02241,KW-000842,keyword,እንቆቅልሽ (ፓዝል) እና ሩቢክስ ኪዩብ,needs_native_review
+TR-02242,KW-000843,keyword,የካርታ ጨዋታዎች,needs_native_review
+TR-02243,KW-000844,keyword,የቪዲዮ ጌም ኮንሶል,needs_native_review
+TR-02244,KW-000845,keyword,የጌም መቆጣጠሪያ እና ቪአር ሄድሴት,needs_native_review
+TR-02245,KW-000846,keyword,አካላዊ የቪዲዮ ጌም ዲስክ / ካርትሬጅ,needs_native_review
+TR-02246,KW-000847,keyword,ዘመናዊ የሙዚቃ መሳሪያ,needs_native_review
+TR-02247,KW-000848,keyword,ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያ (ክራር / ማሲንቆ / በገና / ከበሮ / ዋሽንት),needs_native_review
+TR-02248,KW-000849,keyword,የልጆች ድንኳን እና ዳርት ቦርድ,needs_native_review
+TR-02249,KW-000850,keyword,የህፃናት ጋሪ,needs_native_review
+TR-02250,KW-000851,keyword,ሙሉ የህፃናት ጋሪ እና መኪና ወንበር ስብስብ,needs_native_review
+TR-02251,KW-000852,keyword,የህፃናት የመኪና ወንበር,needs_native_review
+TR-02252,KW-000853,keyword,የህፃናት ማዘያ,needs_native_review
+TR-02253,KW-000854,keyword,የህፃናት ዳይፐር እና የእናቶች ቦርሳ,needs_native_review
+TR-02254,KW-000855,keyword,የህፃናት አልጋ,needs_native_review
+TR-02255,KW-000856,keyword,ተጣጣፊ የህፃናት አልጋ እና ባሲኔት,needs_native_review
+TR-02256,KW-000857,keyword,የዳይፐር መቀየሪያ ጠረጴዛ እና ምንጣፍ,needs_native_review
+TR-02257,KW-000858,keyword,የህፃናት አልጋ ልብስ እና መጠቅለያ,needs_native_review
+TR-02258,KW-000859,keyword,የህፃናት መቆጣጠሪያ ካሜራ እና ድምፅ,needs_native_review
+TR-02259,KW-000860,keyword,BPA የሌለው የህፃናት ጡጦ እና ኩባያ,needs_native_review
+TR-02260,KW-000861,keyword,የህፃናት መመገቢያ ወንበር,needs_native_review
+TR-02261,KW-000862,keyword,የህፃናት ጡጦ ማሞቂያ እና ማምከኛ,needs_native_review
+TR-02262,KW-000863,keyword,የህፃናት ልብስ እና የአራስ ስብስብ (0–24 ወር),needs_native_review
+TR-02263,KW-000864,keyword,የእርግዝና እና የጡት ማጥቢያ ልብስ,needs_native_review
+TR-02264,KW-000865,keyword,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ እና መረብ,needs_native_review
+TR-02265,KW-000866,keyword,የህፃናት ደህንነት በር እና የአልጋ አጥር,needs_native_review
+TR-02266,KW-000867,keyword,የልብ ወለድ መጽሐፍ,needs_native_review
+TR-02267,KW-000868,keyword,ኢ-ልብ ወለድ እና የራስ ልማት መጽሐፍ,needs_native_review
+TR-02268,KW-000869,keyword,የትምህርት መማሪያ መጽሐፍ,needs_native_review
+TR-02269,KW-000870,keyword,ሃይማኖታዊ መጽሐፍ,needs_native_review
+TR-02270,KW-000871,keyword,የልጆች መጽሐፍ,needs_native_review
+TR-02271,KW-000872,keyword,መዝገበ ቃላት እና ማጣቀሻ መጽሐፍ,needs_native_review
+TR-02272,KW-000873,keyword,ደብተር እና ማስታወሻ ደብተር,needs_native_review
+TR-02273,KW-000874,keyword,ዳየሪ እና የጊዜ ሰሌዳ ማስታወሻ,needs_native_review
+TR-02274,KW-000875,keyword,የፎቶኮፒ እና የፕሪንተር ወረቀት,needs_native_review
+TR-02275,KW-000876,keyword,እስክሪብቶ (ቦልፖይንት / ጄል),needs_native_review
+TR-02276,KW-000877,keyword,እርሳስ እና የእንጨት ቀለም እርሳስ,needs_native_review
+TR-02277,KW-000878,keyword,ማርከር እና ሃይላይተር,needs_native_review
+TR-02278,KW-000879,keyword,ፋይል እና የሰነድ ማህደር,needs_native_review
+TR-02279,KW-000880,keyword,ስቴፕለር፣ መበሻ፣ መቀስ እና የወረቀት መቁረጫ,needs_native_review
+TR-02280,KW-000881,keyword,ካልኩሌተር እና የጂኦሜትሪ ስብስብ,needs_native_review
+TR-02281,KW-000882,keyword,ነጭ ሰሌዳ እና የእርሳስ መያዣ,needs_native_review
+TR-02282,KW-000883,keyword,የኤሌክትሪክ የፀጉር ማድረቂያ,needs_native_review
+TR-02283,KW-000884,keyword,የፀጉር ማስተካከያ (ፍላት አይረን),needs_native_review
+TR-02284,KW-000885,keyword,የፀጉር መጠምዘዣ ወይም ሙቅ ብሩሽ,needs_native_review
+TR-02285,KW-000886,keyword,የፀጉር መቁረጫ ማሽን (ቶንዶስ),needs_native_review
+TR-02286,KW-000887,keyword,የፂም እና የአፍንጫ ማስተካከያ (ትሪመር),needs_native_review
+TR-02287,KW-000888,keyword,የኤሌክትሪክ መላጫ (ሮታሪ / ፎይል),needs_native_review
+TR-02288,KW-000889,keyword,የእጅ መላጫ እና ተለዋጭ ምላጮች,needs_native_review
+TR-02289,KW-000890,keyword,የፀጉር ብሩሽ እና ማበጠሪያ,needs_native_review
+TR-02290,KW-000891,keyword,የጥፍር መቁረጫ እና የማኒኪዩር/ፔዲኪዩር መሳሪያ ስብስብ,needs_native_review
+TR-02291,KW-000892,keyword,መቆንጠጫ፣ የፀጉር መቀስ እና የመዋቢያ መስታወት,needs_native_review
+TR-02292,KW-000893,keyword,የኤሌክትሪክ የጥርስ ብሩሽ እና ተለዋጭ ራሶች,needs_native_review
+TR-02293,KW-000894,keyword,የእጅ የጥርስ ብሩሽ እና የምላስ ማጽጃ,needs_native_review
+TR-02294,KW-000895,keyword,የውሃ የጥርስ ማጽጃ (ዎተር ፍሎሰር),needs_native_review
+TR-02295,KW-000896,keyword,የእጅ ማሳጅ ሮለር እና የመታጠቢያ ስፖንጅ/ብሩሽ,needs_native_review
+TR-02296,KW-000897,keyword,የግል የክብደት ሚዛን (ዲጂታል / መደበኛ),needs_native_review
+TR-02297,KW-000898,keyword,የስጦታ ሳጥን እና ቅርጫት,needs_native_review
+TR-02298,KW-000899,keyword,የስጦታ ቦርሳ (ከረጢት),needs_native_review
+TR-02299,KW-000900,keyword,የስጦታ መጠቅለያ ወረቀት,needs_native_review
+TR-02300,KW-000901,keyword,የስጦታ ሪባን፣ ቦው እና መለያ ታግ,needs_native_review
+TR-02301,KW-000902,keyword,የመልካም ምኞት ካርድ,needs_native_review
+TR-02302,KW-000903,keyword,የሰርግ እና የድግስ ጥሪ ካርድ,needs_native_review
+TR-02303,KW-000904,keyword,የድግስ ፊኛዎች,needs_native_review
+TR-02304,KW-000905,keyword,የድግስ ባነሮች እና ማስጌጫዎች,needs_native_review
+TR-02305,KW-000906,keyword,የኬክ ማስጌጫ እና የልደት ሻማዎች,needs_native_review
+TR-02306,KW-000907,keyword,ለአንድ ጊዜ የሚውሉ የድግስ ሳህኖች እና ኩባያዎች,needs_native_review
+TR-02307,KW-000908,keyword,የሰርግ እና የድግስ ጠረጴዛ ማስጌጫ,needs_native_review
+TR-02308,KW-000909,keyword,የተዘጋጀ የስጦታ ቅርጫት / ስብስብ,needs_native_review
+TR-02309,KW-000910,keyword,የኢትዮጵያ ባህላዊ ቅርስ እና የእጅ ሥራ ስጦታ,needs_native_review
+TR-02310,KW-000911,keyword,ዋንጫ፣ የክብር ሽልማት እና ሜዳሊያ,needs_native_review
+TR-02311,KW-000912,keyword,የሰርግ እና የድግስ የእንግዳ ስጦታዎች,needs_native_review
+TR-02312,FLT-GEN-01,filter,ምድብ,needs_native_review
+TR-02313,FLT-GEN-02,filter,ብራንድ,needs_native_review
+TR-02314,FLT-GEN-03,filter,ዋጋ,needs_native_review
+TR-02315,FLT-GEN-04,filter,ደረጃ,needs_native_review
+TR-02316,FLT-GEN-05,filter,የምርት ሁኔታ,needs_native_review
+TR-02317,FLT-GEN-06,filter,አካባቢ,needs_native_review
+TR-02318,FLT-CAT-01-01,filter,የማከማቻ አቅም,needs_native_review
+TR-02319,FLT-CAT-01-02,filter,ራም,needs_native_review
+TR-02320,FLT-CAT-01-03,filter,ኦፕሬቲንግ ሲስተም,needs_native_review
+TR-02321,FLT-CAT-02-04,filter,ፕሮሰሰር,needs_native_review
+TR-02322,FLT-CAT-02-05,filter,ራም,needs_native_review
+TR-02323,FLT-CAT-02-06,filter,የማከማቻ አቅም,needs_native_review
+TR-02324,FLT-CAT-02-07,filter,ግራፊክስ ካርድ,needs_native_review
+TR-02325,FLT-CAT-03-08,filter,ዓይነት,needs_native_review
+TR-02326,FLT-CAT-03-09,filter,ጥራት,needs_native_review
+TR-02327,FLT-CAT-03-10,filter,መጠን,needs_native_review
+TR-02328,FLT-CAT-03-11,filter,ግንኙነት,needs_native_review
+TR-02329,FLT-CAT-04-12,filter,ዓይነት,needs_native_review
+TR-02330,FLT-CAT-04-13,filter,አቅም,needs_native_review
+TR-02331,FLT-CAT-04-14,filter,ኃይል,needs_native_review
+TR-02332,FLT-CAT-05-15,filter,ጾታ,needs_native_review
+TR-02333,FLT-CAT-05-16,filter,መጠን,needs_native_review
+TR-02334,FLT-CAT-05-17,filter,ቀለም,needs_native_review
+TR-02335,FLT-CAT-06-18,filter,ጾታ,needs_native_review
+TR-02336,FLT-CAT-06-19,filter,መጠን,needs_native_review
+TR-02337,FLT-CAT-06-20,filter,ቀለም,needs_native_review
+TR-02338,FLT-CAT-07-21,filter,ዓይነት,needs_native_review
+TR-02339,FLT-CAT-07-22,filter,መጠን,needs_native_review
+TR-02340,FLT-CAT-07-23,filter,ቀለም,needs_native_review
+TR-02341,FLT-CAT-08-24,filter,ዓይነት,needs_native_review
+TR-02342,FLT-CAT-08-25,filter,ጾታ,needs_native_review
+TR-02343,FLT-CAT-08-26,filter,ቁሳቁስ,needs_native_review
+TR-02344,FLT-CAT-09-27,filter,ዓይነት,needs_native_review
+TR-02345,FLT-CAT-09-28,filter,ቀለም,needs_native_review
+TR-02346,FLT-CAT-09-29,filter,ቁሳቁስ,needs_native_review
+TR-02347,FLT-CAT-10-30,filter,ቁሳቁስ,needs_native_review
+TR-02348,FLT-CAT-10-31,filter,ልኬቶች,needs_native_review
+TR-02349,FLT-CAT-10-32,filter,ቀለም,needs_native_review
+TR-02350,FLT-CAT-11-33,filter,መጠን,needs_native_review
+TR-02351,FLT-CAT-11-34,filter,ቀለም,needs_native_review
+TR-02352,FLT-CAT-11-35,filter,ቁሳቁስ,needs_native_review
+TR-02353,FLT-CAT-12-36,filter,ዓይነት,needs_native_review
+TR-02354,FLT-CAT-12-37,filter,ቁሳቁስ,needs_native_review
+TR-02355,FLT-CAT-12-38,filter,አቅም,needs_native_review
+TR-02356,FLT-CAT-13-39,filter,ዓይነት,needs_native_review
+TR-02357,FLT-CAT-13-40,filter,ኃይል,needs_native_review
+TR-02358,FLT-CAT-13-41,filter,አጠቃቀም,needs_native_review
+TR-02359,FLT-CAT-14-42,filter,የመኪና ብራንድ,needs_native_review
+TR-02360,FLT-CAT-14-43,filter,የመኪና ሞዴል,needs_native_review
+TR-02361,FLT-CAT-14-44,filter,የሞዴል ዓመት,needs_native_review
+TR-02362,FLT-CAT-15-45,filter,የስፖርት ዓይነት,needs_native_review
+TR-02363,FLT-CAT-15-46,filter,መጠን,needs_native_review
+TR-02364,FLT-CAT-15-47,filter,አጠቃቀም,needs_native_review
+TR-02365,FLT-CAT-16-48,filter,ዓይነት,needs_native_review
+TR-02366,FLT-CAT-16-49,filter,ተስማሚ ዕድሜ,needs_native_review
+TR-02367,FLT-CAT-17-50,filter,ዓይነት,needs_native_review
+TR-02368,FLT-CAT-17-51,filter,ዕድሜ,needs_native_review
+TR-02369,FLT-CAT-17-52,filter,መጠን,needs_native_review
+TR-02370,FLT-CAT-18-53,filter,ዘርፍ,needs_native_review
+TR-02371,FLT-CAT-18-54,filter,ቋንቋ,needs_native_review
+TR-02372,FLT-CAT-18-55,filter,ደራሲ,needs_native_review
+TR-02373,FLT-CAT-18-56,filter,መጠን በዓይነት,needs_native_review
+TR-02374,FLT-CAT-19-57,filter,ዓይነት,needs_native_review
+TR-02375,FLT-CAT-19-58,filter,አጠቃቀም,needs_native_review
+TR-02376,FLT-CAT-19-59,filter,የኃይል ምንጭ,needs_native_review
+TR-02377,FLT-CAT-20-60,filter,በዓል / አጋጣሚ,needs_native_review
+TR-02378,FLT-CAT-20-61,filter,ተቀባይ,needs_native_review
+TR-02379,FLT-CAT-20-62,filter,ዓይነት,needs_native_review
+TR-02380,CND-01,condition,አዲስ,needs_native_review
+TR-02381,CND-02,condition,ያገለገለ,needs_native_review
+TR-02382,CND-03_CANDIDATE,condition,የታደሰ (ለግምገማ),needs_native_review
+TR-02383,CTR-ET,country,ኢትዮጵያ,needs_native_review
+TR-02384,CTR-CN,country,ቻይና,needs_native_review
+TR-02385,CTR-US,country,አሜሪካ,needs_native_review
+TR-02386,CTR-KR,country,ደቡብ ኮሪያ,needs_native_review
+TR-02387,CTR-JP,country,ጃፓን,needs_native_review
+TR-02388,CTR-DE,country,ጀርመን,needs_native_review
+TR-02389,CTR-VN,country,ቬትናም,needs_native_review
+TR-02390,CTR-IN,country,ህንድ,needs_native_review
+TR-02391,CTR-TR,country,ቱርክ,needs_native_review
+TR-02392,CTR-AE,country,የተባበሩት አረብ ኤምሬትስ,needs_native_review
+TR-02393,SU-001,selling_unit,ፍሬ / ቁራጭ,needs_native_review
+TR-02394,SU-002,selling_unit,ጥንድ,needs_native_review
+TR-02395,SU-003,selling_unit,ስብስብ,needs_native_review
+TR-02396,SU-004,selling_unit,ፓኬት,needs_native_review
+TR-02397,SU-005,selling_unit,ሳጥን,needs_native_review

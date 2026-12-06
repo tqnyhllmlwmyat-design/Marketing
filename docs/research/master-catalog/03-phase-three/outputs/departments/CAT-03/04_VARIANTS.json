@@ -1,0 +1,143 @@
+{
+  "department_id": "CAT-03",
+  "variant_rules": {
+    "principles": [
+      "Only purchasable buyer-selectable options of the SAME master product model form variants; differences in chipset, sensor, panel technology, resolution tier, lens mount, or mains voltage architecture (110V-only vs 220V) MUST be separate Master Products.",
+      "Never generate invalid Cartesian products of color x size; only verified manufacturer SKU combinations are allowed.",
+      "Merchant-specific condition (New vs Used), price (ETB/USD), warranty, and stock live strictly on the Offer layer, never as Master Product variants."
+    ],
+    "by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-03-000001"
+        ],
+        "allowed_variant_axes": [
+          "screen_or_physical_size (32\", 43\", 50\", 55\", 65\", 75\", 85\", 100\")"
+        ],
+        "separate_master_triggers": [
+          "Different panel tech (LED vs QLED vs OLED)",
+          "Different resolution (FHD vs 4K vs 8K)",
+          "Different model year/series (e.g., LG C3 vs C4)"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000008",
+          "PT-03-000009",
+          "PT-03-000010"
+        ],
+        "allowed_variant_axes": [
+          "color"
+        ],
+        "separate_master_triggers": [
+          "Wired vs Wireless edition",
+          "ANC vs Non-ANC model"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000015"
+        ],
+        "allowed_variant_axes": [
+          "camera_kit_configuration (Body Only vs Kit Lens)",
+          "color"
+        ],
+        "separate_master_triggers": [
+          "Different lens mount",
+          "Different mark/generation (e.g., Sony A7 III vs A7 IV)"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000016"
+        ],
+        "allowed_variant_axes": [
+          "lens_mount (only when identical third-party lens model such as Sigma 24-70mm f/2.8 is manufactured in distinct mounts — must carry distinct MPN/GTIN per variant)"
+        ],
+        "separate_master_triggers": [
+          "Different focal length or aperture"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000019"
+        ],
+        "allowed_variant_axes": [
+          "cctv_channel_count (4ch, 8ch, 16ch)",
+          "included_camera_count"
+        ],
+        "separate_master_triggers": [
+          "Analog Turbo HD vs IP PoE architecture",
+          "Different resolution tier (2MP vs 4MP vs 8MP)"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000020"
+        ],
+        "allowed_variant_axes": [
+          "avr_capacity_va_and_outlets",
+          "cord_length"
+        ],
+        "separate_master_triggers": [
+          "Passive power strip vs Active AVR Stabilizer"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-03-000021"
+        ],
+        "allowed_variant_axes": [
+          "screen_or_physical_size (cable length: 1m, 2m, 3m, 5m, 10m, 20m)",
+          "color"
+        ],
+        "separate_master_triggers": [
+          "Different HDMI version (HDMI 2.0 vs HDMI 2.1 48Gbps)",
+          "Different connector pair"
+        ]
+      }
+    ]
+  },
+  "naming_rules": {
+    "global_rules": [
+      "Master Product titles MUST follow: [Brand] + [Model/Series] + [Key Differentiator/Spec] + [Product Type] + [Variant Axis if variant title].",
+      "Preserve manufacturer model numbers, MPNs, and technical codes verbatim in Latin characters across AR, AM, and EN (e.g., OLED55C46LA, WH-1000XM5, DS-2CD2143G2-I, EOS R50).",
+      "Prohibit prices (ETB/USD), merchant names, phone numbers, condition ('Used'/'Brand New'), and promotional fluff ('Original!', 'Urgent', 'Best Price') in Master Product names.",
+      "Handle RTL/LTR bidirectional isolation cleanly around model numbers, units (4K, 55\", 220V, 2.1ch), and ratios."
+    ],
+    "templates_and_examples": [
+      {
+        "product_type_id": "PT-03-000001",
+        "pattern_en": "{Brand} {Size}\" {Resolution} {Panel_Tech} {Smart_OS} Smart TV ({Model})",
+        "example_en": "LG 55\" 4K UHD OLED evo webOS Smart TV (OLED55C46LA)",
+        "example_ar": "تلفاز ذكي LG مقاس 55 بوصة بدقة 4K UHD بتقنية OLED evo نظام webOS (OLED55C46LA)",
+        "example_am": "LG 55 ኢንች 4K UHD OLED evo webOS ስማርት ቴሌቪዥን (OLED55C46LA)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000008",
+        "pattern_en": "{Brand} {Model} {Connectivity} {Noise_Cancellation} {Type} - {Color}",
+        "example_en": "Sony WH-1000XM5 Wireless Active Noise Cancelling Over-Ear Headphones - Black",
+        "example_ar": "سماعة رأس لاسلكية Sony WH-1000XM5 بعزل ضوضاء نشط ANC - أسود",
+        "example_am": "Sony WH-1000XM5 ገመድ አልባ ANC የጆሮ ማዳመጫ - ጥቁር",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000015",
+        "pattern_en": "{Brand} {Model} {Resolution} {Sensor} {Type} ({Kit_Configuration})",
+        "example_en": "Canon EOS R50 24.2MP APS-C Mirrorless Camera (With RF-S 18-45mm Lens)",
+        "example_ar": "كاميرا بدون مرآة Canon EOS R50 بدقة 24.2 ميجابكسل مستشعر APS-C (مع عدسة RF-S 18-45mm)",
+        "example_am": "Canon EOS R50 24.2MP APS-C ሚረርለስ ካሜራ (ከRF-S 18-45mm ሌንስ ጋር)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000018",
+        "pattern_en": "{Brand} {Model} {Resolution} {Connectivity} {Night_Vision} {Type}",
+        "example_en": "Hikvision DS-2CD2143G2-I 4MP PoE IP AcuSense Fixed Dome CCTV Camera",
+        "example_ar": "كاميرا مراقبة شبكية قبة ثابتة Hikvision DS-2CD2143G2-I بدقة 4 ميجابكسل PoE بتقنية AcuSense",
+        "example_am": "Hikvision DS-2CD2143G2-I 4MP PoE IP AcuSense የደህንነት ካሜራ",
+        "am_translation_status": "needs_native_review"
+      }
+    ]
+  }
+}

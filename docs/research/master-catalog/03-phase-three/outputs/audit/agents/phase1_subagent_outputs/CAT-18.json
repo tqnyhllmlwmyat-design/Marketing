@@ -1,0 +1,1193 @@
+{
+  "department_id": "CAT-18",
+  "sources": [
+    {
+      "source_id": "SRC-18-001",
+      "title": "Shopify Standard Product Taxonomy (2026-02 Release)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Level 2 taxonomy for Books, Book Accessories, Filing & Organization, General Office Supplies, Office Equipment, Office Instruments, Paper Handling, and Presentation Supplies.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-002",
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google Merchant Center",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "version": "en-US official feed",
+      "scope": "Canonical IDs: Media > Books > Print Books (543543) vs excluded Audiobooks (543541) and E-books (543542); Office Supplies > Book Accessories (6174), Filing & Organization (923), Binding Supplies (4312).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-003",
+      "title": "ISO 2108:2005 — Information and Documentation — International Standard Book Number (ISBN)",
+      "publisher": "ISO (preview via iTeh Standards)",
+      "url": "https://cdn.standards.iteh.ai/samples/36563/9165030b96a143a49da0502ab462a292/ISO-2108-2005.pdf",
+      "access_date": "2026-12-01",
+      "scope": "13-digit ISBN standard effective Jan 1, 2007 (prefix 978/979, registration group, registrant, publication, check digit), legacy ISBN-10 (Annex F), and mandatory separate ISBN per product form/binding/edition.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-004",
+      "title": "ISO 216 International Standard Paper Sizes Reference",
+      "publisher": "Wikipedia (citing ISO 216 / ISO 217 / ISO 269)",
+      "url": "https://en.wikipedia.org/wiki/International_standard_paper_sizes",
+      "access_date": "2026-12-01",
+      "scope": "Metric paper dimensions: A3 (297 x 420 mm), A4 (210 x 297 mm), A5 (148 x 210 mm), A6 (105 x 148 mm), B5 (176 x 250 mm).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-005",
+      "title": "FDRE Ministry of Education Grade 11 Physics Student Textbook (ISBN 978-99944-2-020-9) & Grade 6 Teacher's Guide (ISBN 978-99944-2-240-1)",
+      "publisher": "Federal Democratic Republic of Ethiopia, Ministry of Education",
+      "url": "https://chilot.files.wordpress.com/2023/02/c1d09-grade-11-physics-textbook.pdf",
+      "secondary_urls": [
+        "https://camaraethiopia.org.et/OromiaPrimary/CEE_MoE_Plasma/content/English/Primary/EnglishTGG6.pdf",
+        "https://www.researchgate.net/publication/343510352_Proceedings_of_the_International_Conference_on_Creating_and_Enabling_Future_through_Science_Technology_and_Innovation_Dynamics_and_Challenges_for_Development_Endeavors"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "Real verified Ethiopian ISBN-13 examples using Ethiopia's 978-99944 registration group, Ethiopian Calendar (E.C.) edition dating, and MoE/university textbook metadata.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-006",
+      "title": "Jiji Ethiopia — Education Textbooks in Addis Ababa (EN & AM)",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/36-education-textbooks",
+      "secondary_urls": [
+        "https://jiji.com.et/am/36-education-textbooks"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "53 active listings: Ethiopian school textbooks (Grades 1-8, 9-12) and university STEM/medical textbooks (Stewart Calculus, Guyton & Hall, Robbins Pathology, Cengel Heat Transfer); live Amharic label 'የትምህርት መማሪያ መጽሐፍት'.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-007",
+      "title": "Jiji Ethiopia — Novels & Books in Addis Ababa (EN & AM)",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/36-novels",
+      "secondary_urls": [
+        "https://jiji.com.et/am/36-novels"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "137 listings: novels, children's series (Diary of a Wimpy Kid), and business/self-development titles (Principles by Ray Dalio, The Obstacle Is the Way); live Amharic label 'ልብ ወለዶች'.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-008",
+      "title": "Jiji Ethiopia — Stationery & Office Equipment in Ethiopia",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/stationery",
+      "access_date": "2026-12-01",
+      "scope": "733 listings: Copy & Printer Paper (104), Whiteboards (67), A4 Paper (40), Diaries (40), Calculators (31), Paper Cutters (25), Pens (25), Binding Machines (25), Notepads (22), Binders (20), Staplers (17), Scientific Calculators (12), File Folders (11), Markers (10), Pencils (7), Sinerline exercise books, Craft Paper ('ካኪ ወረቀት 140gsm'), Scissors ('መቀስ'), plus excluded Adhesives/Glue (19) and misfiled biometric/label-printer electronics.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-009",
+      "title": "Casio ClassWiz fx-991EX & fx-991CW Scientific Calculator Specifications",
+      "publisher": "Casio Computer Co., Ltd.",
+      "url": "https://www.casio.com/intl/scientific-calculators/product.FX-991EX/",
+      "secondary_urls": [
+        "https://www.casio.com/intl/scientific-calculators/product.FX-991CW/"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "Non-programmable, non-graphing exam-compliant scientific calculator specs: 552 functions, 10+2 digits, Natural Textbook Display, Solar & Battery power, hard case, 162 x 77 x 10.7 mm (fx-991CW).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-18-010",
+      "title": "BIC Cristal Medium Ballpoint Pen (1.0 mm) Specifications",
+      "publisher": "Findel International / Schoolbooks.ie",
+      "url": "https://www.findel-international.com/product/fe00004277",
+      "secondary_urls": [
+        "https://schoolbooks.ie/products/bic-cristal-original-ballpoint-pens-blue-pack-of-10"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "Standard writing instrument specs: 1.0 mm medium tip producing 0.32 mm line width, hexagonal barrel, ink color, and multi-pack selling units (Pack of 10 / Pack of 50).",
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-18-C0001",
+      "parent_id": "CAT-18",
+      "level": 2,
+      "labels": { "ar": "الكتب المطبوعة", "am": "የታተሙ መጽሐፍት", "en": "Printed Books" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Physical printed books across fiction, non-fiction, academic/textbooks, religious, children's, and reference works in Amharic, Afaan Oromo, Tigrigna, Arabic, English, and other languages.",
+      "include_scope": ["Paperback & hardcover fiction/non-fiction", "Ethiopian MoE & university textbooks", "Religious books", "Children's print books", "Dictionaries & reference books"],
+      "exclude_scope": ["E-books, PDFs, audiobooks (EX-11)", "Online courses & digital subscriptions (EX-12)"],
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "543543", "external_path": "Media > Books > Print Books", "match_type": "exact" },
+        { "external_system": "Shopify Product Taxonomy", "external_id": "Books", "external_path": "Media > Books", "match_type": "narrower" }
+      ],
+      "source_ids": ["SRC-18-001", "SRC-18-002", "SRC-18-005", "SRC-18-006", "SRC-18-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-S0001",
+      "parent_id": "CAT-18-C0001",
+      "level": 3,
+      "optional_l3": true,
+      "labels": { "ar": "الكتب الدراسية والأكاديمية", "am": "የትምህርት መማሪያ መጽሐፍት", "en": "Academic & School Textbooks" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Primary, secondary (Grades 1-12), university, medical, engineering, and exam-preparation printed textbooks.",
+      "source_ids": ["SRC-18-005", "SRC-18-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-S0002",
+      "parent_id": "CAT-18-C0001",
+      "level": 3,
+      "optional_l3": true,
+      "labels": { "ar": "الروايات والأدب والكتب العامة", "am": "ልብ ወለዶች እና አጠቃላይ መጽሐፍት", "en": "Fiction, Non-Fiction & General Books" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Trade fiction novels, biographies, business/self-development, history, religious texts, and children's storybooks.",
+      "source_ids": ["SRC-18-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-C0002",
+      "parent_id": "CAT-18",
+      "level": 2,
+      "labels": { "ar": "الدفاتر والورق والمذكرات", "am": "ደብተሮች፣ ወረቀት እና ማስታወሻዎች", "en": "Notebooks, Paper & Planners" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Blank, ruled, or gridded paper products including school exercise books, spiral/hardcover notebooks, diaries, planners, and ISO 216 copy/printer paper (A3/A4/A5).",
+      "external_mappings": [
+        { "external_system": "Shopify Product Taxonomy", "external_id": "Paper Handling", "external_path": "Office Supplies > Paper Handling", "match_type": "related" }
+      ],
+      "source_ids": ["SRC-18-001", "SRC-18-004", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-C0003",
+      "parent_id": "CAT-18",
+      "level": 2,
+      "labels": { "ar": "أدوات الكتابة والتحديد", "am": "የጽሕፈት መሣሪያዎች", "en": "Writing Instruments" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Dry and enclosed-ink writing tools: ballpoint/gel/rollerball pens, graphite/mechanical/colored pencils, dry-erase markers, permanent markers, and highlighters.",
+      "exclude_scope": ["Liquid art paints, acrylics, watercolors, thinners, and liquid correction fluid (EX-09)"],
+      "external_mappings": [
+        { "external_system": "Shopify Product Taxonomy", "external_id": "Office Instruments", "external_path": "Office Supplies > Office Instruments", "match_type": "narrower" }
+      ],
+      "source_ids": ["SRC-18-001", "SRC-18-008", "SRC-18-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-C0004",
+      "parent_id": "CAT-18",
+      "level": 2,
+      "labels": { "ar": "ملفات التنظيم والأرشفة", "am": "ፋይሎች እና የሰነድ ማደራጃዎች", "en": "Filing, Binders & Folders" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Ring binders, lever-arch files, clear-pocket folders, document racks, and mechanical binding covers/combs for organizing physical sheets.",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "923", "external_path": "Office Supplies > Filing & Organization", "match_type": "exact" },
+        { "external_system": "Shopify Product Taxonomy", "external_id": "Filing & Organization", "external_path": "Office Supplies > Filing & Organization", "match_type": "exact" }
+      ],
+      "source_ids": ["SRC-18-001", "SRC-18-002", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-18-C0005",
+      "parent_id": "CAT-18",
+      "level": 2,
+      "labels": { "ar": "مستلزمات المكتب والمدرسة", "am": "የቢሮ እና የትምህርት ቤት ቁሳቁሶች", "en": "School & Desk Stationery" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Physical desk and school essentials: staplers, hole punches, paper cutters, office scissors, geometry sets, calculators, whiteboards, and pencil cases.",
+      "include_scope": ["Staplers & staples", "Hole punches & paper cutters", "Office/student scissors", "Geometry sets & rulers", "Scientific & desktop calculators", "Whiteboards & notice boards", "Pencil cases & desk organizers"],
+      "exclude_scope": ["Liquid glues, adhesives, paste, correction fluid, paints (EX-09)", "Printers, scanners, biometric terminals (CAT-02/03)", "School backpacks (CAT-07)"],
+      "external_mappings": [
+        { "external_system": "Shopify Product Taxonomy", "external_id": "General Office Supplies", "external_path": "Office Supplies > General Office Supplies", "match_type": "exact" }
+      ],
+      "source_ids": ["SRC-18-001", "SRC-18-008", "SRC-18-009"],
+      "status": "PROPOSED"
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-18-000001",
+      "primary_category_id": "CAT-18-S0002",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "كتاب روائي وأدبي مطبوع", "am": "የልብ ወለድ መጽሐፍ", "en": "Fiction & Literature Print Book" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Printed novels, short story collections, poetry, and classic literature in physical paperback or hardcover format.",
+      "source_ids": ["SRC-18-002", "SRC-18-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000002",
+      "primary_category_id": "CAT-18-S0002",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "كتاب غير روائي وتطوير ذاتي", "am": "ኢ-ልብ ወለድ እና የራስ ልማት መጽሐፍ", "en": "Non-Fiction & Business Print Book" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Printed biography, history, economics, business, finance, and personal development books.",
+      "source_ids": ["SRC-18-002", "SRC-18-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000003",
+      "primary_category_id": "CAT-18-S0001",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "كتاب مدرسي أو جامعي", "am": "የትምህርት መማሪያ መጽሐፍ", "en": "Academic & School Textbook" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Curriculum textbooks, teacher guides, solution manuals, and university STEM/medical/business texts.",
+      "source_ids": ["SRC-18-005", "SRC-18-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000004",
+      "primary_category_id": "CAT-18-S0002",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "كتاب ديني مطبوع", "am": "ሃይማኖታዊ መጽሐፍ", "en": "Religious & Sacred Print Book" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Printed sacred scriptures, theological commentaries, and devotional books in Amharic, Ge'ez, Arabic, Afaan Oromo, Tigrigna, or English.",
+      "source_ids": ["SRC-18-002"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000005",
+      "primary_category_id": "CAT-18-S0002",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "كتاب أطفال مطبوع", "am": "የልጆች መጽሐፍ", "en": "Children's & Illustrated Print Book" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Printed picture books, early readers, youth series (e.g., Diary of a Wimpy Kid), and printed activity/coloring books.",
+      "source_ids": ["SRC-18-002", "SRC-18-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000006",
+      "primary_category_id": "CAT-18-S0001",
+      "parent_l2_id": "CAT-18-C0001",
+      "labels": { "ar": "قاموس أو مرجع مطبوع", "am": "መዝገበ ቃላት እና ማጣቀሻ መጽሐፍ", "en": "Dictionary & Reference Book" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Printed bilingual/monolingual dictionaries (e.g., Amharic-English, Arabic-English, Afaan Oromo-English), atlases, and encyclopedias.",
+      "source_ids": ["SRC-18-002", "SRC-18-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000007",
+      "primary_category_id": "CAT-18-C0002",
+      "parent_l2_id": "CAT-18-C0002",
+      "labels": { "ar": "دفتر مدرسي أو دفتر ملاحظات", "am": "ደብተር እና ማስታወሻ ደብተር", "en": "Exercise Book & Notebook" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Ruled, squared/graph, or blank school exercise books (e.g., Sinerline PP) and spiral/stitched notebooks.",
+      "source_ids": ["SRC-18-004", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000008",
+      "primary_category_id": "CAT-18-C0002",
+      "parent_l2_id": "CAT-18-C0002",
+      "labels": { "ar": "مذكرة أو أجندة ومخطط", "am": "ዳየሪ እና የጊዜ ሰሌዳ ማስታወሻ", "en": "Diary, Planner & Journal" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Dated or undated executive diaries, academic planners (Gregorian or Ethiopian Calendar), and hardcover journals.",
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000009",
+      "primary_category_id": "CAT-18-C0002",
+      "parent_l2_id": "CAT-18-C0002",
+      "labels": { "ar": "ورق تصوير وطباعة وورق كرافت", "am": "የፎቶኮፒ እና የፕሪንተር ወረቀት", "en": "Copy, Printer & Specialty Paper" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "ISO 216 reams (A4, A3, A5 copy paper, 70-100 gsm), photo paper, thermal POS paper rolls, and kraft paper rolls ('ካኪ ወረቀት 140gsm').",
+      "source_ids": ["SRC-18-004", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000010",
+      "primary_category_id": "CAT-18-C0003",
+      "parent_l2_id": "CAT-18-C0003",
+      "labels": { "ar": "قلم حبر جاف أو جل", "am": "እስክሪብቶ (ቦልፖይንት / ጄል)", "en": "Ballpoint, Gel & Rollerball Pen" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Enclosed-ink writing pens (ballpoint, gel, rollerball, fountain pen without loose bulk ink bottles) sold individually or in multi-packs.",
+      "source_ids": ["SRC-18-008", "SRC-18-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000011",
+      "primary_category_id": "CAT-18-C0003",
+      "parent_l2_id": "CAT-18-C0003",
+      "labels": { "ar": "قلم رصاص أو ألوان خشبية", "am": "እርሳስ እና የእንጨት ቀለም እርሳስ", "en": "Graphite, Mechanical & Colored Pencil" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Wooden graphite pencils (HB, 2B, 2H), mechanical pencils with dry lead refills, and dry colored pencil sets.",
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000012",
+      "primary_category_id": "CAT-18-C0003",
+      "parent_l2_id": "CAT-18-C0003",
+      "labels": { "ar": "قلم سبورة أو تظليل وماركر", "am": "ማርከር እና ሃይላይተር", "en": "Marker & Highlighter" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Dry-erase whiteboard markers, fluorescent text highlighters, and permanent felt-tip markers (excluding loose refill solvent bottles EX-09).",
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000013",
+      "primary_category_id": "CAT-18-C0004",
+      "parent_l2_id": "CAT-18-C0004",
+      "labels": { "ar": "ملف أو حافظة مستندات", "am": "ፋይል እና የሰነድ ማህደር", "en": "Ring Binder, Folder & Document Organizer" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Lever-arch binders, 2/4-ring binders, plastic/manila file folders, sheet protectors, and desktop document racks.",
+      "source_ids": ["SRC-18-002", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000014",
+      "primary_category_id": "CAT-18-C0005",
+      "parent_l2_id": "CAT-18-C0005",
+      "labels": { "ar": "دباسة أو خرامة أو مقص وقاطعة ورق", "am": "ስቴፕለር፣ መበሻ፣ መቀስ እና የወረቀት መቁረጫ", "en": "Stapler, Punch, Scissors & Paper Cutter" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Manual desk fastening and cutting hardware: staplers, metal staple pins, hole punches, manual A4 guillotine paper cutters, and office/student scissors.",
+      "source_ids": ["SRC-18-001", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000015",
+      "primary_category_id": "CAT-18-C0005",
+      "parent_l2_id": "CAT-18-C0005",
+      "labels": { "ar": "آلة حاسبة أو طقم هندسة", "am": "ካልኩሌተር እና የጂኦሜትሪ ስብስብ", "en": "Calculator & Mathematical Geometry Set" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Scientific/exam calculators (e.g., Casio fx-991EX/fx-991CW), desktop business calculators, and school math geometry kits (compass, protractor, set squares, ruler).",
+      "source_ids": ["SRC-18-008", "SRC-18-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-18-000016",
+      "primary_category_id": "CAT-18-C0005",
+      "parent_l2_id": "CAT-18-C0005",
+      "labels": { "ar": "سبورة بيضاء أو مقلمة مدرسية", "am": "ነጭ ሰሌዳ እና የእርሳስ መያዣ", "en": "Whiteboard, Notice Board & Pencil Case" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Magnetic/non-magnetic dry-erase whiteboards, cork notice boards, and zippered/hard-shell student pencil cases.",
+      "source_ids": ["SRC-18-001", "SRC-18-008"],
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-18-0001",
+      "canonical_key": "book_field_genre",
+      "group": "book_classification",
+      "labels": { "ar": "المجال", "am": "ዘርፍ / ዓይነት", "en": "Field / Genre" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Printed Books (PT-18-000001..000006); NOT_APPLICABLE (hidden) on Stationery",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-18-FIELD (المجال)",
+      "example_values": ["Fiction & Novels", "Science & Engineering", "Medicine & Health", "Business & Finance", "Ethiopian School Curriculum", "Religion & Spirituality", "Children's Literature", "Language & Dictionaries"],
+      "source_ids": ["SRC-18-006", "SRC-18-007"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-18-0002",
+      "canonical_key": "publication_language",
+      "group": "book_classification",
+      "labels": { "ar": "اللغة", "am": "ቋንቋ", "en": "Language" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "multi_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Printed Books (PT-18-000001..000006); optional for dated Diaries/Planners (PT-18-000008); NOT_APPLICABLE on non-text stationery",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006", "PT-18-000008"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-18-LANGUAGE (اللغة)",
+      "example_values": ["Amharic (AM)", "Afaan Oromo (OM)", "Tigrigna (TI)", "English (EN)", "Arabic (AR)", "Bilingual (AM/EN)"],
+      "source_ids": ["SRC-18-005", "SRC-18-006", "SRC-18-007"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-18-0003",
+      "canonical_key": "book_author",
+      "group": "book_bibliographic",
+      "labels": { "ar": "المؤلف", "am": "ደራሲ", "en": "Author" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "multi_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Printed Books (PT-18-000001..000006); NOT_APPLICABLE (hidden) on Stationery",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-18-AUTHOR (المؤلف)",
+      "example_values": ["James Stewart", "Ray Dalio", "J.D. Salinger", "FDRE Ministry of Education"],
+      "source_ids": ["SRC-18-005", "SRC-18-006", "SRC-18-007"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-18-0004",
+      "canonical_key": "size_by_type",
+      "group": "dimensions_and_format",
+      "labels": { "ar": "المقاس حسب النوع", "am": "መጠን እንደ ዓይነቱ", "en": "Size by Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["ALL_PT_18"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-18-SIZE-BY-TYPE (المقاس حسب النوع)",
+      "example_values": ["A4 (210 x 297 mm)", "A5 (148 x 210 mm)", "A3 (297 x 420 mm)", "B5 (176 x 250 mm)", "0.5 mm Tip", "0.7 mm Tip", "1.0 mm Medium Tip", "60 x 90 cm Whiteboard", "Pocket Book", "Standard Textbook"],
+      "source_ids": ["SRC-18-004", "SRC-18-008", "SRC-18-010"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-18-0005",
+      "canonical_key": "isbn_13",
+      "group": "identifiers",
+      "labels": { "ar": "الرقم الدولي المعياري للكتاب (ISBN-13)", "am": "ISBN-13 መለያ ቁጥር", "en": "ISBN-13 (ISO 2108)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "string",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for published print books with assigned ISBN; validated via modulo-10 check digit (prefix 978/979). Exempt for pre-ISBN or unnumbered local Ethiopian printings.",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["978-99944-2-020-9", "978-99944-2-240-1"],
+      "source_ids": ["SRC-18-003", "SRC-18-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0006",
+      "canonical_key": "isbn_10_legacy",
+      "group": "identifiers",
+      "labels": { "ar": "ISBN-10 (النظام القديم)", "am": "ISBN-10 (ቀድሞ)", "en": "Legacy ISBN-10" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "string",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Pre-2007 10-digit ISBN validated via modulo-11 check digit (0-9 or X)"],
+      "source_ids": ["SRC-18-003"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0007",
+      "canonical_key": "publisher_name",
+      "group": "book_bibliographic",
+      "labels": { "ar": "دار النشر", "am": "አሳታሚ", "en": "Publisher" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "string",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Printed Books (PT-18-000001..000006)",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["FDRE Ministry of Education", "Pearson Education Limited", "Wollega University Press"],
+      "source_ids": ["SRC-18-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0008",
+      "canonical_key": "edition_and_year",
+      "group": "book_bibliographic",
+      "labels": { "ar": "الطبعة وسنة النشر", "am": "እትም እና የህትመት ዓመት", "en": "Edition & Publication Year (GC / EC)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Academic Textbooks (PT-18-000003); optional for general books",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1st Edition (2002 E.C.)", "7th Edition", "10th Edition", "12th Edition"],
+      "source_ids": ["SRC-18-005", "SRC-18-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0009",
+      "canonical_key": "binding_type",
+      "group": "book_physical",
+      "labels": { "ar": "نوع التجليد", "am": "የሽፋን ዓይነት", "en": "Binding / Cover Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006", "PT-18-000007", "PT-18-000008"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Paperback", "Hardcover", "Spiral Bound", "Saddle-Stitched", "Board Book (Children)"],
+      "source_ids": ["SRC-18-003", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0010",
+      "canonical_key": "page_or_sheet_count",
+      "group": "book_physical",
+      "labels": { "ar": "عدد الصفحات / الأوراق", "am": "የገጾች / ወረቀቶች ብዛት", "en": "Page / Sheet Count" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "integer",
+      "layer": "variant",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006", "PT-18-000007", "PT-18-000008", "PT-18-000009"],
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["50 Leaves (Exercise Book)", "100 Leaves", "320 Pages", "500 Sheets (1 Ream)"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0011",
+      "canonical_key": "academic_grade_level",
+      "group": "book_classification",
+      "labels": { "ar": "المرحلة / الصف الدراسي", "am": "የክፍል ደረጃ", "en": "Grade / Academic Level" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for School Textbooks (PT-18-000003)",
+      "applicable_product_types": ["PT-18-000003", "PT-18-000005"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Grades 1-4", "Grade 5", "Grade 6", "Grades 7-8", "Grade 9", "Grade 10", "Grade 11", "Grade 12", "University / Undergraduate"],
+      "source_ids": ["SRC-18-005", "SRC-18-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0012",
+      "canonical_key": "paper_weight_gsm",
+      "group": "paper_specs",
+      "labels": { "ar": "وزن الورق (GSM)", "am": "የወረቀት ውፍረት (GSM)", "en": "Paper Weight (gsm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-GSM",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Copy/Printer/Specialty Paper (PT-18-000009); optional for Notebooks",
+      "applicable_product_types": ["PT-18-000007", "PT-18-000008", "PT-18-000009"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["70 gsm", "80 gsm", "100 gsm", "140 gsm (Kraft Paper)"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0013",
+      "canonical_key": "paper_ruling_type",
+      "group": "paper_specs",
+      "labels": { "ar": "تسطير الورق", "am": "የወረቀት መስመር ዓይነት", "en": "Ruling / Page Layout" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Exercise Books & Notebooks (PT-18-000007)",
+      "applicable_product_types": ["PT-18-000007", "PT-18-000008"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Single Line (Ruled)", "Squared / Grid (Math)", "Blank / Unruled", "Dotted", "Daily / Weekly Planner"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0014",
+      "canonical_key": "ink_or_lead_color",
+      "group": "writing_specs",
+      "labels": { "ar": "لون الحبر / القلم", "am": "የቀለም ዓይነት", "en": "Ink / Lead / Item Color" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-18-000007", "PT-18-000008", "PT-18-000010", "PT-18-000011", "PT-18-000012", "PT-18-000013", "PT-18-000016"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Blue", "Black", "Red", "Green", "Assorted Multi-Color", "Fluorescent Yellow"],
+      "source_ids": ["SRC-18-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0015",
+      "canonical_key": "tip_or_lead_size_mm",
+      "group": "writing_specs",
+      "labels": { "ar": "سمك السن / الرصاص (مم)", "am": "የጫፍ ስፋት (ሚ.ሜ)", "en": "Tip / Point / Lead Size (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Pens (PT-18-000010), Mechanical Pencils (PT-18-000011), and Markers (PT-18-000012)",
+      "applicable_product_types": ["PT-18-000010", "PT-18-000011", "PT-18-000012"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-18-SIZE-BY-TYPE (المقاس حسب النوع)",
+      "example_values": ["0.5 mm (Fine)", "0.7 mm (Medium)", "1.0 mm (Medium Ballpoint)", "2.0-5.0 mm (Chisel Highlighter)"],
+      "source_ids": ["SRC-18-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0016",
+      "canonical_key": "pencil_hardness_grade",
+      "group": "writing_specs",
+      "labels": { "ar": "درجة صلابة الرصاص", "am": "የእርሳስ ደረጃ", "en": "Graphite Hardness Grade" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Graphite Pencils (PT-18-000011)",
+      "applicable_product_types": ["PT-18-000011"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["HB", "2B", "4B", "2H", "Assorted Sketching Set (2H-6B)"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0017",
+      "canonical_key": "pack_quantity",
+      "group": "selling_unit",
+      "labels": { "ar": "الكمية في العبوة", "am": "በጥቅል ውስጥ ያለው ብዛት", "en": "Pack / Box Quantity" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "integer",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-18-000007", "PT-18-000009", "PT-18-000010", "PT-18-000011", "PT-18-000012", "PT-18-000013", "PT-18-000014", "PT-18-000015"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1 Piece", "Pack of 10", "Pack of 12 (Dozen)", "Box of 50", "5 Reams (Carton)"],
+      "source_ids": ["SRC-18-008", "SRC-18-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0018",
+      "canonical_key": "marker_ink_type",
+      "group": "writing_specs",
+      "labels": { "ar": "نوع حبر الماركر", "am": "የማርከር ቀለም ዓይነት", "en": "Marker Ink Formula" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Markers & Highlighters (PT-18-000012)",
+      "applicable_product_types": ["PT-18-000012"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Dry-Erase Whiteboard (Low-Odor)", "Permanent", "Washable Water-Based (Kids)", "Fluorescent Highlighter"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0019",
+      "canonical_key": "binder_ring_or_spine_spec",
+      "group": "filing_specs",
+      "labels": { "ar": "نوع الحلقات وعرض الكعب", "am": "የፋይል ቀለበት እና ስፋት", "en": "Binder Ring Count & Spine Width" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-MM",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Ring Binders & Lever-Arch Files (PT-18-000013)",
+      "applicable_product_types": ["PT-18-000013"],
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["2-Ring / 50 mm Spine (A4)", "4-Ring / 75 mm Lever-Arch (A4)"],
+      "source_ids": ["SRC-18-002", "SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0020",
+      "canonical_key": "staple_pin_compatibility",
+      "group": "compatibility",
+      "labels": { "ar": "مقاس الدبابيس المتوافق", "am": "ተኳሃኝ የስቴፕል መጠን", "en": "Compatible Staple Size" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Staplers & Staple Pins (PT-18-000014)",
+      "applicable_product_types": ["PT-18-000014"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["No. 10 (Mini)", "24/6 (Standard)", "26/6 (Standard)", "23/13 (Heavy Duty)"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0021",
+      "canonical_key": "sheet_capacity",
+      "group": "desk_hardware_specs",
+      "labels": { "ar": "سعة الأوراق القصوى", "am": "ከፍተኛ የወረቀት አቅም", "en": "Max Sheet Capacity (80 gsm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "integer",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Staplers, Hole Punches, Paper Cutters, and Binders",
+      "applicable_product_types": ["PT-18-000013", "PT-18-000014"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["12 Sheets (Paper Cutter)", "20 Sheets (Standard Stapler)", "30 Sheets (2-Hole Punch)", "500 Sheets (75 mm Lever-Arch)"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0022",
+      "canonical_key": "calculator_function_tier",
+      "group": "calculator_specs",
+      "labels": { "ar": "فئة الآلة الحاسبة وعدد الدوال", "am": "የካልኩሌተር ዓይነት እና ተግባራት ብዛት", "en": "Calculator Type & Function Count" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Calculators (PT-18-000015)",
+      "applicable_product_types": ["PT-18-000015"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Scientific Non-Programmable | 552 Functions | Natural Textbook Display (Casio fx-991EX)", "Desktop 12-Digit Business"],
+      "source_ids": ["SRC-18-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0023",
+      "canonical_key": "calculator_power_source",
+      "group": "calculator_specs",
+      "labels": { "ar": "مصدر طاقة الآلة الحاسبة", "am": "የካልኩሌተር የኃይል ምንጭ", "en": "Power Source (Calculator)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Calculators (PT-18-000015)",
+      "applicable_product_types": ["PT-18-000015"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Two-Way (Solar + Button Battery)", "AAA Battery", "Button Cell Only"],
+      "source_ids": ["SRC-18-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0024",
+      "canonical_key": "board_surface_and_magnetic",
+      "group": "presentation_specs",
+      "labels": { "ar": "سطح السبورة (مغناطيسي / عادي)", "am": "የሰሌዳ ወለል (ማግኔቲክ / መደበኛ)", "en": "Board Surface & Magnetic Support" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for Whiteboards & Notice Boards (PT-18-000016)",
+      "applicable_product_types": ["PT-18-000016"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Magnetic Dry-Erase Melamine/Steel", "Non-Magnetic Dry-Erase", "Cork Pinboard"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0025",
+      "canonical_key": "stationery_body_material",
+      "group": "materials",
+      "labels": { "ar": "خامة الصنع", "am": "የተሰራበት ቁሳቁስ", "en": "Body / Construction Material" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-18-000007", "PT-18-000008", "PT-18-000010", "PT-18-000013", "PT-18-000014", "PT-18-000015", "PT-18-000016"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Polypropylene (PP)", "Stainless Steel Blade", "Aluminum Frame", "PU Leatherette", "Canvas / Fabric"],
+      "source_ids": ["SRC-18-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-18-0026",
+      "canonical_key": "calendar_system",
+      "group": "ethiopia_localization",
+      "labels": { "ar": "نظام التقويم", "am": "የቀን መቁጠሪያ ሥርዓት", "en": "Calendar System (Diaries & Planners)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required for dated Diaries & Planners (PT-18-000008)",
+      "applicable_product_types": ["PT-18-000008"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ethiopian Calendar (E.C.)", "Gregorian Calendar (G.C.)", "Dual Ethiopian & Gregorian", "Undated"],
+      "source_ids": ["SRC-18-005", "SRC-18-008"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "mdm_separation": "For Printed Books, ISO 2108 mandates a separate ISBN for every distinct edition and binding format (Paperback vs Hardcover); therefore each ISBN-13 represents its own Master Product (or strictly linked ISBN-level variant if grouped under one Work ID without colliding ISBNs). For Stationery, one Master Product groups buyable variants such as Ink Color, Pack Quantity, Paper Size (A4/A5), or Ruling Type.",
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Printed Books (PT-18-000001..000006)",
+        "valid_axes": ["binding_type (only if each variant stores its own distinct ISBN-13)"],
+        "requires_separate_master_product_when": [
+          "Different edition (e.g., 9th Ed vs 10th Ed of Robbins Pathology)",
+          "Different language translation (e.g., Amharic vs English edition)",
+          "Solutions manual vs main student textbook"
+        ]
+      },
+      {
+        "family": "Notebooks & Copy Paper (PT-18-000007..000009)",
+        "valid_axes": ["size_by_type (A4/A5/A3)", "paper_weight_gsm", "paper_ruling_type", "page_or_sheet_count", "pack_quantity", "ink_or_lead_color"]
+      },
+      {
+        "family": "Writing Instruments (PT-18-000010..000012)",
+        "valid_axes": ["ink_or_lead_color", "tip_or_lead_size_mm", "pencil_hardness_grade", "pack_quantity"]
+      },
+      {
+        "family": "Binders, Desk Hardware & Whiteboards (PT-18-000013..000016)",
+        "valid_axes": ["size_by_type", "ink_or_lead_color", "binder_ring_or_spine_spec", "pack_quantity"]
+      }
+    ],
+    "invalid_cartesian_prevention": "Never merge Used/Secondhand textbooks onto a different edition's Master Product; condition ('New' vs 'Used') lives strictly on the Merchant Offer layer.",
+    "source_ids": ["SRC-18-003", "SRC-18-006", "SRC-18-010"]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Preserve exact book titles, author names, edition numbers, and alphanumeric stationery model codes (e.g., Casio fx-991CW, BIC Cristal 1.0 mm) verbatim.",
+      "Do not include merchant names, ETB/USD prices, 'With VAT', or condition ('Used Like New') in the Master Product title.",
+      "Always state Pack Quantity explicitly for multi-pack stationery (e.g., 'Pack of 10', '500 Sheets Ream')."
+    ],
+    "templates": [
+      {
+        "applies_to": ["PT-18-000001", "PT-18-000002", "PT-18-000003", "PT-18-000004", "PT-18-000005", "PT-18-000006"],
+        "pattern_en": "{Title} ({Edition_if_any}) by {Author} - {Language}, {BindingType}",
+        "pattern_ar": "{Title} ({Edition_if_any}) - تأليف {Author}، {Language}، {BindingType}",
+        "pattern_am_draft": "{Title} ({Edition_if_any}) በ {Author} - {Language}፣ {BindingType}",
+        "am_status": "needs_native_review",
+        "verified_example_en": "Physics Student Textbook Grade 11 (1st Edition, 2002 E.C.) by FDRE Ministry of Education - English, Paperback (ISBN 978-99944-2-020-9)",
+        "verified_example_source": "SRC-18-005"
+      },
+      {
+        "applies_to": ["PT-18-000009"],
+        "pattern_en": "{Brand} {SizeByType} {PaperWeightGSM} {ProductType} - {PageOrSheetCount}, {PackQuantity}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] Double A A4 80 gsm Copy & Printer Paper - 500 Sheets, 1 Ream"
+      },
+      {
+        "applies_to": ["PT-18-000010", "PT-18-000011", "PT-18-000012"],
+        "pattern_en": "{Brand} {Model} {TipOrGrade} {ProductType} - {InkColor}, {PackQuantity}",
+        "verified_example_en": "BIC Cristal Original 1.0 mm Medium Ballpoint Pen - Blue, Pack of 10",
+        "verified_example_source": "SRC-18-010"
+      },
+      {
+        "applies_to": ["PT-18-000015"],
+        "pattern_en": "{Brand} {Model} {CalculatorTier} - {PowerSource}",
+        "verified_example_en": "Casio ClassWiz fx-991EX Non-Programmable Scientific Calculator (552 Functions) - Solar & Battery",
+        "verified_example_source": "SRC-18-009"
+      }
+    ]
+  },
+  "brands_observed": [
+    { "brand_name": "FDRE Ministry of Education (Publisher)", "segment": "Ethiopian School Textbooks", "origin_country": "Ethiopia", "observed_in": ["SRC-18-005", "SRC-18-006"] },
+    { "brand_name": "Pearson Education", "segment": "Academic Publishers", "origin_country": "United Kingdom", "observed_in": ["SRC-18-005"] },
+    { "brand_name": "Wollega University Press", "segment": "Ethiopian University Publishers", "origin_country": "Ethiopia", "observed_in": ["SRC-18-005"] },
+    { "brand_name": "Casio", "segment": "Scientific & Office Calculators", "origin_country": "Japan", "observed_in": ["SRC-18-008", "SRC-18-009"] },
+    { "brand_name": "BIC", "segment": "Writing Instruments", "origin_country": "France", "observed_in": ["SRC-18-010"] },
+    { "brand_name": "Sinerline", "segment": "Exercise Books & Student Stationery", "origin_country": "Observed on Jiji Ethiopia (origin needs_verification)", "observed_in": ["SRC-18-008"] },
+    { "brand_name": "Aprait", "segment": "Binding Equipment", "origin_country": "Observed on Jiji Ethiopia (origin needs_verification)", "observed_in": ["SRC-18-008"] }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-18-001",
+      "labels": { "ar": "المنهج المدرسي الإثيوبي", "am": "የኢትዮጵያ ትምህርት ሥርዓተ ትምህርት", "en": "Ethiopian School Curriculum" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "MoE or regional Grades 1-12 textbooks and teacher guides.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-18-002",
+      "labels": { "ar": "معتمد للامتحانات", "am": "ለፈተና የተፈቀደ", "en": "Exam-Approved Non-Programmable" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Non-programmable, non-graphing scientific calculators (e.g., Casio fx-991EX/CW).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-18-003",
+      "labels": { "ar": "العودة إلى المدرسة", "am": "ወደ ትምህርት ቤት መመለሻ", "en": "Back to School" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Exercise books, pens, pencils, geometry sets, pencil cases, and school textbooks.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-18-004",
+      "labels": { "ar": "لوازم مكتبية بالجملة", "am": "የቢሮ ዕቃዎች በጥቅል", "en": "Office Bulk Pack" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Multi-pack pens (10/50 pcs), A4 copy paper cartons, and bulk binders/folders.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-18-005",
+      "labels": { "ar": "التقويم الإثيوبي", "am": "የኢትዮጵያ ቀን መቁጠሪያ", "en": "Ethiopian Calendar Edition" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Diaries, planners, or books indexed to the Ethiopian Calendar (E.C.).",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-18-001",
+      "type": "automated",
+      "labels": { "ar": "تجهيزات العودة إلى المدرسة", "am": "የትምህርት ቤት ዝግጅት ስብስብ", "en": "Back-to-School Essentials" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "department_id == CAT-18 AND tags CONTAINS TAG-18-003",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-18-002",
+      "type": "automated",
+      "labels": { "ar": "الكتب الدراسية والجامعية", "am": "የትምህርት እና የዩኒቨርሲቲ መጽሐፍት", "en": "School & University Textbooks" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "product_type_id == PT-18-000003",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-18-003",
+      "type": "automated",
+      "labels": { "ar": "الكتب الإثيوبية بالأمهرية والأورومية والتجرينية", "am": "የኢትዮጵያ ቋንቋዎች መጽሐፍት", "en": "Ethiopian Languages Books (AM / OM / TI)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "parent_l2_id == CAT-18-C0001 AND publication_language INTERSECTS ['Amharic (AM)', 'Afaan Oromo (OM)', 'Tigrigna (TI)']",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-18-004",
+      "type": "automated",
+      "labels": { "ar": "تجهيزات المكاتب والشركات", "am": "የቢሮ እና የድርጅት ቁሳቁሶች", "en": "Office & Corporate Stationery" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "parent_l2_id IN [CAT-18-C0002, CAT-18-C0003, CAT-18-C0004, CAT-18-C0005] AND tags CONTAINS TAG-18-004",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "keywords_by_scope": [
+      {
+        "scope_id": "CAT-18-C0001",
+        "ar": ["كتب مطبوعة", "روايات", "كتب مدرسية", "كتب جامعية", "كتب دينية", "كتب أطفال", "قاموس"],
+        "am": ["መጽሐፍት", "ልብ ወለዶች", "የትምህርት መማሪያ መጽሐፍት", "የልጆች መጽሐፍ", "መዝገበ ቃላት"],
+        "am_status": "needs_native_review (note: 'ልብ ወለዶች' and 'የትምህርት መማሪያ መጽሐፍት' observed live on Jiji Ethiopia)",
+        "en": ["print books", "novels", "textbooks", "grade 9-12 books", "Amharic books", "dictionary"]
+      },
+      {
+        "scope_id": "CAT-18-C0002",
+        "ar": ["دفاتر مدرسية", "ورق A4", "ورق تصوير", "مذكرة", "أجندة", "ورق كرافت"],
+        "am": ["ደብተር", "A4 ወረቀት", "ካኪ ወረቀት", "ዳየሪ", "ማስታወሻ"],
+        "am_status": "needs_native_review (note: 'ካኪ ወረቀት' observed live on Jiji Ethiopia)",
+        "en": ["exercise book", "notebook", "A4 copy paper", "diary", "planner", "kraft paper"]
+      },
+      {
+        "scope_id": "CAT-18-C0003",
+        "ar": ["قلم حبر", "قلم رصاص", "قلم سبورة", "ماركر", "هايلايتر"],
+        "am": ["እስክሪብቶ", "እርሳስ", "ማርከር", "ሃይላይተር"],
+        "am_status": "needs_native_review",
+        "en": ["ballpoint pen", "gel pen", "pencil", "whiteboard marker", "highlighter"]
+      },
+      {
+        "scope_id": "CAT-18-C0005",
+        "ar": ["دباسة", "خرامة", "مقص", "آلة حاسبة علمية", "سبورة بيضاء", "طقم هندسة", "مقلمة"],
+        "am": ["ስቴፕለር", "መቀስ", "ካልኩሌተር", "ነጭ ሰሌዳ", "የጂኦሜትሪ ስብስብ", "የእርሳስ መያዣ"],
+        "am_status": "needs_native_review (note: 'መቀስ' observed live on Jiji Ethiopia)",
+        "en": ["stapler", "hole punch", "scissors", "scientific calculator", "whiteboard", "geometry set", "pencil case"]
+      }
+    ],
+    "automatic_synonyms": [
+      { "canonical_term": "exercise book", "scoped_to": "CAT-18-C0002", "synonyms": ["notebook", "copybook", "دفتر", "كراسة", "ደብተር"], "disambiguation_rule": "Scoped to CAT-18-C0002 so 'notebook' never collides with laptop computers (CAT-02)." },
+      { "canonical_term": "ballpoint pen", "scoped_to": "CAT-18-C0003", "synonyms": ["biro", "pen", "قلم جاف", "قلم حبر", "እስክሪብቶ"], "disambiguation_rule": "Scoped to CAT-18-C0003 to avoid stylus pens (CAT-01/02)." },
+      { "canonical_term": "scientific calculator", "scoped_to": "CAT-18-C0005", "synonyms": ["calc", "آلة حاسبة", "حاسبة علمية", "ካልኩሌተር"], "disambiguation_rule": "Scoped to CAT-18-C0005." },
+      { "canonical_term": "A4 copy paper", "scoped_to": "CAT-18-C0002", "synonyms": ["printer paper", "photocopy paper", "ورق طباعة", "ورق تصوير", "A4 ወረቀት"], "disambiguation_rule": "Strictly ISO 216 210 x 297 mm." }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-18-001",
+      "relation_type": "staples_fit_stapler",
+      "source_product_type": "PT-18-000014 (Staple Pins)",
+      "target_product_type": "PT-18-000014 (Stapler)",
+      "matching_criteria": "staple_pin_compatibility MUST match exactly (e.g., 24/6 or 26/6 standard vs No. 10 mini vs 23/13 heavy-duty).",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "rule_id": "COMP-18-002",
+      "relation_type": "paper_fits_binder_or_cutter",
+      "source_product_type": "PT-18-000009 (Paper)",
+      "target_product_type": "PT-18-000013 (Binder/Folder) / PT-18-000014 (Paper Cutter)",
+      "matching_criteria": "Paper ISO 216 size (A5/A4/A3) MUST be <= Binder/Folder/Cutter max supported size_by_type.",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-18-004", "SRC-18-008"]
+    },
+    {
+      "rule_id": "COMP-18-003",
+      "relation_type": "lead_fits_mechanical_pencil",
+      "source_product_type": "PT-18-000011 (Lead Refill)",
+      "target_product_type": "PT-18-000011 (Mechanical Pencil)",
+      "matching_criteria": "Lead diameter tip_or_lead_size_mm MUST equal mechanical pencil barrel size exactly (0.5 mm == 0.5 mm or 0.7 mm == 0.7 mm).",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "rule_id": "COMP-18-004",
+      "relation_type": "marker_fits_whiteboard",
+      "source_product_type": "PT-18-000012 (Marker)",
+      "target_product_type": "PT-18-000016 (Whiteboard)",
+      "matching_criteria": "marker_ink_type MUST equal 'Dry-Erase Whiteboard'; permanent markers are explicitly marked 'incompatible' with dry-erase whiteboards.",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-18-008"]
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-18-001",
+      "topic": "Strict Exclusion of Digital Books, Audiobooks, PDFs & Courses (EX-11 / EX-12)",
+      "jurisdiction": "Mutaz Launch Scope (ADR-0002 / DOC-0007)",
+      "status": "EXCLUDED",
+      "requirement": "Digital products (EX-11) and services/subscriptions (EX-12) are strictly excluded from launch.",
+      "platform_enforcement": "Block e-books, downloadable PDFs, audiobooks, digital flashcards, and online course access codes.",
+      "source_ids": ["SRC-18-002"]
+    },
+    {
+      "rule_id": "REG-18-002",
+      "topic": "Strict Exclusion of Liquid Glues, Adhesives, Art Paints & Correction Fluid (EX-09)",
+      "jurisdiction": "Mutaz Launch Scope (ADR-0002 / DOC-0007)",
+      "status": "EXCLUDED",
+      "requirement": "Adhesives & paints (EX-09: المواد اللاصقة والدهانات) are strictly excluded despite appearing under Jiji Stationery (19 glue listings).",
+      "platform_enforcement": "Block liquid glues, glue sticks/superglue, acrylic/watercolor/poster paints, paint thinners, ink refill bottles, and liquid correction fluid both standalone and inside back-to-school bundles.",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "rule_id": "REG-18-003",
+      "topic": "ISBN-13 / ISBN-10 Check-Digit Validation & Anti-Piracy Copyright Screening",
+      "jurisdiction": "ISO 2108 & Ethiopian Copyright Law",
+      "status": "CONDITIONAL_REVIEW",
+      "requirement": "Validate ISBN-13 (modulo-10, 978/979 prefix) and legacy ISBN-10 (modulo-11) check digits automatically; never fabricate ISBNs. Unauthorized photocopied university/school textbooks sold as 'new print books' violate copyright.",
+      "platform_enforcement": "Flag low-price photocopied/spiral-bound reproductions of copyrighted textbooks for intellectual-property review.",
+      "source_ids": ["SRC-18-003", "SRC-18-005", "SRC-18-006"]
+    },
+    {
+      "rule_id": "REG-18-004",
+      "topic": "Sharp Stationery & Child Safety (Scissors, Paper Cutters, Compasses)",
+      "jurisdiction": "Safety Screening",
+      "status": "PROPOSED",
+      "requirement": "Distinguish blunt-tip safety student scissors from sharp metal office scissors and guillotine paper cutters; require protective blade guards for geometry compasses and cutters.",
+      "source_ids": ["SRC-18-008"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-02",
+      "other_department_name": "الحواسيب وتقنية المعلومات | Computers & IT",
+      "overlap_items": ["Printers & barcode label printers", "Toner & ink cartridges", "Scanners", "Biometric attendance terminals (ZKTeco observed on Jiji Stationery)"],
+      "owning_department": "CAT-02",
+      "boundary_rule": "Electronic IT peripherals, printers, label printers, ink/toner cartridges, and biometric terminals belong strictly in CAT-02; physical blank paper/thermal rolls stay in CAT-18.",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "other_department_id": "CAT-07",
+      "other_department_name": "الحقائب ومستلزمات السفر | Bags & Luggage",
+      "overlap_items": ["School backpacks", "Laptop bags", "Document briefcases"],
+      "owning_department": "CAT-07",
+      "boundary_rule": "Carried bags and school backpacks belong in CAT-07; small stationary pencil cases stay in CAT-18.",
+      "source_ids": ["SRC-18-001"]
+    },
+    {
+      "other_department_id": "CAT-10",
+      "other_department_name": "الأثاث | Furniture",
+      "overlap_items": ["Office desks", "Bookshelves", "Metal filing cabinets", "Study chairs"],
+      "owning_department": "CAT-10",
+      "boundary_rule": "Furniture and floor-standing filing cabinets belong in CAT-10; desktop trays, folders, and wall-mounted whiteboards stay in CAT-18.",
+      "source_ids": ["SRC-18-001"]
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "الأدوات والمعدات | Tools & Equipment",
+      "overlap_items": ["Heavy-duty industrial box cutters", "Tailor fabric shears", "Electric heavy binding machines"],
+      "owning_department": "CAT-13 (industrial/tailor tools) / CAT-18 (light office scissors & A4 manual cutters)",
+      "boundary_rule": "Office/school paper scissors and desktop A4 paper cutters stay in CAT-18; tailor shears ('መቀስ Tailor Scissors' observed on Jiji Stationery) and industrial cutters route to CAT-13.",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "other_department_id": "CAT-16",
+      "other_department_name": "الألعاب والترفيه | Toys & Entertainment",
+      "overlap_items": ["Board games (grouped with books on Jiji)", "Educational puzzle toys", "Drawing LCD writing tablets"],
+      "owning_department": "CAT-16",
+      "boundary_rule": "Board games and toy drawing pads belong in CAT-16; printed children's storybooks and coloring books stay in CAT-18.",
+      "source_ids": ["SRC-18-006", "SRC-18-007"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-18-001",
+      "title": "Conditional Filter Visibility Between Books and Stationery",
+      "scenario": "User browses CAT-18-C0003 (Writing Instruments) or CAT-18-C0005 (Desk Stationery).",
+      "expected_handling": "Hide book-only approved filters ('المجال' Field, 'المؤلف' Author, and 'اللغة' Language) dynamically while displaying 'المقاس حسب النوع' (Size by Type, e.g., 0.7 mm / 1.0 mm / A4) so inapplicable filters never appear.",
+      "source_ids": ["SRC-18-008", "SRC-18-010"]
+    },
+    {
+      "case_id": "EC-18-002",
+      "title": "Back-to-School Bundle Containing Liquid Glue or Correction Fluid (EX-09)",
+      "scenario": "Merchant lists a 'Complete Student Package' containing exercise books, pens, ruler, and liquid PVA glue or correction fluid.",
+      "expected_handling": "Hard-block the entire bundle at intake because EX-09 adhesives/correction fluids cannot enter via bundles.",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "case_id": "EC-18-003",
+      "title": "Printed Textbook Bundled with Digital Access Code / PDF Download (EX-11)",
+      "scenario": "Merchant lists a university textbook as 'PDF Softcopy via Telegram' or 'Online Course Access Code Only'.",
+      "expected_handling": "Hard-block digital-only listings (EX-11/EX-12). Only physical printed books are eligible in CAT-18.",
+      "source_ids": ["SRC-18-002", "SRC-18-006"]
+    },
+    {
+      "case_id": "EC-18-004",
+      "title": "Local Ethiopian Print Book Without Assigned ISBN",
+      "scenario": "Independent Addis Ababa publisher or heritage bookshop lists an Amharic or Afaan Oromo printed book that predates or lacks an ISBN.",
+      "expected_handling": "Allow creation via ISBN-exempt workflow requiring Title, Author, Publisher, Language, Binding, and Publication Year (GC or EC) without fabricating a fake ISBN.",
+      "source_ids": ["SRC-18-003", "SRC-18-005"]
+    },
+    {
+      "case_id": "EC-18-005",
+      "title": "Invalid ISBN-13 Check Digit or Edition Mismatch",
+      "scenario": "Merchant enters a mistyped 13-digit ISBN or attaches a 9th Edition textbook offer to a 10th Edition Master Product.",
+      "expected_handling": "Reject invalid check digits via ISO 2108 modulo-10 check; prevent merging distinct editions or Paperback vs Hardcover ISBNs onto the same ISBN record.",
+      "source_ids": ["SRC-18-003", "SRC-18-006"]
+    },
+    {
+      "case_id": "EC-18-006",
+      "title": "Scotch Tape / Masking Tape Boundary with EX-09 Adhesives",
+      "scenario": "Merchant lists 'Scotch Tape (Plaster)' observed on Jiji Stationery.",
+      "expected_handling": "Isolate dry pressure-sensitive office tape for owner scope confirmation vs EX-09 (liquid glues/adhesives); do not auto-approve without explicit boundary clearance.",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "case_id": "EC-18-007",
+      "title": "Biometric Attendance Terminal & Barcode Printer Misfiled Under Jiji Stationery",
+      "scenario": "Merchant attempts to list a 'ZKTeco MB360 PLUS Biometric Terminal' or 'Barcode Label Printer' under CAT-18.",
+      "expected_handling": "Reject from CAT-18 and route to CAT-02 (Computers & IT) or CAT-03 (Electronics).",
+      "source_ids": ["SRC-18-008"]
+    },
+    {
+      "case_id": "EC-18-008",
+      "title": "Multi-Merchant Used vs New Textbook Offers & Variant Negative Match",
+      "scenario": "Master Copy Paper has Variant A (A4, 80 gsm) offered at ETB 850 in Addis Ababa and Variant B (A3, 100 gsm) offered at ETB 1,900 in Adama.",
+      "expected_handling": "Query for (Size=A3 AND Price<=1,000 ETB) MUST return 0 results. Master product appears once with independent New/Used merchant offers.",
+      "source_ids": ["SRC-18-004", "SRC-18-008"]
+    }
+  ]
+}

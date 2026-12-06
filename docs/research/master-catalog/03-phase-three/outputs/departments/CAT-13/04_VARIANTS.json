@@ -1,0 +1,99 @@
+{
+  "department_id": "CAT-13",
+  "variant_rules": {
+    "principles": [
+      "Corded 220V–240V/50Hz tools and 110V/60Hz tools carry different manufacturer part numbers (e.g., Bosch GSB 13 RE 0601217170 vs 0601217160) and MUST be separate Master Products, never variants.",
+      "Bare Tool (Body Only) vs Battery+Charger Kit of the exact same cordless model may be variants under `battery_platform_and_inclusion` if clearly labeled and carrying distinct MPN/GTIN.",
+      "Differences in wattage (750W vs 1100W vs 2400W) or motor architecture (Brushed vs Brushless) MUST be separate Master Products."
+    ],
+    "by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-13-000005",
+          "PT-13-000006",
+          "PT-13-000007"
+        ],
+        "allowed_variant_axes": [
+          "battery_platform_and_inclusion (Body Only vs 1x/2x Battery Kit)"
+        ],
+        "separate_master_triggers": [
+          "Different wattage/voltage",
+          "Different disc diameter (115mm vs 230mm)",
+          "Brushed vs Brushless"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000009",
+          "PT-13-000013"
+        ],
+        "allowed_variant_axes": [
+          "tool_or_fastener_size (diameter/length)",
+          "piece_count (pack size)"
+        ],
+        "separate_master_triggers": [
+          "Different material (HSS vs Masonry Carbide)",
+          "Different shank (SDS-Plus vs Straight Shank)"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000014"
+        ],
+        "allowed_variant_axes": [
+          "ladder_steps_and_height_m"
+        ],
+        "separate_master_triggers": [
+          "Aluminum vs Fiberglass insulated material"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000016",
+          "PT-13-000017"
+        ],
+        "allowed_variant_axes": [
+          "tool_or_fastener_size (S, M, L, XL, XXL)",
+          "color (Helmet/Vest role color)"
+        ],
+        "separate_master_triggers": [
+          "Different PPE safety standard (Vented vs EN 50365 Electrical)"
+        ]
+      }
+    ]
+  },
+  "naming_rules": {
+    "global_rules": [
+      "Follow: [Brand] + [Model/MPN] + [Power/Voltage or Size] + [Key Differentiator] + [Product Type] + [Kit/Variant Suffix].",
+      "Preserve model numbers (GSB 13 RE, GBH 2-26 DFR, TAGLI211542, CAGLI211156, TSP14101) verbatim in Latin script across AR, AM, and EN.",
+      "Explicitly state 'Body Only (No Battery)' or 'With 2x 4.0Ah Batteries & 220V Charger' on cordless tools to prevent buyer disputes.",
+      "Exclude prices, merchant names, 'Original German', and condition tags from Master Product titles."
+    ],
+    "templates_and_examples": [
+      {
+        "product_type_id": "PT-13-000005",
+        "pattern_en": "{Brand} {Model} {Power} {Voltage} {Type} ({Chuck})",
+        "example_en": "Bosch GSB 13 RE 600W 220-240V Professional Impact Drill (13mm Chuck)",
+        "example_ar": "مثقاب طرق احترافي Bosch GSB 13 RE بقدرة 600 واط 220-240 فولت (ظرف 13 مم)",
+        "example_am": "Bosch GSB 13 RE 600W 220-240V ፕሮፌሽናል ኢምፓክት ድሪል (13ሚ.ሜ ቻክ)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-13-000006",
+        "pattern_en": "{Brand} {Model} {Power} {Motor} {Disc_Size} {Type} ({Kit_Inclusion})",
+        "example_en": "TOTAL TAGLI211542 20V Brushless 115mm Cordless Angle Grinder (With 2x 4.0Ah Batteries & 220V Charger)",
+        "example_ar": "صاروخ جلخ لاسلكي بدون فحمات TOTAL TAGLI211542 بقدرة 20 فولت مقاس 115 مم (مع بطاريتين 4.0Ah وشاحن 220V)",
+        "example_am": "TOTAL TAGLI211542 20V ብራሽለስ 115ሚ.ሜ ቻርጄብል ግራይንደር (ከ2x 4.0Ah ባትሪ እና 220V ቻርጀር ጋር)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-13-000017",
+        "pattern_en": "{Brand} {Model} {Material} {Type} - {Size}",
+        "example_en": "TOTAL TSP14101 10.5\" Heavy-Duty Leather Work Gloves - XL",
+        "example_ar": "قفازات عمل جلدية شديدة التحمل TOTAL TSP14101 مقاس 10.5 بوصة - XL",
+        "example_am": "TOTAL TSP14101 10.5 ኢንች የቆዳ የደህንነት ጓንት - XL",
+        "am_translation_status": "needs_native_review"
+      }
+    ]
+  }
+}

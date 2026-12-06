@@ -1,0 +1,913 @@
+keyword_id,department_id,scope_id,term_ar,term_am,term_en,am_status,status,activation_status,source_record
+KW-000001,CAT-10,CAT-10-C0001,أثاث غرفة المعيشة,የሳሎን ዕቃዎች,living room furniture,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000002,CAT-10,PT-10-000001,طقم كنب زاوية,ኤል ቅርጽ ሶፋ,L-shape sectional sofa,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000003,CAT-10,PT-10-000001,مجلس عربي,አረቢያን መጅሊስ,arabian majlis sofa,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000004,CAT-10,PT-10-000003,طاولة قهوة,የቡና ጠረጴዛ,coffee center table,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000005,CAT-10,PT-10-000004,طاولة تلفاز,የቲቪ ማስቀመጫ,TV stand media console,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000006,CAT-10,PT-10-000006,سرير خشب وانزا,የዋንዛ እንጨት አልጋ,wanza solid wood bed frame,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000007,CAT-10,PT-10-000006,سرير دورين,ተደራራቢ አልጋ,bunk bed,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000008,CAT-10,PT-10-000007,مرتبة إسفنج كيستي دامينا رينبو,ቀስተ ዳመና ሬይንቦው ፎም ፍራሽ,Keste Damena Rainbow foam mattress,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000009,CAT-10,PT-10-000008,دولاب ملابس ثلاثي الأبواب,ባለ 3 በር ቁምሳጥን,3-door wardrobe armoire,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000010,CAT-10,PT-10-000011,طقم سفرة 3F فينفيني,3F ፊንፊኔ የምግብ ጠረጴዛ ስብስብ,3F Finfine dining table set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000011,CAT-10,PT-10-000014,كرسي مكتب إرجونوميك,ምቹ የቢሮ ወንበር,ergonomic mesh office chair,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000012,CAT-10,PT-10-000013,مكتب دراسة خشب MDF,MDF የጥናት ጠረጴዛ,MDF study office desk,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000013,CAT-10,PT-10-000016,طقم جلوس حدائق راتان,የበረንዳ ራታን ጠረጴዛ እና ወንበር,outdoor rattan patio set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000014,CAT-10,PT-10-000018,خزانة مطبخ كوندومينيوم,የኮንዶሚኒየም የወጥ ቤት ካቢኔት,condominium freestanding kitchen cabinet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000015,CAT-20,PT-20-000001,صندوق هدايا فاخر,የስጦታ ሳጥን,rigid gift box,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000016,CAT-20,PT-20-000002,أكياس هدايا ورقية,የስጦታ ከረጢት,decorative gift bag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000017,CAT-20,PT-20-000003,ورق تغليف هدايا وشرائط,የስጦታ መጠቅለያ ወረቀት እና ሪባን,gift wrapping paper ribbon,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000018,CAT-20,PT-20-000005,بطاقة تهنئة إنكوتاتاش,የእንቁጣጣሽ የመልካም ምኞት ካርድ,Enkutatash Ethiopian New Year greeting card,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000019,CAT-20,PT-20-000005,بطاقة تهنئة تمقت وجينا وفاسيكا,የጥምቀት፣ ገና እና ፋሲካ ካርድ,Timkat Genna Fasika greeting card,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000020,CAT-20,PT-20-000005,بطاقة تهنئة عيد مبارك ومهرجان مسكل,የዒድ እና የመስቀል በዓል ካርድ,Eid Mubarak Meskel greeting card,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000021,CAT-20,PT-20-000006,بطاقات دعوة زفاف,የሰርግ ጥሪ ካርድ,wedding invitation cards,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000022,CAT-20,PT-20-000007,قوس بالونات حفلات,የድግስ ፊኛዎች ስብስብ,non-pressurized balloon arch kit,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000023,CAT-20,PT-20-000008,لافتة وزينة عيد ميلاد,የልደት ባነር እና ማስጌጫ,birthday party banner garland,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000024,CAT-20,PT-20-000009,زينة كيك أكريليك,የኬክ ማስጌጫ ቶፐር,acrylic cake topper,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000025,CAT-20,PT-20-000010,أطباق وأكواب حفلات ورقية,የድግስ ወረቀት ሳህን እና ኩባያ,disposable party tableware set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000026,CAT-20,PT-20-000013,تذكار مسوب إثيوبي مصغر,ባህላዊ የመሶብ ቅርስ ስጦታ,Ethiopian decorative miniature mesob souvenir,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000027,CAT-20,PT-20-000014,درع تكريم وكأس تخرج,የምረቃ ዋንጫ እና የክብር ሽልማት,graduation trophy appreciation plaque,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000028,CAT-20,PT-20-000015,توزيعات زفاف للضيوف,የሰርግ የእንግዳ ስጦታ,wedding party favors,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000029,CAT-01,CAT-01-C0001,موبايل,ሞባይል,mobile phone,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000030,CAT-01,PT-01-000001,جوال ذكي,ስማርት ስልክ,smartphone,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000031,CAT-01,PT-01-000002,هاتف قابل للطي,የሚታጠፍ ስልክ,foldable phone,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000032,CAT-01,PT-01-000003,جوال أزرار,ባለቁልፍ ስልክ,keypad phone,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000033,CAT-01,PT-01-000004,تابلت,ታብሌት,tablet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000034,CAT-01,PT-01-000009,باور بانك,ፓወር ባንክ,power bank,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000035,CAT-01,PT-01-000006,شاحن سريع,ፈጣን ቻርጀር,fast charger,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000036,CAT-01,PT-01-000011,كفر جوال,የስልክ ኬስ,phone cover,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000037,CAT-01,PT-01-000013,لصقة حماية,የስክሪን ፕሮቴክተር,tempered glass,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000038,CAT-01,PT-01-000019,شاشة هاتف بديلة,የስልክ ስክሪን መለዋወጫ,phone screen replacement,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000039,CAT-01,PT-01-000008,شاحن لاسلكي ماج سيف,ሽቦ አልባ ቻርጀር,wireless magsafe charger,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000040,CAT-01,PT-01-000010,كابل شحن تايب سي,ታይፕ-ሲ ቻርጅ ኬብል,usb-c charging cable,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000041,CAT-01,PT-01-000015,حامل جوال للسيارة,የመኪና ስልክ መያዣ,car phone holder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000042,CAT-01,PT-01-000017,جيمبال وعصا سيلفي,የስልክ ጂምባል እና ሴልፊ ስቲክ,smartphone gimbal selfie stick,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000043,CAT-01,PT-01-000020,بطارية هاتف أصلية,የስልክ ባትሪ መለዋወጫ,replacement phone battery,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000044,CAT-11,CAT-11-C0001,مفرش سرير,የአልጋ ልብስ,bedding set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000045,CAT-11,PT-11-000006,بطانية,ብርድ ልብስ,blanket,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000046,CAT-11,PT-11-000007,غابي,ጋቢ,gabi blanket,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000047,CAT-11,PT-11-000003,تلبيسة لحاف,የኮንፈርት መክተቻ,duvet cover,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000048,CAT-11,PT-11-000002,ملاية سرير,አንሶላ,bed sheet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000049,CAT-11,CAT-11-C0002,ستارة,መጋረጃ,curtain,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000050,CAT-11,CAT-11-C0003,سجادة,ምንጣፍ,carpet rug,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000051,CAT-11,CAT-11-C0004,منشفة,ፎጣ,towel,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000052,CAT-11,PT-11-000004,وسادة نوم,የመኝታ ትራስ,sleeping pillow,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000053,CAT-11,PT-11-000005,واقي مرتبة ضد الماء,ውሃ የማያሳልፍ የፍራሽ መከላከያ,waterproof mattress protector,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000054,CAT-11,PT-11-000008,غطاء مجلس وكوشات,የመጅሊስ እና ሶፋ ትራስ ሽፋን,cushion and majlis cover,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000055,CAT-11,PT-11-000010,ستارة دش حمام,የሻወር ቤት መጋረጃ,shower curtain,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000056,CAT-11,PT-11-000012,دواسة حمام مانعة للانزلاق,የመታጠቢያ ቤት ምንጣፍ,absorbent bath mat,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000057,CAT-11,PT-11-000014,روب استحمام قطن,የመታጠቢያ ጋውን,cotton bathrobe,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000058,CAT-11,PT-11-000015,مفرش طاولة طعام,የጠረጴዛ ልብስ,dining tablecloth,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000059,CAT-02,CAT-02-C0001,لابتوب,ላፕቶፕ,laptop,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000060,CAT-02,CAT-02-S0001,لابتوب ألعاب,የጌሚንግ ላፕቶፕ,gaming laptop,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000061,CAT-02,CAT-02-S0002,لابتوب أعمال,የቢዝነስ ላፕቶፕ,business laptop,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000062,CAT-02,CAT-02-C0002,كمبيوتر مكتبي,ዴስክቶፕ ኮምፒውተር,desktop pc,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000063,CAT-02,CAT-02-S0003,كمبيوتر الكل في واحد,ኦል ኢን ዋን ኮምፒውተር,all in one pc,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000064,CAT-02,CAT-02-C0003,شاشة كمبيوتر,የኮምፒውተር ሞኒተር,computer monitor,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000065,CAT-02,PT-02-000008,معالج كمبيوتر,ፕሮሰሰር,cpu processor,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000066,CAT-02,PT-02-000009,كرت شاشة,ግራፊክስ ካርድ,graphics card gpu,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000067,CAT-02,PT-02-000010,لوحة أم,ማዘርቦርድ,motherboard,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000068,CAT-02,PT-02-000011,ذاكرة رام,ራም ሜሞሪ,ram memory,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000069,CAT-02,CAT-02-C0005,قرص تخزين SSD,ኤስኤስዲ ስቶሬጅ,nvme ssd hard drive,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000070,CAT-02,PT-02-000016,راوتر واي فاي,ዋይፋይ ራውተር,wifi router,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000071,CAT-02,PT-02-000017,سويتش شبكة,ኔትወርክ ስዊች,network switch,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000072,CAT-02,PT-02-000018,طابعة ليزر,ሌዘር ፕሪንተር,laser printer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000073,CAT-12,PT-12-000001,قدر طهي,ድስት,cooking pot,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000074,CAT-12,PT-12-000002,مقلاة,መጥበሻ,frying pan,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000075,CAT-12,PT-12-000003,قدر ضغط يدوي,ፕሬዠር ኩከር,stovetop pressure cooker,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000076,CAT-12,PT-12-000005,جبنة قهوة فخارية,የሸክላ ጀበና,clay jebena,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000077,CAT-12,PT-12-000006,مطاد يدوي,ማኑዋል ምጣድ,manual mitad,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000078,CAT-12,PT-12-000007,سكين مطبخ,የኩሽና ቢላ,kitchen knife,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000079,CAT-12,PT-12-000009,حافظة طعام,የምግብ ማስቀመጫ,food storage container,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000080,CAT-12,PT-12-000010,ترمس قهوة,ቴርሞስ,vacuum flask thermos,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000081,CAT-12,PT-12-000011,صندوق غداء,የምሳ ዕቃ,lunch box,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000082,CAT-12,PT-12-000012,طقم سفرة وأطباق,የመመገቢያ ሳህኖች,dinnerware plates bowls,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000083,CAT-12,PT-12-000014,طقم ريكيبوت وفناجين سيني,ረከቦት እና ሲኒ,rekebot cini coffee set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000084,CAT-12,PT-12-000015,رف تجفيف أطباق,የሳህን ማድረቂያ ራክ,dish drainer rack,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000085,CAT-12,PT-12-000016,مكنسة يدوية وجاروف,መጥረጊያ እና አቧራ ማንሻ,broom and dustpan,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000086,CAT-12,PT-12-000017,ممسحة دوارة ودلو,መወልወያ እና ባልዲ,spin mop bucket,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000087,CAT-03,PT-03-000001,تلفاز ذكي 4K,ስማርት ቴሌቪዥን 4K,4K Smart TV,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000088,CAT-03,PT-03-000001,شاشة OLED,OLED ቴሌቪዥን,OLED TV,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000089,CAT-03,PT-03-000002,أندرويد تي في بوكس,አንድሮይድ ቲቪ ቦክስ,Android TV Box,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000090,CAT-03,PT-03-000004,حامل تلفاز جداري,የቴሌቪዥን መስቀያ,TV Wall Mount,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000091,CAT-03,PT-03-000006,بروجكتر عرض,ፕሮጀክተር,Projector,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000092,CAT-03,PT-03-000008,سماعة رأس عازلة للضوضاء,የጆሮ ማዳመጫ ANC,ANC Headphones,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000093,CAT-03,PT-03-000009,سماعات أذن لاسلكية,ገመድ አልባ ኢርባድስ,Wireless Earbuds,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000094,CAT-03,PT-03-000010,سبيكر بلوتوث,ብሉቱዝ ስፒከር,Bluetooth Speaker,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000095,CAT-03,PT-03-000011,ساوند بار,ሳውንድባር,Soundbar,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000096,CAT-03,PT-03-000013,ميكروفون لاسلكي,ገመድ አልባ ማይክሮፎን,Wireless Lavalier Microphone,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000097,CAT-03,PT-03-000015,كاميرا احترافية,ዲጂታል ካሜራ,Mirrorless / DSLR Camera,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000098,CAT-03,PT-03-000018,كاميرا مراقبة,የደህንነት ሲሲቲቪ ካሜራ,CCTV Security Camera,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000099,CAT-03,PT-03-000020,منظم جهد كهربائي,ስታብላይዘር (AVR),Voltage Stabilizer AVR,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000100,CAT-03,PT-03-000021,كيبل HDMI 2.1,HDMI ገመድ,HDMI 2.1 Cable,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000101,CAT-13,PT-13-000001,طقم مفاتيح ربط,መፍቻ ሴት,Wrench & Socket Set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000102,CAT-13,PT-13-000004,صندوق عدة,የመሳሪያ ሳጥን,Toolbox,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000103,CAT-13,PT-13-000005,دريل شحن,ቻርጄብል ድሪል,Cordless Drill,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000104,CAT-13,PT-13-000005,هيلتي تكسير,ሃመር ድሪል,Rotary Hammer Drill,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000105,CAT-13,PT-13-000006,صاروخ جلخ,አንግል ግራይንደር,Angle Grinder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000106,CAT-13,PT-13-000007,منشار دائري,የእንጨት መቁረጫ ማሽን,Circular Saw,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000107,CAT-13,PT-13-000010,ميزان ليزر,ሌዘር ሌቭል,Laser Level,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000108,CAT-13,PT-13-000011,ملتيميتر رقمي,ዲጂታል መልቲሜትር,Digital Multimeter,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000109,CAT-13,PT-13-000012,قفل باب,የበር ቁልፍ,Padlock / Door Lock,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000110,CAT-13,PT-13-000014,سلم ألمنيوم,የአሉሚኒየም መሰላል,Aluminum Ladder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000111,CAT-13,PT-13-000016,خوذة سلامة,የደህንነት ሄልሜት,Safety Helmet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000112,CAT-13,PT-13-000017,قفازات عمل,የደህንነት ጓንት,Work Gloves,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000113,CAT-04,PT-04-000001,ثلاجة منزلية,የቤት ፍሪጅ,refrigerator,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000114,CAT-04,PT-04-000002,فريزر أفقي,ዲፕ ፍሪዘር,chest freezer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000115,CAT-04,PT-04-000003,غسالة ملابس أوتوماتيك,አውቶማቲክ የልብስ ማጠቢያ ማሽን,automatic washing machine,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000116,CAT-04,PT-04-000005,فرن كهربائي منزلي,የኤሌክትሪክ ምድጃ እና ኦቨን,electric cooker oven,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000117,CAT-04,PT-04-000007,غسالة صحون,የዕቃ ማጠቢያ ማሽን,dishwasher,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000118,CAT-04,PT-04-000008,ميتاد إينجيرا كهربائي,የኤሌክትሪክ እንጀራ ምጣድ,electric injera mitad,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000119,CAT-04,PT-04-000010,فرن ميكروويف,ማይክሮዌቭ ኦቨን,microwave oven,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000120,CAT-04,PT-04-000011,قلاية هوائية,ኤር ፍራየር,air fryer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000121,CAT-04,PT-04-000012,خلاط ومطحنة بهارات,ብሌንደር እና የቅመም መፍጫ,blender and spice grinder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000122,CAT-04,PT-04-000013,غلاية مياه كهربائية,የኤሌክትሪክ ውሃ ማፍያ,electric kettle,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000123,CAT-04,PT-04-000015,مكيف هواء سبليت,ስፕሊት ኤር ኮንዲሽነር,split air conditioner,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000124,CAT-04,PT-04-000019,مكنسة كهربائية,ቫክዩም ክሊነር,vacuum cleaner,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000125,CAT-04,PT-04-000020,مكواة بخار,የእንፋሎት ካውያ,steam iron,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000126,CAT-04,PT-04-000021,موزع مياه كهربائي,የውሃ ማከፋፈያ,water dispenser,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000127,CAT-14,PT-14-000001,فحمات فرامل سيارة,የመኪና ፍሬን ፓድ,car brake pads,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000128,CAT-14,PT-14-000002,فلتر هواء ومكيف جاف,የመኪና አየር ፊልተር,car air filter,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000129,CAT-14,PT-14-000003,بواجي إشعال سيارة,ስፓርክ ፕላግ,spark plug,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000130,CAT-14,PT-14-000005,مصباح أمامي سيارة,የመኪና የፊት መብራት,car headlight,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000131,CAT-14,PT-14-000006,مساحات زجاج أمامي,የመስታወት መጥረጊያ,wiper blade,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000132,CAT-14,PT-14-000007,مرآة جانبية وصدام,የጎን መስታወት እና ፓራወልት,side mirror and bumper,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000133,CAT-14,PT-14-000009,إطارات سيارات,የመኪና ጎማ,car tire,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000134,CAT-14,PT-14-000010,جنوط ألمنيوم,የመኪና ሪም,alloy wheel rim,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000135,CAT-14,PT-14-000011,شاشة أندرويد للسيارة,የመኪና አንድሮይድ ስክሪን,android car stereo,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000136,CAT-14,PT-14-000012,كاميرا داش كام للسيارة,የመኪና ዳሽ ካም,car dashcam,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000137,CAT-14,PT-14-000013,جهاز فحص أعطال OBD2,OBD2 የመኪና መመርመሪያ,obd2 diagnostic scanner,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000138,CAT-14,PT-14-000014,منفاخ إطارات 12 فولت,12V የጎማ ንፋስ መሙያ,12v tire inflator,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000139,CAT-14,PT-14-000015,تلبيسة مقاعد ودواسات,የመኪና ወንበር ልብስ,car seat cover,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000140,CAT-14,PT-14-000018,خوذة دراجة نارية,የሞተርሳይክል ሄልሜት,motorcycle helmet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000141,CAT-05,CAT-05-S0009,"['هبيشا كميس', 'فستان حبشي', 'فستان إثيوبي تقليدي', 'كميس']","['ሀበሻ ቀሚስ', 'የባህል ቀሚስ', 'የኢትዮጵያ የባህል ልብስ']","['habesha kemis', 'habesha dress', 'ethiopian traditional dress']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000142,CAT-05,CAT-05-S0011,"['نطيلا', 'نتيلا', 'شال قطني إثيوبي']","['ነጠላ', 'የባህል ነጠላ']","['netela', 'netsela', 'ethiopian cotton shawl']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000143,CAT-05,CAT-05-S0011,"['غابي', 'جابي', 'لفافة قطنية سميكة']","['ጋቢ', 'የጥጥ ጋቢ']","['gabi', 'ethiopian gabi wrap', '4-layer cotton wrap']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000144,CAT-05,CAT-05-C0004,"['طيبب', 'طلفي', 'شيما', 'فتيل', 'تطريز إثيوبي']","['ጥበብ', 'ጥልፍ', 'ሸማ', 'ፈትል']","['tibeb', 'tilfi', 'shemma', 'fetel', 'ethiopian embroidery']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000145,CAT-05,CAT-05-S0010,"['زي حبشي رجالي', 'كوتا وسوري', 'كابا إثيوبية']","['የወንዶች የባህል ልብስ', 'ኩታና ሱሪ', 'ካባ']","['habesha libs', 'kuta and suri', 'ethiopian kaba', 'ceremonial cape']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000146,CAT-05,CAT-05-C0005,"['عباية', 'عباية تركية', 'قفطان', 'جلابية', 'لباس محتشم']","['አባያ', 'ካፍታን', 'ጨዋ ልብስ']","['abaya', 'turkish abaya', 'kaftan', 'jalabiya', 'modest dress']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000147,CAT-05,CAT-05-S0003,"['بدلة رجالية', 'بليزر', 'بدلة رسمية', 'أمباسادور']","['የወንዶች ሱፍ', 'ሙሉ ሱፍ', 'ብሌዘር', 'አምባሳደር ሱፍ']","['mens suit', '2-piece suit', '3-piece suit', 'blazer', 'ambassador suit']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000148,CAT-05,CAT-05-S0002,"['بنطال جينز', 'جينز رجالي', 'جينز نسائي', 'تشينو']","['ጂንስ ሱሪ', 'የጨርቅ ሱሪ', 'ቺኖ ሱሪ']","['jeans', 'denim pants', 'chinos', 'trousers']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000149,CAT-05,CAT-05-S0001,"['تيشيرت', 'قميص بولو', 'قميص رسمي', 'بلوزة']","['ቲሸርት', 'ፖሎ ቲሸርት', 'ሸሚዝ', 'ብላውዝ']","['t-shirt', 'polo shirt', 'button down shirt', 'blouse']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000150,CAT-05,CAT-05-C0007,"['جاكيت', 'معطف مطر', 'سويتر', 'هودي', 'معطف شتوي']","['ጃኬት', 'የዝናብ ኮት', 'ሹራብ', 'ሁዲ']","['jacket', 'bomber jacket', 'raincoat', 'sweater', 'hoodie']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000151,CAT-05,CAT-05-C0006,"['بدلة رياضية', 'ترنج', 'تيشيرت رياضي', 'قميص منتخب إثيوبيا']","['የስፖርት ቱታ', 'ትራክስ', 'የእግር ኳስ ማልያ', 'የኢትዮጵያ ብሔራዊ ቡድን ማልያ']","['tracksuit', 'tech fleece', 'gym t-shirt', 'ethiopia football jersey']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000152,CAT-05,CAT-05-S0008,"['زي مدرسي', 'ملابس أطفال', 'بدلة أطفال']","['የትምህርት ቤት ዩኒፎርም', 'የልጆች ልብስ', 'የልጆች ሱፍ']","['school uniform', 'kids clothes', 'kids formal suit']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000153,CAT-15,CAT-15-C0002,"['جهاز مشي', 'تريدميل', 'سير كهربائي', 'مشاية رياضية']","['ትሬድሚል', 'የመሮጫ ማሽን', 'የቤት ትሬድሚል']","['treadmill', 'foldable treadmill', 'running machine', 'motorized treadmill']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000154,CAT-15,CAT-15-S0001,"['دمبل', 'بار أوزان', 'أثقال حديد', 'كيتل بيل']","['ዳምቤል', 'ባርቤል', 'የክብደት ሳህን', 'ኬትልቤል']","['dumbbells', 'adjustable dumbbell', 'barbell', 'weight plates', 'kettlebell']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000155,CAT-15,CAT-15-S0002,"['بنش تمارين', 'عقلة سحب', 'حبال مقاومة', 'نادي منزلي']","['የአካል ብቃት ቤንች', 'ፑል-አፕ ባር', 'የመለጠጥ ላስቲክ', 'የቤት ጂም']","['weight bench', 'pull up bar', 'resistance band', 'home gym equipment']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000156,CAT-15,CAT-15-C0002,"['دراجة تمرين ثابتة', 'أوربتراك', 'حبل قفز']","['የቤት ውስጥ ብስክሌት', 'ኤሊፕቲካል', 'የዝላይ ገመድ']","['exercise bike', 'spin bike', 'cross trainer', 'jump rope']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000157,CAT-15,CAT-15-C0003,"['بساط يوغا', 'مكعب يوغا', 'فرشة تمارين']","['የዮጋ ምንጣፍ', 'የስፖርት ምንጣፍ', 'የፒላቴስ ምንጣፍ']","['yoga mat', 'pilates mat', 'exercise mat', 'yoga block']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000158,CAT-15,CAT-15-C0004,"['كرة قدم', 'كرة سلة', 'كرة طائرة', 'شبكة مرمى', 'منفاخ كرات']","['እግር ኳስ', 'የቅርጫት ኳስ', 'የመረብ ኳስ', 'የኳስ ፓምፕ']","['football', 'soccer ball', 'basketball', 'volleyball', 'ball pump']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000159,CAT-15,CAT-15-C0005,"['مضرب تنس', 'مضرب ريشة', 'مضرب تنس طاولة']","['የቴኒስ ራኬት', 'የባድሚንተን ራኬት', 'የጠረጴዛ ቴኒስ']","['tennis racket', 'badminton racket', 'table tennis paddle']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000160,CAT-15,CAT-15-C0006,"['دراجة هوائية', 'دراجة جبلية', 'خوذة دراجة', 'منفاخ دراجة']","['ብስክሌት', 'የተራራ ብስክሌት', 'የብስክሌት ሄልሜት', 'የብስክሌት ፓምፕ']","['bicycle', 'mountain bike', 'road bike', 'cycling helmet', 'bike light']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000161,CAT-15,CAT-15-S0003,"['خيمة تخييم', 'خيمة رحلات أوتوماتيك', 'خيمة جبلية']","['የጉዞ ድንኳን', 'መስክ ድንኳን', 'የካምፒንግ ድንኳን']","['camping tent', 'automatic folding tent', 'hiking tent']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000162,CAT-15,CAT-15-S0003,"['كيس نوم للتخييم', 'حقيبة نوم شتوية', 'بساط تخييم']","['የመስክ መኝታ ከረጢት', 'የመኝታ ቦርሳ', 'የካምፒንግ ምንጣፍ']","['sleeping bag', 'waterproof sleeping bag', 'camping mat']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000163,CAT-15,CAT-15-S0004,"['عصا مشي جبلي', 'قارورة ماء رياضية', 'زمزمية']","['የእግር ጉዞ ዘንግ', 'የስፖርት ውሃ ጠርሙስ']","['trekking poles', 'hiking poles', 'sports water bottle', 'hydration bottle']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000164,CAT-15,CAT-15-C0004,"['أقماع تدريب', 'سلم رشاقة', 'تدريب لياقة كرة قدم']","['የስፖርት ኮኖች', 'የቅልጥፍና መሰላል', 'የእግር ኳስ ልምምድ']","['agility ladder', 'training cones', 'football training gear']",needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000165,CAT-06,CAT-06,أحذية,ጫማ,shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000166,CAT-06,PT-06-000001,سنيكرز كاجوال,ስኒከር ጫማ,sneakers,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000167,CAT-06,PT-06-000002,أحذية جلدية رسمية,መደበኛ የቆዳ ጫማ,leather dress shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000168,CAT-06,CAT-06,أحذية أنبيسا الإثيوبية,አንበሳ ጫማ,Anbessa shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000169,CAT-06,CAT-06,أحذية تيكور أباي,ጥቁር አባይ ጫማ,Tikur Abay shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000170,CAT-06,CAT-06,أحذية سول ريبيلز,ሶል ሬብልስ ጫማ,SoleRebels shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000171,CAT-06,PT-06-000011,أحذية السلامة المهنية,የደህንነት ጫማ,safety boots,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000172,CAT-06,PT-06-000004,أحذية كعب عالي,ባለ ተረከዝ ጫማ,high heels,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000173,CAT-06,PT-06-000007,صنادل وشباشب,ሰንደል እና ስሊፐር,sandals and slides,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000174,CAT-06,PT-06-000013,أحذية مدرسية للأطفال,የልጆች የትምህርት ቤት ጫማ,kids school shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000175,CAT-06,PT-06-000009,أحذية جري رياضية,የሩጫ ጫማ,running shoes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000176,CAT-06,PT-06-000003,أحذية لوفر بدون أربطة,ሎፈር ጫማ,loafers slip-on,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000177,CAT-06,PT-06-000016,أغطية أحذية مقاومة للماء,የዝናብ የጫማ መሸፈኛ,waterproof shoe cover,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000178,CAT-16,CAT-16-C0001,ألعاب أطفال,የልጆች መጫወቻ,kids toys,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000179,CAT-16,PT-16-000009,لعبة جبيتا الإثيوبية,ገበጣ ጨዋታ,Gebeta mancala board game,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000180,CAT-16,PT-16-000012,بلايستيشن 4 و 5,ፕሌይስቴሽን ኮንሶል,PlayStation console,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000181,CAT-16,PT-16-000012,إكس بوكس سيريس إس,ኤክስቦክስ ኮንሶል,Xbox Series S console,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000182,CAT-16,PT-16-000001,مكعبات بناء وتركيب,የግንባታ ብሎኮች,building blocks LEGO,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000183,CAT-16,PT-16-000005,ألعاب تعليمية للأطفال,ትምህርታዊ መጫወቻ,educational STEM toys,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000184,CAT-16,PT-16-000004,دمى قطنية ودباديب,ቴዲ ድብ እና የታሸጉ መጫወቻዎች,plush teddy bear,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000185,CAT-16,PT-16-000006,سيارات تحكم عن بعد,በሪሞት የሚሰራ መኪና,RC remote control car,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000186,CAT-16,PT-16-000008,دراجة ثلاثية وسكوتر للأطفال,የልጆች ትራይሲክል እና ስኩተር,kids tricycle scooter,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000187,CAT-16,PT-16-000010,أحجية ومكعب روبيك,ፓዝል እና ሩቢክስ ኪዩብ,jigsaw puzzle Rubik cube,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000188,CAT-16,PT-16-000016,آلة كرار الإثيوبية,ክራር,Ethiopian Krar lyre,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000189,CAT-16,PT-16-000016,آلة ماسينكو الإثيوبية,ማሲንቆ,Ethiopian Masinko fiddle,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000190,CAT-16,PT-16-000015,غيتار وكيبورد موسيقي,ጊታር እና ኪቦርድ,guitar and musical keyboard,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000191,CAT-07,CAT-07-C0001,حقيبة سفر,የጉዞ ሻንጣ,suitcase,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000192,CAT-07,PT-07-000001,حقيبة كابين صلبة,የካቢን ሻንጣ,carry-on cabin luggage,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000193,CAT-07,PT-07-000003,شنطة شحن كبيرة,ትልቅ የጉዞ ሻንጣ,checked luggage 23kg,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000194,CAT-07,PT-07-000005,طقم حقائب سفر,የሻንጣ ስብስብ,luggage set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000195,CAT-07,PT-07-000006,حقيبة ظهر للابتوب,የላፕቶፕ ቦርሳ,laptop backpack,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000196,CAT-07,PT-07-000007,حقيبة ظهر للسفر,የጉዞ የጀርባ ቦርሳ,travel backpack,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000197,CAT-07,PT-07-000008,حقيبة مدرسية,የትምህርት ቤት ቦርሳ,school backpack,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000198,CAT-07,PT-07-000009,حقيبة يد جلد طبيعي,የቆዳ የእጅ ቦርሳ,leather handbag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000199,CAT-07,PT-07-000010,حقيبة توت,ቶት ቦርሳ,tote bag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000200,CAT-07,PT-07-000011,حقيبة كروس,ክሮስቦዲ ቦርሳ,crossbody sling bag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000201,CAT-07,PT-07-000012,حقيبة أعمال,የቢሮ ቦርሳ,briefcase,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000202,CAT-07,PT-07-000013,حقيبة دافل قابلة للطي,ተጣጣፊ የጉዞ ቦርሳ,foldable duffle bag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000203,CAT-07,PT-07-000014,مكعبات تنظيم السفر,የጉዞ ማደራጃ ኪዩቦች,packing cubes,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000204,CAT-07,PT-07-000016,قفل حقائب TSA,የTSA ሻንጣ መቆለፊያ,TSA luggage lock,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000205,CAT-17,PT-17-000001,عربة أطفال,የህፃናት ጋሪ,baby stroller,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000206,CAT-17,PT-17-000003,مقعد سيارة للأطفال,የህፃናት የመኪና ወንበር,baby car seat,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000207,CAT-17,PT-17-000004,حمالة أطفال,የህፃናት ማዘያ,baby carrier,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000208,CAT-17,PT-17-000005,حقيبة حفاضات,የህፃናት ዳይፐር ቦርሳ,diaper bag,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000209,CAT-17,PT-17-000006,سرير أطفال,የህፃናት አልጋ,baby crib,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000210,CAT-17,PT-17-000007,مهد رضيع محمول,ተጣጣፊ የህፃናት አልጋ,baby bassinet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000211,CAT-17,PT-17-000010,جهاز مراقبة الرضع,የህፃናት መቆጣጠሪያ,baby monitor,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000212,CAT-17,PT-17-000011,رضاعة أطفال,የህፃናት ጡጦ,baby feeding bottle,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000213,CAT-17,PT-17-000012,كرسي طعام للأطفال,የህፃናት መመገቢያ ወንበር,baby high chair,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000214,CAT-17,PT-17-000013,معقم رضاعات,የህፃናት ጡጦ መቀቀያ,bottle sterilizer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000215,CAT-17,PT-17-000014,ملابس مواليد,የአራስ ህፃናት ልብስ,baby onesie layette,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000216,CAT-17,PT-17-000015,ملابس حمل ورضاعة,የእርግዝና ልብስ,maternity nursing dress,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000217,CAT-17,PT-17-000016,حوض استحمام للأطفال,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ,foldable baby bathtub,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000218,CAT-17,PT-17-000017,بوابة أمان للأطفال,የህፃናት ደህንነት በር,baby safety gate,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000219,CAT-08,CAT-08-C0001,ساعة يد رجالية ونسائية,የወንዶች እና የሴቶች የእጅ ሰዓት,men and women wristwatch,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000220,CAT-08,PT-08-000003,ساعة كاسيو جي شوك مقاومة للصدمات,ካሲዮ ጂ-ሾክ ስፖርት ሰዓት,Casio G-Shock GA-2100 sport watch,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000221,CAT-08,PT-08-000002,ساعة سيكو أوتوماتيك ميكانيكية,ሴይኮ አውቶማቲክ ሜካኒካል ሰዓት,Seiko 5 automatic mechanical watch,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000222,CAT-08,PT-08-000004,ساعة تيسو كرونوغراف سويسرية,ቲሶት ክሮኖግራፍ ሰዓት,Tissot PRX chronograph watch,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000223,CAT-08,PT-08-000005,حزام ساعة جلد أو ستيل بديل,ተለዋጭ የሰዓት ማሰሪያ,replacement watch strap 20mm 22mm,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000224,CAT-08,PT-08-000006,صندوق حفظ الساعات وجهاز تدوير,የሰዓት ማስቀመጫ ሳጥን,watch storage box and winder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000225,CAT-08,PT-08-000007,خاتم ذهب عيار 18 و21 و24,18K 21K 24K የወርቅ ቀለበት,gold ring 18k 21k 24k,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000226,CAT-08,PT-08-000007,دبلة زواج وخاتم خطوبة,የጋብቻ እና የእጮኝነት ቀለበት መራ,wedding band engagement mera ring,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000227,CAT-08,PT-08-000008,سلسلة فضة إسترليني 925 وقلادة,925 ብር የአንገት ሐብል,sterling silver 925 necklace chain,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000228,CAT-08,PT-08-000009,تعليقة صليب إثيوبي ودلاية,የኢትዮጵያ መስቀል ማንጠልጠያ,Ethiopian Meskel cross pendant,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000229,CAT-08,PT-08-000010,سوار أساور بنجري ستانلس ستيل,የማይዝግ ብረት አምባር,stainless steel bracelet bangle,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000230,CAT-08,PT-08-000011,أقراط أذن حلق ذهب وفضة,የጆሮ ጌጥ ጉትቻ,stud and hoop earrings,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000231,CAT-08,PT-08-000013,طقم مجوهرات عروس وتراثي,የሰርግ እና የአሸንዳ ባህላዊ ጌጣጌጥ ስብስብ,bridal and Ashenda jewelry set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000232,CAT-18,CAT-18-C0001,كتب مطبوعة برقم ISBN,የታተሙ መጽሐፍት ISBN,printed books ISBN-13,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000233,CAT-18,PT-18-000003,كتب مدرسية وجامعية إثيوبية,የትምህርት መማሪያ መጽሐፍት,Ethiopian school and university textbooks,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000234,CAT-18,PT-18-000001,روايات أمهرية وأورومية وإنجليزية,የአማርኛ እና የኦሮምኛ ልብ ወለድ መጽሐፍት,Amharic Afaan Oromo English novels,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000235,CAT-18,PT-18-000004,كتب دينية ومصاحف وأناجيل,ሃይማኖታዊ መጽሐፍት,religious scriptures and books,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000236,CAT-18,PT-18-000006,قاموس أمهرية إنجليزية وعربي,የአማርኛ እንግሊዝኛ መዝገበ ቃላት,Amharic English Arabic dictionary,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000237,CAT-18,PT-18-000007,دفتر مدرسي مسطر ومربعات,የትምህርት ቤት ደብተር,school exercise book notebook,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000238,CAT-18,PT-18-000008,أجندة ومذكرة يومية,ዳየሪ እና የኢትዮጵያ ቀን መቁጠሪያ ማስታወሻ,daily diary and planner,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000239,CAT-18,PT-18-000009,ورق تصوير وطباعة A4 وA3,A4 A3 የፎቶኮፒ እና ካኪ ወረቀት,A4 A3 copy printer paper 80gsm,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000240,CAT-18,PT-18-000010,أقلام حبر جاف وجل,እስክሪብቶ ቦልፖይንት,ballpoint and gel pens pack,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000241,CAT-18,PT-18-000012,أقلام سبورة وتحديد,የነጭ ሰሌዳ ማርከር እና ሃይላይተር,whiteboard markers and highlighters,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000242,CAT-18,PT-18-000013,ملفات حفظ وبوكس فايل,ቦክስ ፋይል እና የሰነድ ማህደር,ring binder and lever arch file,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000243,CAT-18,PT-18-000014,دباسة وخرامة ومقص وقاطعة ورق,ስቴፕለር፣ መበሻ እና የወረቀት መቁረጫ,stapler hole punch and paper cutter,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000244,CAT-18,PT-18-000015,آلة حاسبة علمية وطقم هندسة,ሳይንቲፊክ ካልኩሌተር እና የጂኦሜትሪ ስብስብ,scientific calculator Casio fx-991 geometry set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000245,CAT-09,CAT-09,إكسسوارات شخصية,የግል መለዋወጫዎች,personal accessories,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000246,CAT-09,PT-09-000001,نظارة شمسية UV400,የፀሐይ መነጽር UV400,UV400 sunglasses,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000247,CAT-09,PT-09-000001,نظارة شمس مستقطبة,ፖላራይዝድ የፀሐይ መነጽር,polarized sunglasses,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000248,CAT-09,PT-09-000002,إطار نظارة غير طبي,የመነጽር ክፈፍ,eyeglass frame,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000249,CAT-09,PT-09-000003,نظارة حماية من الضوء الأزرق,ብሉ ከት መነጽር,blue light glasses,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000250,CAT-09,PT-09-000004,حزام جلد طبيعي,የቆዳ ቀበቶ,leather belt,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000251,CAT-09,PT-09-000004,حزام أوتوماتيكي,አውቶማቲክ ቀበቶ,automatic ratchet belt,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000252,CAT-09,PT-09-000006,محفظة جيب رجالية,የኪስ ቦርሳ,pocket wallet,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000253,CAT-09,PT-09-000007,حاملة بطاقات ذكية,የካርድ መያዣ,pop-up cardholder,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000254,CAT-09,PT-09-000008,وشاح وشال,ሻርፕ እና ሻል,scarf and shawl,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000255,CAT-09,PT-09-000009,ربطة عنق وفيونكة,ክራባት እና ቦውታይ,necktie and bowtie,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000256,CAT-09,PT-09-000010,قبعة بيسبول وكاب,ኮፍያ እና ካፕ,baseball cap,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000257,CAT-09,PT-09-000013,مظلة مطر وشمس,የዝናብ እና የፀሐይ ጃንጥላ,folding umbrella,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000258,CAT-09,PT-09-000014,مشبك وربطة شعر,የፀጉር መያዣ,hair claw clip,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000259,CAT-19,CAT-19,أدوات العناية الشخصية,የግል እንክብካቤ መሳሪያዎች,personal care tools,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000260,CAT-19,PT-19-000001,مجفف شعر كهربائي,የፀጉር ማድረቂያ,hair dryer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000261,CAT-19,PT-19-000002,مكواة فرد الشعر,የፀጉር ማስተካከያ ፍላት አይረን,hair straightener,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000262,CAT-19,PT-19-000003,مكواة تمويج الشعر,የፀጉር መጠምዘዣ,curling iron,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000263,CAT-19,PT-19-000004,ماكينة قص الشعر,የፀጉር ቶንዶስ,hair clipper,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000264,CAT-19,PT-19-000005,ماكينة تحديد اللحية,የፂም ማስተካከያ,beard trimmer,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000265,CAT-19,PT-19-000006,ماكينة حلاقة كهربائية,የኤሌክትሪክ መላጫ,electric shaver,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000266,CAT-19,PT-19-000007,موس حلاقة وشفرات,የእጅ መላጫ እና ምላጭ,safety razor blades,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000267,CAT-19,PT-19-000008,جهاز إزالة الشعر,ኤፒሌተር,electric epilator,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000268,CAT-19,PT-19-000009,مشط وفرشاة شعر,የፀጉር ብሩሽ እና ማበጠሪያ,hairbrush and comb,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000269,CAT-19,PT-19-000010,مقص أظافر وطقم مانيكير,የጥፍር መቁረጫ,nail clipper manicure set,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000270,CAT-19,PT-19-000012,فرشاة أسنان كهربائية,የኤሌክትሪክ የጥርስ ብሩሽ,electric toothbrush,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000271,CAT-19,PT-19-000014,خيط أسنان مائي,የውሃ የጥርስ ማጽጃ,water flosser,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000272,CAT-19,PT-19-000016,ميزان حمام رقمي,ዲጂታል የግል ሚዛን,digital bathroom scale,needs_native_review,PROPOSED,LEXICAL_CANDIDATE,phase2 historical lexical record
+KW-000273,CAT-01,CAT-01,الهواتف والأجهزة اللوحية,ሞባይል ስልኮች እና ታብሌቶች,Mobiles & Tablets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000274,CAT-02,CAT-02,الحواسيب وتقنية المعلومات,ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ,Computers & IT,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000275,CAT-03,CAT-03,الإلكترونيات,ኤሌክትሮኒክስ,Electronics,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000276,CAT-04,CAT-04,الأجهزة المنزلية,የቤት ዕቃዎች (ኤሌክትሪክ),Home Appliances,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000277,CAT-05,CAT-05,الملابس والأزياء,ልብሶች እና ፋሽን,Fashion,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000278,CAT-06,CAT-06,الأحذية,ጫማዎች,Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000279,CAT-07,CAT-07,الحقائب ومستلزمات السفر,ቦርሳዎች እና የጉዞ ዕቃዎች,Bags & Luggage,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000280,CAT-08,CAT-08,الساعات والمجوهرات,ሰዓቶች እና ጌጣጌጦች,Watches & Jewelry,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000281,CAT-10,CAT-10,الأثاث,የቤት ዕቃዎች (ፈርኒቸር),Furniture,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000282,CAT-11,CAT-11,المفروشات والمنسوجات المنزلية,የቤት ጨርቃጨርቅ እና ምንጣፎች,Home Textiles,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000283,CAT-12,CAT-12,الأدوات المنزلية والمطبخ,የቤት እና የኩሽና ዕቃዎች,Home & Kitchen,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000284,CAT-13,CAT-13,الأدوات والمعدات,መሳሪያዎች እና መገልገያዎች,Tools & Equipment,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000285,CAT-14,CAT-14,السيارات وملحقاتها,መኪኖች እና መለዋወጫዎች,Automotive,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000286,CAT-15,CAT-15,الرياضة واللياقة البدنية,ስፖርት እና የአካል ብቃት,Sports & Fitness,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000287,CAT-16,CAT-16,الألعاب والترفيه,መጫወቻዎች እና መዝናኛ,Toys & Entertainment,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000288,CAT-17,CAT-17,الأمومة والطفولة,እናቶች እና ሕፃናት,Mother & Baby,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000289,CAT-18,CAT-18,الكتب والقرطاسية,መጻሕፍት እና የጽሕፈት መሳሪያዎች,Books & Stationery,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000290,CAT-20,CAT-20,الهدايا والمناسبات,ስጦታዎች እና አጋጣሚዎች,Gifts & Occasions,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000291,CAT-01,CAT-01-C0001,الهواتف الذكية,ስማርት ስልኮች,Smartphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000292,CAT-01,CAT-01-C0002,الهواتف التقليدية,መሰረታዊ ተንቀሳቃሽ ስልኮች,Feature & Basic Phones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000293,CAT-01,CAT-01-C0003,الأجهزة اللوحية وأجهزة القراءة الإلكترونية,ታብሌቶች እና ኢ-ሪደሮች,Tablets & E-Readers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000294,CAT-01,CAT-01-C0004,الشواحن والكابلات وبنوك الطاقة,ቻርጀሮች፣ ኬብሎች እና ፓወር ባንኮች,"Chargers, Cables & Power Banks",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000295,CAT-01,CAT-01-S0001,الشواحن ومحولات الطاقة,ቻርጀሮች እና የኃይል አስማሚዎች,Chargers & Power Adapters,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000296,CAT-01,CAT-01-S0002,بنوك الطاقة,ፓወር ባንኮች,Power Banks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000297,CAT-01,CAT-01-S0003,كابلات الشحن والبيانات,የቻርጅ እና የዳታ ኬብሎች,Charging & Data Cables,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000298,CAT-01,CAT-01-C0005,الحماية والأغطية وواقيات الشاشة,የስልክ መከላከያዎች እና ሽፋኖች,"Protection, Cases & Screen Guards",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000299,CAT-01,CAT-01-S0004,الحافظات والأغطية,ኬሶች እና ሽፋኖች,Cases & Covers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000300,CAT-01,CAT-01-S0005,واقيات الشاشة والعدسات,የስክሪን እና የካሜራ ሌንስ መከላከያዎች,Screen & Camera Lens Protectors,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000301,CAT-01,CAT-01-C0006,ملحقات وحوامل الهواتف والأجهزة اللوحية,የስልክ እና የታብሌት ተጨማሪ ዕቃዎች,Mobile & Tablet Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000302,CAT-01,CAT-01-C0007,قطع غيار الهواتف والأجهزة اللوحية,የስልክ እና የታብሌት መለዋወጫ ክፍሎች,Mobile & Tablet Spare Parts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000303,CAT-02,CAT-02-C0001,الحواسيب المحمولة ومحطات العمل المتنقلة,ላፕቶፖች እና ተንቀሳቃሽ ዎርክስቴሽኖች,Laptops & Mobile Workstations,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000304,CAT-02,CAT-02-S0001,حواسيب الألعاب ومحطات العمل المتنقلة,የጌሚንግ ላፕቶፖች እና ሞባይል ዎርክስቴሽኖች,Gaming & Mobile Workstation Laptops,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000305,CAT-02,CAT-02-S0002,حواسيب الأعمال والاستخدام اليومي,የቢዝነስ እና የዕለት ተዕለት ላፕቶፖች,"Business, Everyday & Ultrabook Laptops",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000306,CAT-02,CAT-02-C0002,الحواسيب المكتبية والكل في واحد والخوادم,ዴስክቶፕ ኮምፒውተሮች፣ ኦል-ኢን-ዋን እና ሰርቨሮች,"Desktops, All-in-One & Servers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000307,CAT-02,CAT-02-S0003,حواسيب الكل في واحد والميني بي سي,ኦል-ኢን-ዋን እና ሚኒ ፒሲ ኮምፒውተሮች,"All-in-One, Mini PCs & Thin Clients",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000308,CAT-02,CAT-02-S0004,محطات العمل المكتبية والخوادم,ዴስክቶፕ ዎርክስቴሽኖች እና ሰርቨሮች,Fixed Workstations & Servers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000309,CAT-02,CAT-02-C0003,شاشات الحاسوب,የኮምፒውተር ሞኒተሮች,Computer Monitors,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000310,CAT-02,CAT-02-C0004,مكونات الحاسوب الداخلية,የውስጥ ኮምፒውተር ክፍሎች,Internal PC Components,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000311,CAT-02,CAT-02-S0005,المعالجات واللوحات الأم وكروت الشاشة,ፕሮሰሰሮች፣ ማዘርቦርዶች እና ግራፊክስ ካርዶች,"CPUs, Motherboards & Graphics Cards",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000312,CAT-02,CAT-02-S0006,الذاكرة ومزودات الطاقة والصناديق والتبريد,ራም ሜሞሪ፣ ፓወር ሰፕላይ፣ ኬዝ እና ማቀዝቀዣ,"Memory (RAM), PSUs, Cases & Air Cooling",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000313,CAT-02,CAT-02-C0005,أجهزة ووحدات التخزين,የማከማቻ መሳሪያዎች (ስቶሬጅ),Storage Devices & Drives,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000314,CAT-02,CAT-02-C0006,معدات الشبكات والاتصال,የኔትወርክ እና የግንኙነት መሳሪያዎች,Networking & Connectivity Hardware,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000315,CAT-02,CAT-02-C0007,الطابعات والماسحات الضوئية,ፕሪንተሮች እና ስካነሮች,"Printers, Scanners & Copiers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000316,CAT-02,CAT-02-C0008,الملحقات الطرفية ومحطات الإرساء ومستلزمات الطاقة,የኮምፒውተር መለዋወጫዎች፣ ዶኪንግ ስቴሽኖች እና ቻርጀሮች,"Computer Peripherals, Docks & Power Accessories",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000317,CAT-03,CAT-03-C0001,أجهزة التلفاز وشاشات الفيديو المنزلية,ቴሌቪዥኖች እና የቤት ቪዲዮ ማሳያዎች,TVs & Home Video Displays,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000318,CAT-03,CAT-03-S0001,أجهزة التلفاز الذكية وLED وQLED وOLED,ስማርት፣ LED፣ QLED እና OLED ቴሌቪዥኖች,"Smart, LED, QLED & OLED TVs",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000319,CAT-03,CAT-03-S0002,أجهزة البث التلفزيوني والريسيفرات الرقمية,የቴሌቪዥን ስትሪሚንግ ቦክሶች እና ዲኮደሮች,Streaming Media Players & Satellite Decoders,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000320,CAT-03,CAT-03-S0003,حوامل التلفاز وأجهزة التحكم عن بُعد,የቴሌቪዥን መስቀያዎች እና ሪሞት ኮንትሮሎች,"TV Wall Mounts, Stands & Remotes",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000321,CAT-03,CAT-03-C0002,أجهزة العرض الضوئي ومستلزماتها,ፕሮጀክተሮች እና የፕሮጀክሽን መሳሪያዎች,Projectors & Projection Equipment,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000322,CAT-03,CAT-03-S0004,أجهزة العرض الضوئي للمنزل والأعمال,የቤት እና የቢሮ ፕሮጀክተሮች,"Home, Business & Portable Projectors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000323,CAT-03,CAT-03-S0005,شاشات العرض وحوامل البروجكتر,የፕሮጀክተር ስክሪኖች እና መስቀያዎች,Projection Screens & Mounts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000324,CAT-03,CAT-03-C0003,سماعات الرأس والأذن والصوت الشخصي,የጆሮ ማዳመጫዎች እና የግል ድምጽ መሳሪያዎች,Headphones & Personal Audio,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000325,CAT-03,CAT-03-S0006,سماعات الرأس (فوق الأذن وعلى الأذن),በጆሮ ላይ የሚደረጉ ሄድፎኖች,Over-Ear & On-Ear Headphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000326,CAT-03,CAT-03-S0007,سماعات الأذن اللاسلكية والسلكية,ገመድ አልባ እና ባለገመድ ኢርባድስ,True Wireless Earbuds & Wired Earphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000327,CAT-03,CAT-03-C0004,مكبرات الصوت وأنظمة الصوت المنزلية,ስፒከሮች፣ ሳውንድባሮች እና የቤት ድምጽ ሲስተሞች,"Speakers, Soundbars & Home Audio",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000328,CAT-03,CAT-03-S0008,مكبرات الصوت المحمولة والبلوتوث,ተንቀሳቃሽ ብሉቱዝ ስፒከሮች,Portable Bluetooth & Party Speakers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000329,CAT-03,CAT-03-S0009,أجهزة الساوند بار والمسرح المنزلي,ሳውንድባሮች እና የቤት ቲያትር ሲስተሞች,"Soundbars, Subwoofers & Home Theater Systems",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000330,CAT-03,CAT-03-S0010,مضخمات الصوت وأنظمة النداء العام (PA),አምፕሊፋየሮች እና የPA ድምጽ ሲስተሞች,Amplifiers & PA Audio Systems,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000331,CAT-03,CAT-03-C0005,الميكروفونات ومعدات تسجيل الصوت,ማይክሮፎኖች እና የድምጽ መቅረጫ መሳሪያዎች,Microphones & Studio/Creator Audio,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000332,CAT-03,CAT-03-S0011,ميكروفونات لاسلكية وللصناع (لافاليير),ገመድ አልባ እና የቪሎግ ማይክሮፎኖች,Wireless Lavalier & Vlogging Microphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000333,CAT-03,CAT-03-S0012,ميكروفونات الاستوديو والمؤتمرات وواجهات الصوت,የስቱዲዮ ማይክሮፎኖች እና የድምጽ መቅረጫዎች,"Studio, Conference Microphones & Audio Interfaces",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000334,CAT-03,CAT-03-C0006,الكاميرات والعدسات ومعدات التصوير,ካሜራዎች፣ ሌንሶች እና የፎቶግራፍ መሳሪያዎች,"Cameras, Lenses & Photography Gear",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000335,CAT-03,CAT-03-S0013,الكاميرات الرقمية والاحترافية وكاميرات الأكشن,ዲጂታል፣ ሚረርለስ እና DSLR ካሜራዎች,"Mirrorless, DSLR, Compact & Action Cameras",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000336,CAT-03,CAT-03-S0014,عدسات الكاميرات ومحولات العدسات,የካሜራ ሌንሶች እና አዳፕተሮች,Camera Lenses & Mount Adapters,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000337,CAT-03,CAT-03-S0015,إضاءة التصوير والفلاشات والحوامل والجيمبال,የስቱዲዮ መብራቶች፣ ፍላሾች፣ ትራይፖዶች እና ጂምባሎች,"Studio Lighting, Flashes, Tripods & Gimbals",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000338,CAT-03,CAT-03-C0007,كاميرات المراقبة وأنظمة الحماية المادية,የደህንነት እና የሲሲቲቪ ካሜራዎች,Security & CCTV Hardware,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000339,CAT-03,CAT-03-S0016,كاميرات المراقبة (IP وتناظرية وواي فاي وشمسية),የIP፣ አናሎግ፣ ዋይፋይ እና ሶላር ሲሲቲቪ ካሜራዎች,"IP, Analog, Wi-Fi & Solar CCTV Cameras",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000340,CAT-03,CAT-03-S0017,أجهزة التسجيل NVR/DVR وأطقم المراقبة الكاملة,የNVR/DVR መቅረጫዎች እና ሙሉ የሲሲቲቪ ኪቶች,NVR/DVR Recorders & Complete CCTV Kits,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000341,CAT-03,CAT-03-C0008,ملحقات الطاقة والحماية وكابلات الصوت والصورة,የኃይል መከላከያዎች እና የድምጽ/ቪዲዮ ገመዶች,"Power Protection, Surge Accessories & AV Cables",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000342,CAT-03,CAT-03-S0018,مشتركات الحماية ومنظمات الجهد الكهربائي (AVR),የቮልቴጅ መቆጣጠሪያዎች (ስታብላይዘር) እና ዲቫይደሮች,"Surge Protectors, Voltage Stabilizers & Power Strips",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000343,CAT-03,CAT-03-S0019,كابلات ومحولات الصوت والصورة (HDMI/Optical/BNC),HDMI፣ ኦፕቲካል እና የድምጽ/ቪዲዮ ገመዶች,"AV Cables, Splitters & Signal Adapters",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000344,CAT-04,CAT-04-C0001,أجهزة التبريد والتجميد,ማቀዝቀዣዎች እና ፍሪዘሮች,Refrigeration & Freezers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000345,CAT-04,CAT-04-S0001,الثلاجات,ፍሪጆች (ማቀዝቀዣዎች),Refrigerators,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000346,CAT-04,CAT-04-S0002,الفريزرات والمجمدات,ዲፕ ፍሪዘሮች,Freezers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000347,CAT-04,CAT-04-C0002,أجهزة الغسيل والتجفيف,የልብስ ማጠቢያ እና ማድረቂያ ማሽኖች,Laundry Appliances,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000348,CAT-04,CAT-04-S0003,غسالات الملابس وغسالات مع مجفف,የልብስ ማጠቢያ ማሽኖች,Washing Machines & Washer-Dryers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000349,CAT-04,CAT-04-S0004,نشافات الملابس,የልብስ ማድረቂያ ማሽኖች,Tumble Dryers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000350,CAT-04,CAT-04-C0003,أجهزة الطهي الكبيرة وغسالات الصحون,ትላልቅ የማብሰያ እና የዕቃ ማጠቢያ ማሽኖች,Major Cooking & Dishwashing Appliances,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000351,CAT-04,CAT-04-S0005,الأفران والمواقد الكبيرة,ምድጃዎች እና ኦቨኖች,"Cookers, Ovens & Hobs",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000352,CAT-04,CAT-04-S0006,غسالات الصحون,የዕቃ ማጠቢያ ማሽኖች,Dishwashers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000353,CAT-04,CAT-04-C0004,أجهزة المطبخ الكهربائية الصغيرة,አነስተኛ የኤሌክትሪክ ማእድ ቤት ዕቃዎች,Small Kitchen Electrical Appliances,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000354,CAT-04,CAT-04-S0007,ميتاد إينجيرا الكهربائي والسخانات المحمولة,የኤሌክትሪክ ምጣድ እና ተንቀሳቃሽ ስቶቮች,Electric Injera Mitads & Portable Electric Stoves,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000355,CAT-04,CAT-04-S0008,الخلاطات ومحضرات الطعام,ብሌንደሮች እና የምግብ መፍጫዎች,"Blenders, Mixers & Food Processors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000356,CAT-04,CAT-04-S0009,الغلايات وصانعات القهوة,የኤሌክትሪክ ማንቆርቆሪያዎች እና የቡና ማሽኖች,Electric Kettles & Coffee Makers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000357,CAT-04,CAT-04-S0010,الميكروويف والقلايات الهوائية والأفران الصغيرة,ማይክሮዌቭ፣ ኤር ፍራየር እና አነስተኛ ኦቨኖች,"Microwaves, Air Fryers & Countertop Ovens",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000358,CAT-04,CAT-04-C0005,أجهزة التكييف والتدفئة والتهوية,የአየር ማቀዝቀዣ፣ ማሞቂያ እና የአየር ማናፈሻ ዕቃዎች,"Air Conditioning, Heating & Ventilation",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000359,CAT-04,CAT-04-S0011,مكيفات ومبردات الهواء,ኤር ኮንዲሽነሮች እና የአየር ማቀዝቀዣዎች,Air Conditioners & Air Coolers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000360,CAT-04,CAT-04-S0012,المراوح ومنقيات الهواء,ፋኖች እና የአየር ማጣሪያዎች,"Fans, Air Purifiers & Humidifiers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000361,CAT-04,CAT-04-S0013,الدفايات وسخانات المياه الكهربائية,የክፍል ማሞቂያዎች እና የኤሌክትሪክ ውሃ ማሞቂያዎች,Room Heaters & Electric Water Heaters,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000362,CAT-04,CAT-04-C0006,أجهزة التنظيف والكي ومبردات المياه,የጽዳት፣ የልብስ መተኮሻ እና የውሃ ማከፋፈያ ዕቃዎች,"Cleaning, Garment Care & Water Dispensers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000363,CAT-04,CAT-04-S0014,المكانس الكهربائية,ቫክዩም ክሊነሮች (የአቧራ ማጽጃዎች),Vacuum Cleaners,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000364,CAT-04,CAT-04-S0015,المكاوي وكاويات البخار,የልብስ ካውያዎች እና የእንፋሎት መተኮሻዎች,Irons & Garment Steamers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000365,CAT-04,CAT-04-S0016,مبردات وموزعات المياه الكهربائية,የኤሌክትሪክ ውሃ ማቀዝቀዣ እና ማከፋፈያዎች,Water Dispensers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000366,CAT-05,CAT-05-C0001,ملابس رجالية,የወንዶች ልብስ,Men's Apparel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000367,CAT-05,CAT-05-S0001,قطع علوية وقمصان رجالية,የወንዶች ሸሚዞችና ቲሸርቶች,Men's Tops & Shirts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000368,CAT-05,CAT-05-S0002,بناطيل وشورتات رجالية,የወንዶች ሱሪዎችና ቁምጣዎች,Men's Bottoms & Denim,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000369,CAT-05,CAT-05-S0003,بدل وبليزرات رجالية,የወንዶች ሱፍና ኮቶች,Men's Suits & Tailoring,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000370,CAT-05,CAT-05-C0002,ملابس نسائية,የሴቶች ልብስ,Women's Apparel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000371,CAT-05,CAT-05-S0004,بلوزات وقطع علوية نسائية,የሴቶች ሸሚዞችና ቶፖች,Women's Tops & Blouses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000372,CAT-05,CAT-05-S0005,فساتين وأوفرولات نسائية,የሴቶች ቀሚሶች,Women's Dresses & Jumpsuits,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000373,CAT-05,CAT-05-S0006,بناطيل وتنانير نسائية,የሴቶች ሱሪዎችና ጉርዶች,Women's Bottoms & Skirts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000374,CAT-05,CAT-05-C0003,ملابس أطفال (2–14 سنة),የልጆች ልብስ (ከ2–14 ዓመት),Kids' Apparel (Ages 2–14),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000375,CAT-05,CAT-05-S0007,ملابس يومية ورسمية للأطفال,የልጆች ዕለታዊና የበዓል ልብሶች,Kids' Everyday & Formal Wear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000376,CAT-05,CAT-05-S0008,الزي المدرسي,የትምህርት ቤት ዩኒፎርም,School Uniforms,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000377,CAT-05,CAT-05-C0004,الأزياء الإثيوبية التقليدية,የኢትዮጵያ የባህል ልብሶች,Traditional Ethiopian Apparel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000378,CAT-05,CAT-05-S0009,هبيشا كميس وزوريا وشيفون,ሀበሻ ቀሚስ፣ ዙርያና ሽፎን,"Habesha Kemis, Zuria & Shifon",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000379,CAT-05,CAT-05-S0010,الزي الحبشي الرجالي والكابا,የወንዶች የባህል ልብስና ካባ,Men's Habesha Libs & Ceremonial Kaba,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000380,CAT-05,CAT-05-S0011,نطيلا وغابي التقليدية,ነጠላና ጋቢ,Netela & Gabi Traditional Wraps,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000381,CAT-05,CAT-05-C0005,الأزياء المحتشمة والتقليدية,ጨዋና ባህላዊ አልባሳት,Modest & Cultural Wear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000382,CAT-05,CAT-05-C0006,ملابس رياضية وكاجوال رياضي,የስፖርትና ዕለታዊ ልብሶች,Activewear & Athleisure,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000383,CAT-05,CAT-05-C0007,المعاطف والسترات والتريكو,ጃኬቶች፣ ኮቶችና ሹራቦች,Outerwear & Knitwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000384,CAT-05,CAT-05-C0008,الملابس الداخلية والنوم والجوارب,የውስጥ ልብሶች፣ የመኝታ ልብሶችና ካልሲዎች,"Underwear, Sleepwear & Socks",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000385,CAT-06,CAT-06-C0001,أحذية رجالية,የወንዶች ጫማዎች,Men's Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000386,CAT-06,CAT-06-S0001,سنيكرز وأحذية كاجوال رجالية,የወንዶች ስኒከርስ እና ዕለታዊ ጫማዎች,Men's Sneakers & Casual Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000387,CAT-06,CAT-06-S0002,أحذية رسمية ولوفر رجالية,የወንዶች መደበኛ እና ሎፈር ጫማዎች,Men's Formal Shoes & Loafers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000388,CAT-06,CAT-06-S0003,أحذية بوت رجالية,የወንዶች ቦት ጫማዎች,Men's Boots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000389,CAT-06,CAT-06-S0004,صنادل وشباشب رجالية,የወንዶች ሰንደል እና ስሊፐር,Men's Sandals & Slippers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000390,CAT-06,CAT-06-C0002,أحذية نسائية,የሴቶች ጫማዎች,Women's Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000391,CAT-06,CAT-06-S0005,سنيكرز وأحذية كاجوال نسائية,የሴቶች ስኒከርስ እና ዕለታዊ ጫማዎች,Women's Sneakers & Casual Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000392,CAT-06,CAT-06-S0006,أحذية كعب عالٍ وسهرة نسائية,የሴቶች ባለ ተረከዝ ጫማዎች,Women's Heels & Dress Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000393,CAT-06,CAT-06-S0007,أحذية مسطحة ولوفر نسائية,የሴቶች ጠፍጣፋ እና ሎፈር ጫማዎች,Women's Flats & Loafers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000394,CAT-06,CAT-06-S0008,أحذية بوت نسائية,የሴቶች ቦት ጫማዎች,Women's Boots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000395,CAT-06,CAT-06-S0009,صنادل وشباشب نسائية,የሴቶች ሰንደል እና ስሊፐር,Women's Sandals & Slippers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000396,CAT-06,CAT-06-C0003,أحذية الأطفال والرضع,የልጆች እና የህፃናት ጫማዎች,Kids' & Baby Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000397,CAT-06,CAT-06-S0010,أحذية الرضع والخطوات الأولى,የህፃናት የመጀመሪያ እርምጃ ጫማዎች,Baby & Toddler First-Walkers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000398,CAT-06,CAT-06-S0011,سنيكرز وأحذية يومية للأطفال,የልጆች ስኒከርስ እና ዕለታዊ ጫማዎች,Kids' Sneakers & Everyday Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000399,CAT-06,CAT-06-S0012,أحذية مدرسية ورسمية للأطفال,የልጆች የትምህርት ቤት ጫማዎች,Kids' School & Formal Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000400,CAT-06,CAT-06-S0013,صنادل وبوت للأطفال,የልጆች ሰንደል እና ቦት ጫማዎች,Kids' Sandals & Boots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000401,CAT-06,CAT-06-C0004,أحذية رياضية,የስፖርት ጫማዎች,Sports & Athletic Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000402,CAT-06,CAT-06-C0005,أحذية العمل والسلامة,የስራ እና የደህንነት ጫማዎች,Work & Safety Footwear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000403,CAT-06,CAT-06-C0006,ملحقات الأحذية غير الكيميائية,ኬሚካል ያልሆኑ የጫማ መለዋወጫዎች,Non-Chemical Footwear Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000404,CAT-07,CAT-07-C0001,حقائب السفر والترولي,የጉዞ ሻንጣዎች,Suitcases & Luggage,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000405,CAT-07,CAT-07-S0001,حقائب مقصورة الطائرة (كاري أون),የአውሮፕላን ካቢን ሻንጣዎች,Carry-On & Cabin Suitcases,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000406,CAT-07,CAT-07-S0002,حقائب الشحن المتوسطة والكبيرة,መካከለኛ እና ትልቅ የጉዞ ሻንጣዎች,Checked Suitcases (Medium & Large),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000407,CAT-07,CAT-07-S0003,أطقم حقائب السفر,የጉዞ ሻንጣ ስብስቦች,Luggage Sets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000408,CAT-07,CAT-07-C0002,حقائب الظهر,የጀርባ ቦርሳዎች,Backpacks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000409,CAT-07,CAT-07-S0004,حقائب ظهر للابتوب والعمل,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳዎች,Laptop & Commuter Backpacks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000410,CAT-07,CAT-07-S0005,حقائب ظهر للسفر,የጉዞ የጀርባ ቦርሳዎች,Travel & Carry-On Backpacks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000411,CAT-07,CAT-07-S0006,حقائب ظهر يومية ومدرسية,የዕለት ተዕለት እና የትምህርት ቤት ቦርሳዎች,Everyday & School Backpacks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000412,CAT-07,CAT-07-C0003,الحقائب اليدوية واليومية,የእጅ እና የትከሻ ቦርሳዎች,"Handbags, Totes & Crossbody Bags",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000413,CAT-07,CAT-07-S0007,حقائب يد وكتف وتوت,የእጅ፣ የትከሻ እና ቶት ቦርሳዎች,"Handbags, Shoulder & Tote Bags",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000414,CAT-07,CAT-07-S0008,حقائب كروس وسلينج وخصر,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳዎች,"Crossbody, Sling & Waist Bags",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000415,CAT-07,CAT-07-C0004,حقائب الأعمال واللابتوب,የቢሮ እና የላፕቶፕ ቦርሳዎች,Briefcases & Business Bags,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000416,CAT-07,CAT-07-C0005,حقائب الدافل والسفر المرنة,የጉዞ እና የጂም ዳፍል ቦርሳዎች,"Duffle, Weekender & Travel-Gym Bags",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000417,CAT-07,CAT-07-C0006,منظمات السفر وحقائب المستلزمات الفارغة,የጉዞ ማደራጃዎች እና ባዶ የመጸዳጃ ቦርሳዎች,Travel Organizers & Empty Toiletry/Garment Bags,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000418,CAT-07,CAT-07-S0009,مكعبات التنظيم وحقائب مستلزمات السفر الفارغة,የልብስ ማደራጃ ኪዩቦች እና ባዶ የጉዞ ኪሶች,Packing Cubes & Empty Toiletry Bags,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000419,CAT-07,CAT-07-S0010,حقائب البدلات وحافظات جواز السفر,የሱፍ ልብስ ቦርሳዎች እና የፓስፖርት መያዣዎች,Garment Bags & Travel Document Organizers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000420,CAT-07,CAT-07-C0007,ملحقات وإكسسوارات حقائب السفر,የሻንጣ መለዋወጫዎች እና መቆለፊያዎች,Luggage Accessories & Security,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000421,CAT-08,CAT-08-C0001,ساعات اليد,የእጅ ሰዓቶች,Wristwatches,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000422,CAT-08,CAT-08-S0001,ساعات تناظرية وكلاسيكية,አናሎግ እና ክላሲክ ሰዓቶች,Analog & Dress Watches,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000423,CAT-08,CAT-08-S0002,ساعات ميكانيكية وأوتوماتيكية,ሜካኒካል እና አውቶማቲክ ሰዓቶች,Mechanical & Automatic Watches,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000424,CAT-08,CAT-08-S0003,ساعات رقمية ورياضية وكرونوغراف,ዲጂታል፣ ስፖርት እና ክሮኖግራፍ ሰዓቶች,"Digital, Sport & Chronograph Watches",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000425,CAT-08,CAT-08-C0002,أحزمة وصناديق الساعات,የሰዓት ማሰሪያዎች እና ሳጥኖች,"Watch Straps, Boxes & Accessories",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000426,CAT-08,CAT-08-C0003,الخواتم,ቀለበቶች,Rings,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000427,CAT-08,CAT-08-C0004,القلائد والسلاسل والتعليقات,የአንገት ሐብሎች እና ማንጠልጠያዎች,"Necklaces, Chains & Pendants",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000428,CAT-08,CAT-08-C0005,الأساور والخلاخيل,አምባሮች እና የእግር ጌጦች,"Bracelets, Bangles & Anklets",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000429,CAT-08,CAT-08-C0006,الأقراط,የጆሮ ጌጦች,Earrings,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000430,CAT-08,CAT-08-C0007,أطقم المجوهرات,የጌጣጌጥ ስብስቦች,Jewelry Sets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000431,CAT-08,CAT-08-C0008,البروشات ومنظمات المجوهرات,ብሮቾች እና የጌጣጌጥ ማስቀመጫዎች,Fine Brooches & Jewelry Storage,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000432,CAT-09,CAT-09-C0001,النظارات الشمسية وإطارات النظارات غير الطبية,የፀሐይ መነጽሮች እና የሕክምና ያልሆኑ የመነጽር ክፈፎች,Sunglasses & Non-Prescription Eyewear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000433,CAT-09,CAT-09-S0001,النظارات الشمسية,የፀሐይ መነጽሮች,Sunglasses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000434,CAT-09,CAT-09-S0002,إطارات النظارات غير الطبية ونظارات الضوء الأزرق,የሕክምና ያልሆኑ የመነጽር ክፈፎች እና ሰማያዊ ብርሃን መከላከያ መነጽሮች,Non-Prescription Frames & Blue-Light Glasses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000435,CAT-09,CAT-09-C0002,الأحزمة وإكسسوارات الخصر,ቀበቶዎች እና የወገብ መለዋወጫዎች,Belts & Waist Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000436,CAT-09,CAT-09-C0003,المحافظ وحاملات البطاقات,የኪስ ቦርሳዎች እና የካርድ መያዣዎች,Wallets & Cardholders,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000437,CAT-09,CAT-09-C0004,الأوشحة والشالات وربطات العنق,ሻርፖች፣ ሻሎች እና ክራባቶች,"Scarves, Shawls & Neckwear",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000438,CAT-09,CAT-09-S0003,الأوشحة والشالات,ሻርፖች እና ሻሎች,Scarves & Shawls,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000439,CAT-09,CAT-09-S0004,ربطات العنق والفيونكات ومناديل الجيب,ክራባቶች፣ ቦውታዮች እና የኪስ መሐረቦች,"Neckties, Bowties & Pocket Squares",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000440,CAT-09,CAT-09-C0005,القبعات والكابات وأغطية الرأس,ኮፍያዎች እና የራስ መሸፈኛዎች,"Hats, Caps & Headwear",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000441,CAT-09,CAT-09-C0006,القفازات الشخصية واليومية,የዕለት ተዕለት እና የፋሽን ጓንቶች,Fashion & Everyday Gloves,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000442,CAT-09,CAT-09-C0007,المظلات الشخصية,የግል ጃንጥላዎች,Personal Umbrellas,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000443,CAT-09,CAT-09-C0008,إكسسوارات الشعر غير الكهربائية,የኤሌክትሪክ ያልሆኑ የፀጉር መለዋወጫዎች,Hair Accessories (Non-Electric),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000444,CAT-09,CAT-09-C0009,إكسسوارات البدلات الرسمية وسلاسل المفاتيح,የመደበኛ ልብስ ማጌጫዎች እና የቁልፍ ሰንሰለቶች,Formal Dress Accents & Keychains,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000445,CAT-10,CAT-10-S0001,الكنب ومقاعد الجلوس,ሶፋዎች እና የሳሎን ወንበሮች,Sofas & Living Room Seating,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000446,CAT-10,CAT-10-S0002,طاولات ووحدات التلفاز والرفوف,የሳሎን ጠረጴዛዎች፣ የቲቪ ማስቀመጫ እና መደርደሪያዎች,"Living Room Tables, TV Stands & Shelving",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000447,CAT-10,CAT-10-C0002,أثاث غرفة النوم,የመኝታ ቤት ዕቃዎች,Bedroom Furniture,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000448,CAT-10,CAT-10-S0003,الأسرّة والمراتب,አልጋዎች እና ፍራሾች,Beds & Mattresses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000449,CAT-10,CAT-10-S0004,خزائن وتخزين غرفة النوم,የመኝታ ቤት ቁምሳጥኖች እና ኮሞዲኖዎች,Bedroom Storage & Vanities,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000450,CAT-10,CAT-10-C0003,أثاث غرفة الطعام,የመመገቢያ ክፍል ዕቃዎች,Dining Room Furniture,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000451,CAT-10,CAT-10-C0004,أثاث المكاتب,የቢሮ ዕቃዎች,Office Furniture,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000452,CAT-10,CAT-10-C0005,أثاث الحدائق والشرفات,የውጪ እና የበረንዳ ዕቃዎች,Outdoor & Patio Furniture,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000453,CAT-10,CAT-10-C0006,أثاث المداخل والتخزين العام,የመግቢያ እና የማከማቻ ካቢኔቶች,Entryway & Storage Cabinets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000454,CAT-11,CAT-11-C0001,مفروشات السرير والبطانيات,የአልጋ ልብሶች እና ብርድ ልብሶች,Bedding & Bed Linens,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000455,CAT-11,CAT-11-S0001,الألحفة والبطانيات والمفارش,ኮንፈርተሮች እና ብርድ ልብሶች,"Duvets, Comforters & Blankets",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000456,CAT-11,CAT-11-S0002,الملايات وأغطية الألحفة وواقيات المراتب,አንሶላዎች፣ የኮንፈርት መክተቻዎች እና የፍራሽ መከላከያዎች,"Bed Sheets, Duvet Covers & Mattress Protectors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000457,CAT-11,CAT-11-S0003,وسائد النوم وأغطية الكوشات,ትራሶች እና የትራስ ልብሶች,Sleeping Pillows & Decorative Cushions,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000458,CAT-11,CAT-11-C0002,الستائر ومنسوجات النوافذ,መጋረጃዎች,"Curtains, Drapes & Window Textiles",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000459,CAT-11,CAT-11-C0003,السجاد والمفروشات الأرضية,ምንጣፎች,"Carpets, Rugs & Floor Mats",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000460,CAT-11,CAT-11-C0004,منسوجات الحمام والمناشف,የመታጠቢያ ፎጣዎች እና ጨርቆች,Bath Textiles,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000461,CAT-11,CAT-11-C0005,مفارش المائدة ومنسوجات المطبخ,የጠረጴዛ እና የኩሽና ጨርቆች,Table & Kitchen Linens,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000462,CAT-12,CAT-12-C0001,أواني الطهي والخبز غير الكهربائية,ኤሌክትሪክ ያልሆኑ የማብሰያ እና የመጋገሪያ ዕቃዎች,Non-Electric Cookware & Bakeware,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000463,CAT-12,CAT-12-S0001,أواني الطهي الإثيوبية التقليدية (جبنة ومطاد ودست),ባህላዊ የኢትዮጵያ የማብሰያ ዕቃዎች (ጀበና፣ ምጣድ እና ድስት),"Traditional Ethiopian Cookware (Jebena, Manual Mitad & Dist)",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000464,CAT-12,CAT-12-S0002,القدور والمقالي وقدور الضغط وصواني الخبز,ድስቶች፣ መጥበሻዎች፣ ፕሬዠር ኩከር እና የመጋገሪያ ትሪዎች,"Pots, Pans, Stovetop Pressure Cookers & Bakeware",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000465,CAT-12,CAT-12-C0002,أدوات المطبخ والسكاكين والتحضير,የኩሽና መገልገያዎች እና ቢላዎች,"Kitchen Utensils, Knives & Prep Tools",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000466,CAT-12,CAT-12-C0003,حافظات الطعام والترمس وقوارير المياه,የምግብ ማስቀመጫ ዕቃዎች፣ ቴርሞስ እና የውሃ ጠርሙሶች,"Food Storage Containers, Lunch Boxes & Thermoses",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000467,CAT-12,CAT-12-C0004,أدوات المائدة والتقديم وأطقم القهوة,የመመገቢያ ዕቃዎች እና የቡና ሥነ-ሥርዓት ዕቃዎች,"Tableware, Dinnerware & Coffee Ceremony Sets",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000468,CAT-12,CAT-12-S0003,أطقم مراسم القهوة الإثيوبية (ريكيبوت وسيني),የኢትዮጵያ የቡና ሥነ-ሥርዓት ዕቃዎች (ረከቦት እና ሲኒ),Ethiopian Coffee Ceremony Sets (Rekebot & Cini),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000469,CAT-12,CAT-12-S0004,الأطباق والزبديات والأكواب وأدوات المائدة,ሳህኖች፣ ጎድጓዳ ሳህኖች፣ ብርጭቆዎች እና ማንኪያ ሹካ,"Plates, Bowls, Glassware & Cutlery",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000470,CAT-12,CAT-12-C0005,تنظيم المطبخ والمنزل,የኩሽና እና የቤት ማደራጃዎች,Kitchen & Home Organization,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000471,CAT-12,CAT-12-C0006,أدوات التنظيف اليدوية غير الكهربائية,ኤሌክትሪክ ያልሆኑ የጽዳት መሳሪያዎች,Non-Electric Cleaning Tools,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000472,CAT-12,CAT-12-C0007,ديكور المنزل والساعات والإطارات والمرايا,የቤት ማስጌጫዎች፣ ሰዓቶች፣ ፍሬሞች እና መስተዋቶች,"Home Decor, Vases, Clocks, Frames & Mirrors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000473,CAT-13,CAT-13-C0001,الأدوات اليدوية وصناديق العدد,የእጅ መሳሪያዎች እና የመሳሪያ ሳጥኖች,Hand Tools & Tool Storage,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000474,CAT-13,CAT-13-S0001,المفاتيح والمفكات والكماشات والمطارق,መፍቻዎች፣ ዊንች፣ ፕላየር እና መዶሻዎች,"Wrenches, Screwdrivers, Pliers & Hammers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000475,CAT-13,CAT-13-S0002,المناشير اليدوية والقواطع وحقائب العدد,የእጅ መጋዞች፣ መቁረጫዎች እና የመሳሪያ ሳጥኖች,"Hand Saws, Cutters & Toolboxes",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000476,CAT-13,CAT-13-C0002,الأدوات الكهربائية وملحقاتها,የኤሌክትሪክ እና ባትሪ መሳሪያዎች,Power Tools & Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000477,CAT-13,CAT-13-S0003,المثاقب والهيلتي ومفكات الصدمات,ድሪሎች እና ሃመር ድሪሎች,"Drills, Rotary Hammers & Impact Drivers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000478,CAT-13,CAT-13-S0004,الصواريخ والمناشير الكهربائية والصنفرة,ግራይንደሮች፣ የኤሌክትሪክ መጋዞች እና ሳንደሮች,"Angle Grinders, Saws, Sanders & Heat Guns",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000479,CAT-13,CAT-13-S0005,ريش الثقب وأقراص القطع والبطاريات الأصلية المغلقة,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና ባትሪዎች,"Drill Bits, Cutting Discs & OEM Battery Packs",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000480,CAT-13,CAT-13-C0003,أدوات القياس والاختبار الكهربائي,የመለኪያ እና የኤሌክትሪክ መፈተሻ መሳሪያዎች,"Measuring, Layout & Electrical Testing Tools",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000481,CAT-13,CAT-13-S0006,أشرطة القياس وموازين الليزر والماء,የመለኪያ ሜትሮች እና ሌዘር ሌቭሎች,"Tape Measures, Spirit & Laser Levels",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000482,CAT-13,CAT-13-S0007,أجهزة الملتيميتر وفحص الكهرباء,ዲጂታል መልቲሜትሮች እና የቮልቴጅ ቴስተሮች,"Multimeters, Clamp Meters & Electrical Testers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000483,CAT-13,CAT-13-C0004,الخردوات والأقفال ومستلزمات التثبيت,ቁልፎች፣ ማጠፊያዎች እና ማሰሪያዎች (ሃርድዌር),"Hardware, Locks & Fasteners",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000484,CAT-13,CAT-13-S0008,الأقفال والمفصلات ومقابض الأبواب,ቁልፎች እና የበር ማጠፊያዎች,"Padlocks, Door Locks & Hinges",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000485,CAT-13,CAT-13-S0009,البراغي والمسامير والخابور,ብሎኖች፣ ሚስማሮች እና ማሰሪያዎች,"Screws, Bolts, Anchors & Fasteners",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000486,CAT-13,CAT-13-C0005,السلالم ومعدات الورش,መሰላሎች እና የዎርክሾፕ መሳሪያዎች,Ladders & Workshop Equipment,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000487,CAT-13,CAT-13-S0010,السلالم المنزلية والمهنية,የአሉሚኒየም እና ፋይበርግላስ መሰላሎች,"Step, Extension & Telescopic Ladders",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000488,CAT-13,CAT-13-S0011,طاولات الورش والملازم وعربات النقل اليدوية,የዎርክሾፕ ጠረጴዛዎች፣ ቫይሶች እና ትሮሊዎች,"Workbenches, Vises, Clamps & Hand Trucks",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000489,CAT-13,CAT-13-C0006,معدات الوقاية الشخصية للعمل (PPE),የደህንነት መሳሪያዎችና መከላከያ እቃዎች (PPE),Personal Protective Equipment (PPE Workwear),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000490,CAT-13,CAT-13-S0012,خوذات السلامة ونظارات الوقاية وواقيات السمع,የደህንነት ሄልሜቶች እና መነጽሮች,"Hard Hats, Safety Goggles & Ear Protection",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000491,CAT-13,CAT-13-S0013,قفازات العمل والسترات العاكسة,የደህንነት ጓንቶች እና አንጸባራቂ ቬስቶች,Work Gloves & High-Visibility Vests,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000492,CAT-13,CAT-13-C0007,أدوات الحدائق اليدوية والكهربائية,የአትክልት ስራ የእጅ እና የኤሌክትሪክ መሳሪያዎች,Manual & Electric Garden Tools,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000493,CAT-13,CAT-13-S0014,مقصات التقليم والمجارف وأجهزة تشذيب الأعشاب الكهربائية,የአትክልት መቀሶች፣ አካፋዎች እና የኤሌክትሪክ መቁረጫዎች,"Pruning Shears, Shovels & Electric Trimmers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000494,CAT-14,CAT-14-C0001,قطع غيار السيارات,የመኪና መለዋወጫ ዕቃዎች,Vehicle Spare Parts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000495,CAT-14,CAT-14-S0001,أنظمة الفرامل,የፍሬን መለዋወጫዎች,Brakes & Friction Parts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000496,CAT-14,CAT-14-S0002,الفلاتر الجافة وشمعات الإشعال والسيور,ፊልተሮች፣ ስፓርክ ፕላጎች እና ቤልቶች,"Filters, Ignition & Belts",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000497,CAT-14,CAT-14-S0003,المصابيح والإنارة والمساحات,የመኪና መብራቶች እና የመስታወት መጥረጊያዎች,"Lighting, Bulbs & Wipers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000498,CAT-14,CAT-14-S0004,قطع الهيكل والمرايا,የመኪና አካል እና መስታወቶች,Body Parts & Mirrors,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000499,CAT-14,CAT-14-C0002,الإطارات والجنوط,ጎማዎች እና ሪሞች,Tires & Wheels,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000500,CAT-14,CAT-14-S0005,إطارات السيارات والدراجات,የመኪና እና ሞተርሳይክል ጎማዎች,Vehicle & Motorcycle Tires,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000501,CAT-14,CAT-14-S0006,الجنوط والويلات,ሪሞች (Alloy & Steel Wheels),Wheel Rims,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000502,CAT-14,CAT-14-C0003,إلكترونيات السيارات وأجهزة التشخيص,የመኪና ኤሌክትሮኒክስ እና መመርመሪያዎች,Car Electronics & Diagnostics,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000503,CAT-14,CAT-14-S0007,شاشات ومسجلات السيارات,የመኪና ኦዲዮ እና ስክሪኖች,Car Stereos & Multimedia Players,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000504,CAT-14,CAT-14-S0008,كاميرات السيارات (داش كام والرجوع للخلف),የመኪና ዳሽ ካም እና የኋላ ካሜራዎች,Dashcams & Backup Cameras,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000505,CAT-14,CAT-14-S0009,أجهزة فحص الأعطال ومنفاخ الإطارات,OBD-II መመርመሪያዎች እና የጎማ ንፋስ መሙያዎች,"OBD-II Scanners, Tire Inflators & EV/Car Chargers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000506,CAT-14,CAT-14-C0004,ملحقات السيارة الداخلية والخارجية,የመኪና ውስጣዊ እና ውጫዊ ጌጦች,Interior & Exterior Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000507,CAT-14,CAT-14-S0010,الملحقات الداخلية,የመኪና ውስጣዊ መለዋወጫዎች,Interior Accessories,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000508,CAT-14,CAT-14-S0011,الملحقات الخارجية وحوامل الأمتعة,የመኪና ውጫዊ ሽፋኖች እና የጣሪያ መሸከሚያዎች,Exterior Accessories & Roof Cargo,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000509,CAT-14,CAT-14-C0005,قطع غيار الدراجات النارية وخوذات القيادة,የሞተርሳይክል መለዋወጫዎች እና ሄልሜቶች,Motorcycle Parts & Helmets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000510,CAT-15,CAT-15-C0001,معدات القوة وبناء الأجسام,የቤት ጂምና የጥንካሬ መሣሪያዎች,Home Gym & Strength Training,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000511,CAT-15,CAT-15-S0001,الأثقال والدمبل والبارات,ዳምቤል፣ ባርቤልና ኬትልቤል,"Dumbbells, Barbells & Kettlebells",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000512,CAT-15,CAT-15-S0002,بنشات التمرين وعقل السحب والأحزمة,የአካል ብቃት ቤንች፣ ፑል-አፕ ባርና ላስቲክ,"Weight Benches, Pull-Up Bars & Resistance Bands",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000513,CAT-15,CAT-15-C0002,أجهزة الكارديو واللياقة الهوائية,የካርዲዮ ማሽኖች,Cardio Machines & Conditioning,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000514,CAT-15,CAT-15-C0003,اليوغا والبيلاتس والتمدد,ዮጋና ፒላቴስ,"Yoga, Pilates & Mobility",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000515,CAT-15,CAT-15-C0004,الرياضات الجماعية والكرات,የቡድን ስፖርቶች,Team Sports,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000516,CAT-15,CAT-15-C0005,رياضات المضرب,የራኬት ስፖርቶች,Racket Sports,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000517,CAT-15,CAT-15-C0006,الدراجات الهوائية وملحقاتها,ብስክሌትና ቁሳቁሶች,Cycling,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000518,CAT-15,CAT-15-C0007,التخييم والرحلات والمشي الجبلي,የካምፒንግና የእግር ጉዞ ቁሳቁሶች,"Outdoor, Camping & Hiking",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000519,CAT-15,CAT-15-S0003,خيام التخييم وأكياس النوم,የጉዞ ድንኳኖችና የመኝታ ከረጢቶች,Tents & Sleeping Bags,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000520,CAT-15,CAT-15-S0004,عصي المشي وقوارير الترطيب الرياضي,የእግር ጉዞ ዘንጎችና የውሃ ጠርሙሶች,Trekking Poles & Sports Hydration,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000521,CAT-16,CAT-16-C0001,ألعاب الأطفال,የልጆች መጫወቻዎች,Children's Toys,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000522,CAT-16,CAT-16-S0001,مكعبات البناء والتركيب,የግንባታ ብሎኮች,Building Blocks & Construction Sets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000523,CAT-16,CAT-16-S0002,الدمى والشخصيات والألعاب المحشوة,አሻንጉሊቶች እና የታሸጉ መጫወቻዎች,"Dolls, Action Figures & Plush Toys",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000524,CAT-16,CAT-16-S0003,الألعاب التعليمية وألعاب STEM,ትምህርታዊ እና STEM መጫወቻዎች,Educational & STEM Toys,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000525,CAT-16,CAT-16-S0004,سيارات التحكم عن بعد والروبوتات,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,"RC Vehicles, Toy Cars & Robots",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000526,CAT-16,CAT-16-S0005,ألعاب الركوب والدراجات الثلاثية والسكوتر,የልጆች የሚጋለቡ መኪኖች እና ስኩተር,"Ride-On Toys, Tricycles & Kids' Scooters",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000527,CAT-16,CAT-16-C0002,ألعاب الطاولة والألغاز والورق,የቦርድ ጨዋታዎች፣ እንቆቅልሾች እና ካርታዎች,"Board Games, Puzzles & Card Games",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000528,CAT-16,CAT-16-S0006,ألعاب الطاولة والألعاب التراثية,የቦርድ እና ባህላዊ ጨዋታዎች (ገበጣ / ቼዝ),Board Games & Traditional Games,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000529,CAT-16,CAT-16-S0007,الألغاز ومكعبات الذكاء,እንቆቅልሾች እና ሩቢክስ ኪዩብ,Puzzles & Brain Teasers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000530,CAT-16,CAT-16-S0008,ألعاب الورق والبطاقات,የካርታ ጨዋታዎች,Card Games & Playing Cards,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000531,CAT-16,CAT-16-C0003,أجهزة وأقراص ألعاب الفيديو المادية,የቪዲዮ ጌም ኮንሶሎች እና አካላዊ ዲስኮች,Physical Video Gaming Hardware & Media,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000532,CAT-16,CAT-16-S0009,منصات وأجهزة ألعاب الفيديو,የቪዲዮ ጌም ኮንሶሎች,Video Game Consoles & Handhelds,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000533,CAT-16,CAT-16-S0010,وحدات التحكم ونظارات الواقع الافتراضي,የጌም መቆጣጠሪያዎች እና ቪአር መነጽሮች,"Controllers, VR Headsets & Console Accessories",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000534,CAT-16,CAT-16-S0011,أقراص وبطاقات ألعاب الفيديو المادية,አካላዊ የቪዲዮ ጌም ዲስኮች እና ካርትሬጆች,Physical Video Game Discs & Cartridges,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000535,CAT-16,CAT-16-C0004,الآلات الموسيقية,የሙዚቃ መሳሪያዎች,Musical Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000536,CAT-16,CAT-16-S0012,آلات موسيقية حديثة (غيتار، كيبورد، إيقاع),ዘመናዊ የሙዚቃ መሳሪያዎች (ጊታር፣ ኪቦርድ),Modern Musical Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000537,CAT-16,CAT-16-S0013,الآلات الموسيقية الإثيوبية التقليدية,ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያዎች (ክራር፣ ማሲንቆ),Ethiopian Traditional Musical Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000538,CAT-16,CAT-16-C0005,ألعاب الترفيه المنزلية والخارجية,የቤት ውስጥ እና የውጪ መዝናኛ ጨዋታዎች,Indoor & Backyard Recreation Games,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000539,CAT-17,CAT-17-C0001,مستلزمات تنقل وسفر الرضع,የህፃናት ጉዞ እና መጓጓዣ ዕቃዎች,Baby Travel & Transport Gear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000540,CAT-17,CAT-17-S0001,عربات الأطفال وأطقم السفر,የህፃናት ጋሪዎች,Baby Strollers & Travel Systems,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000541,CAT-17,CAT-17-S0002,مقاعد السيارة للرضع والأطفال,የህፃናት የመኪና ወንበሮች,Baby & Toddler Car Seats,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000542,CAT-17,CAT-17-S0003,حمالات الرضع وحقائب الحفاضات,የህፃናት ማዘያዎች እና የዳይፐር ቦርሳዎች,Baby Carriers & Diaper Bags,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000543,CAT-17,CAT-17-C0002,أثاث ومستلزمات نوم الرضع,የህፃናት መኝታ ቤት ዕቃዎች,"Nursery Furniture, Sleep & Monitoring",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000544,CAT-17,CAT-17-S0004,أسرّة الرضع والمهاد وطاولات التغيير,የህፃናት አልጋዎች እና የዳይፐር መቀየሪያ ጠረጴዛዎች,"Baby Cribs, Bassinets & Changing Tables",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000545,CAT-17,CAT-17-S0005,مفروشات سرير الرضيع وأجهزة المراقبة,የህፃናት አልጋ ልብሶች እና የህፃናት መቆጣጠሪያዎች,Crib Bedding & Baby Monitors,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000546,CAT-17,CAT-17-C0003,أدوات ومعدات تغذية الرضع (مادية فقط),የህፃናት መመገቢያ ዕቃዎች,Baby Feeding Hardware (Non-Consumable),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000547,CAT-17,CAT-17-S0006,الرضاعات وأكواب التدريب,የህፃናት ጡጦዎች እና የመጠጫ ኩባያዎች,BPA-Free Baby Bottles & Sippy Cups,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000548,CAT-17,CAT-17-S0007,كراسي الطعام وأجهزة التعقيم والتسخين,የህፃናት መመገቢያ ወንበሮች እና የጡጦ ማሞቂያ/ማምከኛዎች,"High Chairs, Bottle Warmers & Sterilizers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000549,CAT-17,CAT-17-C0004,ملابس الرضع والأمومة,የህፃናት እና የእርግዝና ልብሶች,"Baby, Toddler & Maternity Apparel",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000550,CAT-17,CAT-17-S0008,ملابس الرضع (0–24 شهرًا),የህፃናት ልብሶች (0–24 ወር),Baby & Toddler Clothing (0–24M),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000551,CAT-17,CAT-17-S0009,ملابس الحمل والرضاعة,የእርግዝና እና የጡት ማጥቢያ ልብሶች,Maternity & Nursing Apparel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000552,CAT-17,CAT-17-C0005,مستلزمات استحمام الرضع غير الكهربائية,የህፃናት መታጠቢያ ገንዳዎች እና ድጋፎች,Non-Electric Baby Bath Gear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000553,CAT-17,CAT-17-C0006,معدات أمان وحماية الأطفال بالمنزل,የህፃናት የቤት ውስጥ ደህንነት መሳሪያዎች,Childproofing & Home Safety Gear,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000554,CAT-18,CAT-18-C0001,الكتب المطبوعة,የታተሙ መጽሐፍት,Printed Books,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000555,CAT-18,CAT-18-S0001,الكتب الدراسية والأكاديمية,የትምህርት መማሪያ መጽሐፍት,Academic & School Textbooks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000556,CAT-18,CAT-18-S0002,الروايات والأدب والكتب العامة,ልብ ወለዶች እና አጠቃላይ መጽሐፍት,"Fiction, Non-Fiction & General Books",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000557,CAT-18,CAT-18-C0002,الدفاتر والورق والمذكرات,ደብተሮች፣ ወረቀት እና ማስታወሻዎች,"Notebooks, Paper & Planners",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000558,CAT-18,CAT-18-C0003,أدوات الكتابة والتحديد,የጽሕፈት መሣሪያዎች,Writing Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000559,CAT-18,CAT-18-C0004,ملفات التنظيم والأرشفة,ፋይሎች እና የሰነድ ማደራጃዎች,"Filing, Binders & Folders",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000560,CAT-18,CAT-18-C0005,مستلزمات المكتب والمدرسة,የቢሮ እና የትምህርት ቤት ቁሳቁሶች,School & Desk Stationery,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000561,CAT-19,CAT-19-C0001,أدوات تصفيف الشعر الكهربائية,የኤሌክትሪክ የፀጉር ማስዋቢያ መሳሪያዎች,Electric Hair Styling Tools,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000562,CAT-19,CAT-19-S0001,مجففات الشعر,የፀጉር ማድረቂያዎች,Hair Dryers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000563,CAT-19,CAT-19-S0002,مكواة فرد وتمويج الشعر والفرش الحرارية,የፀጉር ማስተካከያ እና መጠምዘዣ መሳሪያዎች,"Hair Straighteners, Curlers & Hot Brushes",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000564,CAT-19,CAT-19-C0002,أدوات الحلاقة وقص الشعر وإزالة الشعر,የፀጉር እና የፂም መቁረጫ እና መላጫ መሳሪያዎች,"Shaving, Clipping & Hair Removal Tools",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000565,CAT-19,CAT-19-S0003,ماكينات قص الشعر وتحديد اللحية والحلاقة الكهربائية,የኤሌክትሪክ ቶንዶስ እና መላጫዎች,"Electric Clippers, Trimmers & Shavers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000566,CAT-19,CAT-19-S0004,أمواس الحلاقة اليدوية والشفرات وأجهزة إزالة الشعر,የእጅ መላጫዎች፣ ምላጮች እና ኤፒሌተሮች,"Manual Razors, Blades & Epilators",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000567,CAT-19,CAT-19-C0003,أدوات الشعر والأظافر والعناية اليدوية,የፀጉር፣ የጥፍር እና የእጅ እንክብካቤ መሳሪያዎች,"Manual Hair, Nail & Grooming Tools",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000568,CAT-19,CAT-19-C0004,أدوات العناية بالفم (الأجهزة والفرش),የአፍ እንክብካቤ መሳሪያዎች,Oral Care Hardware,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000569,CAT-19,CAT-19-C0005,أدوات الاستحمام والتدليك اليدوي والموازين الشخصية,የመታጠቢያ፣ የእጅ ማሳጅ እና የግል ሚዛን መሳሪያዎች,"Non-Medical Wellness, Bath & Bathroom Scales",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000570,CAT-20,CAT-20-C0001,تغليف الهدايا والتعبئة,የስጦታ መጠቅለያ እና ማሸጊያ,Gift Wrapping & Packaging,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000571,CAT-20,CAT-20-C0002,بطاقات التهنئة والدعوات,የመልካም ምኞት ካርዶች እና የጥሪ ወረቀቶች,Greeting Cards & Invitations,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000572,CAT-20,CAT-20-C0003,مستلزمات الحفلات والاحتفالات,የድግስ እና የበዓል ዕቃዎች,Party & Celebration Supplies,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000573,CAT-20,CAT-20-S0001,البالونات وزينة الحفلات,ፊኛዎች እና የድግስ ማስጌጫዎች,"Balloons, Banners & Party Decor",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000574,CAT-20,CAT-20-S0002,أدوات مائدة الحفلات وزينة الكيك والأعراس,የድግስ ጠረጴዛ ዕቃዎች እና የሰርግ ማስጌጫዎች,"Party Tableware, Cake Toppers & Wedding Decor",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000575,CAT-20,CAT-20-C0004,أطقم الهدايا والتذكارات والدروع,የስጦታ ስብስቦች፣ ቅርሶች እና ሽልማቶች,"Gift Sets, Souvenirs & Awards",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000576,CAT-20,CAT-20-S0003,أطقم وصناديق الهدايا الجاهزة,የተዘጋጁ የስጦታ ስብስቦች,Curated Physical Gift Sets & Hampers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000577,CAT-20,CAT-20-S0004,التذكارات الثقافية والدروع والكؤوس,ባህላዊ ቅርሶች፣ የመታሰቢያ ዕቃዎች እና ዋንጫዎች,"Cultural Souvenirs, Keepsakes & Trophies",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000578,CAT-01,PT-01-000002,هاتف ذكي قابل للطي,የሚታጠፍ ስማርት ስልክ,Foldable Smartphone,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000579,CAT-01,PT-01-000003,هاتف تقليدي بأزرار,ባለቁልፍ መሰረታዊ ስልክ,Feature Phone,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000580,CAT-01,PT-01-000004,جهاز لوحي (تابلت),ታብሌት,Tablet Computer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000581,CAT-01,PT-01-000005,جهاز قراءة إلكترونية,የኤሌክትሮኒክስ መጽሐፍ አንባቢ,E-Book Reader,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000582,CAT-01,PT-01-000006,شاحن جداري ومحول طاقة للهاتف,የግድግዳ ቻርጀር,Wall Charger & Power Adapter,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000583,CAT-01,PT-01-000007,شاحن سيارة للهواتف,የመኪና ስልክ ቻርጀር,Mobile Car Charger,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000584,CAT-01,PT-01-000008,شاحن لاسلكي للهواتف,ሽቦ አልባ ቻርጀር,Wireless Charger,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000585,CAT-01,PT-01-000010,كابل شحن ونقل بيانات,የቻርጅ እና ዳታ ኬብል,Mobile Charging & Data Cable,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000586,CAT-01,PT-01-000011,حافظة هاتف محمول,የስልክ ኬስ,Mobile Phone Case,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000587,CAT-01,PT-01-000012,حافظة أو غلاف جهاز لوحي,የታብሌት ኬስ እና ሽፋን,Tablet Case & Folio,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000588,CAT-01,PT-01-000013,واقي شاشة للهاتف أو الجهاز اللوحي,የስክሪን መከላከያ,Screen Protector,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000589,CAT-01,PT-01-000014,واقي عدسة كاميرا الهاتف,የስልክ ካሜራ ሌንስ መከላከያ,Phone Camera Lens Protector,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000590,CAT-01,PT-01-000015,حامل وتثبيت للهواتف والأجهزة اللوحية,የስልክ እና የታብሌት መያዣ,Phone & Tablet Mount / Stand,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000591,CAT-01,PT-01-000016,قلم لمس ذكي (Stylus),ስታይለስ እስክሪብቶ,Stylus Pen,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000592,CAT-01,PT-01-000017,مثبت تصوير (Gimbal) وعصا سيلفي للهاتف,የስልክ ጂምባል እና ሴልፊ ስቲክ,Smartphone Gimbal & Selfie Stick,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000593,CAT-01,PT-01-000018,محول OTG ومنافذ للهاتف,የስልክ OTG እና ፖርት አስማሚ,Mobile OTG & Port Adapter,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000594,CAT-01,PT-01-000019,شاشة استبدال كاملة للهاتف أو الجهاز اللوحي,የስልክ እና የታብሌት መለዋወጫ ስክሪን,Replacement Display Assembly (LCD/OLED),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000595,CAT-01,PT-01-000020,بطارية استبدال معتمدة للهاتف أو الجهاز اللوحي,የተረጋገጠ የስልክ መለዋወጫ ባትሪ,Certified Replacement Mobile Battery,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000596,CAT-01,PT-01-000021,كابل فلكس ووحدة منفذ شحن بديلة,የስልክ ፍሌክስ ኬብል እና የቻርጅ ፖርት ክፍል,Mobile Flex Cable & Charging Port Module,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000597,CAT-02,PT-02-000001,حاسوب محمول قياسي أو للأعمال,መደበኛ ወይም የቢዝነስ ላፕቶፕ,Standard & Business Laptop,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000598,CAT-02,PT-02-000002,حاسوب محمول للألعاب أو محطة عمل متنقلة,የጌሚንግ ላፕቶፕ ወይም ሞባይል ዎርክስቴሽን,Gaming & Mobile Workstation Laptop,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000599,CAT-02,PT-02-000003,حاسوب مكتبي برجي أو مدمج,ዴስክቶፕ ታወር ኮምፒውተር,Desktop Tower / SFF PC,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000600,CAT-02,PT-02-000004,حاسوب مكتبي الكل في واحد,ኦል-ኢን-ዋን ዴስክቶፕ ኮምፒውተር,All-in-One Desktop PC,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000601,CAT-02,PT-02-000005,حاسوب مصغر أو عميل رفيع,ሚኒ ፒሲ ወይም ቲን ክላይንት,Mini PC & Thin Client,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000602,CAT-02,PT-02-000006,خادم مادي أو محطة عمل مكتبية,ሰርቨር ወይም ዴስክቶፕ ዎርክስቴሽን,Physical Server & Fixed Workstation,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000603,CAT-02,PT-02-000007,شاشة حاسوب,የኮምፒውተር ሞኒተር,Computer Monitor,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000604,CAT-02,PT-02-000008,معالج حاسوب (CPU),የኮምፒውተር ፕሮሰሰር (CPU),Desktop / Server Processor (CPU),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000605,CAT-02,PT-02-000009,كرت شاشة منفصل (GPU),ግራፊክስ ካርድ (GPU),Discrete Graphics Card (GPU),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000606,CAT-02,PT-02-000011,وحدة ذاكرة عشوائية (RAM),ራም ሜሞሪ ሞጁል (RAM),RAM Memory Module / Kit,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000607,CAT-02,PT-02-000012,مزود طاقة للحاسوب (PSU),የኮምፒውተር ፓወር ሰፕላይ (PSU),PC Power Supply Unit (PSU),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000608,CAT-02,PT-02-000013,صندوق حاسوب أو مبرد هوائي,የኮምፒውተር ኬዝ ወይም የአየር ማቀዝቀዣ,PC Case & Air Cooler / Fan,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000609,CAT-02,PT-02-000014,قرص تخزين داخلي (SSD / HDD),የውስጥ ማከማቻ ድራይቭ (SSD / HDD),Internal SSD & Hard Drive (HDD),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000610,CAT-02,PT-02-000015,وحدة تخزين خارجية أو ذاكرة فلاش,የውጭ ሃርድ ድራይቭ ወይም ፍላሽ ዲስክ,"External SSD, HDD & USB Flash Drive",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000611,CAT-02,PT-02-000016,راوتر واي فاي أو مودم LTE/5G أو نظام ميش,ዋይፋይ ራውተር፣ ሜሽ ሲስተም ወይም 4G/5G ሞደም,"Wi-Fi Router, Mesh System & LTE/5G Modem",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000612,CAT-02,PT-02-000017,محول شبكة (Switch) أو نقطة وصول لاسلكية (AP),ኔትወርክ ስዊች ወይም ዋየርለስ አክሰስ ፖይንት,"Network Switch, Access Point & Wired/Wireless Adapter",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000613,CAT-02,PT-02-000018,طابعة (ليزر / نافثة للحبر / حرارية / متعددة الوظائف),ፕሪንተር (ሌዘር፣ ኢንክጄት ወይም ቴርማል),Printer & Multifunction Printer (Hardware Only),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000614,CAT-02,PT-02-000019,ماسح ضوئي للمستندات (Scanner),ዶክመንት ስካነር,Document & Flatbed Scanner,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000615,CAT-02,PT-02-000020,لوحة مفاتيح أو فأرة أو محطة إرساء أو شاحن لابتوب,ኪቦርድ፣ ማውስ፣ ዶኪንግ ስቴሽን ወይም የላፕቶፕ ቻርጀር,"Keyboard, Mouse, Docking Station & Laptop Charger",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000616,CAT-03,PT-03-000001,جهاز تلفاز,ቴሌቪዥን,Television,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000617,CAT-03,PT-03-000002,جهاز بث تلفزيوني (TV Box / Stick),አንድሮይድ ቲቪ ቦክስ / ስትሪሚንግ መሳሪያ,Streaming Media Player,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000618,CAT-03,PT-03-000003,رسيفر فضائي رقمي (أجهزة فقط),ዲጂታል ሳተላይት ሪሲቨር / ዲኮደር,Digital Satellite Receiver / Decoder,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000619,CAT-03,PT-03-000004,حامل جداري أو أرضي للتلفاز,የቴሌቪዥን ግድግዳ መስቀያ (VESA),TV Wall Mount / Stand,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000620,CAT-03,PT-03-000005,جهاز تحكم عن بُعد (ريموت),የቴሌቪዥን ሪሞት ኮንትሮል,Remote Control,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000621,CAT-03,PT-03-000006,جهاز عرض ضوئي (بروجكتر),ፕሮጀክተር,Video Projector,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000622,CAT-03,PT-03-000007,شاشة عرض ضوئي,የፕሮጀክተር ስክሪን,Projection Screen,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000623,CAT-03,PT-03-000008,سماعة رأس (فوق/على الأذن),ሄድፎን,Over-Ear / On-Ear Headphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000624,CAT-03,PT-03-000009,سماعة أذن داخلية (TWS/سلكية),ኢርባድስ / የጆሮ ማዳመጫ,Earbuds & In-Ear Earphones,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000625,CAT-03,PT-03-000010,مكبر صوت بلوتوث محمول,ተንቀሳቃሽ ብሉቱዝ ስፒከር,Portable Bluetooth Speaker,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000626,CAT-03,PT-03-000011,ساوند بار / نظام مسرح منزلي,ሳውንድባር / የቤት ቲያትር ሲስተም,Soundbar & Home Theater System,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000627,CAT-03,PT-03-000012,مضخم صوت / مكبر نداء عام (PA),አምፕሊፋየር / የPA ስፒከር,Audio Amplifier & PA Speaker,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000628,CAT-03,PT-03-000013,ميكروفون (لاسلكي/استوديو/USB),ማይክሮፎን,Microphone,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000629,CAT-03,PT-03-000014,واجهة صوت / مسجل صوت رقمي,የድምጽ ኢንተርፌስ / ድምጽ መቅረጫ,Audio Interface & Digital Voice Recorder,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000630,CAT-03,PT-03-000015,كاميرا رقمية (Mirrorless/DSLR/أكشن),ዲጂታል ካሜራ (ሚረርለስ/DSLR/አክሽን),Digital Camera,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000631,CAT-03,PT-03-000016,عدسة كاميرا / محول عدسة,የካሜራ ሌንስ / የሌንስ አዳፕተር,Camera Lens & Mount Adapter,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000632,CAT-03,PT-03-000017,إضاءة تصوير / فلاش / حامل / جيمبال,የፎቶ መብራት / ፍላሽ / ትራይፖድ / ጂምባል,"Photography Lighting, Flash, Tripod & Gimbal",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000633,CAT-03,PT-03-000019,جهاز تسجيل NVR/DVR أو طقم مراقبة كامل,NVR/DVR መቅረጫ ወይም ሙሉ የሲሲቲቪ ኪት,NVR/DVR Recorder & CCTV Surveillance Kit,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000634,CAT-03,PT-03-000020,مشترك حماية / منظم جهد كهربائي (AVR),የቮልቴጅ ስታብላይዘር (AVR) / የኃይል ዲቫይደር,"Surge Protector, AVR Stabilizer & Power Strip",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000635,CAT-03,PT-03-000021,كابل أو محول أو موزع صوت وصورة,የድምጽ እና ቪዲዮ ገመድ / አዳፕተር,"AV Cable, Splitter & Signal Adapter",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000636,CAT-04,PT-04-000002,فريزر / مجمد عميق,ዲፕ ፍሪዘር,Freezer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000637,CAT-04,PT-04-000003,غسالة ملابس,የልብስ ማጠቢያ ማሽን,Washing Machine,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000638,CAT-04,PT-04-000004,نشافة ملابس,የልብስ ማድረቂያ ማሽን,Tumble Dryer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000639,CAT-04,PT-04-000005,فرن وبوتاجاز منزلي,ምድጃ እና ኦቨን,Freestanding Cooker & Built-In Oven,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000640,CAT-04,PT-04-000006,موقد مسطح مدمج,አብሮገነብ ስቶቭ (ሆብ),Built-In Hob / Cooktop,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000641,CAT-04,PT-04-000009,موقد كهربائي محمول,ተንቀሳቃሽ የኤሌክትሪክ ስቶቭ,Electric Hot Plate & Portable Induction Stove,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000642,CAT-04,PT-04-000011,قلاية هوائية أو فرن طاولة كهربائي,ኤር ፍራየር / የጠረጴዛ ኦቨን,Air Fryer & Countertop Electric Oven,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000643,CAT-04,PT-04-000012,خلاط أو عصارة أو محضر طعام كهربائي,ብሌንደር / ጁሰር / የምግብ መፍጫ,"Blender, Juicer & Food Processor",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000644,CAT-04,PT-04-000014,صانعة قهوة كهربائية,የኤሌክትሪክ ቡና ማፍያ ማሽን,Electric Coffee Maker,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000645,CAT-04,PT-04-000015,مكيف هواء,ኤር ኮንዲሽነር (ኤሲ),Air Conditioner,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000646,CAT-04,PT-04-000016,مروحة أو مبرد هواء كهربائي,ፋን / የአየር ማቀዝቀዣ,Electric Fan & Air Cooler,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000647,CAT-04,PT-04-000017,دفاية كهربائية منزلية,የኤሌክትሪክ ክፍል ማሞቂያ,Electric Room Heater,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000648,CAT-04,PT-04-000018,سخان مياه كهربائي,የኤሌክትሪክ ውሃ ማሞቂያ (ቦይለር),Electric Water Heater (Boiler),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000649,CAT-04,PT-04-000020,مكواة ملابس أو كاوية بخار,የልብስ ካውያ / የእንፋሎት መተኮሻ,Electric Iron & Garment Steamer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000650,CAT-04,PT-04-000021,مبرد وموزع مياه كهربائي,የኤሌክትሪክ ውሃ ማከፋፈያ,Electric Water Dispenser,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000651,CAT-05,PT-05-000001,تيشيرت,ቲሸርት,T-Shirt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000652,CAT-05,PT-05-000002,قميص بأزرار (رسمي/كاجوال),ሸሚዝ,Button-Down & Dress Shirt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000653,CAT-05,PT-05-000003,قميص بولو,ፖሎ ቲሸርት,Polo Shirt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000654,CAT-05,PT-05-000004,بلوزة وقطعة علوية نسائية,የሴቶች ብላውዝና ቶፕ,Blouse & Women's Top,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000655,CAT-05,PT-05-000005,بنطال جينز,ጂንስ ሱሪ,Jeans & Denim Pants,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000656,CAT-05,PT-05-000006,بنطال قماش وكاجوال,የጨርቅ ሱሪ,"Trousers, Chinos & Dress Pants",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000657,CAT-05,PT-05-000007,شورت,ቁምጣ,Shorts,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000658,CAT-05,PT-05-000008,فستان عصري,ዘመናዊ ቀሚስ,Contemporary Dress,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000659,CAT-05,PT-05-000009,تنورة,ጉርድ,Skirt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000660,CAT-05,PT-05-000010,بدلة رسمية وبليزر,ሱፍና ብሌዘር,Suit & Tailored Blazer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000661,CAT-05,PT-05-000011,جاكيت ومعطف,ጃኬትና ኮት,"Jacket, Coat & Rainwear",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000662,CAT-05,PT-05-000012,سويتر وهودي وكارديجان,ሹራብና ሁዲ,"Sweater, Hoodie & Sweatshirt",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000663,CAT-05,PT-05-000013,بدلة رياضية وطقم كاجوال رياضي,የስፖርት ቱታና ማልያ,"Tracksuit, Jersey & Athleisure Set",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000664,CAT-05,PT-05-000014,فستان إثيوبي تقليدي (هبيشا كميس / زوريا / شيفون),ሀበሻ ቀሚስ / ዙርያ / ሽፎን,"Habesha Kemis, Zuria & Shifon Dress",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000665,CAT-05,PT-05-000015,زي حبشي رجالي وكابا احتفالية,የወንዶች የባህል ልብስና ካባ,Men's Habesha Libs & Ceremonial Kaba,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000666,CAT-05,PT-05-000016,نطيلا وغابي (شال ولفافة قطنية إثيوبية),ነጠላ እና ጋቢ,Netela & Gabi Traditional Cotton Wrap,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000667,CAT-05,PT-05-000017,عباية وقفطان وجلابية,አባያና ካፍታን,"Abaya, Kaftan & Jalabiya",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000668,CAT-05,PT-05-000018,ملابس داخلية ومنامات وجوارب,የውስጥ ልብስ፣ ፒጃማና ካልሲ,"Underwear, Sleepwear & Socks",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000669,CAT-05,PT-05-000019,زي مدرسي وطقم أطفال (2–14 سنة),የትምህርት ቤት ዩኒፎርምና የልጆች ስብስብ,Kids' School Uniform & Coordinated Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000670,CAT-06,PT-06-000001,حذاء سنيكرز كاجوال,ስኒከር ጫማ,Casual Sneakers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000671,CAT-06,PT-06-000002,حذاء رسمي (أوكسفورد / ديربي),መደበኛ የቆዳ ጫማ,Formal Dress Shoes (Oxfords & Derbies),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000672,CAT-06,PT-06-000003,حذاء لوفر / سهل الارتداء,ሎፈር ጫማ,Loafers & Slip-On Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000673,CAT-06,PT-06-000004,حذاء بكعب عالٍ,ባለ ተረከዝ ጫማ,Heels & Pumps,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000674,CAT-06,PT-06-000005,حذاء مسطح (باليرينا / ماري جين),ጠፍጣፋ ጫማ,Ballet Flats & Mary Janes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000675,CAT-06,PT-06-000006,حذاء بوت كاجوال وموضة,ቦት ጫማ,Casual & Fashion Boots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000676,CAT-06,PT-06-000007,صندل / شبشب مفتوح,ሰንደል ጫማ,Sandals & Slides,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000677,CAT-06,PT-06-000008,شبشب منزلي / كلوغ / ميول,የቤት ስሊፐር እና ክሎግ,"House Slippers, Clogs & Mules",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000678,CAT-06,PT-06-000009,حذاء جري وتدريب رياضي,የሩጫ እና የስፖርት ጫማ,Running & Training Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000679,CAT-06,PT-06-000010,حذاء ملاعب وكرة (سلة / قدم خماسي),የሜዳ እና የኳስ ጫማ,Court & Turf Athletic Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000680,CAT-06,PT-06-000011,بوت سلامة مهنية,የደህንነት ቦት ጫማ,Safety & Protective Work Boots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000681,CAT-06,PT-06-000012,حذاء سلامة مهنية منخفض,ዝቅተኛ የደህንነት ጫማ,Safety & Occupational Low-Cut Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000682,CAT-06,PT-06-000013,حذاء مدرسي للأطفال,የልጆች የትምህርት ቤት ጫማ,Kids' School Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000683,CAT-06,PT-06-000014,حذاء رضع وخطوات أولى,የህፃናት የመጀመሪያ እርምጃ ጫማ,Baby & Toddler First-Walker Shoes,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000684,CAT-06,PT-06-000015,نعل داخلي مريح غير طبي,የጫማ ውስጥ ምቹ ሶል (ሕክምናዊ ያልሆነ),Non-Medical Comfort Insoles & Heel Pads,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000685,CAT-06,PT-06-000016,أربطة وقوالب وأغطية أحذية,የጫማ ማሰሪያ፣ ቅርጽ መጠበቂያ እና የዝናብ መሸፈኛ,"Shoelaces, Shoe Trees & Waterproof Shoe Covers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000686,CAT-07,PT-07-000001,حقيبة سفر كابين صلبة,ጠንካራ የካቢን ጉዞ ሻንጣ,Hard-Shell Carry-On Suitcase,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000687,CAT-07,PT-07-000002,حقيبة سفر كابين قماشية,ጨርቅ የካቢን ጉዞ ሻንጣ,Soft-Shell Carry-On Suitcase,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000688,CAT-07,PT-07-000003,حقيبة شحن صلبة,ጠንካራ ትልቅ የጉዞ ሻንጣ,Hard-Shell Checked Suitcase,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000689,CAT-07,PT-07-000004,حقيبة شحن قماشية,ጨርቅ ትልቅ የጉዞ ሻንጣ,Soft-Shell Checked Suitcase,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000690,CAT-07,PT-07-000005,طقم حقائب سفر متعدد القطع,ባለብዙ ቁራጭ የጉዞ ሻንጣ ስብስብ,Multi-Piece Luggage Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000691,CAT-07,PT-07-000006,حقيبة ظهر للابتوب والعمل,የላፕቶፕ እና የቢሮ የጀርባ ቦርሳ,Laptop & Commuter Backpack,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000692,CAT-07,PT-07-000007,حقيبة ظهر للسفر والمقصورة,የጉዞ የጀርባ ቦርሳ,Travel & Cabin Backpack,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000693,CAT-07,PT-07-000008,حقيبة ظهر يومية ومدرسية,የዕለት ተዕለት እና የትምህርት ቤት የጀርባ ቦርሳ,Everyday & School Backpack,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000694,CAT-07,PT-07-000009,حقيبة يد وكتف,የእጅ እና የትከሻ ቦርሳ,Handbag & Shoulder Bag,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000695,CAT-07,PT-07-000010,حقيبة توت وتسوق,ቶት እና የገበያ ቦርሳ,Tote & Shopper Bag,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000696,CAT-07,PT-07-000011,حقيبة كروس وسلينج وخصر,ክሮስቦዲ፣ ስሊንግ እና የወገብ ቦርሳ,"Crossbody, Sling & Waist Bag",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000697,CAT-07,PT-07-000012,حقيبة أعمال ومسنجر للابتوب,የቢሮ እና የላፕቶፕ መያዣ ቦርሳ,Briefcase & Messenger Laptop Bag,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000698,CAT-07,PT-07-000013,حقيبة دافل سفر وويكند,የጉዞ እና የጂም ዳፍል ቦርሳ,Travel Duffle & Weekender Bag,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000699,CAT-07,PT-07-000014,مكعبات تنظيم السفر ومنظمات الحقائب,የጉዞ ማደራጃ ኪዩቦች,Packing Cube Set & Travel Organizer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000700,CAT-07,PT-07-000015,حقيبة مستلزمات سفر فارغة أو حقيبة بدلات أو حافظة جواز سفر,ባዶ የጉዞ ኪስ፣ የሱፍ ቦርሳ እና የፓስፖርት መያዣ,"Empty Toiletry Bag, Garment Bag & Passport Organizer",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000701,CAT-07,PT-07-000016,قفل حقائب أو بطاقة تعريف أو حزام أو غطاء حماية,የሻንጣ መቆለፊያ፣ መለያ ታግ፣ ቀበቶ እና ሽፋን,"Luggage Lock, Tag, Strap & Protective Cover",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000702,CAT-08,PT-08-000001,ساعة يد كوارتز تناظرية,አናሎግ ኳርትዝ የእጅ ሰዓት,Analog Quartz Wristwatch,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000703,CAT-08,PT-08-000002,ساعة يد ميكانيكية أو أوتوماتيكية,ሜካኒካል ወይም አውቶማቲክ የእጅ ሰዓት,Mechanical & Automatic Wristwatch,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000704,CAT-08,PT-08-000003,ساعة يد رقمية أو هجينة رياضية,ዲጂታል ወይም ድብልቅ የስፖርት ሰዓት,Digital & Ana-Digi Sport Wristwatch,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000705,CAT-08,PT-08-000004,ساعة يد كرونوغراف,ክሮኖግራፍ የእጅ ሰዓት,Chronograph Wristwatch,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000706,CAT-08,PT-08-000005,حزام أو سوار ساعة بديل,ተለዋጭ የሰዓት ማሰሪያ,Replacement Watch Strap & Bracelet,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000707,CAT-08,PT-08-000006,صندوق ساعات أو جهاز تدوير ساعات,የሰዓት ሳጥን ወይም ማዞሪያ,"Watch Box, Travel Roll & Winder",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000708,CAT-08,PT-08-000007,خاتم,ቀለበት,Ring,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000709,CAT-08,PT-08-000008,قلادة أو سلسلة عنق,የአንገት ሐብል ወይም ሰንሰለት,Necklace & Chain,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000710,CAT-08,PT-08-000009,تعليقة أو دلاية (بما في ذلك الصليب الإثيوبي),ማንጠልጠያ እና መስቀል,Pendant & Charm,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000711,CAT-08,PT-08-000010,سوار أو بنجري,አምባር,Bracelet & Bangle,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000712,CAT-08,PT-08-000011,قرط أذن,የጆሮ ጌጥ,Earring,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000713,CAT-08,PT-08-000012,خلخال,የእግር ጌጥ,Anklet,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000714,CAT-08,PT-08-000013,طقم مجوهرات متكامل,ሙሉ የጌጣጌጥ ስብስብ,Jewelry Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000715,CAT-08,PT-08-000014,بروش أو دبوس فاخر,የጌጣጌጥ ብሮች,Fine Brooch & Gemstone Lapel Pin,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000716,CAT-08,PT-08-000015,صندوق أو منظم مجوهرات,የጌጣጌጥ ሳጥን እና ማደራጃ,Jewelry Box & Organizer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000717,CAT-09,PT-09-000001,نظارة شمسية,የፀሐይ መነጽር,Sunglasses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000718,CAT-09,PT-09-000002,إطار نظارة غير طبي,የሕክምና ያልሆነ የመነጽር ክፈፍ,Non-Prescription Eyeglass Frame,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000719,CAT-09,PT-09-000003,نظارة حجب الضوء الأزرق (بدون مقاس طبي),ሰማያዊ ብርሃን መከላከያ መነጽር (ያለ ሕክምና ኃይል),Non-Prescription Blue-Light Blocking Glasses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000720,CAT-09,PT-09-000004,حزام خصر (جلدي / قماشي / أوتوماتيكي),ቀበቶ (ቆዳ / ጨርቅ / አውቶማቲክ),Waist Belt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000721,CAT-09,PT-09-000005,حمالات بنطال وإبزيم حزام منفصل,የሱሪ ማንጠልጠያ እና የቀበቶ ዘለበት,Suspenders & Replacement Belt Buckles,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000722,CAT-09,PT-09-000007,حاملة بطاقات ومشبك نقود,የካርድ መያዣ እና የገንዘብ ክሊፕ,Cardholder & Money Clip,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000723,CAT-09,PT-09-000008,وشاح أو شال,ሻርፕ ወይም ሻል,Scarf & Shawl,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000724,CAT-09,PT-09-000009,ربطة عنق أو فيونكة أو منديل جيب,ክራባት፣ ቦውታይ ወይም የኪስ መሐረብ,"Necktie, Bowtie & Pocket Square",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000725,CAT-09,PT-09-000010,قبعة أو كاب (بيسبول / شمسية / فيدورا / دلو),ኮፍያ / ካፕ,Structured Hat & Cap,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000726,CAT-09,PT-09-000011,قبعة صوفية محبوكة (بيني / كوفي),የተሸመነ ኮፍያ (ቢኒ / ኩፊ),Beanie & Knit Skull Cap,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000727,CAT-09,PT-09-000012,قفاز شخصي أو شتوي,የፋሽን ወይም የብርድ ጓንት,Fashion & Winter Glove,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000728,CAT-09,PT-09-000013,مظلة شخصية (مطرية / شمسية),የግል ጃንጥላ (የዝናብ / የፀሐይ),Personal Umbrella,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000729,CAT-09,PT-09-000014,إكسسوار شعر غير كهربائي (مشبك / طوق / ربطة),የኤሌክትሪክ ያልሆነ የፀጉር መያዣ,Non-Electric Hair Accessory,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000730,CAT-09,PT-09-000015,أزرار أكمام ومشبك ربطة عنق (غير ثمينة),ካፍሊንክ እና የክራባት ክሊፕ,Cufflinks & Tie Clip (Fashion/Base Metal),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000731,CAT-09,PT-09-000016,سلسلة مفاتيح ومنظم مفاتيح شخصي,የቁልፍ ሰንሰለት,Keychain & Personal Key Organizer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000732,CAT-10,PT-10-000001,كنبة وطقم كنب,ሶፋ እና የሶፋ ስብስብ,Sofa & Sectional,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000733,CAT-10,PT-10-000002,كرسي صالة ومقعد فردي,የሳሎን ነጠላ ወንበር,Armchair & Accent Chair,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000734,CAT-10,PT-10-000003,طاولة قهوة وطاولة وسط,የቡና / የሳሎን ጠረጴዛ,Coffee Table & Center Table,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000735,CAT-10,PT-10-000004,طاولة ووحدة تلفاز,የቲቪ ማስቀመጫ,TV Stand & Media Console,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000736,CAT-10,PT-10-000005,مكتبة ورفوف كتب,የመጽሐፍ መደርደሪያ,Bookshelf & Bookcase,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000737,CAT-10,PT-10-000006,سرير وهيكل سرير,አልጋ,Bed Frame,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000738,CAT-10,PT-10-000007,مرتبة سرير,ፍራሽ,Mattress,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000739,CAT-10,PT-10-000008,خزانة ملابس (دولاب),ቁምሳጥን,Wardrobe & Armoire,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000740,CAT-10,PT-10-000009,طاولة جانبية للسرير (كومودينو),ኮሞዲኖ / የአልጋ ጎን ጠረጴዛ,Nightstand & Bedside Table,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000741,CAT-10,PT-10-000010,تسريحة وخزانة أدراج,የመሳቢያ ሳጥን እና መዋቢያ ጠረጴዛ,Dresser & Chest of Drawers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000742,CAT-10,PT-10-000011,طاولة طعام وطقم سفرة,የምግብ ጠረጴዛ,Dining Table & Dining Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000743,CAT-10,PT-10-000012,كرسي طعام ومقعد بار,የምግብ እና የባር ወንበር,Dining Chair & Bar Stool,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000744,CAT-10,PT-10-000013,مكتب وطاولة دراسة,የቢሮ እና የጥናት ጠረጴዛ,Office & Study Desk,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000745,CAT-10,PT-10-000014,كرسي مكتب مريح (إرجونوميك),የቢሮ ወንበር,Ergonomic & Office Chair,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000746,CAT-10,PT-10-000015,خزانة ملفات مكتبية,የቢሮ ፋይል ካቢኔት,Filing Cabinet & Office Storage,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000747,CAT-10,PT-10-000016,طقم ومقاعد حدائق وشرفات,የውጪ እና የበረንዳ ጠረጴዛ እና ወንበር,Outdoor Seating & Patio Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000748,CAT-10,PT-10-000017,خزانة أحذية ومقعد مدخل,የጫማ ካቢኔት እና የመግቢያ ወንበር,Shoe Cabinet & Entryway Bench,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000749,CAT-10,PT-10-000018,خزانة تخزين وبوفيه,የማከማቻ ካቢኔት እና ቡፌ,Storage Cabinet & Sideboard,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000750,CAT-11,PT-11-000001,لحاف أو طقم مفرش سرير مبطن,ኮንፈርተር / የአልጋ ልብስ ስብስብ,"Duvet, Comforter & Bedding Set",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000751,CAT-11,PT-11-000002,ملاية سرير أو طقم ملايات,አንሶላ / የአንሶላ ስብስብ,Bed Sheet & Fitted Sheet Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000752,CAT-11,PT-11-000003,غطاء لحاف (تلبيسة) وأكياس وسائد,የኮንፈርት መክተቻ እና የትራስ ልብስ,Duvet Cover & Pillowcase Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000753,CAT-11,PT-11-000005,واقي مرتبة,የፍራሽ መከላከያ,Mattress Protector & Pad,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000754,CAT-11,PT-11-000006,بطانية أو شال أريكة (ثرو),ብርድ ልብስ,Blanket & Home Throw,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000755,CAT-11,PT-11-000007,غابي أو بولوكو قطني إثيوبي للاستخدام المنزلي,ጋቢ / ቡሉኮ (የቤት መሸፈኛ),Ethiopian Gabi & Buluko Home Blanket/Throw,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000756,CAT-11,PT-11-000008,وسادة زينة أو غطاء كوشة / مجلس,የጌጥ ትራስ እና የሶፋ ትራስ ሽፋን,"Decorative Cushion, Throw Pillow & Majlis Cover",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000757,CAT-11,PT-11-000009,ستارة نافذة قماشية جاهزة,የመስኮት መጋረጃ,Window Curtain & Drape Panel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000758,CAT-11,PT-11-000010,ستارة حمام (دش) مقاومة للماء,የሻወር ቤት መጋረጃ,Waterproof Shower Curtain,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000759,CAT-11,PT-11-000011,سجادة غرفة أو مشاية ممر,የክፍል ምንጣፍ,Area Rug & Carpet,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000760,CAT-11,PT-11-000012,دواسة حمام أو مدخل أو مطبخ,የመታጠቢያ ቤት እና የበር ምንጣፍ,"Bath Mat, Kitchen Mat & Doormat",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000761,CAT-11,PT-11-000013,منشفة استحمام أو يد أو طقم مناشف,የመታጠቢያ እና የእጅ ፎጣ,"Bath Towel, Hand Towel & Towel Set",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000762,CAT-11,PT-11-000014,روب استحمام منزلي,የመታጠቢያ ጋውን (ባዝሮብ),Bathrobe,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000763,CAT-11,PT-11-000015,مفرش طاولة أو مشاية مائدة أو مناديل قماشية,የጠረጴዛ ልብስ እና ማስጌጫ,"Tablecloth, Table Runner & Cloth Placemat/Napkin",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000764,CAT-11,PT-11-000016,فوط مطبخ ومريلة طبخ وقفازات فرن قماشية,የኩሽና ፎጣ፣ አፕሮን እና የምድጃ ጓንት,"Kitchen Towel, Apron & Oven Mitt",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000765,CAT-12,PT-12-000001,قدر طهي أو طقم قدور,ድስት ወይም የድስት ሴት,"Cooking Pot, Saucepan & Cookware Set",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000766,CAT-12,PT-12-000002,مقلاة أو ووك غير كهربائي,መጥበሻ (Frying Pan / Wok),"Frying Pan, Skillet & Wok",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000767,CAT-12,PT-12-000003,قدر ضغط يدوي (على الموقد),ማኑዋል ፕሬዠር ኩከር,Manual Stovetop Pressure Cooker,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000768,CAT-12,PT-12-000004,صينية خبز أو قالب فرن,የመጋገሪያ ትሪ ወይም ፎርም,"Baking Tray, Loaf Pan & Bakeware",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000769,CAT-12,PT-12-000005,جبنة قهوة إثيوبية فخارية,የሸክላ ጀበና,Traditional Ethiopian Clay Jebena,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000770,CAT-12,PT-12-000006,مطاد يدوي أو دست تقليدي إثيوبي,ማኑዋል ምጣድ ወይም የሸክላ ድስት,Manual Mitad & Traditional Dist Pot,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000771,CAT-12,PT-12-000007,سكين مطبخ أو طقم سكاكين,የኩሽና ቢላ ወይም የቢላ ሴት,Kitchen Knife & Knife Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000772,CAT-12,PT-12-000008,أدوات تحضير وملاعق ومبشرات يدوية,የምግብ ማዘጋጃ ዕቃዎች (መፈቅፈቂያ፣ ጭልፋ፣ መምቻ),Manual Kitchen Utensils & Prep Tools,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000773,CAT-12,PT-12-000009,حافظة طعام أو علبة بهارات أو موزع حبوب,የምግብ ማስቀመጫ፣ የቅመም ዕቃ ወይም የእህል ማከማቻ,"Food Storage Container, Spice Jar & Grain Dispenser",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000774,CAT-12,PT-12-000010,ترمس حافظ للحرارة أو قارورة مياه معزولة,ቴርሞስ (Flask) ወይም የውሃ ጠርሙስ,"Vacuum Flask, Thermos & Insulated Bottle",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000775,CAT-12,PT-12-000011,صندوق غداء أو حافظة وجبات,የምሳ ዕቃ (Lunch Box),Lunch Box & Meal Carrier,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000776,CAT-12,PT-12-000012,طقم سفرة أو أطباق وزبديات,የመመገቢያ ሳህኖች እና ጎድጓዳ ሳህኖች,"Dinnerware Set, Plates & Bowls",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000777,CAT-12,PT-12-000013,أكواب وكاسات وصواني تقديم وأدوات مائدة,ብርጭቆዎች፣ ኩባያዎች፣ ትሪዎች እና ማንኪያ ሹካ,"Cups, Mugs, Glassware, Trays & Cutlery",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000778,CAT-12,PT-12-000014,طقم ريكيبوت وفناجين سيني للقهوة الإثيوبية,ረከቦት እና የቡና ሲኒ ሴት,Ethiopian Coffee Ceremony Rekebot & Cini Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000779,CAT-12,PT-12-000015,رف تجفيف أطباق أو منظم مطبخ ومنزل,የሳህን ማድረቂያ ራክ ወይም የኩሽና ማደራጃ,"Dish Drainer Rack, Spice Stand & Home Organizer",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000780,CAT-12,PT-12-000016,مكنسة يدوية وجاروف وحامل مكانس,መጥረጊያ፣ አቧራ ማንሻ እና ማስቀመጫ,"Manual Broom, Dustpan & Wall Holder",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000781,CAT-12,PT-12-000017,ممسحة أرضيات يدوية ودلو عصر وممسحة زجاج,መወልወያ (Spin/Twist Mop) እና ባልዲ,"Spin Mop, Twist Mop, Squeegee & Cleaning Bucket",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000782,CAT-12,PT-12-000018,تحفة ديكور أو مزهرية أو ساعة حائط أو إطار أو مرآة,የአበባ ማስቀመጫ፣ የግድግዳ ሰዓት፣ ፍሬም ወይም መስተዋት,"Home Decor Vase, Clock, Picture Frame & Mirror",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000783,CAT-13,PT-13-000002,مفكات براغي ومطارق وكماشات,ስክሩድራይቨር፣ መዶሻ እና ፕላየር,"Screwdriver, Hammer & Pliers",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000784,CAT-13,PT-13-000003,منشار يدوي أو قاطع أنابيب/بلاط,የእጅ መጋዝ ወይም መቁረጫ,Hand Saw & Manual Cutter,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000785,CAT-13,PT-13-000004,صندوق أو حقيبة عدد (فارغة أو طقم),የመሳሪያ ሳጥን / ቱልቦክስ,Toolbox & Hand Tool Kit,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000786,CAT-13,PT-13-000005,مثقاب كهربائي أو لاسلكي / هيلتي,ድሪል / ሃመር ድሪል (ባለገመድ ወይም ቻርጄብል),Power Drill & Rotary Hammer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000787,CAT-13,PT-13-000007,منشار كهربائي (دائري / أركت / ميتري),የኤሌክትሪክ መጋዝ (ሰርኩላር / ጂግሶው),"Power Saw (Circular, Jigsaw, Miter)",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000788,CAT-13,PT-13-000008,جهاز صنفرة أو مسدس هواء ساخن كهربائي,ሳንደር ወይም የኤሌክትሪክ ሙቀት ማውጫ (Heat Gun),Power Sander & Electric Heat Gun,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000789,CAT-13,PT-13-000009,ريش ثقب وأقراص قص وبطارية أداة أصلية مغلقة,የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና የመሳሪያ ባትሪ ፓክ,Power Tool Consumables & Sealed OEM Battery Pack,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000790,CAT-13,PT-13-000010,شريط قياس أو ميزان ماء أو ميزان ليزر,የመለኪያ ሜትር / ሌዘር ሌቭል,Tape Measure & Laser/Spirit Level,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000791,CAT-13,PT-13-000011,ملتيميتر رقمي أو جهاز فحص تيار,ዲጂታል መልቲሜትር / የቮልቴጅ ቴስተር,Digital Multimeter & Electrical Tester,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000792,CAT-13,PT-13-000012,قفل أو كالون باب أو مفصلات,ቁልፍ / የበር ቁልፍ / ማጠፊያ,"Padlock, Door Lock & Hinge",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000793,CAT-13,PT-13-000013,أطقم براغي ومسامير وخابور تثبيت,ብሎኖች፣ ሚስማሮች እና የግድግዳ ማሰሪያዎች,"Fasteners, Screws, Bolts & Anchors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000794,CAT-13,PT-13-000014,سلم ألمنيوم أو فايبرجلاس,የአሉሚኒየም ወይም ፋይበርግላስ መሰላል,"Step, Extension & Telescopic Ladder",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000795,CAT-13,PT-13-000015,طاولة ورشة / ملزمة / عربة نقل يدوية,የዎርክሾፕ ጠረጴዛ / ቫይስ / የእጅ ትሮሊ,"Workbench, Vise, Clamp & Hand Truck",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000796,CAT-13,PT-13-000016,خوذة سلامة / نظارة وقاية / قناع لحام,የደህንነት ሄልሜት / መነጽር / የብየዳ መከላከያ,"Safety Helmet, Goggles & Welding Shield",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000797,CAT-13,PT-13-000017,قفازات عمل وسترة عاكسة للسلامة,የደህንነት ጓንት እና አንጸባራቂ ቬስት,Work Gloves & High-Visibility Safety Vest,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000798,CAT-13,PT-13-000018,أداة حدائق يدوية أو كهربائية,የአትክልት ስራ መሳሪያ (የእጅ / የኤሌክትሪክ),Manual & Electric Garden Tool,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000799,CAT-14,PT-14-000001,فحمات وأقراص فرامل,የፍሬን ፓድ እና ዲስክ,"Brake Pads, Shoes & Rotors",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000800,CAT-14,PT-14-000002,فلتر سيارة جاف (هواء/زيت/مقصورة),ደረቅ የመኪና ፊልተር,Dry Automotive Filter (Air / Oil / Cabin / Fuel),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000801,CAT-14,PT-14-000003,شمعة إشعال أو كويل,ስፓርክ ፕላግ / ኢግኒሽን ኮይል,Spark Plug & Ignition Coil,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000802,CAT-14,PT-14-000004,سير محرك أو سير تايمنج,የሞተር ቤልት (Serpentine/Timing),Drive Belt & Timing Belt,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000803,CAT-14,PT-14-000005,مصباح أو لمبة سيارة,የመኪና መብራት / አምፖል,"Headlight, Tail Light & Automotive Bulb",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000804,CAT-14,PT-14-000006,مساحات زجاج السيارة,የመስታወት መጥረጊያ (Wiper Blade),Windshield Wiper Blade,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000805,CAT-14,PT-14-000007,مرآة جانبية أو قطعة هيكل سيارة,የመኪና ጎን መስታወት / የአካል ክፍል,Side Mirror & Exterior Body Part,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000806,CAT-14,PT-14-000008,قطع ميكانيكية للمحرك والتبريد والكلتش,የሞተር፣ ራድአተር እና ክላች መለዋወጫ,"Dry Engine, Cooling & Drivetrain Part",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000807,CAT-14,PT-14-000009,إطار مركبة,የመኪና ጎማ,Automotive / Motorcycle Tire,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000808,CAT-14,PT-14-000010,جنط سيارة (ألمنيوم/حديد),የመኪና ሪም,Automotive Wheel Rim,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000809,CAT-14,PT-14-000011,مسجل أو شاشة وسائط للسيارة,የመኪና ስቴሪዮ / አንድሮይድ ስክሪን,Car Stereo & Android Head Unit,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000810,CAT-14,PT-14-000012,كاميرا سيارة (داش كام / رجوع للخلف),የመኪና ዳሽ ካም / የኋላ ካሜራ,Car Dashcam & Backup Camera,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000811,CAT-14,PT-14-000013,جهاز فحص أعطال OBD-II,OBD-II የመኪና መመርመሪያ,OBD-II Diagnostic Scanner,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000812,CAT-14,PT-14-000014,منفاخ إطارات كهربائي 12 فولت,የመኪና ጎማ ንፋስ መሙያ,12V Portable Tire Inflator / Compressor,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000813,CAT-14,PT-14-000015,تلبيسة مقاعد أو دواسات أرضية للسيارة,የመኪና ወንበር ልብስ እና የወለል ምንጣፍ,Car Seat Cover & Floor Mat Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000814,CAT-14,PT-14-000016,غطاء سيارة أو مظلة شمس أو حامل سقف,የመኪና ሽፋን / የፀሐይ መከላከያ / የጣሪያ መሸከሚያ,"Car Body Cover, Sunshade & Roof Rack",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000815,CAT-14,PT-14-000017,قطعة غيار دراجة نارية,የሞተርሳይክል መለዋወጫ,Motorcycle Spare Part,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000816,CAT-15,PT-15-000001,دمبل وأوزان حرة,ዳምቤል,Dumbbell & Dumbbell Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000817,CAT-15,PT-15-000002,بار أوزان وأقراص حديد,ባርቤልና የክብደት ሳህኖች,Barbell & Weight Plates,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000818,CAT-15,PT-15-000003,كيتل بيل,ኬትልቤል,Kettlebell,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000819,CAT-15,PT-15-000004,بنش تمرين أوزان,የአካል ብቃት ቤንች,Weight Bench,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000820,CAT-15,PT-15-000005,عقلة سحب وحبال مقاومة,ፑል-አፕ ባርና የመለጠጥ ላስቲክ,Pull-Up Bar & Resistance Band,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000821,CAT-15,PT-15-000006,جهاز مشي كهربائي / يدوي (تريدميل),ትሬድሚል (የመሮጫ ማሽን),Treadmill,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000822,CAT-15,PT-15-000007,دراجة تمرين ثابتة وأوربتراك,የቤት ውስጥ ብስክሌትና ኤሊፕቲካል,Exercise Bike & Cross Trainer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000823,CAT-15,PT-15-000008,حبل قفز رياضي,የዝላይ ገመድ,Jump Rope / Speed Rope,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000824,CAT-15,PT-15-000009,بساط يوغا وبيلاتس ومكعبات تمرين,የዮጋ ምንጣፍና ብሎክ,Yoga Mat & Pilates Block,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000825,CAT-15,PT-15-000010,كرات الرياضات الجماعية (قدم / سلة / طائرة),የእግር ኳስ፣ የቅርጫት ኳስና የመረብ ኳስ,"Team Sports Ball (Football, Basketball, Volleyball)",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000826,CAT-15,PT-15-000011,شباك رياضية ومضخات كرات وأدوات تدريب,የስፖርት መረቦችና የኳስ ፓምፕ,"Sports Nets, Ball Pumps & Training Cones",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000827,CAT-15,PT-15-000012,مضرب وكرات التنس والريشة وتنس الطاولة,የቴኒስና ባድሚንተን ራኬት,"Racket, Paddle & Shuttlecock Set",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000828,CAT-15,PT-15-000013,دراجة هوائية,ብስክሌት,"Bicycle (Mountain, Road, Hybrid, Youth)",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000829,CAT-15,PT-15-000014,خوذة ومضخة وإضاءة دراجة,የብስክሌት ሄልሜት፣ ፓምፕና መብራት,"Cycling Helmet, Bike Pump & Bike Light",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000830,CAT-15,PT-15-000015,خيمة تخييم,የጉዞ ድንኳን,Camping Tent,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000831,CAT-15,PT-15-000016,كيس نوم وبساط تخييم,የመስክ መኝታ ከረጢትና ምንጣፍ,Sleeping Bag & Camping Mat,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000832,CAT-15,PT-15-000017,عصي المشي الجبلي وقوارير الترطيب الرياضي,የእግር ጉዞ ዘንግና የስፖርት ውሃ ጠርሙስ,Trekking Pole & Sports Hydration Bottle,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000833,CAT-16,PT-16-000001,مجموعة مكعبات بناء وتركيب,የግንባታ ብሎክ ስብስብ,Building Blocks & Brick Sets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000834,CAT-16,PT-16-000002,دمية أو بيت دمى,አሻንጉሊት እና የአሻንጉሊት ቤት,Dolls & Dollhouses,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000835,CAT-16,PT-16-000003,مجسمات وشخصيات حركة,የአክሽን ምስሎች,Action Figures & Character Playsets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000836,CAT-16,PT-16-000004,ألعاب محشوة ودمى قطنية,የታሸጉ አሻንጉሊቶች (ቴዲ ድብ),Stuffed Animals & Plush Toys,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000837,CAT-16,PT-16-000005,ألعاب تعليمية وSTEM غير كيميائية,ትምህርታዊ እና STEM መጫወቻ,Educational & STEM Toys (Non-Chemical),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000838,CAT-16,PT-16-000006,ألعاب التحكم عن بعد والروبوتات,በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች,RC Vehicles & Interactive Toy Robots,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000839,CAT-16,PT-16-000007,سيارات ومركبات ألعاب يدوية,የመኪና እና ባቡር መጫወቻዎች,"Die-Cast, Push & Friction Toy Vehicles",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000840,CAT-16,PT-16-000008,سيارة ركوب / دراجة ثلاثية / سكوتر للأطفال,የልጆች የሚጋለብ መኪና፣ ትራይሲክል እና ስኩተር,"Ride-On Cars, Kids' Tricycles & Play Scooters",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000841,CAT-16,PT-16-000009,لعبة طاولة (شطرنج / مونوبولي / جبيتا),የቦርድ ጨዋታ (ገበጣ፣ ቼዝ፣ ሞኖፖሊ),Board Games & Traditional Strategy Games,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000842,CAT-16,PT-16-000010,أحجية صور ومكعبات ذكاء,እንቆቅልሽ (ፓዝል) እና ሩቢክስ ኪዩብ,Jigsaw Puzzles & Brain Teasers,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000843,CAT-16,PT-16-000011,أوراق لعب وألعاب بطاقات,የካርታ ጨዋታዎች,Card Games & Playing Card Decks,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000844,CAT-16,PT-16-000012,منصة ألعاب فيديو (كونسول / محمول),የቪዲዮ ጌም ኮንሶል,Video Game Consoles & Handhelds,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000845,CAT-16,PT-16-000013,وحدة تحكم ألعاب أو نظارة واقع افتراضي,የጌም መቆጣጠሪያ እና ቪአር ሄድሴት,Game Controllers & VR Headsets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000846,CAT-16,PT-16-000014,قرص أو بطاقة لعبة فيديو مادية,አካላዊ የቪዲዮ ጌም ዲስክ / ካርትሬጅ,Physical Video Game Discs & Cartridges,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000847,CAT-16,PT-16-000015,آلة موسيقية حديثة,ዘመናዊ የሙዚቃ መሳሪያ,Modern Musical Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000848,CAT-16,PT-16-000016,آلة موسيقية إثيوبية تقليدية (كرار / ماسينكو / بيغينا),ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያ (ክራር / ማሲንቆ / በገና / ከበሮ / ዋሽንት),Ethiopian Traditional Musical Instruments,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000849,CAT-16,PT-16-000017,ألعاب ترفيه منزلية (خيمة أطفال / لوحة سهام),የልጆች ድንኳን እና ዳርት ቦርድ,Indoor & Backyard Recreation Sets,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000850,CAT-17,PT-17-000001,عربة أطفال قياسية أو قابلة للطي,የህፃናት ጋሪ,Standard & Compact Baby Stroller,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000851,CAT-17,PT-17-000002,طقم عربة أطفال متكامل (ترافل سيستم),ሙሉ የህፃናት ጋሪ እና መኪና ወንበር ስብስብ,Travel System Stroller Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000852,CAT-17,PT-17-000003,مقعد سيارة للرضع والأطفال,የህፃናት የመኪና ወንበር,Infant & Convertible Car Seat,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000853,CAT-17,PT-17-000004,حمالة أطفال وسلينج,የህፃናት ማዘያ,Ergonomic Baby Carrier & Sling,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000854,CAT-17,PT-17-000005,حقيبة حفاضات وطقم حقيبة أمومة,የህፃናት ዳይፐር እና የእናቶች ቦርሳ,Diaper Bag & Multi-Piece Maternity Bag Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000855,CAT-17,PT-17-000006,سرير أطفال ورضع,የህፃናት አልጋ,Baby Crib & Convertible Cot,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000856,CAT-17,PT-17-000007,مهد رضيع وسرير سفر محمول,ተጣጣፊ የህፃናት አልጋ እና ባሲኔት,"Bassinet, Co-Sleeper & Travel Cot",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000857,CAT-17,PT-17-000008,طاولة ومفرش تغيير حفاضات,የዳይፐር መቀየሪያ ጠረጴዛ እና ምንጣፍ,Baby Changing Table & Reusable Changing Mat,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000858,CAT-17,PT-17-000009,مفروشات سرير الرضيع وقماط,የህፃናት አልጋ ልብስ እና መጠቅለያ,"Crib Bedding, Swaddle & Receiving Blanket",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000859,CAT-17,PT-17-000010,جهاز مراقبة الرضع (صوت وفيديو),የህፃናት መቆጣጠሪያ ካሜራ እና ድምፅ,Audio & Video Baby Monitor,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000860,CAT-17,PT-17-000011,رضاعة أطفال خالية من BPA وكوب تدريب,BPA የሌለው የህፃናት ጡጦ እና ኩባያ,BPA-Free Baby Feeding Bottle & Sippy Cup,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000861,CAT-17,PT-17-000012,كرسي طعام للأطفال,የህፃናት መመገቢያ ወንበር,Baby High Chair & Convertible Feeding Chair,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000862,CAT-17,PT-17-000013,جهاز تسخين وتعقيم الرضاعات,የህፃናት ጡጦ ማሞቂያ እና ማምከኛ,Electric Bottle Warmer & Steam Sterilizer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000863,CAT-17,PT-17-000014,ملابس رضّع وطقم استقبال مولود (0–24 شهرًا),የህፃናት ልብስ እና የአራስ ስብስብ (0–24 ወር),"Baby Onesie, Romper & Layette Set (0–24M)",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000864,CAT-17,PT-17-000015,ملابس حمل ورضاعة,የእርግዝና እና የጡት ማጥቢያ ልብስ,Maternity Dress & Nursing Apparel,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000865,CAT-17,PT-17-000016,حوض استحمام قابل للطي وشبكة دعم للرضع,ተጣጣፊ የህፃናት መታጠቢያ ገንዳ እና መረብ,Foldable Baby Bathtub & Bath Support Net,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000866,CAT-17,PT-17-000017,بوابة أمان وحاجز سرير وواقيات زوايا,የህፃናት ደህንነት በር እና የአልጋ አጥር,"Baby Safety Gate, Bed Rail & Corner Guards",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000867,CAT-18,PT-18-000001,كتاب روائي وأدبي مطبوع,የልብ ወለድ መጽሐፍ,Fiction & Literature Print Book,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000868,CAT-18,PT-18-000002,كتاب غير روائي وتطوير ذاتي,ኢ-ልብ ወለድ እና የራስ ልማት መጽሐፍ,Non-Fiction & Business Print Book,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000869,CAT-18,PT-18-000003,كتاب مدرسي أو جامعي,የትምህርት መማሪያ መጽሐፍ,Academic & School Textbook,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000870,CAT-18,PT-18-000004,كتاب ديني مطبوع,ሃይማኖታዊ መጽሐፍ,Religious & Sacred Print Book,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000871,CAT-18,PT-18-000005,كتاب أطفال مطبوع,የልጆች መጽሐፍ,Children's & Illustrated Print Book,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000872,CAT-18,PT-18-000006,قاموس أو مرجع مطبوع,መዝገበ ቃላት እና ማጣቀሻ መጽሐፍ,Dictionary & Reference Book,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000873,CAT-18,PT-18-000007,دفتر مدرسي أو دفتر ملاحظات,ደብተር እና ማስታወሻ ደብተር,Exercise Book & Notebook,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000874,CAT-18,PT-18-000008,مذكرة أو أجندة ومخطط,ዳየሪ እና የጊዜ ሰሌዳ ማስታወሻ,"Diary, Planner & Journal",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000875,CAT-18,PT-18-000009,ورق تصوير وطباعة وورق كرافت,የፎቶኮፒ እና የፕሪንተር ወረቀት,"Copy, Printer & Specialty Paper",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000876,CAT-18,PT-18-000010,قلم حبر جاف أو جل,እስክሪብቶ (ቦልፖይንት / ጄል),"Ballpoint, Gel & Rollerball Pen",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000877,CAT-18,PT-18-000011,قلم رصاص أو ألوان خشبية,እርሳስ እና የእንጨት ቀለም እርሳስ,"Graphite, Mechanical & Colored Pencil",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000878,CAT-18,PT-18-000012,قلم سبورة أو تظليل وماركر,ማርከር እና ሃይላይተር,Marker & Highlighter,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000879,CAT-18,PT-18-000013,ملف أو حافظة مستندات,ፋይል እና የሰነድ ማህደር,"Ring Binder, Folder & Document Organizer",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000880,CAT-18,PT-18-000014,دباسة أو خرامة أو مقص وقاطعة ورق,ስቴፕለር፣ መበሻ፣ መቀስ እና የወረቀት መቁረጫ,"Stapler, Punch, Scissors & Paper Cutter",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000881,CAT-18,PT-18-000015,آلة حاسبة أو طقم هندسة,ካልኩሌተር እና የጂኦሜትሪ ስብስብ,Calculator & Mathematical Geometry Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000882,CAT-18,PT-18-000016,سبورة بيضاء أو مقلمة مدرسية,ነጭ ሰሌዳ እና የእርሳስ መያዣ,"Whiteboard, Notice Board & Pencil Case",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000883,CAT-19,PT-19-000001,مجفف شعر كهربائي,የኤሌክትሪክ የፀጉር ማድረቂያ,Electric Hair Dryer,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000884,CAT-19,PT-19-000002,مكواة فرد الشعر (سيراميك / تيتانيوم),የፀጉር ማስተካከያ (ፍላት አይረን),Hair Straightener (Flat Iron),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000885,CAT-19,PT-19-000003,مكواة تمويج الشعر أو فرشاة حرارية,የፀጉር መጠምዘዣ ወይም ሙቅ ብሩሽ,Curling Iron / Wand & Hot Air Brush,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000886,CAT-19,PT-19-000004,ماكينة قص شعر كهربائية (حلاقة رأس),የፀጉር መቁረጫ ማሽን (ቶንዶስ),Electric Hair Clipper,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000887,CAT-19,PT-19-000005,ماكينة تحديد اللحية والجسم والأنف (تريمر),የፂም እና የአፍንጫ ማስተካከያ (ትሪመር),"Beard, Body & Nose Trimmer",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000888,CAT-19,PT-19-000006,ماكينة حلاقة كهربائية (دوّارة / شبكية),የኤሌክትሪክ መላጫ (ሮታሪ / ፎይል),Electric Shaver (Rotary & Foil),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000889,CAT-19,PT-19-000007,موس حلاقة يدوي وشفرات معدنية بديلة,የእጅ መላጫ እና ተለዋጭ ምላጮች,Manual Safety / Cartridge Razor & Replacement Blades,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000890,CAT-19,PT-19-000009,فرشاة شعر أو مشط يدوي,የፀጉር ብሩሽ እና ማበጠሪያ,Manual Hairbrush & Comb,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000891,CAT-19,PT-19-000010,مقص أظافر وطقم مانيكير وباديكير معدني,የጥፍር መቁረጫ እና የማኒኪዩር/ፔዲኪዩር መሳሪያ ስብስብ,Nail Clipper & Metal Manicure/Pedicure Set,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000892,CAT-19,PT-19-000011,ملقط حواجب ومقص حلاقة ومرآة عناية شخصية,መቆንጠጫ፣ የፀጉር መቀስ እና የመዋቢያ መስታወት,"Tweezers, Grooming Shears & Personal Mirror",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000893,CAT-19,PT-19-000012,فرشاة أسنان كهربائية ورؤوس بديلة,የኤሌክትሪክ የጥርስ ብሩሽ እና ተለዋጭ ራሶች,Electric Toothbrush & Replacement Brush Heads,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000894,CAT-19,PT-19-000013,فرشاة أسنان يدوية ومكشطة لسان,የእጅ የጥርስ ብሩሽ እና የምላስ ማጽጃ,Manual Toothbrush & Tongue Scraper,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000895,CAT-19,PT-19-000014,جهاز خيط أسنان مائي (مضخة تنظيف الفم),የውሃ የጥርስ ማጽጃ (ዎተር ፍሎሰር),Dental Water Flosser (Oral Irrigator),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000896,CAT-19,PT-19-000015,أداة تدليك يدوية وليفة أو فرشاة استحمام,የእጅ ማሳጅ ሮለር እና የመታጠቢያ ስፖንጅ/ብሩሽ,Manual Massage Roller & Bath Sponge/Brush,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000897,CAT-19,PT-19-000016,ميزان حمام شخصي (رقمي / تقليدي - غير طبي),የግል የክብደት ሚዛን (ዲጂታል / መደበኛ),Personal Bathroom Weight Scale (Non-Medical),needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000898,CAT-20,PT-20-000001,صندوق وسلة هدايا فارغة,የስጦታ ሳጥን እና ቅርጫት,Gift Box & Decorative Hamper Basket,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000899,CAT-20,PT-20-000002,حقيبة هدايا,የስጦታ ቦርሳ (ከረጢት),Gift Bag,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000900,CAT-20,PT-20-000003,ورق تغليف هدايا وورق مناديل زينة,የስጦታ መጠቅለያ ወረቀት,Wrapping Paper & Gift Tissue,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000901,CAT-20,PT-20-000004,شرائط وفيونكات وبطاقات تعليق للهدايا,የስጦታ ሪባን፣ ቦው እና መለያ ታግ,"Gift Ribbons, Bows & Gift Tags",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000902,CAT-20,PT-20-000005,بطاقة تهنئة مطبوعة,የመልካም ምኞት ካርድ,Physical Greeting Card,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000903,CAT-20,PT-20-000006,بطاقة دعوة مناسبات وأعراس,የሰርግ እና የድግስ ጥሪ ካርድ,Event & Wedding Invitation Card,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000904,CAT-20,PT-20-000007,بالونات حفلات غير مضغوطة,የድግስ ፊኛዎች,Non-Pressurized Party Balloons & Kits,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000905,CAT-20,PT-20-000008,لافتات وأكاليل وزينة حفلات,የድግስ ባነሮች እና ማስጌጫዎች,"Party Banners, Garlands & Backdrops",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000906,CAT-20,PT-20-000009,زينة كيك وشموع أعياد ميلاد,የኬክ ማስጌጫ እና የልደት ሻማዎች,Cake Toppers & Birthday Candles,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000907,CAT-20,PT-20-000010,أدوات مائدة حفلات للاستخدام الواحد,ለአንድ ጊዜ የሚውሉ የድግስ ሳህኖች እና ኩባያዎች,Disposable Party Tableware,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000908,CAT-20,PT-20-000011,زينة طاولات ومستلزمات الأعراس,የሰርግ እና የድግስ ጠረጴዛ ማስጌጫ,Wedding & Event Table Decor,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000909,CAT-20,PT-20-000012,طقم هدايا مادي منسق (هامبر),የተዘጋጀ የስጦታ ቅርጫት / ስብስብ,Curated Physical Gift Set & Hamper,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000910,CAT-20,PT-20-000013,تذكار وحرفة يدوية إثيوبية,የኢትዮጵያ ባህላዊ ቅርስ እና የእጅ ሥራ ስጦታ,Ethiopian Cultural Handicraft & Souvenir,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000911,CAT-20,PT-20-000014,درع تكريم وكأس وميدالية,ዋንጫ፣ የክብር ሽልማት እና ሜዳሊያ,"Trophy, Plaque & Award Medal",needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels
+KW-000912,CAT-20,PT-20-000015,توزيعات مناسبات وهدايا تذكارية للضيوف,የሰርግ እና የድግስ የእንግዳ ስጦታዎች,Party & Wedding Favors,needs_native_review,PROPOSED,CANONICAL_LABEL_CANDIDATE,common taxonomy canonical labels

@@ -1,0 +1,18 @@
+color_id,canonical_key,label_ar,label_am,label_en,hex_code,applicability,status
+CLR-001,black,أسود,ጥቁር,Black,#000000,ALL,APPROVED_BASELINE
+CLR-002,white,أبيض,ነጭ,White,#FFFFFF,ALL,APPROVED_BASELINE
+CLR-003,gray,رمادي,ግራጫ,Gray,#808080,ALL,APPROVED_BASELINE
+CLR-004,silver,فضي,ብር,Silver,#C0C0C0,ALL,APPROVED_BASELINE
+CLR-005,gold,ذهبي,ወርቃማ,Gold,#D4AF37,ALL,APPROVED_BASELINE
+CLR-006,blue,أزرق,ሰማያዊ,Blue,#0057B8,ALL,APPROVED_BASELINE
+CLR-007,navy,كحلي,ጥቁር ሰማያዊ,Navy,#001F3F,ALL,APPROVED_BASELINE
+CLR-008,red,أحمر,ቀይ,Red,#C8102E,ALL,APPROVED_BASELINE
+CLR-009,green,أخضر,አረንጓዴ,Green,#228B22,ALL,APPROVED_BASELINE
+CLR-010,yellow,أصفر,ቢጫ,Yellow,#FFD700,ALL,APPROVED_BASELINE
+CLR-011,orange,برتقالي,ብርቱካናማ,Orange,#FF6B00,ALL,APPROVED_BASELINE
+CLR-012,brown,بني,ቡናማ,Brown,#6F4E37,ALL,APPROVED_BASELINE
+CLR-013,beige,بيج,ክሬም/ቤዥ,Beige,#F5F5DC,ALL,APPROVED_BASELINE
+CLR-014,pink,وردي,ሮዝ,Pink,#FFC0CB,ALL,APPROVED_BASELINE
+CLR-015,purple,بنفسجي,ወይንጠጅ,Purple,#6A0DAD,ALL,APPROVED_BASELINE
+CLR-016,multicolor,متعدد الألوان,ባለብዙ ቀለም,Multicolor,MULTI,ALL,APPROVED_BASELINE
+CLR-017,transparent,شفاف,ግልጽ,Transparent / Clear,CLEAR,CAT-01;CAT-09;CAT-12,PROPOSED

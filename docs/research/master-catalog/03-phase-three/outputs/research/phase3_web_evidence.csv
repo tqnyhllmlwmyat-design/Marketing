@@ -1,0 +1,10 @@
+source_id,title,publisher,url,version,verified_scope,access_date,status
+P3-SRC-001,"Google Product Taxonomy, 2021-09-21",Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2021-09-21,Selected exact code/path entries across all 20 internal departments; 113 proposed mappings; not full taxonomy nor approval of relation.,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-002,Product data specification,Google,https://support.google.com/merchants/answer/7052112,live page,"Distinguishes identifiers, condition, color and size; does not approve Mutaz refurbished",2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-003,Item group ID,Google,https://support.google.com/merchants/answer/6324507?hl=en,live page,Variant grouping guidance; does not justify Cartesian creation,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-004,GTIN structure,GS1,https://support.gs1.org/support/solutions/articles/43000734095-how-do-gs1-gtins-and-barcodes-work-,live page,Check digit is structural only; not proof of ownership or assignment,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-005,Foreign Exchange Management directives,NBE,https://nbe.gov.et/directives/foreign-exchange-management/,FXD/05/2026 and preceding amendments,FXD/01/2024 is amended; cannot infer marketplace USD settlement permission,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-006,FX FAQ,NBE,https://nbe.gov.et/fx/,live page,Review merchant foreign currency acceptance and bank approval; no live integration verified,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-007,ECA services,ECA,https://www.eca.et/services/,live page,Equipment type approval exists; exact product obligations require review,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-008,Trade license service,MoTRI,https://www.motri.gov.et/en/service_category/trade-license/view,live page,Business activity license required; exact merchant-document matrix still open,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED
+P3-SRC-009,Commercial registration,MoTRI,https://motri.gov.et/en/service_category/commercial-registration/view,live page,Registration service requirements; entity-specific review remains,2026-12-01,DIRECT_SOURCE_REVIEW_LIMITED

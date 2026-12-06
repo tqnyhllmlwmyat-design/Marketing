@@ -1,0 +1,21 @@
+department_id,brand_count,manufacturer_count,model_count,coverage_status,note
+CAT-01,13,11,3,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-02,0,0,3,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-03,23,0,60,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-04,21,0,1,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-05,11,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-06,15,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-07,10,0,1,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-08,20,0,2,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-09,12,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-10,7,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-11,5,2,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-12,0,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-13,6,0,21,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-14,13,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-15,7,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-16,5,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-17,7,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-18,7,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-19,8,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
+CAT-20,6,0,0,PARTIAL_OR_NOT_APPLICABLE_PER_PRODUCT,Do not invent manufacturer/model for artisan/generic products; verify legal manufacturer and precise MPN separately.
