@@ -1,0 +1,78 @@
+dictionary_ref,mode,file,rule,status
+DICT-AC-VOLTAGE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-CARRIER-LOCK,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-CHARGING-PROTOCOLS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-CONNECTORS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-DISPLAY-TYPE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-FOLD-TYPE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-MODELS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-MOUNT-PLACEMENT,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-NETWORK-GEN,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-OS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-PART-GRADE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-PROTECTOR-MATERIAL,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-REGIONAL-VERSION,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-RF-BANDS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-SD-SLOT,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-SIM-CONFIG,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT01-STYLUS-PROTOCOL,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-CARE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-CURTAIN-HEADER,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-FILLING,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-FIRMNESS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-LIGHT-FILTER,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-PILE-HEIGHT,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-SIZES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT11-WEAVE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CAT12-TYPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CHIPSETS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CLEAN-MECH,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-COOKWARE-COATINGS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-COUNT-UNITS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CPU-FAMILIES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-CPU-SOCKETS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-DISPLAY-RES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-ECA-STATUS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-ETH-SPEEDS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-FOOD-CONTACT-SAFETY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-IP-RATING,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-MATERIALS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-PATTERNS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-PLUG-TYPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-SHAPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GLOBAL-WARRANTY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-GPU-FAMILIES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-HEAT-SOURCES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-IMAGING-FUNCS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-IO-PORTS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-KB-LAYOUTS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-MATERIALS-CENTRAL,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-MOUNTING-TYPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-OS-COMPUTERS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-PANEL-TYPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-PC-FORM-FACTORS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-POWER-CONNECTORS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-PRINT-TECH,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-RAM-GEN,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-STORAGE-IFACE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-STORAGE-TYPES,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-AREAL-DENSITY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-CAMERA,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-ELECTRIC-CHARGE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-ENERGY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-FREQ,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-FREQUENCY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-LENGTH,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-MASS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-MEMORY,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-POWER,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-STORAGE,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-TIME,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-UNITS-VOLUME,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+DICT-WIFI-STANDARDS,DYNAMIC_REFERENCE_SCHEME_REVIEW,,Review new central terms; actual factual values remain dynamic; no fixed enumeration,PROPOSED
+brands.csv,CONTROLLED_FILE,common/brands.csv,Validate by stable ID; new central terms require approval,PROPOSED
+colors.csv,CONTROLLED_FILE,common/colors.csv,Validate by stable ID; new central terms require approval,PROPOSED
+conditions.csv,CONTROLLED_FILE,common/conditions.csv,Validate by stable ID; new central terms require approval,PROPOSED
+countries.csv,CONTROLLED_FILE,common/countries.csv,Validate by stable ID; new central terms require approval,PROPOSED
+identifier_rules.json,CONTROLLED_FILE,common/identifier_rules.json,Validate by stable ID; new central terms require approval,PROPOSED
+materials.csv,CONTROLLED_FILE,common/materials.csv,Validate by stable ID; new central terms require approval,PROPOSED

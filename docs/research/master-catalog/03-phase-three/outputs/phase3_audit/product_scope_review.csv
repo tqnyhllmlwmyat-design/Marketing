@@ -1,0 +1,352 @@
+product_type_id,department_id,label_en,scope_status,basis,activation_allowed
+PT-01-000001,CAT-01,Smartphone,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000002,CAT-01,Foldable Smartphone,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000003,CAT-01,Feature Phone,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000004,CAT-01,Tablet Computer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000005,CAT-01,E-Book Reader,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000006,CAT-01,Wall Charger & Power Adapter,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000007,CAT-01,Mobile Car Charger,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000008,CAT-01,Wireless Charger,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000009,CAT-01,Power Bank,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-01-000010,CAT-01,Mobile Charging & Data Cable,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000011,CAT-01,Mobile Phone Case,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000012,CAT-01,Tablet Case & Folio,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000013,CAT-01,Screen Protector,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000014,CAT-01,Phone Camera Lens Protector,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000015,CAT-01,Phone & Tablet Mount / Stand,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000016,CAT-01,Stylus Pen,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000017,CAT-01,Smartphone Gimbal & Selfie Stick,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-01-000018,CAT-01,Mobile OTG & Port Adapter,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000019,CAT-01,Replacement Display Assembly (LCD/OLED),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-01-000020,CAT-01,Certified Replacement Mobile Battery,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-01-000021,CAT-01,Mobile Flex Cable & Charging Port Module,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000001,CAT-02,Standard & Business Laptop,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000002,CAT-02,Gaming & Mobile Workstation Laptop,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000003,CAT-02,Desktop Tower / SFF PC,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000004,CAT-02,All-in-One Desktop PC,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000005,CAT-02,Mini PC & Thin Client,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000006,CAT-02,Physical Server & Fixed Workstation,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000007,CAT-02,Computer Monitor,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000008,CAT-02,Desktop / Server Processor (CPU),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000009,CAT-02,Discrete Graphics Card (GPU),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000010,CAT-02,Motherboard,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000011,CAT-02,RAM Memory Module / Kit,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000012,CAT-02,PC Power Supply Unit (PSU),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000013,CAT-02,PC Case & Air Cooler / Fan,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000014,CAT-02,Internal SSD & Hard Drive (HDD),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000015,CAT-02,"External SSD, HDD & USB Flash Drive",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000016,CAT-02,"Wi-Fi Router, Mesh System & LTE/5G Modem",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000017,CAT-02,"Network Switch, Access Point & Wired/Wireless Adapter",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000018,CAT-02,Printer & Multifunction Printer (Hardware Only),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000019,CAT-02,Document & Flatbed Scanner,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-02-000020,CAT-02,"Keyboard, Mouse, Docking Station & Laptop Charger",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000001,CAT-03,Television,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000002,CAT-03,Streaming Media Player,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000003,CAT-03,Digital Satellite Receiver / Decoder,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000004,CAT-03,TV Wall Mount / Stand,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000005,CAT-03,Remote Control,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000006,CAT-03,Video Projector,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000007,CAT-03,Projection Screen,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000008,CAT-03,Over-Ear / On-Ear Headphones,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000009,CAT-03,Earbuds & In-Ear Earphones,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000010,CAT-03,Portable Bluetooth Speaker,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000011,CAT-03,Soundbar & Home Theater System,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000012,CAT-03,Audio Amplifier & PA Speaker,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000013,CAT-03,Microphone,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000014,CAT-03,Audio Interface & Digital Voice Recorder,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000015,CAT-03,Digital Camera,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000016,CAT-03,Camera Lens & Mount Adapter,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-03-000017,CAT-03,"Photography Lighting, Flash, Tripod & Gimbal",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-03-000018,CAT-03,CCTV Security Camera,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-03-000019,CAT-03,NVR/DVR Recorder & CCTV Surveillance Kit,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-03-000020,CAT-03,"Surge Protector, AVR Stabilizer & Power Strip",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-03-000021,CAT-03,"AV Cable, Splitter & Signal Adapter",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000001,CAT-04,Refrigerator,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000002,CAT-04,Freezer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000003,CAT-04,Washing Machine,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000004,CAT-04,Tumble Dryer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000005,CAT-04,Freestanding Cooker & Built-In Oven,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000006,CAT-04,Built-In Hob / Cooktop,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000007,CAT-04,Dishwasher,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000008,CAT-04,Electric Injera Mitad,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000009,CAT-04,Electric Hot Plate & Portable Induction Stove,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000010,CAT-04,Microwave Oven,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000011,CAT-04,Air Fryer & Countertop Electric Oven,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000012,CAT-04,"Blender, Juicer & Food Processor",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000013,CAT-04,Electric Kettle,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000014,CAT-04,Electric Coffee Maker,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000015,CAT-04,Air Conditioner,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000016,CAT-04,Electric Fan & Air Cooler,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000017,CAT-04,Electric Room Heater,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000018,CAT-04,Electric Water Heater (Boiler),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000019,CAT-04,Vacuum Cleaner,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000020,CAT-04,Electric Iron & Garment Steamer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-04-000021,CAT-04,Electric Water Dispenser,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000001,CAT-05,T-Shirt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000002,CAT-05,Button-Down & Dress Shirt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000003,CAT-05,Polo Shirt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000004,CAT-05,Blouse & Women's Top,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000005,CAT-05,Jeans & Denim Pants,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000006,CAT-05,"Trousers, Chinos & Dress Pants",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000007,CAT-05,Shorts,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000008,CAT-05,Contemporary Dress,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000009,CAT-05,Skirt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000010,CAT-05,Suit & Tailored Blazer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000011,CAT-05,"Jacket, Coat & Rainwear",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000012,CAT-05,"Sweater, Hoodie & Sweatshirt",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000013,CAT-05,"Tracksuit, Jersey & Athleisure Set",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000014,CAT-05,"Habesha Kemis, Zuria & Shifon Dress",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000015,CAT-05,Men's Habesha Libs & Ceremonial Kaba,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000016,CAT-05,Netela & Gabi Traditional Cotton Wrap,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-05-000017,CAT-05,"Abaya, Kaftan & Jalabiya",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000018,CAT-05,"Underwear, Sleepwear & Socks",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-05-000019,CAT-05,Kids' School Uniform & Coordinated Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000001,CAT-06,Casual Sneakers,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000002,CAT-06,Formal Dress Shoes (Oxfords & Derbies),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000003,CAT-06,Loafers & Slip-On Shoes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000004,CAT-06,Heels & Pumps,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000005,CAT-06,Ballet Flats & Mary Janes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000006,CAT-06,Casual & Fashion Boots,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000007,CAT-06,Sandals & Slides,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000008,CAT-06,"House Slippers, Clogs & Mules",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000009,CAT-06,Running & Training Shoes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000010,CAT-06,Court & Turf Athletic Shoes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000011,CAT-06,Safety & Protective Work Boots,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-06-000012,CAT-06,Safety & Occupational Low-Cut Shoes,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-06-000013,CAT-06,Kids' School Shoes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000014,CAT-06,Baby & Toddler First-Walker Shoes,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000015,CAT-06,Non-Medical Comfort Insoles & Heel Pads,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-06-000016,CAT-06,"Shoelaces, Shoe Trees & Waterproof Shoe Covers",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000001,CAT-07,Hard-Shell Carry-On Suitcase,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000002,CAT-07,Soft-Shell Carry-On Suitcase,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000003,CAT-07,Hard-Shell Checked Suitcase,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000004,CAT-07,Soft-Shell Checked Suitcase,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000005,CAT-07,Multi-Piece Luggage Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000006,CAT-07,Laptop & Commuter Backpack,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000007,CAT-07,Travel & Cabin Backpack,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000008,CAT-07,Everyday & School Backpack,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000009,CAT-07,Handbag & Shoulder Bag,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000010,CAT-07,Tote & Shopper Bag,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000011,CAT-07,"Crossbody, Sling & Waist Bag",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000012,CAT-07,Briefcase & Messenger Laptop Bag,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000013,CAT-07,Travel Duffle & Weekender Bag,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000014,CAT-07,Packing Cube Set & Travel Organizer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000015,CAT-07,"Empty Toiletry Bag, Garment Bag & Passport Organizer",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-07-000016,CAT-07,"Luggage Lock, Tag, Strap & Protective Cover",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000001,CAT-08,Analog Quartz Wristwatch,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000002,CAT-08,Mechanical & Automatic Wristwatch,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000003,CAT-08,Digital & Ana-Digi Sport Wristwatch,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000004,CAT-08,Chronograph Wristwatch,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000005,CAT-08,Replacement Watch Strap & Bracelet,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000006,CAT-08,"Watch Box, Travel Roll & Winder",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000007,CAT-08,Ring,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000008,CAT-08,Necklace & Chain,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000009,CAT-08,Pendant & Charm,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000010,CAT-08,Bracelet & Bangle,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000011,CAT-08,Earring,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000012,CAT-08,Anklet,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000013,CAT-08,Jewelry Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000014,CAT-08,Fine Brooch & Gemstone Lapel Pin,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-08-000015,CAT-08,Jewelry Box & Organizer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000001,CAT-09,Sunglasses,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000002,CAT-09,Non-Prescription Eyeglass Frame,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000003,CAT-09,Non-Prescription Blue-Light Blocking Glasses,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000004,CAT-09,Waist Belt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000005,CAT-09,Suspenders & Replacement Belt Buckles,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000006,CAT-09,Pocket Wallet,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000007,CAT-09,Cardholder & Money Clip,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000008,CAT-09,Scarf & Shawl,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000009,CAT-09,"Necktie, Bowtie & Pocket Square",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000010,CAT-09,Structured Hat & Cap,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000011,CAT-09,Beanie & Knit Skull Cap,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000012,CAT-09,Fashion & Winter Glove,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000013,CAT-09,Personal Umbrella,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000014,CAT-09,Non-Electric Hair Accessory,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000015,CAT-09,Cufflinks & Tie Clip (Fashion/Base Metal),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-09-000016,CAT-09,Keychain & Personal Key Organizer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000001,CAT-10,Sofa & Sectional,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000002,CAT-10,Armchair & Accent Chair,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000003,CAT-10,Coffee Table & Center Table,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000004,CAT-10,TV Stand & Media Console,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000005,CAT-10,Bookshelf & Bookcase,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000006,CAT-10,Bed Frame,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000007,CAT-10,Mattress,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000008,CAT-10,Wardrobe & Armoire,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000009,CAT-10,Nightstand & Bedside Table,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000010,CAT-10,Dresser & Chest of Drawers,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000011,CAT-10,Dining Table & Dining Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000012,CAT-10,Dining Chair & Bar Stool,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000013,CAT-10,Office & Study Desk,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000014,CAT-10,Ergonomic & Office Chair,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000015,CAT-10,Filing Cabinet & Office Storage,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000016,CAT-10,Outdoor Seating & Patio Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000017,CAT-10,Shoe Cabinet & Entryway Bench,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-10-000018,CAT-10,Storage Cabinet & Sideboard,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000001,CAT-11,"Duvet, Comforter & Bedding Set",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000002,CAT-11,Bed Sheet & Fitted Sheet Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000003,CAT-11,Duvet Cover & Pillowcase Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000004,CAT-11,Sleeping Pillow,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000005,CAT-11,Mattress Protector & Pad,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000006,CAT-11,Blanket & Home Throw,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000007,CAT-11,Ethiopian Gabi & Buluko Home Blanket/Throw,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000008,CAT-11,"Decorative Cushion, Throw Pillow & Majlis Cover",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000009,CAT-11,Window Curtain & Drape Panel,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000010,CAT-11,Waterproof Shower Curtain,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000011,CAT-11,Area Rug & Carpet,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000012,CAT-11,"Bath Mat, Kitchen Mat & Doormat",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000013,CAT-11,"Bath Towel, Hand Towel & Towel Set",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000014,CAT-11,Bathrobe,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000015,CAT-11,"Tablecloth, Table Runner & Cloth Placemat/Napkin",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-11-000016,CAT-11,"Kitchen Towel, Apron & Oven Mitt",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000001,CAT-12,"Cooking Pot, Saucepan & Cookware Set",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000002,CAT-12,"Frying Pan, Skillet & Wok",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000003,CAT-12,Manual Stovetop Pressure Cooker,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000004,CAT-12,"Baking Tray, Loaf Pan & Bakeware",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000005,CAT-12,Traditional Ethiopian Clay Jebena,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000006,CAT-12,Manual Mitad & Traditional Dist Pot,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000007,CAT-12,Kitchen Knife & Knife Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000008,CAT-12,Manual Kitchen Utensils & Prep Tools,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000009,CAT-12,"Food Storage Container, Spice Jar & Grain Dispenser",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000010,CAT-12,"Vacuum Flask, Thermos & Insulated Bottle",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000011,CAT-12,Lunch Box & Meal Carrier,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000012,CAT-12,"Dinnerware Set, Plates & Bowls",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000013,CAT-12,"Cups, Mugs, Glassware, Trays & Cutlery",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000014,CAT-12,Ethiopian Coffee Ceremony Rekebot & Cini Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000015,CAT-12,"Dish Drainer Rack, Spice Stand & Home Organizer",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-12-000016,CAT-12,"Manual Broom, Dustpan & Wall Holder",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-12-000017,CAT-12,"Spin Mop, Twist Mop, Squeegee & Cleaning Bucket",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-12-000018,CAT-12,"Home Decor Vase, Clock, Picture Frame & Mirror",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000001,CAT-13,Wrench & Socket Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000002,CAT-13,"Screwdriver, Hammer & Pliers",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000003,CAT-13,Hand Saw & Manual Cutter,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000004,CAT-13,Toolbox & Hand Tool Kit,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000005,CAT-13,Power Drill & Rotary Hammer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000006,CAT-13,Angle Grinder,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000007,CAT-13,"Power Saw (Circular, Jigsaw, Miter)",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000008,CAT-13,Power Sander & Electric Heat Gun,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000009,CAT-13,Power Tool Consumables & Sealed OEM Battery Pack,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000010,CAT-13,Tape Measure & Laser/Spirit Level,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000011,CAT-13,Digital Multimeter & Electrical Tester,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000012,CAT-13,"Padlock, Door Lock & Hinge",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000013,CAT-13,"Fasteners, Screws, Bolts & Anchors",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000014,CAT-13,"Step, Extension & Telescopic Ladder",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000015,CAT-13,"Workbench, Vise, Clamp & Hand Truck",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-13-000016,CAT-13,"Safety Helmet, Goggles & Welding Shield",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000017,CAT-13,Work Gloves & High-Visibility Safety Vest,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-13-000018,CAT-13,Manual & Electric Garden Tool,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-14-000001,CAT-14,"Brake Pads, Shoes & Rotors",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000002,CAT-14,Dry Automotive Filter (Air / Oil / Cabin / Fuel),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000003,CAT-14,Spark Plug & Ignition Coil,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000004,CAT-14,Drive Belt & Timing Belt,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000005,CAT-14,"Headlight, Tail Light & Automotive Bulb",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000006,CAT-14,Windshield Wiper Blade,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000007,CAT-14,Side Mirror & Exterior Body Part,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000008,CAT-14,"Dry Engine, Cooling & Drivetrain Part",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000009,CAT-14,Automotive / Motorcycle Tire,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000010,CAT-14,Automotive Wheel Rim,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000011,CAT-14,Car Stereo & Android Head Unit,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000012,CAT-14,Car Dashcam & Backup Camera,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000013,CAT-14,OBD-II Diagnostic Scanner,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000014,CAT-14,12V Portable Tire Inflator / Compressor,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000015,CAT-14,Car Seat Cover & Floor Mat Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000016,CAT-14,"Car Body Cover, Sunshade & Roof Rack",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000017,CAT-14,Motorcycle Spare Part,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-14-000018,CAT-14,Motorcycle Helmet,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000001,CAT-15,Dumbbell & Dumbbell Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000002,CAT-15,Barbell & Weight Plates,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000003,CAT-15,Kettlebell,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000004,CAT-15,Weight Bench,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000005,CAT-15,Pull-Up Bar & Resistance Band,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000006,CAT-15,Treadmill,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000007,CAT-15,Exercise Bike & Cross Trainer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000008,CAT-15,Jump Rope / Speed Rope,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000009,CAT-15,Yoga Mat & Pilates Block,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000010,CAT-15,"Team Sports Ball (Football, Basketball, Volleyball)",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000011,CAT-15,"Sports Nets, Ball Pumps & Training Cones",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000012,CAT-15,"Racket, Paddle & Shuttlecock Set",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-15-000013,CAT-15,"Bicycle (Mountain, Road, Hybrid, Youth)",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-15-000014,CAT-15,"Cycling Helmet, Bike Pump & Bike Light",HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-15-000015,CAT-15,Camping Tent,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-15-000016,CAT-15,Sleeping Bag & Camping Mat,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-15-000017,CAT-15,Trekking Pole & Sports Hydration Bottle,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000001,CAT-16,Building Blocks & Brick Sets,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000002,CAT-16,Dolls & Dollhouses,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000003,CAT-16,Action Figures & Character Playsets,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000004,CAT-16,Stuffed Animals & Plush Toys,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000005,CAT-16,Educational & STEM Toys (Non-Chemical),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000006,CAT-16,RC Vehicles & Interactive Toy Robots,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000007,CAT-16,"Die-Cast, Push & Friction Toy Vehicles",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000008,CAT-16,"Ride-On Cars, Kids' Tricycles & Play Scooters",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000009,CAT-16,Board Games & Traditional Strategy Games,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000010,CAT-16,Jigsaw Puzzles & Brain Teasers,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000011,CAT-16,Card Games & Playing Card Decks,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-16-000012,CAT-16,Video Game Consoles & Handhelds,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000013,CAT-16,Game Controllers & VR Headsets,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000014,CAT-16,Physical Video Game Discs & Cartridges,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000015,CAT-16,Modern Musical Instruments,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000016,CAT-16,Ethiopian Traditional Musical Instruments,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-16-000017,CAT-16,Indoor & Backyard Recreation Sets,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000001,CAT-17,Standard & Compact Baby Stroller,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000002,CAT-17,Travel System Stroller Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000003,CAT-17,Infant & Convertible Car Seat,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000004,CAT-17,Ergonomic Baby Carrier & Sling,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000005,CAT-17,Diaper Bag & Multi-Piece Maternity Bag Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000006,CAT-17,Baby Crib & Convertible Cot,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000007,CAT-17,"Bassinet, Co-Sleeper & Travel Cot",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000008,CAT-17,Baby Changing Table & Reusable Changing Mat,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000009,CAT-17,"Crib Bedding, Swaddle & Receiving Blanket",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000010,CAT-17,Audio & Video Baby Monitor,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000011,CAT-17,BPA-Free Baby Feeding Bottle & Sippy Cup,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000012,CAT-17,Baby High Chair & Convertible Feeding Chair,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000013,CAT-17,Electric Bottle Warmer & Steam Sterilizer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000014,CAT-17,"Baby Onesie, Romper & Layette Set (0–24M)",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000015,CAT-17,Maternity Dress & Nursing Apparel,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000016,CAT-17,Foldable Baby Bathtub & Bath Support Net,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-17-000017,CAT-17,"Baby Safety Gate, Bed Rail & Corner Guards",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000001,CAT-18,Fiction & Literature Print Book,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000002,CAT-18,Non-Fiction & Business Print Book,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000003,CAT-18,Academic & School Textbook,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000004,CAT-18,Religious & Sacred Print Book,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000005,CAT-18,Children's & Illustrated Print Book,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000006,CAT-18,Dictionary & Reference Book,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000007,CAT-18,Exercise Book & Notebook,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000008,CAT-18,"Diary, Planner & Journal",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000009,CAT-18,"Copy, Printer & Specialty Paper",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000010,CAT-18,"Ballpoint, Gel & Rollerball Pen",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000011,CAT-18,"Graphite, Mechanical & Colored Pencil",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000012,CAT-18,Marker & Highlighter,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000013,CAT-18,"Ring Binder, Folder & Document Organizer",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000014,CAT-18,"Stapler, Punch, Scissors & Paper Cutter",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000015,CAT-18,Calculator & Mathematical Geometry Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-18-000016,CAT-18,"Whiteboard, Notice Board & Pencil Case",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000001,CAT-19,Electric Hair Dryer,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000002,CAT-19,Hair Straightener (Flat Iron),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000003,CAT-19,Curling Iron / Wand & Hot Air Brush,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000004,CAT-19,Electric Hair Clipper,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000005,CAT-19,"Beard, Body & Nose Trimmer",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000006,CAT-19,Electric Shaver (Rotary & Foil),CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000007,CAT-19,Manual Safety / Cartridge Razor & Replacement Blades,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000008,CAT-19,Electric Epilator,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000009,CAT-19,Manual Hairbrush & Comb,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000010,CAT-19,Nail Clipper & Metal Manicure/Pedicure Set,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000011,CAT-19,"Tweezers, Grooming Shears & Personal Mirror",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000012,CAT-19,Electric Toothbrush & Replacement Brush Heads,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000013,CAT-19,Manual Toothbrush & Tongue Scraper,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-19-000014,CAT-19,Dental Water Flosser (Oral Irrigator),HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-19-000015,CAT-19,Manual Massage Roller & Bath Sponge/Brush,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-19-000016,CAT-19,Personal Bathroom Weight Scale (Non-Medical),HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-20-000001,CAT-20,Gift Box & Decorative Hamper Basket,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000002,CAT-20,Gift Bag,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000003,CAT-20,Wrapping Paper & Gift Tissue,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000004,CAT-20,"Gift Ribbons, Bows & Gift Tags",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000005,CAT-20,Physical Greeting Card,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000006,CAT-20,Event & Wedding Invitation Card,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000007,CAT-20,Non-Pressurized Party Balloons & Kits,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000008,CAT-20,"Party Banners, Garlands & Backdrops",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000009,CAT-20,Cake Toppers & Birthday Candles,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-20-000010,CAT-20,Disposable Party Tableware,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000011,CAT-20,Wedding & Event Table Decor,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000012,CAT-20,Curated Physical Gift Set & Hamper,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-20-000013,CAT-20,Ethiopian Cultural Handicraft & Souvenir,HOLD_BOUNDARY_REVIEW,"Potential intersection with deferred department, hazardous shipment, medical or mixed bundles; see baseline and raw evidence",false
+PT-20-000014,CAT-20,"Trophy, Plaque & Award Medal",CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false
+PT-20-000015,CAT-20,Party & Wedding Favors,CANDIDATE_NOT_APPROVED,Proposed tree; product-level acceptance still required,false

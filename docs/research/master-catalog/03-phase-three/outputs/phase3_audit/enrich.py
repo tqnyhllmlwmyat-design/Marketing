@@ -1,0 +1,45 @@
+from pathlib import Path
+import csv,json,hashlib,zipfile,collections,shutil
+R=Path('/mnt/data/phase3_work/MUTAZ_MASTER_CATALOG_PHASE3_REVIEW_CANDIDATE');C=R/'common';A=R/'phase3_audit'
+def rd(p):return list(csv.DictReader(p.open(encoding='utf-8',newline='')))
+def wr(p,rows):
+ with p.open('w',encoding='utf-8',newline='') as f:
+  w=csv.DictWriter(f,fieldnames=list(dict.fromkeys(k for x in rows for k in x)));w.writeheader();w.writerows(rows)
+def jw(p,x):p.write_text(json.dumps(x,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+# code, path and line directly inspected on Google published taxonomy. Match is a proposed relation, not export authorization.
+G=[]
+def add(dept,types,code,path,line,relation='broader'):
+ for t in types:G.append((f'PT-{dept:02}-{t:06}',str(code),path,line,relation))
+app='Apparel & Accessories > '; home='Home & Garden > '; furniture='Furniture > '; tools='Hardware > Tools > '; baby='Baby & Toddler > Baby Transport > '; gift='Arts & Entertainment > Party & Celebration > Gift Giving > '; kitchen=home+'Kitchen & Dining > '; linen=home+'Linens & Bedding > Bedding > ';auto='Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts > ';hair='Health & Beauty > Personal Care > Hair Care > Hair Styling Tools > '
+add(3,[1],404,'Electronics > Video > Televisions',1668,'exact');add(3,[6],396,'Electronics > Video > Projectors',1661,'broader');add(3,[7],395,'Electronics > Video > Video Accessories > Projector Accessories > Projection Screens',1676,'exact');add(4,[1],686,kitchen+'Kitchen Appliances > Refrigerators',3663,'exact');add(5,[1,2,3,4],212,app+'Clothing > Shirts & Tops',174);add(5,[5,6],204,app+'Clothing > Pants',173);add(5,[7],207,app+'Clothing > Shorts',175,'exact');add(6,list(range(1,15)),187,app+'Shoes',365);add(7,[1,2,3,4],107,'Luggage & Bags > Suitcases',4107);add(7,[6,7,8],100,'Luggage & Bags > Backpacks',4088);add(7,[9],3032,app+'Handbags, Wallets & Cases > Handbags',342);add(7,[13],103,'Luggage & Bags > Duffel Bags',4093);add(7,[14],5620,'Luggage & Bags > Luggage Accessories > Packing Organizers',4102);add(8,[1,2,3,4],201,app+'Jewelry > Watches',358);add(8,[5],5123,app+'Jewelry > Watch Accessories > Watch Bands',355);add(8,[7],200,app+'Jewelry > Rings',353,'exact');add(8,[8],196,app+'Jewelry > Necklaces',352);add(8,[9],192,app+'Jewelry > Charms & Pendants',349,'exact');add(8,[10],191,app+'Jewelry > Bracelets',346);add(8,[11],194,app+'Jewelry > Earrings',350,'exact');add(8,[12],189,app+'Jewelry > Anklets',345,'exact');add(8,[13],6463,app+'Jewelry > Jewelry Sets',351,'exact');add(8,[14],197,app+'Jewelry > Brooches & Lapel Pins',348);add(9,[1],178,app+'Clothing Accessories > Sunglasses',312,'exact');add(9,[6,7],2668,app+'Handbags, Wallets & Cases > Wallets & Money Clips',343);add(9,[8],177,app+'Clothing Accessories > Scarves & Shawls',309,'exact');add(10,[1],460,furniture+'Sofas',2168);add(10,[3],1395,furniture+'Tables > Accent Tables > Coffee Tables',2174);add(10,[5],465,furniture+'Shelving > Bookcases & Standing Shelves',2161);add(10,[9],462,furniture+'Tables > Nightstands',2181);add(11,[2],2314,linen+'Bed Sheets',4014);add(11,[4],2700,linen+'Pillows',4023);add(11,[5],4452,linen+'Mattress Protectors',4018);add(11,[6,7],1985,linen+'Blankets',4016);add(11,[13],576,home+'Linens & Bedding > Towels > Bath Towels & Washcloths',4034);add(12,[1,2],654,kitchen+'Cookware & Bakeware > Cookware',3483);add(12,[3],660,kitchen+'Cookware & Bakeware > Cookware > Pressure Cookers & Canners',3494);add(12,[10],1444,kitchen+'Food & Beverage Carriers > Flasks',3517);add(12,[11],669,kitchen+'Food & Beverage Carriers > Lunch Boxes & Totes',3519);add(13,[1],4919,tools+'Tool Sets',2699);add(13,[4],6965,tools+'Tool Sets > Hand Tool Sets',2700);add(14,[1],2977,auto+'Motor Vehicle Braking',5381);add(14,[5],3318,auto+'Motor Vehicle Lighting',5392);add(14,[9],911,auto+'Motor Vehicle Wheel Systems > Motor Vehicle Tires',5406);add(14,[10],6090,auto+'Motor Vehicle Wheel Systems > Motor Vehicle Rims & Wheels > Automotive Rims & Wheels',5402);add(15,[1,3],3164,'Sporting Goods > Exercise & Fitness > Weight Lifting > Free Weights',4669);add(16,[1],1254,'Toys & Games > Toys > Building Toys',5257);add(16,[2,3],1255,'Toys & Games > Toys > Dolls, Playsets & Toy Figures',5263);add(17,[1],568,baby+'Baby Strollers',903);add(17,[3],547,baby+'Baby & Toddler Car Seats',901);add(17,[4],538,baby+'Baby Carriers',902);add(18,list(range(1,7)),543543,'Media > Books > Print Books',4151);add(19,[1],490,hair+'Hair Dryers',2965,'exact');add(19,[2],3407,hair+'Hair Straighteners',2966,'exact');add(20,[2],5838,gift+'Gift Wrapping > Gift Bags',815,'exact');add(20,[3],94,gift+'Gift Wrapping',814);add(20,[4],94,gift+'Gift Wrapping',814);add(20,[5],95,gift+'Greeting & Note Cards',820);add(20,[9],96,'Arts & Entertainment > Party & Celebration > Party Supplies',821)
+p=C/'external_taxonomy_mappings.csv';X=rd(p);index={(x['internal_id'],x['external_system']):x for x in X};types={x['product_type_id'] for x in rd(C/'product_types.csv')}
+for tid,code,path,line,rel in G:
+ assert tid in types
+ x=index.get((tid,'Google Product Taxonomy'))
+ if not x:x={k:'' for k in X[0]};x.update(internal_id=tid,entity_level='product_type',external_system='Google Product Taxonomy');X.append(x)
+ x.update(version='2021-09-21',external_id=code,external_path=path,match_type=rel,rationale='External code/path directly observed; proposed scope relation; check product-level eligibility before export.',verification_status='DIRECT_SOURCE_CODE_PATH_CHECKED_PROPOSED_MAPPING',source_url='https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt',source_locator=f'line {line}',export_allowed='false')
+wr(p,X)
+# Reconstruct the exact official check coverage, without overstating old candidate evidence.
+wr(A/'external_mapping_status.csv',[{'internal_id':x['internal_id'],'external_system':x['external_system'],'verification_status':x['verification_status'],'source_locator':x['source_locator'],'export_allowed':x['export_allowed']} for x in X]);
+# Keep previously overconfident source statuses as historical, qualify legacy manufacturer/model claims.
+for name in ['manufacturers','models','brands']:
+ p=C/(name+'.csv');rr=rd(p)
+ for x in rr:
+  x['phase3_evidence_status']='HISTORICAL_SOURCE_NOT_INDEPENDENTLY_REVERIFIED' if x['status']!='OBSERVED_MODEL_FAMILY_NEEDS_VERIFICATION' else 'RAW_SOURCE_FAMILY_ONLY';x['activation_allowed']='false'
+ wr(p,rr)
+# Labels for verified aliases: candidate for prototype only. Not semantic expansion; no AM claims.
+P={x['product_type_id']:x for x in rd(C/'product_types.csv')};S=rd(C/'synonyms.csv');pairs=[(1,1,'سمارت فون','Smart phone'),(3,1,'تلفاز','TV'),(4,1,'براد','Fridge'),(5,1,'تي شيرت','T shirt'),(8,11,'قرط','Earrings'),(9,1,'نظارات شمس','Sun glasses'),(10,1,'أريكة','Couch'),(11,4,'وسادة نوم','Bed pillow'),(12,10,'ترمس','Thermos'),(14,1,'قطع فرامل','Brake components'),(15,3,'كرة حديد بمقبض','Kettle bell'),(17,1,'عربة أطفال','Baby stroller'),(19,1,'سشوار','Blow dryer'),(20,5,'بطاقة معايدة','Greeting card')]
+for dept,typ,ar,en in pairs:
+ tid=f'PT-{dept:02}-{typ:06}';x=P[tid];S.append({'synonym_id':f'SYN-{len(S)+1:04}','department_scope':x['department_id'],'canonical_term':x['canonical_key'],'variants_ar':ar,'variants_am':'','variants_en':en,'context_scope':tid,'anti_overexpansion_rule':'Exact normalized full phrase only. Scope to this proposed type; no chained expansion; Amharic alias not asserted. Review before activation.','status':'PROPOSED','activation_status':'CURATED_LEXICAL_CANDIDATE','source_record':'phase3 editorial lexical proposal; not external evidence'})
+wr(C/'synonyms.csv',S)
+# Correct synthetic freezer type/category by canonical taxonomy; no commercial listing created.
+p=R/'examples/master_products.json';m=json.loads(p.read_text());
+for x in m:
+ if x['master_product_id']=='MP-EX-000002':
+  t=P['PT-04-000002'];x['product_type_id']=t['product_type_id'];cats={z['category_id']:z for z in rd(C/'categories.csv')};cat=cats[t['parent_node_id']];x['category_id']=cat['category_id'] if cat['level']=='2' else cat['parent_id'];x['subcategory_id']=cat['category_id'] if cat['level']=='3' else None
+jw(p,m)
+# Build non-activating review-ready subset and explicitly separate uncertain links.
+bind=rd(C/'resolved_type_attributes.csv');wr(A/'explicit_scope_bindings.csv',[x for x in bind if x['scope_review']=='false']);wr(A/'held_scope_bindings.csv',[x for x in bind if x['scope_review']=='true']);
+# Update counts.
+p=A/'counts.json';v=json.loads(p.read_text());v.update(external_mappings=len(X),external_code_path_checked=sum(x['verification_status'].startswith('DIRECT_SOURCE') for x in X),external_pending=sum(x['verification_status']=='NEEDS_INDEPENDENT_VERIFICATION' for x in X),external_checked_departments=len({x['internal_id'][3:5] for x in X if x['verification_status'].startswith('DIRECT_SOURCE') and x['internal_id'].startswith('PT-')}),synonym_records=len(S),curated_alias_candidates=len(pairs),scope_explicit_bindings=sum(x['scope_review']=='false' for x in bind));jw(p,v)
+print(v)

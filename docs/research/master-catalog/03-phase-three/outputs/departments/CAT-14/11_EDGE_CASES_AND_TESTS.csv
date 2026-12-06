@@ -1,0 +1,8 @@
+test_id,requirement_ref,input_fixture,action,expected_result,actual_result,status,evidence
+EDGE-14-001,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-002,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-003,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-004,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-005,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-006,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv
+EDGE-14-007,REQ-PC-001;REQ-SFS-009,positive_negative: ,Logical & schema validation check,,Mapped to local contract & schema validation suite (tests/run_phase2_tests.py),READY_FOR_CONTRACT_TEST,departments/CAT-14/11_EDGE_CASES_AND_TESTS.csv

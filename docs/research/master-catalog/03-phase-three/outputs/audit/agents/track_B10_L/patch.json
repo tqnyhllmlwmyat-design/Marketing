@@ -1,0 +1,687 @@
+{
+  "track_id": "track_B10_L",
+  "scope": [
+    "CAT-10 (Furniture)",
+    "CAT-20 (Gifts & Occasions)",
+    "Track L: Independent QA & Mutation Testing Design"
+  ],
+  "generated_at": "2026-12-01T18:40:00+03:00",
+  "mutation_test_specs": [
+    {
+      "mutation_id": "MUT-001",
+      "fault_category": "duplicate_id",
+      "target_artifact": "common/categories.csv",
+      "requirement_ref": "REQ-PC-004 / REQ-MDM-003",
+      "fault_injection_payload": {
+        "operation": "append_row",
+        "row": {
+          "category_id": "CAT-10-C0001",
+          "department_id": "CAT-10",
+          "parent_id": "CAT-10",
+          "level": "2",
+          "label_en": "Duplicate Living Room Furniture"
+        }
+      },
+      "expected_detector_rule": "Counter(category_id) == 1 across common/categories.csv; same uniqueness check on product_type_id, attribute_id, tag_id, collection_id, source_id",
+      "expected_failure_code": "ERR_DUPLICATE_ID",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py checks dup_cat_ids and dup_pt_ids (QA-002/QA-003), but does NOT check duplicate attribute_id, tag_id, collection_id, keyword_id, synonym_id, or source_id.",
+      "remediation_check_logic": "Assert len(ids) == len(set(ids)) for all primary-key columns across all common/*.csv, common/collections.json, and research/source_registry.csv."
+    },
+    {
+      "mutation_id": "MUT-002",
+      "fault_category": "orphan_fk",
+      "target_artifact": "common/product_types.csv",
+      "requirement_ref": "REQ-PC-004 / REQ-MDM-001",
+      "fault_injection_payload": {
+        "operation": "modify_row",
+        "product_type_id": "PT-10-000001",
+        "field": "parent_node_id",
+        "mutated_value": "CAT-10-C9999"
+      },
+      "expected_detector_rule": "Every product_types.parent_node_id must exist in categories.category_id; every resolved_type_attributes.(product_type_id, attribute_id) must exist in parent tables; every keywords.scope_id must exist in categories or product_types.",
+      "expected_failure_code": "ERR_ORPHAN_FOREIGN_KEY",
+      "qa_gap_in_current_v1_script": "QA-003/QA-004 check product_types->categories and resolved_type_attributes, but skip FKs in keywords.csv, synonyms.csv, tags.csv, collections.json, and 12_SOURCE_AND_TRACEABILITY.csv.",
+      "remediation_check_logic": "Build global FK graph across all CSV/JSON tables and assert zero dangling references."
+    },
+    {
+      "mutation_id": "MUT-003",
+      "fault_category": "forbidden_l4",
+      "target_artifact": "common/categories.csv",
+      "requirement_ref": "REQ-PC-004 (ADR-0002)",
+      "fault_injection_payload": {
+        "operation": "append_row",
+        "row": {
+          "category_id": "CAT-10-L4-0001",
+          "department_id": "CAT-10",
+          "parent_id": "CAT-10-S0001",
+          "level": "4",
+          "label_en": "Sectional Corner Sofas"
+        }
+      },
+      "expected_detector_rule": "categories.level MUST strictly be in {'2', '3'} (L1 is departments.csv); level >= 4 is unconditionally forbidden.",
+      "expected_failure_code": "ERR_FORBIDDEN_TAXONOMY_DEPTH_L4",
+      "qa_gap_in_current_v1_script": "Covered in QA-002 for categories.csv, but NOT checked in department markdown/JSON specs or external_taxonomy_mappings.",
+      "remediation_check_logic": "Assert all category nodes in categories.csv and global_taxonomy.json have level in {1, 2, 3} and max path depth <= 3."
+    },
+    {
+      "mutation_id": "MUT-004",
+      "fault_category": "variant_offer_mixup",
+      "target_artifact": "examples/variants.json",
+      "requirement_ref": "REQ-MDM-002 (ADR-0006)",
+      "fault_injection_payload": {
+        "operation": "inject_field",
+        "variant_id": "VAR-0001",
+        "mutated_axes": {
+          "condition": "Used",
+          "price_etb": 48000,
+          "stock_location": "Bole, Addis Ababa"
+        }
+      },
+      "expected_detector_rule": "Master/variant objects MUST NOT contain offer-layer fields (price, stock_qty, condition, discount, warranty, stock_locations, merchant_sku). Offer-layer attributes in attribute_definitions.csv MUST have is_variant_candidate == false.",
+      "expected_failure_code": "ERR_VARIANT_OFFER_LAYER_VIOLATION",
+      "qa_gap_in_current_v1_script": "Not checked at all in qa/validation_script.py.",
+      "remediation_check_logic": "Assert banned offer keys are absent from master_products.json and variants.json, and verify layer=='offer' attributes never have is_variant_candidate=='true'."
+    },
+    {
+      "mutation_id": "MUT-005",
+      "fault_category": "role_leak",
+      "target_artifact": "common/roles_permissions.csv",
+      "requirement_ref": "REQ-AUP-002 (ADR-0005)",
+      "fault_injection_payload": {
+        "operation": "mutate_permission",
+        "actor_role": "Store Manager",
+        "action": "approve_central_item",
+        "resource": "mdm_central",
+        "tenant_scope": "store_own",
+        "mutated_allow_or_deny": "ALLOW"
+      },
+      "expected_detector_rule": "Only Administration roles (Product Management / Top Management) may ALLOW approve_central_item or merge_with_history; Store roles MUST be DENY on mdm_central; Guest MUST be DENY on complete_checkout; Store roles MUST have tenant_scope == store_own (never cross-store).",
+      "expected_failure_code": "ERR_RBAC_PRIVILEGE_ESCALATION_OR_LEAK",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py reads roles_permissions.csv only for row count and performs zero RBAC policy assertions.",
+      "remediation_check_logic": "Assert deterministic RBAC policy matrix invariants across all 19 actor roles (4 account types, 7 store roles, 8 admin roles)."
+    },
+    {
+      "mutation_id": "MUT-006",
+      "fault_category": "wrong_unit_w_vs_wh",
+      "target_artifact": "common/resolved_type_attributes.csv",
+      "requirement_ref": "REQ-MDM-001 (Unit Dimensional Integrity)",
+      "fault_injection_payload": {
+        "operation": "mutate_unit",
+        "attribute_key": "battery_energy_wh",
+        "expected_unit_id": "UOM-004 (Wh)",
+        "mutated_unit_id": "UOM-003 (W)"
+      },
+      "expected_detector_rule": "Attributes with energy/IATA battery capacity semantics MUST bind to UOM-004 (Wh, Energy) or UOM-005 (mAh+V), never UOM-003 (W, Electrical Power); furniture load capacity MUST NOT share unit_id/semantic key with item net weight without distinct attribute_ids.",
+      "expected_failure_code": "ERR_UNIT_DIMENSION_MISMATCH",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py never validates unit_id against allowed_unit_dimension or measurement_units.csv.",
+      "remediation_check_logic": "Cross-check every attribute's unit_id against common/measurement_units.csv dimension and enforce semantic guardrails (W vs Wh, GB vs GiB, kg weight vs kg load)."
+    },
+    {
+      "mutation_id": "MUT-007",
+      "fault_category": "deferred_semantic_search_enabled",
+      "target_artifact": "baseline/approved_scope.json",
+      "requirement_ref": "REQ-PC-008 / REQ-SFS-001 (Negative Scope Guard)",
+      "fault_injection_payload": {
+        "operation": "enable_deferred_feature",
+        "target": "common/search_engine_mapping.csv",
+        "row": {
+          "mechanism_id": "SRCH-DEFERRED-SEMANTIC",
+          "mechanism_name": "Semantic / Vector Search",
+          "status": "APPROVED_LAUNCH"
+        }
+      },
+      "expected_detector_rule": "All items in baseline/approved_scope.json['deferred_or_excluded_features'] (23 Future Departments, AI/Smart Classification, Semantic/Vector Search, Recommendation Engine, Guest Checkout) MUST remain DEFERRED/EXCLUDED and never marked APPROVED/ACTIVE.",
+      "expected_failure_code": "ERR_DEFERRED_FEATURE_ACTIVATED",
+      "qa_gap_in_current_v1_script": "Not checked in qa/validation_script.py.",
+      "remediation_check_logic": "Scan search_engine_mapping.csv, filter_definitions.csv, and department specs to assert deferred features and unapproved specialized filters are never active."
+    },
+    {
+      "mutation_id": "MUT-008",
+      "fault_category": "missing_source",
+      "target_artifact": "departments/CAT-10/02_PRODUCT_TYPES.csv",
+      "requirement_ref": "REQ-MDM-001 (Evidence Traceability)",
+      "fault_injection_payload": {
+        "operation": "clear_field",
+        "product_type_id": "PT-10-000007",
+        "field": "source_ids",
+        "mutated_value": ""
+      },
+      "expected_detector_rule": "Every non-baseline Product Type, Brand, and Attribute must reference >= 1 valid source_id present in research/source_registry.csv with non-empty verified URL.",
+      "expected_failure_code": "ERR_MISSING_OR_UNVERIFIED_SOURCE",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py only counts rows in research/source_registry.csv and never verifies source_id references or URL validity.",
+      "remediation_check_logic": "Assert non-empty source_ids on all catalog entities and verify every source_id resolves to research/source_registry.csv with http/https URL."
+    },
+    {
+      "mutation_id": "MUT-009",
+      "fault_category": "missing_translation",
+      "target_artifact": "common/translations.csv",
+      "requirement_ref": "REQ-LC-001 (ADR-0004 Trilingual Mandate)",
+      "fault_injection_payload": {
+        "operation": "clear_field",
+        "entity_id": "PT-20-000005",
+        "field": "am",
+        "mutated_value": ""
+      },
+      "expected_detector_rule": "Every Department, Category, Subcategory, Product Type, Attribute, Tag, Collection, Keyword, and Synonym must have non-empty AR, AM, and EN labels with shared immutable ID and valid am_status in {verified_translation, needs_native_review, source_term_preserved}.",
+      "expected_failure_code": "ERR_MISSING_TRILINGUAL_LABEL",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py filters translations.csv for needs_native_review count but never checks for empty ar/am/en strings or missing entity coverage.",
+      "remediation_check_logic": "Assert non-empty ar, am, en fields across all translatable tables and valid am_status enum."
+    },
+    {
+      "mutation_id": "MUT-010",
+      "fault_category": "invalid_gtin",
+      "target_artifact": "examples/master_products.json",
+      "requirement_ref": "REQ-MDM-003 (GS1 Check Digit)",
+      "fault_injection_payload": {
+        "operation": "mutate_identifier",
+        "master_product_id": "MP-0001",
+        "identifier_type": "GTIN-13",
+        "mutated_value": "4006381333939"
+      },
+      "expected_detector_rule": "All GTIN-8/12/13/14 values in examples/ and fixtures must pass GS1 modulo-10 weighted (3,1) check-digit validation.",
+      "expected_failure_code": "ERR_INVALID_GTIN_CHECK_DIGIT",
+      "qa_gap_in_current_v1_script": "QA-010 only tests two hardcoded strings ('4006381333931' and '4006381333932') instead of scanning actual master_products.json / variants.json identifiers.",
+      "remediation_check_logic": "Run GS1 check-digit validator over every GTIN field in examples/*.json and reject synthetic/invalid barcodes."
+    },
+    {
+      "mutation_id": "MUT-011",
+      "fault_category": "invalid_isbn13",
+      "target_artifact": "examples/master_products.json",
+      "requirement_ref": "REQ-MDM-003 (CAT-18 ISBN-13 Check Digit)",
+      "fault_injection_payload": {
+        "operation": "mutate_identifier",
+        "department_id": "CAT-18",
+        "identifier_type": "ISBN-13",
+        "mutated_value": "9780134685999"
+      },
+      "expected_detector_rule": "All ISBN-13 identifiers must start with 978 or 979, have 13 digits, and pass alternating (1,3) modulo-10 check-digit validation (valid for 9780134685991 -> check digit 1, invalid for 9). ",
+      "expected_failure_code": "ERR_INVALID_ISBN13_CHECK_DIGIT",
+      "qa_gap_in_current_v1_script": "ISBN-13 validation is completely absent from qa/validation_script.py.",
+      "remediation_check_logic": "Add dedicated ISBN-13 prefix (978/979) and (1,3) mod-10 check-digit validator for all CAT-18 book records and fixtures."
+    },
+    {
+      "mutation_id": "MUT-012",
+      "fault_category": "excluded_item_in_cat20_gift_hamper",
+      "target_artifact": "examples/master_products.json",
+      "requirement_ref": "REQ-PC-001 / REQ-PC-003 (Anti-Bypass Exclusion Rule)",
+      "fault_injection_payload": {
+        "operation": "inject_bundle_component",
+        "product_type_id": "PT-20-000012",
+        "title_en": "Addis Celebration Gift Hamper",
+        "included_components_manifest": [
+          {"item": "Rigid Gift Box", "dept": "CAT-20"},
+          {"item": "Ceramic Coffee Mug", "dept": "CAT-12"},
+          {"item": "Roasted Ethiopian Coffee Beans 250g", "dept": "EX-01"},
+          {"item": "Miniature Perfume Vial 15ml", "dept": "EX-04"}
+        ]
+      },
+      "expected_detector_rule": "Every component inside a CAT-20 Curated Gift Set (PT-20-000012) or CAT-10 furniture bundle must resolve to an approved department (CAT-01..CAT-20) and MUST NOT match any of the 13 excluded groups (EX-01..EX-13).",
+      "expected_failure_code": "ERR_EXCLUDED_COMPONENT_BYPASS_IN_BUNDLE",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py has zero checks for EX-01..EX-13 keyword/component leakage in bundles or gift hampers.",
+      "remediation_check_logic": "Validate included_components_manifest and scan product titles/descriptions against EX-01..EX-13 exclusion blocklists (food/coffee/chocolate, perfume/cosmetics, live flowers, digital gift cards, services, helium/fireworks)."
+    },
+    {
+      "mutation_id": "MUT-013",
+      "fault_category": "unapproved_specialized_filter_leak",
+      "target_artifact": "common/filter_applicability.csv",
+      "requirement_ref": "REQ-SFS-003 (ADR-0003 Filter Governance)",
+      "fault_injection_payload": {
+        "operation": "append_row",
+        "department_id": "CAT-10",
+        "mutated_filter_name_ar": "سعة الجلوس (Seating Capacity)"
+      },
+      "expected_detector_rule": "CAT-10 specialized storefront filters MUST strictly equal {الخامة, الأبعاد, اللون}; CAT-20 specialized storefront filters MUST strictly equal {المناسبة, المستفيد, النوع}.",
+      "expected_failure_code": "ERR_UNAPPROVED_SPECIALIZED_FILTER",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py never validates filter_definitions.csv or filter_applicability.csv against baseline/approved_scope.json.",
+      "remediation_check_logic": "Assert exact set equality between each department's active specialized filters and baseline/approved_scope.json['approved_departments'][*]['specialized_filters_ar']."
+    },
+    {
+      "mutation_id": "MUT-014",
+      "fault_category": "cat10_weight_vs_load_conflation",
+      "target_artifact": "departments/CAT-10/03_ATTRIBUTE_MATRIX.csv",
+      "requirement_ref": "REQ-MDM-001 (CAT-10 Safety & Logistics Integrity)",
+      "fault_injection_payload": {
+        "operation": "merge_or_drop_attribute",
+        "product_type_id": "PT-10-000014",
+        "dropped_attribute_id": "ATTR-10-011 (max_load_capacity_kg)"
+      },
+      "expected_detector_rule": "All CAT-10 seating, bed, table, and shelving product types MUST bind BOTH item_net_weight_kg (ATTR-10-010) and max_load_capacity_kg (ATTR-10-011) as separate attributes.",
+      "expected_failure_code": "ERR_WEIGHT_LOAD_CAPACITY_CONFLATION",
+      "qa_gap_in_current_v1_script": "qa/validation_script.py only checks that each PT has >= 1 attribute, not mandatory domain-specific attribute pairs.",
+      "remediation_check_logic": "Assert both item_net_weight_kg and max_load_capacity_kg are present on all CAT-10 structural furniture product types."
+    }
+  ],
+  "keywords": [
+    {
+      "department_id": "CAT-10",
+      "scope_id": "CAT-10-C0001",
+      "term_ar": "أثاث غرفة المعيشة",
+      "term_am": "የሳሎን ዕቃዎች",
+      "term_en": "living room furniture",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000001",
+      "term_ar": "طقم كنب زاوية",
+      "term_am": "ኤል ቅርጽ ሶፋ",
+      "term_en": "L-shape sectional sofa",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000001",
+      "term_ar": "مجلس عربي",
+      "term_am": "አረቢያን መጅሊስ",
+      "term_en": "arabian majlis sofa",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000003",
+      "term_ar": "طاولة قهوة",
+      "term_am": "የቡና ጠረጴዛ",
+      "term_en": "coffee center table",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000004",
+      "term_ar": "طاولة تلفاز",
+      "term_am": "የቲቪ ማስቀመጫ",
+      "term_en": "TV stand media console",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000006",
+      "term_ar": "سرير خشب وانزا",
+      "term_am": "የዋንዛ እንጨት አልጋ",
+      "term_en": "wanza solid wood bed frame",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000006",
+      "term_ar": "سرير دورين",
+      "term_am": "ተደራራቢ አልጋ",
+      "term_en": "bunk bed",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000007",
+      "term_ar": "مرتبة إسفنج كيستي دامينا رينبو",
+      "term_am": "ቀስተ ዳመና ሬይንቦው ፎም ፍራሽ",
+      "term_en": "Keste Damena Rainbow foam mattress",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000008",
+      "term_ar": "دولاب ملابس ثلاثي الأبواب",
+      "term_am": "ባለ 3 በር ቁምሳጥን",
+      "term_en": "3-door wardrobe armoire",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000011",
+      "term_ar": "طقم سفرة 3F فينفيني",
+      "term_am": "3F ፊንፊኔ የምግብ ጠረጴዛ ስብስብ",
+      "term_en": "3F Finfine dining table set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000014",
+      "term_ar": "كرسي مكتب إرجونوميك",
+      "term_am": "ምቹ የቢሮ ወንበር",
+      "term_en": "ergonomic mesh office chair",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000013",
+      "term_ar": "مكتب دراسة خشب MDF",
+      "term_am": "MDF የጥናት ጠረጴዛ",
+      "term_en": "MDF study office desk",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000016",
+      "term_ar": "طقم جلوس حدائق راتان",
+      "term_am": "የበረንዳ ራታን ጠረጴዛ እና ወንበር",
+      "term_en": "outdoor rattan patio set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-10",
+      "scope_id": "PT-10-000018",
+      "term_ar": "خزانة مطبخ كوندومينيوم",
+      "term_am": "የኮንዶሚኒየም የወጥ ቤት ካቢኔት",
+      "term_en": "condominium freestanding kitchen cabinet",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000001",
+      "term_ar": "صندوق هدايا فاخر",
+      "term_am": "የስጦታ ሳጥን",
+      "term_en": "rigid gift box",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000002",
+      "term_ar": "أكياس هدايا ورقية",
+      "term_am": "የስጦታ ከረጢት",
+      "term_en": "decorative gift bag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000003",
+      "term_ar": "ورق تغليف هدايا وشرائط",
+      "term_am": "የስጦታ መጠቅለያ ወረቀት እና ሪባን",
+      "term_en": "gift wrapping paper ribbon",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000005",
+      "term_ar": "بطاقة تهنئة إنكوتاتاش",
+      "term_am": "የእንቁጣጣሽ የመልካም ምኞት ካርድ",
+      "term_en": "Enkutatash Ethiopian New Year greeting card",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000005",
+      "term_ar": "بطاقة تهنئة تمقت وجينا وفاسيكا",
+      "term_am": "የጥምቀት፣ ገና እና ፋሲካ ካርድ",
+      "term_en": "Timkat Genna Fasika greeting card",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000005",
+      "term_ar": "بطاقة تهنئة عيد مبارك ومهرجان مسكل",
+      "term_am": "የዒድ እና የመስቀል በዓል ካርድ",
+      "term_en": "Eid Mubarak Meskel greeting card",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000006",
+      "term_ar": "بطاقات دعوة زفاف",
+      "term_am": "የሰርግ ጥሪ ካርድ",
+      "term_en": "wedding invitation cards",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000007",
+      "term_ar": "قوس بالونات حفلات",
+      "term_am": "የድግስ ፊኛዎች ስብስብ",
+      "term_en": "non-pressurized balloon arch kit",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000008",
+      "term_ar": "لافتة وزينة عيد ميلاد",
+      "term_am": "የልደት ባነር እና ማስጌጫ",
+      "term_en": "birthday party banner garland",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000009",
+      "term_ar": "زينة كيك أكريليك",
+      "term_am": "የኬክ ማስጌጫ ቶፐር",
+      "term_en": "acrylic cake topper",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000010",
+      "term_ar": "أطباق وأكواب حفلات ورقية",
+      "term_am": "የድግስ ወረቀት ሳህን እና ኩባያ",
+      "term_en": "disposable party tableware set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000013",
+      "term_ar": "تذكار مسوب إثيوبي مصغر",
+      "term_am": "ባህላዊ የመሶብ ቅርስ ስጦታ",
+      "term_en": "Ethiopian decorative miniature mesob souvenir",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000014",
+      "term_ar": "درع تكريم وكأس تخرج",
+      "term_am": "የምረቃ ዋንጫ እና የክብር ሽልማት",
+      "term_en": "graduation trophy appreciation plaque",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_id": "CAT-20",
+      "scope_id": "PT-20-000015",
+      "term_ar": "توزيعات زفاف للضيوف",
+      "term_am": "የሰርግ የእንግዳ ስጦታ",
+      "term_en": "wedding party favors",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "synonyms": [
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "sofa_sectional",
+      "variants_ar": "كنبة | أريكة | طقم كنب | كنب زاوية | مجلس عربي",
+      "variants_am": "ሶፋ | ኤል ቅርጽ ሶፋ | አረቢያን መጅሊስ | መጅሊስ",
+      "variants_en": "sofa | couch | sectional | L-shape sofa | arabian majlis",
+      "context_scope": "PT-10-000001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "bed_frame",
+      "variants_ar": "سرير | هيكل سرير | تخت | سرير دورين",
+      "variants_am": "አልጋ | የዋንዛ አልጋ | ተደራራቢ አልጋ",
+      "variants_en": "bed | bed frame | platform bed | bunk bed",
+      "context_scope": "PT-10-000006",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "mattress",
+      "variants_ar": "مرتبة | فرشة سرير | مرتبة إسفنج | مرتبة زنبرك",
+      "variants_am": "ፍራሽ | ፎም ፍራሽ | ቦንድድ ፎም | ሬይንቦው ፍራሽ",
+      "variants_en": "mattress | foam mattress | extra bonded foam | spring mattress",
+      "context_scope": "PT-10-000007",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "wardrobe",
+      "variants_ar": "خزانة ملابس | دولاب | كبت",
+      "variants_am": "ቁምሳጥን | የልብስ ቁምሳጥን",
+      "variants_en": "wardrobe | armoire | closet cabinet | cupboard",
+      "context_scope": "PT-10-000008",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "tv_stand",
+      "variants_ar": "طاولة تلفاز | وحدة تلفزيون | ستاند تلفزيون",
+      "variants_am": "የቲቪ ማስቀመጫ | ቲቪ ስታንድ",
+      "variants_en": "tv stand | tv unit | media console | entertainment center",
+      "context_scope": "PT-10-000004",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "office_chair",
+      "variants_ar": "كرسي مكتب | كرسي دوار | كرسي إرجونوميك | كرسي مدير",
+      "variants_am": "የቢሮ ወንበር | የሚሽከረከር ወንበር | ምቹ የቢሮ ወንበር",
+      "variants_en": "office chair | ergonomic chair | swivel chair | mesh chair | executive chair",
+      "context_scope": "PT-10-000014",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-10",
+      "canonical_term": "ethiopian_bed_meter_to_cm",
+      "variants_ar": "1.20 متر = 120 سم | 1.50 متر = 150 سم | 1.80 متر = 180 سم",
+      "variants_am": "1.20 ሜትር = 120 ሴ.ሜ | 1.50 ሜትር = 150 ሴ.ሜ | 1.80 ሜትር = 180 ሴ.ሜ",
+      "variants_en": "1.20m = 120cm | 1.50m = 150cm | 1.80m = 180cm",
+      "context_scope": "CAT-10",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "gift_box",
+      "variants_ar": "صندوق هدايا | علبة هدايا | بوكس هدايا | سلة هدايا فارغة",
+      "variants_am": "የስጦታ ሳጥን | የስጦታ ቅርጫት",
+      "variants_en": "gift box | present box | hamper basket | ring box",
+      "context_scope": "PT-20-000001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "greeting_card",
+      "variants_ar": "بطاقة تهنئة | كرت معايدة | كارت عيد ميلاد",
+      "variants_am": "የመልካም ምኞት ካርድ | የበዓል ካርድ",
+      "variants_en": "greeting card | holiday card | birthday card | wish card",
+      "context_scope": "PT-20-000005",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "ethiopian_holidays",
+      "variants_ar": "إنكوتاتاش | رأس السنة الإثيوبية | تمقت | مسكل | جينا | فاسيكا",
+      "variants_am": "እንቁጣጣሽ | ጥምቀት | መስቀል | ገና | ፋሲካ",
+      "variants_en": "Enkutatash | Ethiopian New Year | Timkat | Timket | Meskel | Genna | Fasika",
+      "context_scope": "CAT-20",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "wedding_invitation",
+      "variants_ar": "بطاقة دعوة | كرت دعوة زواج | دعوة فرح",
+      "variants_am": "የጥሪ ካርድ | የሰርግ ጥሪ ወረቀት",
+      "variants_en": "invitation | wedding card | wedding invitation | rsvp card",
+      "context_scope": "PT-20-000006",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "party_balloons",
+      "variants_ar": "بالونات | بلالين حفلات | قوس بالونات",
+      "variants_am": "ፊኛ | የድግስ ፊኛዎች",
+      "variants_en": "balloons | balloon arch | foil balloons | latex balloons",
+      "context_scope": "PT-20-000007",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "trophy_plaque",
+      "variants_ar": "درع تكريم | كأس | ميدالية | لوحة تقدير",
+      "variants_am": "ዋንጫ | የክብር ሽልማት | ሜዳሊያ",
+      "variants_en": "trophy | award plaque | appreciation shield | medal",
+      "context_scope": "PT-20-000014",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "department_scope": "CAT-20",
+      "canonical_term": "ethiopian_souvenir",
+      "variants_ar": "تذكار إثيوبي | حرف يدوية إثيوبية | هدية تراثية",
+      "variants_am": "ባህላዊ ቅርስ | የእጅ ሥራ ስጦታ | መሶብ ቅርስ",
+      "variants_en": "ethiopian souvenir | habesha handicraft | wooden cross | mini mesob",
+      "context_scope": "PT-20-000013",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat10_cat20_findings": [
+    {
+      "finding_id": "FND-B10-001",
+      "severity": "HIGH",
+      "area": "common/keywords.csv & common/synonyms.csv coverage gap",
+      "description": "common/keywords.csv currently contains only 32 rows across 4 departments (CAT-01, CAT-04, CAT-11, CAT-14) and common/synonyms.csv contains only 12 rows across 2 departments (CAT-01, CAT-11). Neither CAT-10 nor CAT-20 has any rows in common/keywords.csv or common/synonyms.csv, contradicting departments/CAT-10/06_ORGANIZATION_AND_DISCOVERY.md and departments/CAT-20/06_ORGANIZATION_AND_DISCOVERY.md which claim they are already recorded there.",
+      "remediation": "Merge the 28 keywords and 14 synonym groups provided in this patch into common/keywords.csv (starting KW-000033+) and common/synonyms.csv (starting SYN-0013+)."
+    },
+    {
+      "finding_id": "FND-B10-002",
+      "severity": "HIGH",
+      "area": "departments/*/11_EDGE_CASES_AND_TESTS.csv execution gap",
+      "description": "All 155 edge-case test rows across all 20 departments (including TST-10-001..007 and TST-20-001..007) have status='NOT_RUN' and empty expected_result, with actual_result='Defined in department spec; awaiting runtime QA fixture'.",
+      "remediation": "Populate expected_result from department specs and build executable negative/positive fixtures in tests/ so the Phase 2 test runner executes all 155 cases plus the 14 mutation tests."
+    },
+    {
+      "finding_id": "FND-B10-003",
+      "severity": "HIGH",
+      "area": "qa/validation_script.py structural & security blind spots",
+      "description": "qa/validation_script.py executes only 10 checks (QA-001..QA-010). It does NOT validate: RBAC privilege escalation (roles_permissions.csv), variant-vs-offer layer separation, W vs Wh unit dimensions, deferred semantic search activation, source_id FK integrity, empty trilingual translations, real GTIN/ISBN-13 check digits on examples/, EX-01..EX-13 component bypasses in CAT-20 gift hampers, or specialized filter governance.",
+      "remediation": "Upgrade qa/validation_script.py into an expanded QA suite verified against the 14 mutation specs in mutation_test_specs."
+    },
+    {
+      "finding_id": "FND-B10-004",
+      "severity": "MEDIUM",
+      "area": "CAT-10 structural & localization integrity",
+      "description": "CAT-10 has 6 L2 categories, 4 optional L3 subcategories (no L4), 18 product types, 276 resolved attribute bindings, and 19 verified sources. Confirmed separation of item_net_weight_kg vs max_load_capacity_kg and 150x190 cm Ethiopian bed/mattress standard vs 150x200 cm Queen. All Amharic drafts remain needs_native_review.",
+      "remediation": "Enforce MUT-014 (weight vs load separation) and MUT-013 (strict 3 filters: الخامة، الأبعاد، اللون) in automated QA."
+    },
+    {
+      "finding_id": "FND-B10-005",
+      "severity": "MEDIUM",
+      "area": "CAT-20 anti-bypass & localization integrity",
+      "description": "CAT-20 has 4 L2 categories, 4 optional L3 subcategories (no L4), 15 product types, 249 resolved attribute bindings, and 14 verified sources. Component-level anti-bypass rules for EX-01/EX-04/EX-08/EX-11/EX-12/EX-13 are defined in spec but require executable QA enforcement (MUT-012). All Amharic drafts remain needs_native_review.",
+      "remediation": "Enforce MUT-012 (component manifest check) and MUT-013 (strict 3 filters: المناسبة، المستفيد، النوع) in automated QA."
+    }
+  ]
+}

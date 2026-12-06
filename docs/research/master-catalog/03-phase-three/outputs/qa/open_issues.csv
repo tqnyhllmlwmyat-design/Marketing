@@ -1,0 +1,12 @@
+issue_id,category,severity,description,status,owner_action_required
+P3-001,Scope,HIGH,5101 binding scope candidates; 35 boundary types,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-002,External mapping,HIGH,307 external mappings not independently verified; all export disabled,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-003,Localization,HIGH,2397 AM records need native review; 14 new lexical aliases lack verified AM equivalent,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-004,Synonyms,HIGH,136 historical groups held; no full equivalence review,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-005,Commercial dictionaries,MEDIUM,"13 manufacturers, 79 newly observed model families not independently certified",OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-006,Functional tests,HIGH,131 original edge cases not run; no live production tests,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-007,Compliance,HIGH,NBE/ECA/MoTRI and logistics eligibility not legally verified,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-008,Domain contracts,HIGH,"8 unit review records, dynamic reference schemes and object schemas incomplete",OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-009,Governance,HIGH,Refurbished and TECH-0001 decisions remain with owner,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-010,Evidence,MEDIUM,256 historical research entries not reverified individually,OPEN,See phase3_audit/OPEN_REVIEW_AR.md
+P3-011,Automation,MEDIUM,Tag/collection assignment and full search engines not production implemented,OPEN,See phase3_audit/OPEN_REVIEW_AR.md

@@ -1,0 +1,1528 @@
+{
+  "department_id": "CAT-16",
+  "sources": [
+    {
+      "source_id": "SRC-16-01",
+      "title": "Shopify Standard Product Taxonomy — Toys & Games (ID tg)",
+      "publisher": "Norlif (indexing Shopify Product Taxonomy)",
+      "url": "https://norlif.com/shopify-taxonomy/toys-games-tg",
+      "access_date": "2026-12-01",
+      "published_or_version": "Shopify Taxonomy tg branch",
+      "scope": "Top-level Toys & Games taxonomy node (tg) mapped to Google ID 1239 and core metafields (Age restrictions, Color, Pattern)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Shopify category `tg` maps to Google Product Category 1239 with age-restriction metadata."
+    },
+    {
+      "source_id": "SRC-16-02",
+      "title": "Shopify Taxonomy: Action & Toy Figures (tg-5-8-1)",
+      "publisher": "Sellenvo (Shopify Product Taxonomy Reference)",
+      "url": "https://sellenvo.com/shopify-product-taxonomy/action-and-toy-figures/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Shopify Taxonomy tg-5-8-1",
+      "scope": "Shopify path Toys & Games > Toys > Dolls, Playsets & Toy Figures",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Shopify category ID `tg-5-8-1` for action and toy figures."
+    },
+    {
+      "source_id": "SRC-16-03",
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live en-US official taxonomy file",
+      "scope": "Official Google IDs: 1239 Toys & Games, 3793 Games, 1246 Board Games, 1247 Card Games, 1253 Toys, 1294 Video Game Consoles",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms canonical Google Product Taxonomy IDs across toys, board/card games, and video game consoles."
+    },
+    {
+      "source_id": "SRC-16-04",
+      "title": "Google Product Category: Musical Instruments (ID 54)",
+      "publisher": "Productcategory.net",
+      "url": "https://productcategory.net/finder/arts-and-entertainment/hobbies-and-creative-arts/musical-instruments/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Google Taxonomy ID 54",
+      "scope": "Arts & Entertainment > Hobbies & Creative Arts > Musical Instruments (Brass, Percussion, Pianos, String, Woodwinds, Electronic)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Google Product Category 54 for Musical Instruments and its standard instrument family divisions."
+    },
+    {
+      "source_id": "SRC-16-05",
+      "title": "GS1 GPC Bricks Mapping To GDS (Segment 86000000 Toys/Games)",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "access_date": "2026-12-01",
+      "published_or_version": "GDS r3.1.7 / GPC Jun 2018",
+      "scope": "GS1 Segment 86000000 Toys/Games and GDSN context DP014 (Toys, Games, Musical Instruments); Bricks 10006395, 10006396, 10006397",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms GS1 grouping of Toys, Games, and Musical Instruments under context DP014 and Segment 86000000 (including powered vs. non-powered toy bricks)."
+    },
+    {
+      "source_id": "SRC-16-06",
+      "title": "EN71 Standard: Toy Safety Requirements & Testing (EN71 vs ASTM F963 vs ISO 8124)",
+      "publisher": "ECQA",
+      "url": "https://ecqa.com/en71-toy-safety-guide/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Published 2025-06-16",
+      "scope": "EN71-1 (mechanical/physical, small parts, sharp edges), EN71-2 (flammability), EN71-3 (chemical migration), ASTM F963, and ISO 8124 for toys intended for children under 14",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Details international toy safety standards EN 71, ASTM F963, and ISO 8124 covering small-part detachment, flammability, and heavy-metal/chemical migration."
+    },
+    {
+      "source_id": "SRC-16-07",
+      "title": "Small Parts and Choking Hazard Labeling for Toys",
+      "publisher": "SentiaPlay",
+      "url": "https://www.sentiaplaytoys.com/small-parts-and-choking-hazard-labeling-for-toys/",
+      "access_date": "2026-12-01",
+      "published_or_version": "Published 2026-08-11",
+      "scope": "Age-3 small-parts prohibition (no warning label substitutes for under-3 design compliance) and mandatory choking hazard warnings for ages 3–6 when small parts exist",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms EN71-1 and ASTM F963 use-and-abuse tension/torque/impact tests plus small-parts cylinder rules and age-grading compliance."
+    },
+    {
+      "source_id": "SRC-16-08",
+      "title": "Toys & Games in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/toys",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (2,729 listings)",
+      "scope": "Observed Ethiopian toy categories: Educational Toys, Stuffed Animals & Plush, Vehicles, Games, Baby & Toddler Toys, Musical Toys, Building Blocks, Puzzles, Ride-Ons, Rubik's Cube, Dartboards, Play Tents",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents active Ethiopian retail listings including Amharic toy phrasing ('የህጻናት... መጫወቻ'), educational stacking toys, ride-on cars, scooters, building blocks, plush toys, and puzzles."
+    },
+    {
+      "source_id": "SRC-16-09",
+      "title": "Toys & Games in Addis Ketema for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/addis-ketema/toys",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (196 listings)",
+      "scope": "Observed ride-on push cars, tricycles, wiggle cars, scooters, air-dry clay sets, and interactive plush toys in Addis Ketema",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms high local retail availability of kids' tricycles, 3-in-1 ride-on push cars, baby scooters, and electronic plush toys."
+    },
+    {
+      "source_id": "SRC-16-10",
+      "title": "Sony PlayStation 4 in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/video-games-and-consoles/playstation-4",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot",
+      "scope": "Observed PlayStation 4 (Fat/Slim/Pro), PlayStation 5, controllers/joysticks, and local 'Jailbreak' console modification risk",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents PS4/PS5 console listings, storage tiers (500GB/1TB), extra controllers, and widespread 'Jailbreak' / pre-loaded pirated game claims requiring Mutaz compliance controls."
+    },
+    {
+      "source_id": "SRC-16-11",
+      "title": "Xbox Series S in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/video-games-and-consoles/xbox-series-s",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot",
+      "scope": "Observed Microsoft Xbox Series S, Xbox One S, and standalone wireless controllers (New & Used)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms active Ethiopian market for Xbox Series S (500GB/512GB/1TB), Xbox One S, and standalone used/new controllers."
+    },
+    {
+      "source_id": "SRC-16-12",
+      "title": "Xbox 360 in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/video-games-and-consoles/xbox-360",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot",
+      "scope": "Observed legacy Xbox 360 consoles (Slim/E), controllers, and multi-game console bundles",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Shows strong secondary/used console market in Ethiopia alongside new hardware."
+    },
+    {
+      "source_id": "SRC-16-13",
+      "title": "Krar (Kirar) & Musical Instruments in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/37-krar",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (31 listings)",
+      "scope": "Observed physical retail listings for Ethiopian Krar (ክራር — acoustic, electric nylon, lead/bass), Masinko (መሰንቆ), acoustic/bass guitars, drums, and MIDI keyboards",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Verifies active physical retail trade in Ethiopia for traditional Krar and Masinko instruments alongside modern guitars, keyboards, and percussion."
+    },
+    {
+      "source_id": "SRC-16-14",
+      "title": "Krar (Kirar) in Addis Ababa — Musical Instruments & Gear",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/addis-ababa/37-krar",
+      "access_date": "2026-12-01",
+      "published_or_version": "Live marketplace snapshot (30 listings)",
+      "scope": "Observed subcategories: Acoustic Guitars, Bass Guitars, MIDI Keyboards, Harmonicas, Maracas, Melodicas, Krar bags",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms breadth of musical instrument retail in Addis Ababa."
+    },
+    {
+      "source_id": "SRC-16-15",
+      "title": "Ethiopian Gebeta (ገበጣ) Traditional Mancala Board Game Guide",
+      "publisher": "Ethiopian Calendar",
+      "url": "https://ethiopiancalendar.app/tools/gebeta-game",
+      "access_date": "2026-12-01",
+      "published_or_version": "Cultural Reference",
+      "scope": "Traditional Ethiopian Gebeta board architecture (2 rows x 6 holes or 3 rows / 18 holes, 48 seeds/pebbles)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Gebeta (ገበጣ) as Ethiopia's traditional mancala strategy board game with regional 12-hole and 18-hole wooden board variants."
+    },
+    {
+      "source_id": "SRC-16-16",
+      "title": "Krar — Ethiopian & Eritrean Traditional Lyre",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Krar",
+      "access_date": "2026-12-01",
+      "published_or_version": "Encyclopedia article",
+      "scope": "5-to-6 stringed Ethiopian bowl-shaped lyre (acoustic and amplified electric variants)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms technical construction of Krar (5–6 strings, pentatonic tuning, acoustic and amplified electric versions)."
+    },
+    {
+      "source_id": "SRC-16-17",
+      "title": "Analysis of Ethiopian Traditional Musical Instruments (Krar, Masinko, Begena, Kebero, Washint)",
+      "publisher": "IJSRM",
+      "url": "https://ijsrm.net/index.php/ijsrm/article/view/2493/1969",
+      "access_date": "2026-12-01",
+      "published_or_version": "Published 2020-01-01",
+      "scope": "Construction details of Masinko (1-string fiddle), Krar (5–6 string lyre), Begena (10-string lyre), Kebero (double-headed drum), Washint (4–6 hole bamboo flute)",
+      "confidence": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Provides exact string/hole counts and material specs for Ethiopian traditional instruments sold as physical retail items."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-16",
+      "parent_id": null,
+      "level": 1,
+      "name_ar": "الألعاب والترفيه",
+      "name_am": "መጫወቻዎች እና መዝናኛ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Toys & Entertainment",
+      "definition": "Physical children's toys, board and card games, physical video gaming hardware and media discs/cartridges, physical musical instruments, and non-athletic recreational play sets.",
+      "inclusions": [
+        "Building blocks, dolls, action figures, plush toys, non-chemical educational/STEM toys, RC toys, ride-on toys",
+        "Board games (Chess, Monopoly, Gebeta/Mancala), puzzles, brain teasers, playing cards",
+        "Physical video game consoles, handhelds, controllers, VR headsets, and sealed/used physical game discs & cartridges",
+        "Modern and Ethiopian traditional physical musical instruments (guitars, keyboards, Krar, Masinko, Begena, Kebero, Washint)"
+      ],
+      "exclusions": [
+        "Digital games, download keys, DLC codes, top-up gift cards, and gaming subscriptions (EX-11, EX-12)",
+        "Hazardous chemical science kits, reactive chemistry sets, and perishable/expiring chemical slimes or compounds (EX-06, EX-13)",
+        "Fireworks, pyrotechnics, airsoft/BB guns, realistic replica firearms, and bladed weapons (EX-13)",
+        "Jailbroken/pirated consoles loaded with unauthorized copyrighted software (IP/compliance exclusion)",
+        "Gaming PCs/monitors (CAT-02), TVs/general audio headphones (CAT-03), athletic sports gear (CAT-15), infant teethers/pacifiers/nursery gear (CAT-17)"
+      ],
+      "status": "APPROVED_BASELINE",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "1239",
+          "external_path": "Toys & Games",
+          "match_type": "narrower",
+          "source_id": "SRC-16-03"
+        },
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "tg",
+          "external_path": "Toys & Games",
+          "match_type": "narrower",
+          "source_id": "SRC-16-01"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "86000000",
+          "external_path": "Toys/Games (Context DP014 incl. Musical Instruments)",
+          "match_type": "related",
+          "source_id": "SRC-16-05"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-16-C0001",
+      "parent_id": "CAT-16",
+      "level": 2,
+      "name_ar": "ألعاب الأطفال",
+      "name_am": "የልጆች መጫወቻዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Children's Toys",
+      "definition": "Physical playthings for toddlers, children, and youth including construction sets, dolls, action figures, plush, educational/STEM kits, RC vehicles, and ride-on toys.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "1253", "external_path": "Toys & Games > Toys", "match_type": "exact", "source_id": "SRC-16-03" }
+      ],
+      "source_ids": ["SRC-16-03", "SRC-16-08", "SRC-16-09"]
+    },
+    {
+      "category_id": "CAT-16-S0001",
+      "parent_id": "CAT-16-C0001",
+      "level": 3,
+      "name_ar": "مكعبات البناء والتركيب",
+      "name_am": "የግንባታ ብሎኮች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Building Blocks & Construction Sets",
+      "definition": "Interlocking plastic bricks, wooden building blocks, magnetic tiles, and architectural construction sets.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08"]
+    },
+    {
+      "category_id": "CAT-16-S0002",
+      "parent_id": "CAT-16-C0001",
+      "level": 3,
+      "name_ar": "الدمى والشخصيات والألعاب المحشوة",
+      "name_am": "አሻንጉሊቶች እና የታሸጉ መጫወቻዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Dolls, Action Figures & Plush Toys",
+      "definition": "Fashion dolls, dollhouses, articulated action figures, and soft stuffed animals/teddy bears.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Shopify Product Taxonomy", "external_id": "tg-5-8-1", "external_path": "Toys & Games > Toys > Dolls, Playsets & Toy Figures", "match_type": "narrower", "source_id": "SRC-16-02" }
+      ],
+      "source_ids": ["SRC-16-02", "SRC-16-05", "SRC-16-08"]
+    },
+    {
+      "category_id": "CAT-16-S0003",
+      "parent_id": "CAT-16-C0001",
+      "level": 3,
+      "name_ar": "الألعاب التعليمية وألعاب STEM",
+      "name_am": "ትምህርታዊ እና STEM መጫወቻዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Educational & STEM Toys",
+      "definition": "Non-chemical wooden Montessori sorters, alphabet/number boards, mechanical robotics/electronics learning kits, and kids' toy musical instruments.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08"]
+    },
+    {
+      "category_id": "CAT-16-S0004",
+      "parent_id": "CAT-16-C0001",
+      "level": 3,
+      "name_ar": "سيارات التحكم عن بعد والروبوتات",
+      "name_am": "በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች",
+      "name_am_status": "needs_native_review",
+      "name_en": "RC Vehicles, Toy Cars & Robots",
+      "definition": "Remote-control cars, die-cast toy vehicles, transforming cars, toy train sets, and programmable/interactive toy robots.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08"]
+    },
+    {
+      "category_id": "CAT-16-S0005",
+      "parent_id": "CAT-16-C0001",
+      "level": 3,
+      "name_ar": "ألعاب الركوب والدراجات الثلاثية والسكوتر",
+      "name_am": "የልጆች የሚጋለቡ መኪኖች እና ስኩተር",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ride-On Toys, Tricycles & Kids' Scooters",
+      "definition": "Push ride-on cars, battery-powered kids' ride-on jeeps, wiggle cars, kids' tricycles, and 3-wheel kids' play scooters.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08", "SRC-16-09"]
+    },
+    {
+      "category_id": "CAT-16-C0002",
+      "parent_id": "CAT-16",
+      "level": 2,
+      "name_ar": "ألعاب الطاولة والألغاز والورق",
+      "name_am": "የቦርድ ጨዋታዎች፣ እንቆቅልሾች እና ካርታዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Board Games, Puzzles & Card Games",
+      "definition": "Physical tabletop strategy games, traditional Ethiopian Gebeta/Mancala boards, chess sets, jigsaw puzzles, mechanical cubes, and card decks.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "3793", "external_path": "Toys & Games > Games", "match_type": "exact", "source_id": "SRC-16-03" }
+      ],
+      "source_ids": ["SRC-16-03", "SRC-16-08", "SRC-16-15"]
+    },
+    {
+      "category_id": "CAT-16-S0006",
+      "parent_id": "CAT-16-C0002",
+      "level": 3,
+      "name_ar": "ألعاب الطاولة والألعاب التراثية",
+      "name_am": "የቦርድ እና ባህላዊ ጨዋታዎች (ገበጣ / ቼዝ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Board Games & Traditional Games",
+      "definition": "Chess, checkers, Ludo, Monopoly, Scrabble, and physical wooden Ethiopian Gebeta (Mancala) boards with playing seeds/stones.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "1246", "external_path": "Toys & Games > Games > Board Games", "match_type": "exact", "source_id": "SRC-16-03" }
+      ],
+      "source_ids": ["SRC-16-03", "SRC-16-15"]
+    },
+    {
+      "category_id": "CAT-16-S0007",
+      "parent_id": "CAT-16-C0002",
+      "level": 3,
+      "name_ar": "الألغاز ومكعبات الذكاء",
+      "name_am": "እንቆቅልሾች እና ሩቢክስ ኪዩብ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Puzzles & Brain Teasers",
+      "definition": "Cardboard/wooden jigsaw puzzles, 3D puzzles, and speed/Rubik's cubes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08"]
+    },
+    {
+      "category_id": "CAT-16-S0008",
+      "parent_id": "CAT-16-C0002",
+      "level": 3,
+      "name_ar": "ألعاب الورق والبطاقات",
+      "name_am": "የካርታ ጨዋታዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Card Games & Playing Cards",
+      "definition": "Standard playing card decks, UNO-style family card games, and physical tabletop card games.",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "1247", "external_path": "Toys & Games > Games > Card Games", "match_type": "exact", "source_id": "SRC-16-03" }
+      ],
+      "source_ids": ["SRC-16-03"]
+    },
+    {
+      "category_id": "CAT-16-C0003",
+      "parent_id": "CAT-16",
+      "level": 2,
+      "name_ar": "أجهزة وأقراص ألعاب الفيديو المادية",
+      "name_am": "የቪዲዮ ጌም ኮንሶሎች እና አካላዊ ዲስኮች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Physical Video Gaming Hardware & Media",
+      "definition": "Dedicated video game consoles, handheld gaming systems, controllers, VR headsets, and physical optical discs or game cartridges (strictly excluding digital download codes and subscriptions).",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "1294", "external_path": "Electronics > Video Game Consoles", "match_type": "narrower", "source_id": "SRC-16-03" }
+      ],
+      "source_ids": ["SRC-16-03", "SRC-16-10", "SRC-16-11", "SRC-16-12"]
+    },
+    {
+      "category_id": "CAT-16-S0009",
+      "parent_id": "CAT-16-C0003",
+      "level": 3,
+      "name_ar": "منصات وأجهزة ألعاب الفيديو",
+      "name_am": "የቪዲዮ ጌም ኮንሶሎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Video Game Consoles & Handhelds",
+      "definition": "Home and portable dedicated gaming consoles (PlayStation, Xbox, Nintendo Switch) in un-modified retail hardware condition.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-10", "SRC-16-11", "SRC-16-12"]
+    },
+    {
+      "category_id": "CAT-16-S0010",
+      "parent_id": "CAT-16-C0003",
+      "level": 3,
+      "name_ar": "وحدات التحكم ونظارات الواقع الافتراضي",
+      "name_am": "የጌም መቆጣጠሪያዎች እና ቪአር መነጽሮች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Controllers, VR Headsets & Console Accessories",
+      "definition": "Wired/wireless gamepads, joysticks, racing wheels, charging docks, and standalone/console VR headsets.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-10", "SRC-16-11"]
+    },
+    {
+      "category_id": "CAT-16-S0011",
+      "parent_id": "CAT-16-C0003",
+      "level": 3,
+      "name_ar": "أقراص وبطاقات ألعاب الفيديو المادية",
+      "name_am": "አካላዊ የቪዲዮ ጌም ዲስኮች እና ካርትሬጆች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Physical Video Game Discs & Cartridges",
+      "definition": "Retail Blu-ray/DVD game discs and Nintendo game cartridges shipped as physical media only (NO digital redemption codes).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-10", "SRC-16-12"]
+    },
+    {
+      "category_id": "CAT-16-C0004",
+      "parent_id": "CAT-16",
+      "level": 2,
+      "name_ar": "الآلات الموسيقية",
+      "name_am": "የሙዚቃ መሳሪያዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Musical Instruments",
+      "definition": "Physical retail modern and traditional Ethiopian musical instruments and non-chemical instrument accessories (strings, tuners, gig bags).",
+      "status": "PROPOSED",
+      "external_mappings": [
+        { "external_system": "Google Product Taxonomy", "external_id": "54", "external_path": "Arts & Entertainment > Hobbies & Creative Arts > Musical Instruments", "match_type": "exact", "source_id": "SRC-16-04" }
+      ],
+      "source_ids": ["SRC-16-04", "SRC-16-13", "SRC-16-14", "SRC-16-16", "SRC-16-17"]
+    },
+    {
+      "category_id": "CAT-16-S0012",
+      "parent_id": "CAT-16-C0004",
+      "level": 3,
+      "name_ar": "آلات موسيقية حديثة (غيتار، كيبورد، إيقاع)",
+      "name_am": "ዘመናዊ የሙዚቃ መሳሪያዎች (ጊታር፣ ኪቦርድ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Modern Musical Instruments",
+      "definition": "Acoustic/electric guitars, bass guitars, electronic keyboards/MIDI controllers, drum kits, harmonicas, and melodicas.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-04", "SRC-16-13", "SRC-16-14"]
+    },
+    {
+      "category_id": "CAT-16-S0013",
+      "parent_id": "CAT-16-C0004",
+      "level": 3,
+      "name_ar": "الآلات الموسيقية الإثيوبية التقليدية",
+      "name_am": "ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያዎች (ክራር፣ ማሲንቆ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ethiopian Traditional Musical Instruments",
+      "definition": "Physical retail Krar (acoustic, electric, lead/bass), Masinko (single-string fiddle), Begena (10-string lyre), Kebero (double-headed drum), and Washint (bamboo flute).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-13", "SRC-16-16", "SRC-16-17"]
+    },
+    {
+      "category_id": "CAT-16-C0005",
+      "parent_id": "CAT-16",
+      "level": 2,
+      "name_ar": "ألعاب الترفيه المنزلية والخارجية",
+      "name_am": "የቤት ውስጥ እና የውጪ መዝናኛ ጨዋታዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Indoor & Backyard Recreation Games",
+      "definition": "Non-athletic recreational play equipment including kids' pop-up play tents, magnetic/bristle dartboards, and safe foam/water play toys (excluding athletic sports equipment in CAT-15 and realistic replica weapons in EX-13).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-16-08"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-16-000001",
+      "primary_category_id": "CAT-16-S0001",
+      "name_ar": "مجموعة مكعبات بناء وتركيب",
+      "name_am": "የግንባታ ብሎክ ስብስብ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Building Blocks & Brick Sets",
+      "definition": "Interlocking plastic brick sets, wooden blocks, and magnetic construction tiles.",
+      "splitting_rationale": "Requires piece_count and strict small-parts choking hazard disclosure (EN 71-1 / ASTM F963).",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000002",
+      "primary_category_id": "CAT-16-S0002",
+      "name_ar": "دمية أو بيت دمى",
+      "name_am": "አሻንጉሊት እና የአሻንጉሊት ቤት",
+      "name_am_status": "needs_native_review",
+      "name_en": "Dolls & Dollhouses",
+      "definition": "Fashion dolls, baby dolls, and dollhouse playsets with accessories.",
+      "splitting_rationale": "Distinct accessory/detachable-part safety checks and height/material specs.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000003",
+      "primary_category_id": "CAT-16-S0002",
+      "name_ar": "مجسمات وشخصيات حركة",
+      "name_am": "የአክሽን ምስሎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Action Figures & Character Playsets",
+      "definition": "Articulated character figures (powered or non-powered per GS1 10006395/10006396) and themed playsets.",
+      "splitting_rationale": "Maps directly to Shopify tg-5-8-1 and GS1 GPC Action Figures bricks.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000004",
+      "primary_category_id": "CAT-16-S0002",
+      "name_ar": "ألعاب محشوة ودمى قطنية",
+      "name_am": "የታሸጉ አሻንጉሊቶች (ቴዲ ድብ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Stuffed Animals & Plush Toys",
+      "definition": "Soft fabric-covered plush animals, teddy bears, and talking/singing interactive plush toys.",
+      "splitting_rationale": "Requires flammability (EN 71-2) and button-eye detachment checks.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000005",
+      "primary_category_id": "CAT-16-S0003",
+      "name_ar": "ألعاب تعليمية وSTEM غير كيميائية",
+      "name_am": "ትምህርታዊ እና STEM መጫወቻ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Educational & STEM Toys (Non-Chemical)",
+      "definition": "Shape sorters, wooden stacking towers, alphabet/math learning boards, mechanical/circuit STEM kits, and kids' toy keyboards/xylophones.",
+      "splitting_rationale": "Highest listing volume subcategory on Jiji Ethiopia (696 listings); explicitly excludes reactive chemical sets (EX-06/EX-13).",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000006",
+      "primary_category_id": "CAT-16-S0004",
+      "name_ar": "ألعاب التحكم عن بعد والروبوتات",
+      "name_am": "በሪሞት የሚሰሩ መኪኖች እና ሮቦቶች",
+      "name_am_status": "needs_native_review",
+      "name_en": "RC Vehicles & Interactive Toy Robots",
+      "definition": "Radio-controlled cars, trucks, boats, and battery-powered interactive toy robots.",
+      "splitting_rationale": "Requires battery/power source, wireless frequency/connectivity, and lithium-battery logistics flags.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000007",
+      "primary_category_id": "CAT-16-S0004",
+      "name_ar": "سيارات ومركبات ألعاب يدوية",
+      "name_am": "የመኪና እና ባቡር መጫወቻዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Die-Cast, Push & Friction Toy Vehicles",
+      "definition": "Non-RC miniature die-cast cars, toy trucks, transforming cars, and wooden/plastic train sets.",
+      "splitting_rationale": "High volume on Jiji Ethiopia (348+ listings); distinct non-powered vehicle specs.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000008",
+      "primary_category_id": "CAT-16-S0005",
+      "name_ar": "سيارة ركوب / دراجة ثلاثية / سكوتر للأطفال",
+      "name_am": "የልጆች የሚጋለብ መኪና፣ ትራይሲክል እና ስኩተር",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ride-On Cars, Kids' Tricycles & Play Scooters",
+      "definition": "Ride-on push cars, electric kids' ride-on vehicles, tricycles with parent handles, wiggle cars, and 3-wheel kids' scooters.",
+      "splitting_rationale": "Requires max rider weight/dimensions and heavy-parcel logistics attributes; distinct from adult bicycles/scooters in CAT-15.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000009",
+      "primary_category_id": "CAT-16-S0006",
+      "name_ar": "لعبة طاولة (شطرنج / مونوبولي / جبيتا)",
+      "name_am": "የቦርድ ጨዋታ (ገበጣ፣ ቼዝ፣ ሞኖፖሊ)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Board Games & Traditional Strategy Games",
+      "definition": "Physical tabletop board games including Chess, Monopoly, Ludo, and carved wooden Ethiopian Gebeta (12-hole or 18-hole Mancala) sets.",
+      "splitting_rationale": "Requires player_count, play_duration, and language_edition attributes.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000010",
+      "primary_category_id": "CAT-16-S0007",
+      "name_ar": "أحجية صور ومكعبات ذكاء",
+      "name_am": "እንቆቅልሽ (ፓዝል) እና ሩቢክስ ኪዩብ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Jigsaw Puzzles & Brain Teasers",
+      "definition": "Interlocking jigsaw puzzles (by piece count) and twisty mechanical puzzles such as 3x3 Rubik's cubes.",
+      "splitting_rationale": "Driven primarily by piece_count and recommended_age_range.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000011",
+      "primary_category_id": "CAT-16-S0008",
+      "name_ar": "أوراق لعب وألعاب بطاقات",
+      "name_am": "የካርታ ጨዋታዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Card Games & Playing Card Decks",
+      "definition": "Standard 52-card decks, UNO-style family card games, and physical tabletop card games.",
+      "splitting_rationale": "Maps directly to Google ID 1247; requires player_count and language_edition.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000012",
+      "primary_category_id": "CAT-16-S0009",
+      "name_ar": "منصة ألعاب فيديو (كونسول / محمول)",
+      "name_am": "የቪዲዮ ጌም ኮንሶል",
+      "name_am_status": "needs_native_review",
+      "name_en": "Video Game Consoles & Handhelds",
+      "definition": "Retail home and handheld video game consoles (Sony PlayStation 4/5, Microsoft Xbox Series S/X/One, Nintendo Switch) without unauthorized firmware tampering.",
+      "splitting_rationale": "Requires console_platform, storage_capacity_gb, optical drive / edition variant rules, and region/voltage compatibility.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000013",
+      "primary_category_id": "CAT-16-S0010",
+      "name_ar": "وحدة تحكم ألعاب أو نظارة واقع افتراضي",
+      "name_am": "የጌም መቆጣጠሪያ እና ቪአር ሄድሴት",
+      "name_am_status": "needs_native_review",
+      "name_en": "Game Controllers & VR Headsets",
+      "definition": "Console/PC gamepads (DualSense, DualShock 4, Xbox Wireless Controller), arcade sticks, and VR headsets.",
+      "splitting_rationale": "Requires explicit typed console_platform compatibility and wireless/wired connectivity specs.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000014",
+      "primary_category_id": "CAT-16-S0011",
+      "name_ar": "قرص أو بطاقة لعبة فيديو مادية",
+      "name_am": "አካላዊ የቪዲዮ ጌም ዲስክ / ካርትሬጅ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Physical Video Game Discs & Cartridges",
+      "definition": "Physical retail Blu-ray game discs and game cartridges (strictly excluding digital download codes and vouchers under EX-11).",
+      "splitting_rationale": "Requires console_platform, media_format, region_code, and PEGI/ESRB content_rating.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000015",
+      "primary_category_id": "CAT-16-S0012",
+      "name_ar": "آلة موسيقية حديثة",
+      "name_am": "ዘመናዊ የሙዚቃ መሳሪያ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Modern Musical Instruments",
+      "definition": "Acoustic/electric guitars, bass guitars, digital keyboards/MIDI controllers, drum sets, harmonicas, and melodicas.",
+      "splitting_rationale": "Requires instrument_type_acoustic_electric, string_or_key_count, and power/output specs.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000016",
+      "primary_category_id": "CAT-16-S0013",
+      "name_ar": "آلة موسيقية إثيوبية تقليدية (كرار / ماسينكو / بيغينا)",
+      "name_am": "ባህላዊ የኢትዮጵያ የሙዚቃ መሳሪያ (ክራር / ማሲንቆ / በገና / ከበሮ / ዋሽንት)",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ethiopian Traditional Musical Instruments",
+      "definition": "Physical retail Krar (5–6 string acoustic or electric/lead/bass lyre), Masinko (1-string bowed fiddle), Begena (10-string lyre), Kebero (drum), and Washint (bamboo flute).",
+      "splitting_rationale": "Verified active Ethiopian market on Jiji (30+ Krar/Masinko listings); requires GTIN-exempt artisan workflow and acoustic vs. electric pickup attributes.",
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-16-000017",
+      "primary_category_id": "CAT-16-C0005",
+      "name_ar": "ألعاب ترفيه منزلية (خيمة أطفال / لوحة سهام)",
+      "name_am": "የልጆች ድንኳን እና ዳርት ቦርድ",
+      "name_am_status": "needs_native_review",
+      "name_en": "Indoor & Backyard Recreation Sets",
+      "definition": "Pop-up kids' play tents, safe magnetic/bristle dartboards, and non-realistic foam/water play toys.",
+      "splitting_rationale": "Observed on Jiji Ethiopia; clearly separated from competitive sports equipment (CAT-15) and prohibited realistic replica weapons (EX-13).",
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-16-001",
+      "canonical_key": "entertainment_type",
+      "group": "Core Classification",
+      "label_ar": "النوع",
+      "label_am": "ዓይነት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Type",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-SPEC-16-TYPE",
+      "example_values": ["Building Blocks", "Dolls & Plush", "Action Figures", "Educational & STEM", "RC & Vehicles", "Ride-On & Scooters", "Board Games", "Puzzles & Brain Teasers", "Card Games", "Video Game Consoles", "Controllers & VR", "Physical Game Discs", "Musical Instruments", "Traditional Ethiopian Instruments", "Recreation Sets"],
+      "source_ids": ["SRC-16-01", "SRC-16-08", "SRC-16-10", "SRC-16-13"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-16-002",
+      "canonical_key": "recommended_age_range",
+      "group": "Age & Safety",
+      "label_ar": "العمر المناسب",
+      "label_am": "ተስማሚ ዕድሜ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Recommended Age",
+      "data_type": "enum_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-SPEC-16-AGE",
+      "example_values": ["0–12 Months", "1–2 Years", "3–5 Years", "6–8 Years", "9–12 Years", "13+ Years / Teens", "18+ Adults", "All Ages (3+)"],
+      "source_ids": ["SRC-16-01", "SRC-16-06", "SRC-16-07", "SRC-16-08"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-16-003",
+      "canonical_key": "min_age_months",
+      "group": "Age & Safety",
+      "label_ar": "الحد الأدنى للعمر (بالأشهر)",
+      "label_am": "ዝቅተኛው ዕድሜ (በወራት)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Minimum Age (Months)",
+      "data_type": "integer",
+      "unit_id": "UNIT-MONTH",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [0, 12, 36, 72, 96, 144, 216],
+      "notes": "Enforces hard age-3 (36 months) small-parts validation gate.",
+      "source_ids": ["SRC-16-07"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-004",
+      "canonical_key": "choking_hazard_small_parts",
+      "group": "Age & Safety",
+      "label_ar": "تحذير خطر الاختناق (قطع صغيرة)",
+      "label_am": "የመታነቅ አደጋ ማስጠንቀቂያ (ትናንሽ ክፍሎች)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Choking Hazard / Small Parts Disclosure",
+      "data_type": "boolean",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000001..PT-16-000011, PT-16-000017]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "notes": "If true, min_age_months MUST be >= 36 per EN 71-1 and ASTM F963.",
+      "source_ids": ["SRC-16-06", "SRC-16-07"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-005",
+      "canonical_key": "toy_safety_standard",
+      "group": "Age & Safety",
+      "label_ar": "معيار سلامة الألعاب",
+      "label_am": "የመጫወቻ ደህንነት መስፈርት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Toy Safety Certification",
+      "data_type": "multi_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["EN 71-1/2/3", "ASTM F963", "ISO 8124", "CE Marked", "Unverified / Not Declared"],
+      "source_ids": ["SRC-16-06", "SRC-16-07"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-006",
+      "canonical_key": "piece_count",
+      "group": "Toy & Game Specs",
+      "label_ar": "عدد القطع",
+      "label_am": "የክፍሎች ብዛት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Piece Count",
+      "data_type": "integer",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000001, PT-16-000009, PT-16-000010, PT-16-000011]",
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [48, 52, 100, 500, 1000],
+      "source_ids": ["SRC-16-08", "SRC-16-15"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-007",
+      "canonical_key": "player_count_range",
+      "group": "Toy & Game Specs",
+      "label_ar": "عدد اللاعبين",
+      "label_am": "የተጫዋቾች ብዛት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Number of Players",
+      "data_type": "string",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000009, PT-16-000011, PT-16-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1 Player", "2 Players", "2–4 Players", "2–8 Players"],
+      "source_ids": ["SRC-16-15"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-008",
+      "canonical_key": "play_duration_minutes",
+      "group": "Toy & Game Specs",
+      "label_ar": "مدة اللعب التقريبية (دقيقة)",
+      "label_am": "የጨዋታ ጊዜ (ደቂቃ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Play Duration (Minutes)",
+      "data_type": "string",
+      "unit_id": "UNIT-MIN",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["15–30 min", "30–60 min", "60+ min"],
+      "source_ids": ["SRC-16-15"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-009",
+      "canonical_key": "primary_material",
+      "group": "Materials & Build",
+      "label_ar": "الخامة الأساسية",
+      "label_am": "ዋና ቁሳቁስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Primary Material",
+      "data_type": "multi_reference",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["ABS Plastic", "Natural Wood", "Plush / Polyester Fabric", "Die-Cast Metal", "Cardboard / Paper", "Rawhide / Parchment (Traditional Instrument)", "Bamboo"],
+      "source_ids": ["SRC-16-08", "SRC-16-15", "SRC-16-17"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-010",
+      "canonical_key": "primary_color",
+      "group": "Appearance",
+      "label_ar": "اللون",
+      "label_am": "ቀለም",
+      "label_am_status": "needs_native_review",
+      "label_en": "Primary Color",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Black", "White", "Red", "Blue", "Yellow", "Natural Wood", "Multi-Color"],
+      "source_ids": ["SRC-16-01", "SRC-16-08", "SRC-16-11"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-011",
+      "canonical_key": "power_source",
+      "group": "Power & Electronics",
+      "label_ar": "مصدر الطاقة",
+      "label_am": "የኃይል ምንጭ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Power Source",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000006, PT-16-000008, PT-16-000012, PT-16-000013, PT-16-000015, PT-16-000016]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Non-Powered / Manual", "AA/AAA Batteries", "Rechargeable Lithium-Ion", "AC Mains (220-240V Ethiopia)", "USB-Powered"],
+      "source_ids": ["SRC-16-05", "SRC-16-10", "SRC-16-13"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-012",
+      "canonical_key": "batteries_included",
+      "group": "Power & Electronics",
+      "label_ar": "البطاريات مرفقة",
+      "label_am": "ባትሪዎች ተካትተዋል",
+      "label_am_status": "needs_native_review",
+      "label_en": "Batteries Included",
+      "data_type": "boolean",
+      "requiredness": "conditional",
+      "required_if": "power_source in [AA/AAA Batteries, Rechargeable Lithium-Ion]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "source_ids": ["SRC-16-08"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-013",
+      "canonical_key": "wireless_connectivity",
+      "group": "Power & Electronics",
+      "label_ar": "الاتصال اللاسلكي",
+      "label_am": "ገመድ አልባ ግንኙነት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Connectivity",
+      "data_type": "multi_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000006, PT-16-000012, PT-16-000013]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["2.4 GHz RF", "Bluetooth", "Wi-Fi", "USB-C Wired", "HDMI", "None"],
+      "source_ids": ["SRC-16-10", "SRC-16-11"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-014",
+      "canonical_key": "console_platform",
+      "group": "Video Gaming",
+      "label_ar": "منصة الألعاب",
+      "label_am": "የጌም መድረክ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Gaming Platform",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000012, PT-16-000013, PT-16-000014]",
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["PlayStation 5", "PlayStation 4", "Xbox Series X/S", "Xbox One", "Xbox 360", "Nintendo Switch", "Standalone VR (Meta Quest)", "Multi-Platform"],
+      "source_ids": ["SRC-16-10", "SRC-16-11", "SRC-16-12"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-015",
+      "canonical_key": "storage_capacity_gb",
+      "group": "Video Gaming",
+      "label_ar": "سعة التخزين (جيجابايت)",
+      "label_am": "የማከማቻ አቅም (GB)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Storage Capacity (GB)",
+      "data_type": "integer",
+      "unit_id": "UNIT-GB",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-16-000012 or standalone VR headset",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [64, 128, 500, 512, 825, 1000],
+      "source_ids": ["SRC-16-10", "SRC-16-11"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-016",
+      "canonical_key": "media_format",
+      "group": "Video Gaming",
+      "label_ar": "صيغة الوسائط المادية",
+      "label_am": "አካላዊ ሚዲያ ቅርጸት",
+      "label_am_status": "needs_native_review",
+      "label_en": "Physical Media Format",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000012, PT-16-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Blu-ray Disc", "Game Cartridge", "Console with Optical Disc Drive", "Digital-Only Console Hardware (No Codes Included)"],
+      "notes": "Strictly prohibits digital game keys / download vouchers (EX-11).",
+      "source_ids": ["SRC-16-10", "SRC-16-11"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-017",
+      "canonical_key": "region_code",
+      "group": "Video Gaming",
+      "label_ar": "رمز المنطقة",
+      "label_am": "የክልል ኮድ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Region Code",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000012, PT-16-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Region Free / Global", "Region 2 (Europe / Middle East / Africa)", "Region 1 (North America)", "Region 3 (Asia)"],
+      "source_ids": ["SRC-16-10"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-018",
+      "canonical_key": "content_age_rating",
+      "group": "Video Gaming",
+      "label_ar": "التصنيف العمري للعبة (PEGI / ESRB)",
+      "label_am": "የጌም የዕድሜ ደረጃ (PEGI / ESRB)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Game Content Rating (PEGI / ESRB)",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-16-000014",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["PEGI 3 / ESRB E", "PEGI 7 / ESRB E10+", "PEGI 12 / ESRB T", "PEGI 16", "PEGI 18 / ESRB M"],
+      "source_ids": ["SRC-16-12"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-019",
+      "canonical_key": "instrument_amplification",
+      "group": "Musical Instruments",
+      "label_ar": "نوع الآلة (صوتية / كهربائية)",
+      "label_am": "የመሳሪያ ዓይነት (አኮስቲክ / ኤሌክትሪክ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Acoustic vs. Electric",
+      "data_type": "enum_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000015, PT-16-000016]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Acoustic", "Electric / Amplified", "Electro-Acoustic (with Pickup)", "Digital / Electronic"],
+      "source_ids": ["SRC-16-13", "SRC-16-16"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-020",
+      "canonical_key": "string_or_key_count",
+      "group": "Musical Instruments",
+      "label_ar": "عدد الأوتار أو المفاتيح",
+      "label_am": "የገመድ ወይም የቁልፍ ብዛት",
+      "label_am_status": "needs_native_review",
+      "label_en": "String / Key / Hole Count",
+      "data_type": "string",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000015, PT-16-000016]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["1 String (Masinko)", "5 Strings (Krar)", "6 Strings (Krar / Guitar)", "10 Strings (Begena)", "4–6 Holes (Washint)", "61 Keys", "88 Keys"],
+      "source_ids": ["SRC-16-13", "SRC-16-16", "SRC-16-17"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-021",
+      "canonical_key": "language_edition",
+      "group": "Localization",
+      "label_ar": "لغة اللعبة / التعليمات",
+      "label_am": "የጨዋታ ቋንቋ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Language Edition",
+      "data_type": "multi_reference",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-16-000005, PT-16-000009, PT-16-000011, PT-16-000014]",
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Amharic", "English", "Arabic", "Language-Independent"],
+      "source_ids": ["SRC-16-08", "SRC-16-15"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-022",
+      "canonical_key": "max_rider_weight_kg",
+      "group": "Age & Safety",
+      "label_ar": "الحد الأقصى لوزن الطفل (كجم)",
+      "label_am": "ከፍተኛው የተሳፋሪ ክብደት (ኪ.ግ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Max Rider Weight (kg)",
+      "data_type": "decimal",
+      "unit_id": "UNIT-KG",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-16-000008 (Ride-On Toys / Scooters)",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [20, 30, 50],
+      "source_ids": ["SRC-16-09"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-023",
+      "canonical_key": "dimensions_cm",
+      "group": "Logistics",
+      "label_ar": "الأبعاد (سم)",
+      "label_am": "መጠን (ሴ.ሜ)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Product Dimensions (L x W x H cm)",
+      "data_type": "string",
+      "unit_id": "UNIT-CM",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["45 x 20 x 5 cm", "90 x 55 x 48 cm"],
+      "source_ids": ["SRC-16-09", "SRC-16-15"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-024",
+      "canonical_key": "weight_grams",
+      "group": "Logistics",
+      "label_ar": "الوزن (غرام)",
+      "label_am": "ክብደት (ግራም)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Item Weight (g)",
+      "data_type": "integer",
+      "unit_id": "UNIT-G",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [350, 1200, 4500],
+      "source_ids": ["SRC-16-10"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-16-025",
+      "canonical_key": "country_of_manufacture",
+      "group": "Provenance",
+      "label_ar": "بلد التصنيع",
+      "label_am": "የተመረተበት ሀገር",
+      "label_am_status": "needs_native_review",
+      "label_en": "Country of Manufacture",
+      "data_type": "enum_reference",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ethiopia", "China", "Japan", "Vietnam", "Denmark", "Germany", "Indonesia"],
+      "source_ids": ["SRC-16-13", "SRC-16-15"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "master_product_identity_boundary": "A Master Product represents one distinct toy SKU/set, board game title, console model revision (e.g., PlayStation 4 Slim vs. PlayStation 4 Pro are SEPARATE Master Products), physical game title, or musical instrument model.",
+    "allowed_variant_axes": [
+      { "axis": "primary_color", "attribute_id": "ATTR-16-010", "applicable_to": "Controllers, consoles, plush toys, ride-on cars, guitars, Krars" },
+      { "axis": "storage_capacity_gb", "attribute_id": "ATTR-16-015", "applicable_to": "Video game consoles and standalone VR headsets (e.g., 512GB vs 1TB)" },
+      { "axis": "console_platform", "attribute_id": "ATTR-16-014", "applicable_to": "Multi-platform physical video game discs (e.g., PS5 Disc vs Xbox Disc)" },
+      { "axis": "piece_count", "attribute_id": "ATTR-16-006", "applicable_to": "Same puzzle or block series sold in different piece counts (e.g., 500 pcs vs 1000 pcs)" },
+      { "axis": "language_edition", "attribute_id": "ATTR-16-021", "applicable_to": "Board/card games and educational sets with Amharic vs. English editions" }
+    ],
+    "offer_layer_separation": [
+      "Selling price (ETB default or USD)",
+      "Condition (New or Used — approved baseline conditions only; crucial for PS4/Xbox/musical instruments)",
+      "Stock quantity, merchant warranty, and Ethiopian City/Region location"
+    ],
+    "approved_specialized_filters_only": [
+      { "filter_id": "FILTER-SPEC-16-TYPE", "label_ar": "النوع", "label_en": "Type", "mapped_attribute": "ATTR-16-001" },
+      { "filter_id": "FILTER-SPEC-16-AGE", "label_ar": "العمر المناسب", "label_en": "Recommended Age", "mapped_attribute": "ATTR-16-002" }
+    ],
+    "anti_cartesian_product_rule": "Instantiate only real manufacturer configurations (e.g., Xbox Series S 512GB White or 1TB Black — never generate non-existent combinations)."
+  },
+  "naming_rules": {
+    "master_product_pattern": "[Brand / Artisan] [Model / Title] [Product Type] - [Key Spec: Platform / Storage / Piece Count / Acoustic-Electric] ([Recommended Age if Toy/Game])",
+    "rules": [
+      "Preserve brand/platform/model codes verbatim in Latin script (PlayStation 5, Xbox Series S, LEGO, DualSense, 3x3).",
+      "Prohibit promotional/merchant spam ('Free Delivery', 'Best Price', 'Jailbreak', 'With 10 Pirated Games') in Master Product titles.",
+      "For Ethiopian traditional instruments and handcrafted Gebeta boards without a commercial brand, lead with the instrument/game name and craftsmanship/type (e.g., 'Electric Lead Krar 6-String Ethiopian Lyre')."
+    ],
+    "examples": [
+      {
+        "type": "Video Game Console (Observed on Jiji)",
+        "en": "Microsoft Xbox Series S Video Game Console - 512GB White",
+        "ar": "منصة ألعاب فيديو مايكروسوفت Xbox Series S - سعة 512GB أبيض",
+        "am": "ማይክሮሶፍት Xbox Series S የቪዲዮ ጌም ኮንሶል - 512GB ነጭ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Traditional Board Game",
+        "en": "Handcrafted Wooden Gebeta (Mancala) Board Game - 12 Holes with 48 Seeds (Ages 6+)",
+        "ar": "لعبة طاولة جبيتا (مانكالا) خشبية يدوية - 12 حفرة مع 48 حجر (6+ سنوات)",
+        "am": "በእጅ የተሰራ የእንጨት ገበጣ ጨዋታ - 12 ጉድጓድ ከ48 ጠጠር ጋር (6+ ዓመት)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Traditional Instrument (Observed on Jiji)",
+        "en": "Electric Nylon Krar Traditional Ethiopian Lyre - 6-String Lead",
+        "ar": "آلة كرار إثيوبية تقليدية كهربائية بأوتار نايلون - 6 أوتار",
+        "am": "ኤሌክትሪክ ናይሎን ክራር (ሊድ) - 6 ገመድ",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "source_ids": ["SRC-16-11", "SRC-16-13", "SRC-16-15"]
+  },
+  "brands_observed": [
+    { "brand_name": "Sony PlayStation", "aliases": ["PS4", "PS5", "PlayStation 4 Slim", "PlayStation 4 Pro", "DualSense"], "origin_country": "Japan", "segment": "Video game consoles & controllers", "verification_status": "VERIFIED_EVIDENCE", "source_ids": ["SRC-16-10"] },
+    { "brand_name": "Microsoft Xbox", "aliases": ["Xbox Series S", "Xbox One S", "Xbox 360"], "origin_country": "United States", "segment": "Video game consoles & controllers", "verification_status": "VERIFIED_EVIDENCE", "source_ids": ["SRC-16-11", "SRC-16-12"] },
+    { "brand_name": "Nintendo", "aliases": ["Nintendo Switch"], "origin_country": "Japan", "segment": "Hybrid/handheld consoles & physical game cartridges (reference baseline)", "verification_status": "PROPOSED", "source_ids": ["SRC-16-03"] },
+    { "brand_name": "LEGO", "aliases": ["Lego"], "origin_country": "Denmark", "segment": "Interlocking building block sets (global reference benchmark)", "verification_status": "PROPOSED", "source_ids": ["SRC-16-01", "SRC-16-08"] },
+    { "brand_name": "Ethiopian Local Artisans (Unbranded / Workshop)", "aliases": ["Addis Ababa Krar & Masinko Makers", "Gebeta Woodcrafters"], "origin_country": "Ethiopia", "segment": "Traditional Krar, Masinko, Begena, Kebero, Washint instruments & wooden Gebeta boards", "verification_status": "VERIFIED_EVIDENCE", "source_ids": ["SRC-16-13", "SRC-16-15", "SRC-16-17"] }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-16-001",
+      "canonical_key": "ethiopian_cultural_heritage",
+      "label_ar": "تراث ثقافي إثيوبي",
+      "label_am": "የኢትዮጵያ ባህላዊ ቅርስ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Ethiopian Cultural Heritage",
+      "assignment_rule": "product_type_id == PT-16-000016 OR Gebeta board games under PT-16-000009",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-16-002",
+      "canonical_key": "stem_educational_play",
+      "label_ar": "تعليمي وتطوير مهارات STEM",
+      "label_am": "ትምህርታዊ STEM",
+      "label_am_status": "needs_native_review",
+      "label_en": "STEM & Skill Development",
+      "assignment_rule": "product_type_id in [PT-16-000001, PT-16-000005, PT-16-000010]",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-16-003",
+      "canonical_key": "family_multiplayer_game",
+      "label_ar": "ألعاب جماعية للعائلة",
+      "label_am": "የቤተሰብ የጋራ ጨዋታ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Family & Multiplayer",
+      "assignment_rule": "player_count_range supports 2+ players",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-16-004",
+      "canonical_key": "screen_free_play",
+      "label_ar": "لعب بدون شاشات",
+      "label_am": "ያለ ስክሪን ጨዋታ",
+      "label_am_status": "needs_native_review",
+      "label_en": "Screen-Free Play",
+      "assignment_rule": "category_id in [CAT-16-C0001, CAT-16-C0002, CAT-16-C0004] AND power_source == Non-Powered / Manual",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-16-005",
+      "canonical_key": "small_parts_3plus_only",
+      "label_ar": "يحتوي قطعاً صغيرة (+3 سنوات)",
+      "label_am": "ትናንሽ ክፍሎች አሉት (3+ ዓመት)",
+      "label_am_status": "needs_native_review",
+      "label_en": "Contains Small Parts (3+)",
+      "assignment_rule": "choking_hazard_small_parts == true",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-16-001",
+      "type": "automatic",
+      "name_ar": "التراث والترفيه الإثيوبي (جبيتا، كرار، ماسينكو)",
+      "name_am": "የኢትዮጵያ ባህላዊ ጨዋታዎች እና መሳሪያዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Ethiopian Traditional Games & Music",
+      "rule": "department_id == CAT-16 AND TAG-16-001",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-16-002",
+      "type": "automatic",
+      "name_ar": "ألعاب تعليمية وتنمية الذكاء للأطفال",
+      "name_am": "ትምህርታዊ የልጆች መጫወቻዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Kids' Educational & STEM Toys",
+      "rule": "department_id == CAT-16 AND TAG-16-002",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-16-003",
+      "type": "manual_reviewed",
+      "name_ar": "ركن ألعاب الفيديو والكونسول",
+      "name_am": "የቪዲዮ ጌም ኮንሶሎች እና መለዋወጫዎች",
+      "name_am_status": "needs_native_review",
+      "name_en": "Console Gaming Hub (Physical Only)",
+      "rule": "category_id == CAT-16-C0003 AND compliance_status == VERIFIED_UNMODIFIED_PHYSICAL",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "policy": "Deterministic trilingual text normalization and scoped synonym expansion only (no semantic AI search).",
+    "synonym_groups": [
+      {
+        "group_id": "SYN-16-001",
+        "canonical_term_en": "toys",
+        "ar_terms": ["ألعاب أطفال", "لعبة", "لعب"],
+        "am_terms": ["መጫወቻ", "የልጆች መጫወቻ", "መጫወቻዎች"],
+        "am_status": "needs_native_review",
+        "en_terms": ["toys", "playthings", "kids toys"],
+        "scope": "CAT-16-C0001",
+        "source_ids": ["SRC-16-08"]
+      },
+      {
+        "group_id": "SYN-16-002",
+        "canonical_term_en": "gebeta",
+        "ar_terms": ["جبيتا", "مانكالا", "لعبة المنقلة"],
+        "am_terms": ["ገበጣ", "gebeta", "gabata", "sadeqa", "gamacha"],
+        "am_status": "needs_native_review",
+        "en_terms": ["gebeta", "mancala", "ethiopian mancala board"],
+        "scope": "PT-16-000009",
+        "source_ids": ["SRC-16-15"]
+      },
+      {
+        "group_id": "SYN-16-003",
+        "canonical_term_en": "krar",
+        "ar_terms": ["كرار", "قيثارة إثيوبية"],
+        "am_terms": ["ክራር", "krar", "kirar"],
+        "am_status": "needs_native_review",
+        "en_terms": ["krar", "kirar", "ethiopian lyre"],
+        "scope": "PT-16-000016",
+        "source_ids": ["SRC-16-13", "SRC-16-16"]
+      },
+      {
+        "group_id": "SYN-16-004",
+        "canonical_term_en": "masinko",
+        "ar_terms": ["ماسينكو", "ربابة إثيوبية"],
+        "am_terms": ["ማሲንቆ", "መሰንቆ", "masinko", "masenqo", "mesnqo"],
+        "am_status": "needs_native_review",
+        "en_terms": ["masinko", "masenqo", "ethiopian fiddle"],
+        "scope": "PT-16-000016",
+        "source_ids": ["SRC-16-13", "SRC-16-17"]
+      },
+      {
+        "group_id": "SYN-16-005",
+        "canonical_term_en": "game controller",
+        "ar_terms": ["يد تحكم", "ذراع ألعاب", "جويستيك", "كونترولر"],
+        "am_terms": ["ጆይስቲክ", "የጌም መቆጣጠሪያ"],
+        "am_status": "needs_native_review",
+        "en_terms": ["controller", "gamepad", "joystick", "dualsense", "dualshock"],
+        "scope": "PT-16-000013",
+        "source_ids": ["SRC-16-10", "SRC-16-11"]
+      },
+      {
+        "group_id": "SYN-16-006",
+        "canonical_term_en": "building blocks",
+        "ar_terms": ["مكعبات", "ليغو", "ألعاب تركيب"],
+        "am_terms": ["ብሎኮች", "ሌጎ"],
+        "am_status": "needs_native_review",
+        "en_terms": ["building blocks", "bricks", "construction toys", "lego"],
+        "scope": "PT-16-000001",
+        "source_ids": ["SRC-16-08"]
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-16-001",
+      "source_product_type": "PT-16-000014 (Physical Video Game Discs & Cartridges)",
+      "target_scope": "PT-16-000012 (Video Game Consoles)",
+      "relation_type": "playable_on",
+      "matching_criteria": "Exact console_platform match (plus verified backward-compatibility matrix such as PS4 Disc on PS5 Disc Edition) AND target console must have an optical disc drive (Xbox Series S Digital-Only is INCOMPATIBLE with physical discs).",
+      "unknown_handling": "Never mark as compatible unless console_platform and media_format match."
+    },
+    {
+      "rule_id": "COMP-16-002",
+      "source_product_type": "PT-16-000013 (Game Controllers & VR Headsets)",
+      "target_scope": "PT-16-000012 (Video Game Consoles)",
+      "relation_type": "accessory_for",
+      "matching_criteria": "Verified console_platform + wireless_connectivity protocol (e.g., PS5 DualSense for PS5/PC; PS VR2 requires PS5).",
+      "unknown_handling": "Mark third-party generic controllers with unverified platform support as 'unknown'."
+    },
+    {
+      "rule_id": "COMP-16-003",
+      "source_product_type": "Musical Instrument Strings / Gig Bags (CAT-16-C0004)",
+      "target_scope": "PT-16-000015 & PT-16-000016",
+      "relation_type": "fits_instrument",
+      "matching_criteria": "Match instrument family, string gauge/count (e.g., nylon Krar strings vs. steel acoustic guitar strings), and body dimensions.",
+      "unknown_handling": "Mark as 'unknown' if instrument type is unspecified."
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "reg_id": "REG-16-001",
+      "topic": "Digital Goods, Codes & Subscriptions Exclusion (EX-11 & EX-12)",
+      "authority_or_standard": "Mutaz Launch Scope Policy (DOC-0005 / DOC-0007 / ADR-0002)",
+      "rule": "Strictly exclude digital video game downloads, PSN/Xbox/Steam/Nintendo gift cards, redeemable voucher codes, and online gaming subscriptions (PS Plus, Xbox Game Pass).",
+      "enforcement": "Automated rejection of digital/code/voucher SKUs; only physical discs/cartridges permitted under PT-16-000014.",
+      "source_ids": ["SRC-16-03"]
+    },
+    {
+      "reg_id": "REG-16-002",
+      "topic": "Toy Small-Parts Choking Hazard & Age Grading",
+      "authority_or_standard": "EN 71-1/2/3, ASTM F963, ISO 8124",
+      "rule": "Any toy with choking_hazard_small_parts == true MUST have min_age_months >= 36 and display a choking hazard warning. Toys marketed for under-3 years must contain no detachable small parts (warnings never substitute for physical compliance).",
+      "enforcement": "Hard schema validation blocking min_age_months < 36 when choking_hazard_small_parts == true.",
+      "source_ids": ["SRC-16-06", "SRC-16-07"]
+    },
+    {
+      "reg_id": "REG-16-003",
+      "topic": "Hazardous Materials, Chemical Kits, Slime & Pyrotechnics Exclusion (EX-06 & EX-13)",
+      "authority_or_standard": "Mutaz Launch Scope Policy (DOC-0005 / DOC-0007)",
+      "rule": "Strictly exclude fireworks, sparklers, reactive chemistry sets, liquid/expiring chemical slimes, airsoft/BB/pellet guns, and realistic replica firearms or bladed weapons.",
+      "enforcement": "Blocked keyword and category gate at merchant intake.",
+      "source_ids": ["SRC-16-06"]
+    },
+    {
+      "reg_id": "REG-16-004",
+      "topic": "Console Piracy & 'Jailbreak' Prohibition",
+      "authority_or_standard": "Intellectual Property & Hardware Integrity Policy",
+      "rule": "Consoles advertised as 'Jailbreak' or bundled with unauthorized pre-installed pirated games (widely observed on Jiji Ethiopia for PS4 and Xbox 360) are prohibited from Mutaz.",
+      "enforcement": "Automated keyword rejection ('jailbreak', 'jealbreak', 'hacked', 'pirated games') and compliance review.",
+      "source_ids": ["SRC-16-10", "SRC-16-12"]
+    },
+    {
+      "reg_id": "REG-16-005",
+      "topic": "Lithium Battery & 220V Mains Safety for RC Toys & Consoles",
+      "authority_or_standard": "Logistics & Electrical Safety Compliance",
+      "rule": "Battery-powered ride-on toys, RC toys, and consoles with lithium-ion batteries require power_source and battery disclosure for safe Ethiopian shipping; mains-powered consoles/keyboards must declare voltage/plug compatibility (Ethiopia 220V/50Hz).",
+      "enforcement": "Conditional attribute validation on powered product types.",
+      "source_ids": ["SRC-16-08", "SRC-16-10"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-02",
+      "other_department_name": "Computers & IT",
+      "overlap_area": "Gaming PCs, gaming laptops, GPUs, gaming keyboards/mice, monitors",
+      "ownership_rule": "CAT-02 owns all general-purpose and gaming computers, laptops, PC components, monitors, and PC keyboards/mice. CAT-16 owns dedicated video game consoles (PlayStation/Xbox/Nintendo), console controllers, VR headsets, and physical console game discs/cartridges.",
+      "source_ids": ["SRC-16-10", "SRC-16-11"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "Electronics",
+      "overlap_area": "TVs, speakers, general headphones, studio audio interfaces",
+      "ownership_rule": "CAT-03 owns TVs, home speakers, and general consumer headphones/audio electronics. CAT-16 owns physical musical instruments (including electric guitars/keyboards/Krars) and dedicated console gaming hardware.",
+      "source_ids": ["SRC-16-04", "SRC-16-13"]
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness",
+      "overlap_area": "Bicycles, adult scooters, regulation basketballs/footballs, dartboards",
+      "ownership_rule": "CAT-15 owns regulation athletic balls, fitness gear, adult bicycles, and adult/commuter scooters. CAT-16 owns toddler/kids' tricycles, ride-on toy cars, 3-wheel kids' play scooters, and casual kids' foam/mini play hoops.",
+      "source_ids": ["SRC-16-08", "SRC-16-09"]
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "Mother & Baby",
+      "overlap_area": "Infant rattles, teethers, baby walkers, baby play mats",
+      "ownership_rule": "CAT-17 owns infant care/developmental safety items (teethers, pacifiers, feeding gear, nursery walkers, diaper/potty items). CAT-16 owns general play toys (plush, stacking blocks, dolls, toddlers' push cars) for 12m+ play; infant rattles/teethers stay in CAT-17.",
+      "source_ids": ["SRC-16-08", "SRC-16-09"]
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "Gifts & Occasions",
+      "overlap_area": "Gift-wrapped toy bundles and plush gift sets",
+      "ownership_rule": "Individual toys and board games remain owned by CAT-16; multi-item occasion hampers belong to CAT-20 only if every component passes launch eligibility.",
+      "source_ids": ["SRC-16-08"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "edge_case_id": "EC-16-001",
+      "scenario": "Digital game voucher / PSN gift card submitted under Video Games (EX-11 / EX-12)",
+      "input_fixture": "Merchant lists 'PlayStation Store $50 Digital Gift Card / FIFA Digital Download Code' in CAT-16-S0011.",
+      "expected_behavior": "Immediately reject under EX-11 (Digital Products) and EX-12 (Services & Subscriptions); only physical discs/cartridges allowed.",
+      "source_ids": ["SRC-16-03"]
+    },
+    {
+      "edge_case_id": "EC-16-002",
+      "scenario": "Jailbroken PS4 console with pre-installed pirated games (observed on Jiji Ethiopia)",
+      "input_fixture": "Merchant submits 'PS4 Slim Jailbreak + 20 Pre-Installed Games' in CAT-16-S0009.",
+      "expected_behavior": "Reject under REG-16-004 (piracy/unauthorized firmware tampering); only unmodified retail consoles (New or Used) are permitted.",
+      "source_ids": ["SRC-16-10"]
+    },
+    {
+      "edge_case_id": "EC-16-003",
+      "scenario": "Physical game disc paired with Digital-Only console compatibility check",
+      "input_fixture": "Shopper checks compatibility of 'FIFA Physical Xbox Disc' with 'Microsoft Xbox Series S (Digital-Only)'.",
+      "expected_behavior": "Compatibility engine returns 'incompatible' per COMP-16-001 because Xbox Series S lacks an optical disc drive.",
+      "source_ids": ["SRC-16-11"]
+    },
+    {
+      "edge_case_id": "EC-16-004",
+      "scenario": "Toy with small parts labeled for ages under 3 (EN 71-1 / ASTM F963 violation)",
+      "input_fixture": "Merchant submits 200-piece mini building block set with choking_hazard_small_parts = true and recommended_age_range = '1–2 Years' (min_age_months = 12).",
+      "expected_behavior": "Block publishing; require min_age_months >= 36 and choking hazard warning per REG-16-002.",
+      "source_ids": ["SRC-16-07"]
+    },
+    {
+      "edge_case_id": "EC-16-005",
+      "scenario": "Chemical slime / reactive chemistry set submitted under Educational STEM Toys (EX-06 / EX-13)",
+      "input_fixture": "Merchant submits 'DIY Borax Slime Lab Kit' or 'Acid-Base Chemical Experiment Box' into CAT-16-S0003.",
+      "expected_behavior": "Reject under EX-06/EX-13 (chemicals/expiring compounds/hazards); only non-chemical STEM kits allowed.",
+      "source_ids": ["SRC-16-06"]
+    },
+    {
+      "edge_case_id": "EC-16-006",
+      "scenario": "Realistic replica airsoft/pellet gun submitted under Toy Guns (EX-13)",
+      "input_fixture": "Merchant lists metallic realistic BB/airsoft pistol in CAT-16-C0005.",
+      "expected_behavior": "Block and reject under EX-13 (Hazardous/Prohibited Weapons & Replicas).",
+      "source_ids": ["SRC-16-08"]
+    },
+    {
+      "edge_case_id": "EC-16-007",
+      "scenario": "Handcrafted Ethiopian Krar or wooden Gebeta board without GTIN",
+      "input_fixture": "Addis Ababa artisan workshop lists 'Electric Nylon 6-String Lead Krar' with no barcode.",
+      "expected_behavior": "Approve via GTIN-exempt artisan workflow using instrument specs (instrument_amplification, string_or_key_count, primary_material) without fabricating GTINs.",
+      "source_ids": ["SRC-16-13", "SRC-16-15"]
+    },
+    {
+      "edge_case_id": "EC-16-008",
+      "scenario": "Infant teether / baby walker submitted in CAT-16 instead of CAT-17",
+      "input_fixture": "Merchant submits 'Silicone Baby Teether' or 'Infant Baby Walker (Birth - 24 months)' into CAT-16-C0001.",
+      "expected_behavior": "Re-route to CAT-17 (Mother & Baby) per cross-department boundary rules.",
+      "source_ids": ["SRC-16-08", "SRC-16-09"]
+    },
+    {
+      "edge_case_id": "EC-16-009",
+      "scenario": "Multi-merchant New vs. Used Xbox Series S offers",
+      "input_fixture": "Merchant A offers New Xbox Series S 512GB at 83,000 ETB; Merchant B offers Used Xbox Series S 512GB at 50,000 ETB.",
+      "expected_behavior": "Attach both offers to the single Master Product/Variant, differentiated via Offer-layer Condition filter (New/Used) without duplicating the catalog entry.",
+      "source_ids": ["SRC-16-11"]
+    },
+    {
+      "edge_case_id": "EC-16-010",
+      "scenario": "Filter enforcement — rejecting unapproved specialized filters",
+      "input_fixture": "UI spec proposes adding 'Piece Count' or 'Platform' as top-level specialized filters for CAT-16.",
+      "expected_behavior": "Enforce ADR-0003 baseline: expose ONLY approved specialized filters (النوع / Type and العمر المناسب / Recommended Age) alongside the 6 general filters; keep Piece Count and Platform as searchable attributes.",
+      "source_ids": ["SRC-16-01", "SRC-16-08"]
+    }
+  ]
+}

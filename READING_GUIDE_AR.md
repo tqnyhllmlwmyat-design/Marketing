@@ -27,7 +27,8 @@ DOC-0016 | 2026-12-06 | معتمد توثيقيًا عبر PR #16؛ لا قرا�
 | من شركاؤنا المحتملون؟ | [البنوك](docs/reference/banks.md)، [المحافظ](docs/reference/wallets.md)، [المناطق](docs/reference/geography.md)، [التوصيل](docs/reference/logistics.md) |
 | ما نتيجة دراسة الكتالوج؟ | [دليل مراحل الكتالوج](docs/research/master-catalog/READING_GUIDE_AR.md) |
 | أين أقرأ التكليف والنتائج الأصلية للمرحلة الأولى؟ | [فهرس المرحلة الأولى](docs/research/master-catalog/01-phase-one/README.md) — DOC-0017، معتمد للحفظ عبر #17 |
-| أين أقرأ تدقيق المرحلة الثانية وتكليفها ومخرجاتها؟ | [فهرس المرحلة الثانية](docs/research/master-catalog/02-phase-two/README.md) — DOC-0018، حفظ تاريخي مقترح |
+| أين أقرأ تدقيق المرحلة الثانية وتكليفها ومخرجاتها؟ | [فهرس المرحلة الثانية](docs/research/master-catalog/02-phase-two/README.md) — DOC-0018، معتمد للحفظ عبر #18 |
+| أين أقرأ الإصلاحات والمحركات والاختبارات والقاعدة المرحلية؟ | [فهرس المرحلة الثالثة](docs/research/master-catalog/03-phase-three/README.md) — DOC-0019، حفظ مقترح؛ لا اعتماد إنتاجي |
 | ماذا يحتاج موافقتي؟ | [قرارات المالك للكتالوج](docs/research/master-catalog/04-cross-phase-review/OWNER_DECISIONS.md) وطلبات الدمج المفتوحة |
 | ماذا تغير؟ | [CHANGELOG](CHANGELOG.md) |
 | كيف نعتمد التوثيق؟ | [سياسة التوثيق](docs/governance/DOCUMENTATION_POLICY.md) و[بروتوكول التواصل](docs/governance/COMMUNICATION_PROTOCOL.md) |

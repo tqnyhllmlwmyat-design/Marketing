@@ -1,0 +1,11 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-18,Shopify Standard Product Taxonomy (2026-02 Release),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google Merchant Center,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,ISO 2108:2005 — Information and Documentation — International Standard Book Number (ISBN),ISO (preview via iTeh Standards),https://cdn.standards.iteh.ai/samples/36563/9165030b96a143a49da0502ab462a292/ISO-2108-2005.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,ISO 216 International Standard Paper Sizes Reference,Wikipedia (citing ISO 216 / ISO 217 / ISO 269),https://en.wikipedia.org/wiki/International_standard_paper_sizes,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,FDRE Ministry of Education Grade 11 Physics Student Textbook (ISBN 978-99944-2-020-9) & Grade 6 Teacher's Guide (ISBN 978-99944-2-240-1),"Federal Democratic Republic of Ethiopia, Ministry of Education",https://chilot.files.wordpress.com/2023/02/c1d09-grade-11-physics-textbook.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,Jiji Ethiopia — Education Textbooks in Addis Ababa (EN & AM),Jiji.com.et,https://jiji.com.et/addis-ababa/36-education-textbooks,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,Jiji Ethiopia — Novels & Books in Addis Ababa (EN & AM),Jiji.com.et,https://jiji.com.et/addis-ababa/36-novels,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,Jiji Ethiopia — Stationery & Office Equipment in Ethiopia,Jiji.com.et,https://jiji.com.et/stationery,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,Casio ClassWiz fx-991EX & fx-991CW Scientific Calculator Specifications,"Casio Computer Co., Ltd.",https://www.casio.com/intl/scientific-calculators/product.FX-991EX/,2026-12-01,VERIFIED_EVIDENCE
+CAT-18,BIC Cristal Medium Ballpoint Pen (1.0 mm) Specifications,Findel International / Schoolbooks.ie,https://www.findel-international.com/product/fe00004277,2026-12-01,VERIFIED_EVIDENCE

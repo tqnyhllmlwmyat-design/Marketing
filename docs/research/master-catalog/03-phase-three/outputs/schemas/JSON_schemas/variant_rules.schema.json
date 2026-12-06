@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mutaz Variant Rules Schema",
+  "type": "object",
+  "required": [
+    "version",
+    "global_principles",
+    "department_rules"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "global_principles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "department_rules": {
+      "type": "array"
+    }
+  }
+}

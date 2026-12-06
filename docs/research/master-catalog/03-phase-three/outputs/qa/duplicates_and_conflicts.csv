@@ -1,0 +1,4 @@
+issue_type,entity_id,details,resolution_status
+attribute_scope,5101 bindings,Uncertain scopes held; see held_scope_bindings.csv,OPEN
+external_mapping,307 rows,Unverified records held from export,OPEN
+semantic_duplicate,candidate dictionaries,No full semantic deduplication certification; stable IDs preserved,OPEN

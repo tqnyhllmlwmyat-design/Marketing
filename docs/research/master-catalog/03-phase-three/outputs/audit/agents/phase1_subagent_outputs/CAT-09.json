@@ -1,0 +1,1669 @@
+{
+  "department_id": "CAT-09",
+  "sources": [
+    {
+      "source_id": "SRC-09-001",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Standard hierarchy for Apparel & Accessories > Clothing Accessories (Belts, Belt Buckles, Cufflinks, Gloves & Mittens, Hair Accessories, Hats, Scarves & Shawls, Sunglasses, Neckties, Umbrellas) and Handbags, Wallets & Cases (Wallets & Money Clips, Card Cases)."
+    },
+    {
+      "source_id": "SRC-09-002",
+      "title": "Shopify Product Taxonomy Releases & Changelog",
+      "publisher": "Shopify (GitHub)",
+      "url": "https://github.com/Shopify/product-taxonomy/releases",
+      "access_date": "2026-12-01",
+      "version": "main/releases",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents granular expansions in Wallets & Money Clips, Bag Charms, ID Card Holders, Kufis & Topis (including East African Kofia Caps), and attribute metafields."
+    },
+    {
+      "source_id": "SRC-09-003",
+      "title": "Google Product Taxonomy with IDs (en-US)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "version": "live-en-US",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Canonical Google Merchant Center taxonomy hierarchy under Apparel & Accessories (166), Clothing Accessories, and Handbags, Wallets & Cases."
+    },
+    {
+      "source_id": "SRC-09-004",
+      "title": "Google Merchant Center: Google Product Category Specification",
+      "publisher": "Google",
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Official rules for assigning google_product_category and apparel/accessories variant attributes (color, size, material, gender, age_group)."
+    },
+    {
+      "source_id": "SRC-09-005",
+      "title": "Apparel & Accessories: Google Product Category 166 Guide",
+      "publisher": "WISEPIM",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/166-apparel-accessories",
+      "access_date": "2026-12-01",
+      "version": "2026",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Breakdown of Google Product Category 166 subcategories, required feed attributes, and Shopify taxonomy alignment."
+    },
+    {
+      "source_id": "SRC-09-006",
+      "title": "GS1 Global Product Classification (GPC) Browser & Segment 64000000",
+      "publisher": "GS1",
+      "url": "https://gpc-browser.gs1.org/",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Global standard for Personal Accessories (Segment 64000000, Family 64010000) and brick-level classification rules."
+    },
+    {
+      "source_id": "SRC-09-007",
+      "title": "GS1 GPC Code List (Personal Accessories Bricks)",
+      "publisher": "GS1 Malaysia",
+      "url": "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+      "access_date": "2026-12-01",
+      "version": "published-pdf",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms GS1 GPC bricks including 10001102 (Umbrellas - Personal) and 10001103 (Wallets/Purses/Travel Document Holders) under Family 64010000, separated from 64010300 (Watches)."
+    },
+    {
+      "source_id": "SRC-09-008",
+      "title": "Ray-Ban Sunglasses and Eyeglasses Size and Fit Guide",
+      "publisher": "Ray-Ban (EssilorLuxottica)",
+      "url": "https://www.ray-ban.com/usa/c/size-guide",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Authoritative eyewear sizing standard defining frame dimensions in millimeters (lens width - bridge width - temple length)."
+    },
+    {
+      "source_id": "SRC-09-009",
+      "title": "Ray-Ban Sizing Guide (Lens, Bridge & Temple Ranges)",
+      "publisher": "FramesDirect",
+      "url": "https://www.framesdirect.com/knowledge-center/ray-ban-size-guide",
+      "access_date": "2026-12-01",
+      "version": "2026-10-12",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents standard eyewear measurement order and typical adult millimeter ranges: lens width 40-62 mm, bridge width 14-24 mm, temple length 120-150 mm."
+    },
+    {
+      "source_id": "SRC-09-010",
+      "title": "ISO 12312-1:2022 Eye and Face Protection — Sunglasses and Related Eyewear",
+      "publisher": "ISO / iTeh Standards",
+      "url": "https://cdn.standards.iteh.ai/samples/77321/f2bad2e34f7a4f4aaee205c3fc560ebf/ISO-12312-1-2022.pdf",
+      "access_date": "2026-12-01",
+      "version": "2022",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "International standard specifying UV transmittance, polarization efficiency, and solar filter categories 0 through 4 for general-use sunglasses."
+    },
+    {
+      "source_id": "SRC-09-011",
+      "title": "Sunglass Safety Standards: ANSI, CE, EN ISO 12312-1 Filter Categories",
+      "publisher": "Lensmart",
+      "url": "https://www.lensmartonline.com/blog/glasses-lifestyle-guides/details/sunglass-safety-standards-ansi-ce",
+      "access_date": "2026-12-01",
+      "version": "2025-12-14",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines Visible Light Transmission (VLT) bands for EN ISO 12312-1 Categories 0 (80-100%), 1 (43-80%), 2 (18-43%), 3 (8-18%), and 4 (3-8%, unsafe for driving)."
+    },
+    {
+      "source_id": "SRC-09-012",
+      "title": "Are Nonprescription Sunglasses in Ethiopian Market Protective for Ultraviolet Radiation?",
+      "publisher": "Clinical Optometry / PMC (University of Gondar)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7797341/",
+      "access_date": "2026-12-01",
+      "version": "2021-01-06",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Empirical Ethiopian market study testing 74 nonprescription sunglasses: only 73.0% met strict ICNIRP 400nm UV protection standards, and 86.5% carried brand tags, highlighting counterfeit and UV-claim verification risks in Ethiopia."
+    },
+    {
+      "source_id": "SRC-09-013",
+      "title": "Ethiopian Food and Drug Authority (EFDA) — eRIS Regulatory Guidelines",
+      "publisher": "EFDA Ethiopia",
+      "url": "https://www.eris.efda.gov.et/guidelines",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Official Ethiopian regulatory portal for medical devices, distinguishing EFDA-regulated prescription ophthalmic lenses/medical devices (excluded under EX-10) from non-medical fashion accessories."
+    },
+    {
+      "source_id": "SRC-09-014",
+      "title": "Jiji Ethiopia — Sunglasses & Eyeglass Frames Listings",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/56-sunglasses/all-brand",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed Ethiopian market pricing (ETB 1,200-29,999), popular styles (UV400, polarized, photochromic, 3-in-1 magnetic clip-on, blue-cut), Amharic terms (መነጽር / የመነጽር ክፈፎች), and overlap risks with Bluetooth audio glasses."
+    },
+    {
+      "source_id": "SRC-09-015",
+      "title": "Jiji Ethiopia — Eyeglass Frames Listings",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/56-eyeglass-frames",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed non-prescription fashion frames, rimless frames, blue-cut glasses, and brands (Ray-Ban, Tom Ford, Marc Jacobs, Carrera, Cartier, Prada, Gucci) listed in Ethiopia."
+    },
+    {
+      "source_id": "SRC-09-016",
+      "title": "Jiji Ethiopia — Leather Belts in Addis Ababa",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/56-leather-belts",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed Ethiopian belt listings (ETB 699-4,500), automatic ratchet belts, Turkish leather (Remer Deri), tactical webbing belts, belt+wallet combos, Amharic term (ቀበቶ), and overlap with slimming/postpartum/posture belts."
+    },
+    {
+      "source_id": "SRC-09-017",
+      "title": "Jiji Ethiopia — Wallets, Purses & Card Holders",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/169-wallets",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed Ethiopian wallet listings (ETB 999-4,999), pop-up aluminum/automatic smart cardholders, bifold wallets, and Amharic terms (የኪስ ቦርሳ / የካርድ መያዣ)."
+    },
+    {
+      "source_id": "SRC-09-018",
+      "title": "Jiji Ethiopia — Hats, Caps & Beanies",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/56-hats-and-caps",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed Ethiopian headwear listings (ETB 850-3,600): baseball caps, snapbacks, docker caps, fedoras, straw sun hats, berets, cowboy hats, beanies, and Amharic term (ኮፍያ)."
+    },
+    {
+      "source_id": "SRC-09-019",
+      "title": "Jiji Ethiopia — Scarves, Shawls, Hair Accessories, Cufflinks, Tie Clips & Umbrellas",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/56-scarves",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observed Ethiopian listings across scarves/shawls (https://jiji.com.et/56-scarves), hair accessories (https://jiji.com.et/56-hair-accessories/all-brand), cufflinks (https://jiji.com.et/56-cufflinks), tie clips (https://jiji.com.et/56-tie-clips), keychains/bag charms (https://jiji.com.et/56-bag-charms), and UV pocket umbrellas (https://jiji.com.et/accessories/unique, Amharic: ጃንጥላ)."
+    },
+    {
+      "source_id": "SRC-09-020",
+      "title": "Top 10 Leather Companies in Ethiopia 2026",
+      "publisher": "Kohan Textile Journal",
+      "url": "https://kohantextilejournal.com/top-leather-companies-ethiopia/",
+      "access_date": "2026-12-01",
+      "version": "2026-08-12",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Profiles Addis Ababa leather manufacturers producing belts, wallets, and small leather accessories: Ker Ezhi Ethiopia Leather, Amour Leather, Meron Addis Ababa, and Shirshir Ethiopia."
+    },
+    {
+      "source_id": "SRC-09-021",
+      "title": "ZAAF Collection & Sabawiyan Ethiopian Leather Accessories",
+      "publisher": "ZAAF Collection / Sabawiyan",
+      "url": "https://zaafcollection.com/collections",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms locally handcrafted Ethiopian leather cardholders, wallets, hats, and accessories from Addis Ababa brands ZAAF and Sabawiyan (https://www.sabawiyan.com/)."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-09",
+      "parent_id": null,
+      "level": 1,
+      "name_ar": "الإكسسوارات الشخصية",
+      "name_am": "የግል መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Personal Accessories",
+      "status": "APPROVED_BASELINE",
+      "approved_specialized_filters": [
+        {
+          "filter_ref": "FLT-CAT09-TYPE",
+          "label_ar": "النوع",
+          "label_am": "ዓይነት",
+          "am_status": "needs_native_review",
+          "label_en": "Type"
+        },
+        {
+          "filter_ref": "FLT-CAT09-COLOR",
+          "label_ar": "اللون",
+          "label_am": "ቀለም",
+          "am_status": "needs_native_review",
+          "label_en": "Color"
+        },
+        {
+          "filter_ref": "FLT-CAT09-MATERIAL",
+          "label_ar": "الخامة",
+          "label_am": "ቁሳቁስ",
+          "am_status": "needs_native_review",
+          "label_en": "Material"
+        }
+      ],
+      "definition": "Non-electric, non-medical physical personal wearables and pocket/carry accessories worn or carried on the person to complement attire or provide everyday sun/rain/weather utility, excluding garments (CAT-05), bags/luggage (CAT-07), watches/jewelry (CAT-08), personal care tools (CAT-19), medical optics (EX-10), and perfumes/cosmetics (EX-04).",
+      "source_ids": ["SRC-09-001", "SRC-09-003", "SRC-09-006"]
+    },
+    {
+      "category_id": "CAT-09-C0001",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "النظارات الشمسية وإطارات النظارات غير الطبية",
+      "name_am": "የፀሐይ መነጽሮች እና የሕክምና ያልሆኑ የመነጽር ክፈፎች",
+      "am_status": "needs_native_review",
+      "name_en": "Sunglasses & Non-Prescription Eyewear",
+      "status": "PROPOSED",
+      "inclusion_scope": "Non-prescription sunglasses, fashion eyewear frames without corrective diopters, and non-prescription plano blue-light blocking glasses.",
+      "exclusion_scope": "Prescription eyeglasses, reading glasses with magnification/diopter power, contact lenses, lens solutions (EX-10); swimming/ski/ballistic sports goggles (CAT-15); industrial safety goggles (CAT-13); Bluetooth/camera smart glasses (CAT-03).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Sunglasses",
+          "match_type": "narrower"
+        },
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "live-en-US",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Sunglasses",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-003", "SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "category_id": "CAT-09-S0001",
+      "parent_id": "CAT-09-C0001",
+      "level": 3,
+      "optional_l3_justification": "Separates sun-protection tinted/polarized eyewear (requiring UV400 & ISO 12312-1 filter category attributes) from clear fashion frames and blue-light glasses.",
+      "name_ar": "النظارات الشمسية",
+      "name_am": "የፀሐይ መነጽሮች",
+      "am_status": "needs_native_review",
+      "name_en": "Sunglasses",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-008", "SRC-09-010", "SRC-09-014"]
+    },
+    {
+      "category_id": "CAT-09-S0002",
+      "parent_id": "CAT-09-C0001",
+      "level": 3,
+      "optional_l3_justification": "Isolates zero-power (plano) optical frames and blue-light computer glasses to enforce non-prescription compliance checks against EX-10.",
+      "name_ar": "إطارات النظارات غير الطبية ونظارات الضوء الأزرق",
+      "name_am": "የሕክምና ያልሆኑ የመነጽር ክፈፎች እና ሰማያዊ ብርሃን መከላከያ መነጽሮች",
+      "am_status": "needs_native_review",
+      "name_en": "Non-Prescription Frames & Blue-Light Glasses",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-009", "SRC-09-013", "SRC-09-015"]
+    },
+    {
+      "category_id": "CAT-09-C0002",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "الأحزمة وإكسسوارات الخصر",
+      "name_am": "ቀበቶዎች እና የወገብ መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Belts & Waist Accessories",
+      "status": "PROPOSED",
+      "inclusion_scope": "Dress, casual, ratchet/automatic, woven, and fashion waist belts; suspenders; standalone belt buckles.",
+      "exclusion_scope": "Weightlifting/gym belts and sauna/slimming belts (CAT-15); orthopedic posture correctors, hernia belts, and postpartum medical binders (EX-10); utility tool belts (CAT-13); waist/fanny packs (CAT-07); precious-metal body chains (CAT-08).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Belts",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "live-en-US",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Belts",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-003", "SRC-09-016"]
+    },
+    {
+      "category_id": "CAT-09-C0003",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "المحافظ وحاملات البطاقات",
+      "name_am": "የኪስ ቦርሳዎች እና የካርድ መያዣዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Wallets & Cardholders",
+      "status": "PROPOSED",
+      "inclusion_scope": "Pocket wallets (bifold, trifold, zip-around, long coat wallets without shoulder straps), slim cardholders, pop-up metal card cases, and money clips.",
+      "exclusion_scope": "Crossbody/shoulder clutches, wristlets marketed as handbags, travel passport pouches/organizers, and luggage (CAT-07); MagSafe/adhesive phone-mounted card sleeves (CAT-01).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Handbags, Wallets & Cases > Wallets & Money Clips",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "version": "published-pdf",
+          "external_path": "64000000 > 64010000 > 10001103 (Wallets/Purses/Travel Document Holders)",
+          "match_type": "broader"
+        }
+      ],
+      "source_ids": ["SRC-09-002", "SRC-09-007", "SRC-09-017", "SRC-09-021"]
+    },
+    {
+      "category_id": "CAT-09-C0004",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "الأوشحة والشالات وربطات العنق",
+      "name_am": "ሻርፖች፣ ሻሎች እና ክራባቶች",
+      "am_status": "needs_native_review",
+      "name_en": "Scarves, Shawls & Neckwear",
+      "status": "PROPOSED",
+      "inclusion_scope": "Fashion scarves, pashminas, light decorative shawls, bandanas, neckties, bowties, ascots, and pocket squares.",
+      "exclusion_scope": "Full-body traditional Ethiopian garments such as Habesha Kemis and heavy blanket-grade Gabi worn as primary apparel or home throws (CAT-05 / CAT-11); thermal sports balaclavas for extreme athletics (CAT-15).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Scarves & Shawls",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-003", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-S0003",
+      "parent_id": "CAT-09-C0004",
+      "level": 3,
+      "optional_l3_justification": "Separates fabric drape accessories (dimensioned in cm length x width) from formal tailored neckwear.",
+      "name_ar": "الأوشحة والشالات",
+      "name_am": "ሻርፖች እና ሻሎች",
+      "am_status": "needs_native_review",
+      "name_en": "Scarves & Shawls",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-S0004",
+      "parent_id": "CAT-09-C0004",
+      "level": 3,
+      "optional_l3_justification": "Groups formal suit neckwear (neckties, bowties, pocket squares) with distinct blade-width and knot-type attributes.",
+      "name_ar": "ربطات العنق والفيونكات ومناديل الجيب",
+      "name_am": "ክራባቶች፣ ቦውታዮች እና የኪስ መሐረቦች",
+      "am_status": "needs_native_review",
+      "name_en": "Neckties, Bowties & Pocket Squares",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-C0005",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "القبعات والكابات وأغطية الرأس",
+      "name_am": "ኮፍያዎች እና የራስ መሸፈኛዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Hats, Caps & Headwear",
+      "status": "PROPOSED",
+      "inclusion_scope": "Baseball caps, snapbacks, trucker caps, sun hats, fedoras, bucket hats, berets, docker caps, beanies, knit skull caps, and traditional Kofi/Kufia caps.",
+      "exclusion_scope": "Motorcycle/bicycle helmets and hard hats (CAT-14 / CAT-15 / CAT-13); swim caps (CAT-15); infant hospital/newborn clothing sets (CAT-17); religious/traditional full garments (CAT-05).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Hats",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "live-en-US",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Hats",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-002", "SRC-09-018"]
+    },
+    {
+      "category_id": "CAT-09-C0006",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "القفازات الشخصية واليومية",
+      "name_am": "የዕለት ተዕለት እና የፋሽን ጓንቶች",
+      "am_status": "needs_native_review",
+      "name_en": "Fashion & Everyday Gloves",
+      "status": "PROPOSED",
+      "inclusion_scope": "Leather dress gloves, knit winter gloves, touchscreen fashion gloves, fingerless fashion gloves, and mittens.",
+      "exclusion_scope": "Industrial/nitrile/welding/cut-resistant work gloves (CAT-13); boxing, cycling, goalkeeper, and weightlifting gloves (CAT-15); latex/nitrile medical examination gloves (EX-10); oven mitts/dishwashing gloves (CAT-12).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Gloves & Mittens",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-003", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-C0007",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "المظلات الشخصية",
+      "name_am": "የግል ጃንጥላዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Personal Umbrellas",
+      "status": "PROPOSED",
+      "inclusion_scope": "Compact folding umbrellas, stick/cane umbrellas, windproof rain umbrellas, and UV-coated personal sun parasols.",
+      "exclusion_scope": "Patio/garden market umbrellas (CAT-10); photography lighting umbrellas (CAT-03); beach/camping shade tents (CAT-15).",
+      "external_mappings": [
+        {
+          "external_system": "GS1 GPC",
+          "version": "published-pdf",
+          "external_path": "64000000 > 64010000 > 10001102 (Umbrellas - Personal)",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-09-007", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-C0008",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "إكسسوارات الشعر غير الكهربائية",
+      "name_am": "የኤሌክትሪክ ያልሆኑ የፀጉር መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Hair Accessories (Non-Electric)",
+      "status": "PROPOSED",
+      "inclusion_scope": "Claw clips, barrettes, bobby pins, headbands, scrunchies, hair elastics, and decorative hair pins.",
+      "exclusion_scope": "Hairbrushes, combs, detangling tools, electric hair dryers/straighteners/curlers (CAT-19); hair oils, gels, dyes, and shampoos (EX-04); precious-metal/fine gemstone bridal tiaras (CAT-08).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Hair Accessories",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "category_id": "CAT-09-C0009",
+      "parent_id": "CAT-09",
+      "level": 2,
+      "name_ar": "إكسسوارات البدلات الرسمية وسلاسل المفاتيح",
+      "name_am": "የመደበኛ ልብስ ማጌጫዎች እና የቁልፍ ሰንሰለቶች",
+      "am_status": "needs_native_review",
+      "name_en": "Formal Dress Accents & Keychains",
+      "status": "PROPOSED",
+      "inclusion_scope": "Non-precious cufflinks, tie clips/bars, collar stays, keychains, key fobs, and pocket key organizers.",
+      "exclusion_scope": "Solid gold, silver, platinum, or fine gemstone cufflinks/tie pins (CAT-08); car key transponder shells/electronic key fobs (CAT-14); luggage tags and bag straps (CAT-07).",
+      "external_mappings": [
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "version": "2026-02",
+          "external_path": "Apparel & Accessories > Clothing Accessories > Cufflinks",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-09-001", "SRC-09-002", "SRC-09-019"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-09-000001",
+      "primary_category_id": "CAT-09-S0001",
+      "name_ar": "نظارة شمسية",
+      "name_am": "የፀሐይ መነጽር",
+      "am_status": "needs_native_review",
+      "name_en": "Sunglasses",
+      "separation_rationale": "Requires dedicated optical UV/filter-category and lens-bridge-temple sizing attributes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-008", "SRC-09-010", "SRC-09-014"]
+    },
+    {
+      "product_type_id": "PT-09-000002",
+      "primary_category_id": "CAT-09-S0002",
+      "name_ar": "إطار نظارة غير طبي",
+      "name_am": "የሕክምና ያልሆነ የመነጽር ክፈፍ",
+      "am_status": "needs_native_review",
+      "name_en": "Non-Prescription Eyeglass Frame",
+      "separation_rationale": "Empty or demo-lens frames sold for fashion or later optical fitting without corrective lenses; avoids EX-10 medical device classification.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-009", "SRC-09-015"]
+    },
+    {
+      "product_type_id": "PT-09-000003",
+      "primary_category_id": "CAT-09-S0002",
+      "name_ar": "نظارة حجب الضوء الأزرق (بدون مقاس طبي)",
+      "name_am": "ሰማያዊ ብርሃን መከላከያ መነጽር (ያለ ሕክምና ኃይል)",
+      "am_status": "needs_native_review",
+      "name_en": "Non-Prescription Blue-Light Blocking Glasses",
+      "separation_rationale": "High demand on Jiji Ethiopia ('Blue Cut Eyeglass'); requires zero-diopter plano attestation and clear lens coating attributes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "product_type_id": "PT-09-000004",
+      "primary_category_id": "CAT-09-C0002",
+      "name_ar": "حزام خصر (جلدي / قماشي / أوتوماتيكي)",
+      "name_am": "ቀበቶ (ቆዳ / ጨርቅ / አውቶማቲክ)",
+      "am_status": "needs_native_review",
+      "name_en": "Waist Belt",
+      "separation_rationale": "Core waist accessory requiring strap length (cm), width (mm), and buckle mechanism (pin, ratchet/automatic, plaque).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-016"]
+    },
+    {
+      "product_type_id": "PT-09-000005",
+      "primary_category_id": "CAT-09-C0002",
+      "name_ar": "حمالات بنطال وإبزيم حزام منفصل",
+      "name_am": "የሱሪ ማንጠልጠያ እና የቀበቶ ዘለበት",
+      "am_status": "needs_native_review",
+      "name_en": "Suspenders & Replacement Belt Buckles",
+      "separation_rationale": "Distinct attachment mechanism (clip/button Y-back or X-back suspenders; strap-width compatibility for standalone buckles).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-016"]
+    },
+    {
+      "product_type_id": "PT-09-000006",
+      "primary_category_id": "CAT-09-C0003",
+      "name_ar": "محفظة جيب (ثنائية / ثلاثية / بسحاب)",
+      "name_am": "የኪስ ቦርሳ",
+      "am_status": "needs_native_review",
+      "name_en": "Pocket Wallet",
+      "separation_rationale": "Requires fold style, card slot count, bill compartment, coin pocket, and RFID blocking attributes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-007", "SRC-09-017", "SRC-09-021"]
+    },
+    {
+      "product_type_id": "PT-09-000007",
+      "primary_category_id": "CAT-09-C0003",
+      "name_ar": "حاملة بطاقات ومشبك نقود",
+      "name_am": "የካርድ መያዣ እና የገንዘብ ክሊፕ",
+      "am_status": "needs_native_review",
+      "name_en": "Cardholder & Money Clip",
+      "separation_rationale": "Slim pocket organizers (including pop-up aluminum cardholders prominent on Jiji Ethiopia) without full billfold compartments.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-002", "SRC-09-017", "SRC-09-021"]
+    },
+    {
+      "product_type_id": "PT-09-000008",
+      "primary_category_id": "CAT-09-S0003",
+      "name_ar": "وشاح أو شال",
+      "name_am": "ሻርፕ ወይም ሻል",
+      "am_status": "needs_native_review",
+      "name_en": "Scarf & Shawl",
+      "separation_rationale": "Textiles worn around neck/shoulders, specified by length x width (cm), fabric weight, and weave/pattern.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000009",
+      "primary_category_id": "CAT-09-S0004",
+      "name_ar": "ربطة عنق أو فيونكة أو منديل جيب",
+      "name_am": "ክራባት፣ ቦውታይ ወይም የኪስ መሐረብ",
+      "am_status": "needs_native_review",
+      "name_en": "Necktie, Bowtie & Pocket Square",
+      "separation_rationale": "Formal neckwear distinguished by self-tie vs pre-tied format, blade width (cm), and suit-pairing conventions.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000010",
+      "primary_category_id": "CAT-09-C0005",
+      "name_ar": "قبعة أو كاب (بيسبول / شمسية / فيدورا / دلو)",
+      "name_am": "ኮፍያ / ካፕ",
+      "am_status": "needs_native_review",
+      "name_en": "Structured Hat & Cap",
+      "separation_rationale": "Brimmed or structured headwear requiring head circumference (cm), brim style, and adjustable closure type (snapback, strapback, fitted).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-018"]
+    },
+    {
+      "product_type_id": "PT-09-000011",
+      "primary_category_id": "CAT-09-C0005",
+      "name_ar": "قبعة صوفية محبوكة (بيني / كوفي)",
+      "name_am": "የተሸመነ ኮፍያ (ቢኒ / ኩፊ)",
+      "am_status": "needs_native_review",
+      "name_en": "Beanie & Knit Skull Cap",
+      "separation_rationale": "Brimless stretch-knit headwear (beanies, skull caps, East African Kofia/Kufi) suited for cool Addis Ababa highland evenings.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-002", "SRC-09-018"]
+    },
+    {
+      "product_type_id": "PT-09-000012",
+      "primary_category_id": "CAT-09-C0006",
+      "name_ar": "قفاز شخصي أو شتوي",
+      "name_am": "የፋሽን ወይም የብርድ ጓንት",
+      "am_status": "needs_native_review",
+      "name_en": "Fashion & Winter Glove",
+      "separation_rationale": "Everyday cold-weather and dress gloves with palm sizing, lining material, and touchscreen-tip attributes; excludes PPE and sports gloves.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000013",
+      "primary_category_id": "CAT-09-C0007",
+      "name_ar": "مظلة شخصية (مطرية / شمسية)",
+      "name_am": "የግል ጃንጥላ (የዝናብ / የፀሐይ)",
+      "am_status": "needs_native_review",
+      "name_en": "Personal Umbrella",
+      "separation_rationale": "Essential seasonal item for Ethiopia's Kiremt rainy season and high-altitude UV; defined by canopy diameter (cm), rib count, fold type, and auto-open mechanism.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-007", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000014",
+      "primary_category_id": "CAT-09-C0008",
+      "name_ar": "إكسسوار شعر غير كهربائي (مشبك / طوق / ربطة)",
+      "name_am": "የኤሌክትሪክ ያልሆነ የፀጉር መያዣ",
+      "am_status": "needs_native_review",
+      "name_en": "Non-Electric Hair Accessory",
+      "separation_rationale": "Covers claw clips, headbands, scrunchies, and barrettes with grip mechanism and pack-count attributes; excludes grooming brushes/electric tools (CAT-19).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000015",
+      "primary_category_id": "CAT-09-C0009",
+      "name_ar": "أزرار أكمام ومشبك ربطة عنق (غير ثمينة)",
+      "name_am": "ካፍሊንክ እና የክራባት ክሊፕ",
+      "am_status": "needs_native_review",
+      "name_en": "Cufflinks & Tie Clip (Fashion/Base Metal)",
+      "separation_rationale": "Formal menswear metal accents (stainless steel, brass, alloy) distinct from fine precious-metal jewelry in CAT-08.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "product_type_id": "PT-09-000016",
+      "primary_category_id": "CAT-09-C0009",
+      "name_ar": "سلسلة مفاتيح ومنظم مفاتيح شخصي",
+      "name_am": "የቁልፍ ሰንሰለት",
+      "am_status": "needs_native_review",
+      "name_en": "Keychain & Personal Key Organizer",
+      "separation_rationale": "Pocket key rings, leather fobs, and compact key organizers defined by clasp style and key capacity.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-09-002", "SRC-09-019"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-09-001",
+      "group": "classification",
+      "label_ar": "النوع",
+      "label_am": "ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Accessory Type / Style",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT09-TYPE",
+      "applicable_product_types": ["ALL_CAT09"],
+      "example_values": ["Aviator Sunglasses", "Ratchet Belt", "Bifold Wallet", "Pop-Up Cardholder", "Baseball Cap", "Compact Folding Umbrella", "Claw Clip"],
+      "source_ids": ["SRC-09-001", "SRC-09-014", "SRC-09-016"]
+    },
+    {
+      "attribute_id": "ATTR-09-002",
+      "group": "appearance",
+      "label_ar": "اللون",
+      "label_am": "ቀለም",
+      "am_status": "needs_native_review",
+      "label_en": "Primary Color",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT09-COLOR",
+      "applicable_product_types": ["ALL_CAT09"],
+      "example_values": ["Black", "Brown", "Tan", "Gold", "Silver", "Tortoiseshell", "Navy", "Beige", "Burgundy"],
+      "source_ids": ["SRC-09-004", "SRC-09-018"]
+    },
+    {
+      "attribute_id": "ATTR-09-003",
+      "group": "construction",
+      "label_ar": "الخامة",
+      "label_am": "ቁሳቁስ",
+      "am_status": "needs_native_review",
+      "label_en": "Primary Material",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT09-MATERIAL",
+      "applicable_product_types": ["ALL_CAT09"],
+      "example_values": ["Full-Grain Leather", "PU Synthetic Leather", "Acetate", "TR90", "Titanium", "Stainless Steel", "Cotton", "Silk", "Polyester", "Wool", "Aluminum"],
+      "source_ids": ["SRC-09-004", "SRC-09-016", "SRC-09-020"]
+    },
+    {
+      "attribute_id": "ATTR-09-004",
+      "group": "audience",
+      "label_ar": "الفئة المستهدفة / الجنس",
+      "label_am": "ጾታ",
+      "am_status": "needs_native_review",
+      "label_en": "Target Gender",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["ALL_CAT09"],
+      "example_values": ["Unisex", "Men", "Women", "Kids"],
+      "source_ids": ["SRC-09-004", "SRC-09-014"]
+    },
+    {
+      "attribute_id": "ATTR-09-005",
+      "group": "eyewear_dimensions",
+      "label_ar": "عرض العدسة",
+      "label_am": "የሌንስ ስፋት",
+      "am_status": "needs_native_review",
+      "label_en": "Lens Width",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "min_max_supported": { "min": 38, "max": 68 },
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000002", "PT-09-000003"],
+      "example_values": ["50 mm", "52 mm", "55 mm", "58 mm"],
+      "source_ids": ["SRC-09-008", "SRC-09-009"]
+    },
+    {
+      "attribute_id": "ATTR-09-006",
+      "group": "eyewear_dimensions",
+      "label_ar": "عرض الجسر (الأنف)",
+      "label_am": "የድልድይ ስፋት",
+      "am_status": "needs_native_review",
+      "label_en": "Bridge Width",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "min_max_supported": { "min": 12, "max": 26 },
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000002", "PT-09-000003"],
+      "example_values": ["14 mm", "18 mm", "21 mm"],
+      "source_ids": ["SRC-09-008", "SRC-09-009"]
+    },
+    {
+      "attribute_id": "ATTR-09-007",
+      "group": "eyewear_dimensions",
+      "label_ar": "طول الذراع",
+      "label_am": "የክንድ ርዝመት",
+      "am_status": "needs_native_review",
+      "label_en": "Temple Length",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "min_max_supported": { "min": 115, "max": 155 },
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000002", "PT-09-000003"],
+      "example_values": ["135 mm", "140 mm", "145 mm"],
+      "source_ids": ["SRC-09-008", "SRC-09-009"]
+    },
+    {
+      "attribute_id": "ATTR-09-008",
+      "group": "eyewear_optics",
+      "label_ar": "تصنيف الحماية من الأشعة فوق البنفسجية",
+      "label_am": "የUV መከላከያ ደረጃ",
+      "am_status": "needs_native_review",
+      "label_en": "UV Protection Rating",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000003"],
+      "example_values": ["UV400 (100% UVA/UVB)", "Unverified / Fashion Tint Only"],
+      "source_ids": ["SRC-09-010", "SRC-09-012"]
+    },
+    {
+      "attribute_id": "ATTR-09-009",
+      "group": "eyewear_optics",
+      "label_ar": "فئة فلتر الإضاءة (ISO 12312-1)",
+      "label_am": "የብርሃን ማጣሪያ ደረጃ (ISO 12312-1)",
+      "am_status": "needs_native_review",
+      "label_en": "Lens Filter Category (ISO 12312-1)",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == 'PT-09-000001'",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001"],
+      "example_values": ["Category 0 (80-100% VLT)", "Category 1 (43-80% VLT)", "Category 2 (18-43% VLT)", "Category 3 (8-18% VLT)", "Category 4 (3-8% VLT — Not for Driving)"],
+      "source_ids": ["SRC-09-010", "SRC-09-011"]
+    },
+    {
+      "attribute_id": "ATTR-09-010",
+      "group": "eyewear_optics",
+      "label_ar": "عدسة مستقطبة",
+      "label_am": "ፖላራይዝድ ሌንስ",
+      "am_status": "needs_native_review",
+      "label_en": "Polarized Lens",
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001"],
+      "example_values": [true, false],
+      "source_ids": ["SRC-09-010", "SRC-09-014"]
+    },
+    {
+      "attribute_id": "ATTR-09-011",
+      "group": "eyewear_design",
+      "label_ar": "شكل الإطار",
+      "label_am": "የክፈፍ ቅርጽ",
+      "am_status": "needs_native_review",
+      "label_en": "Frame Shape",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000002", "PT-09-000003"],
+      "example_values": ["Aviator", "Wayfarer", "Square", "Rectangle", "Round", "Oval", "Cat-Eye", "Geometric", "Rimless"],
+      "source_ids": ["SRC-09-008", "SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "attribute_id": "ATTR-09-012",
+      "group": "eyewear_optics",
+      "label_ar": "لون العدسة",
+      "label_am": "የሌንስ ቀለም",
+      "am_status": "needs_native_review",
+      "label_en": "Lens Color",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000001", "PT-09-000003"],
+      "example_values": ["G-15 Green", "Smoke Grey", "Brown Gradient", "Blue Mirror", "Clear"],
+      "source_ids": ["SRC-09-008", "SRC-09-014"]
+    },
+    {
+      "attribute_id": "ATTR-09-013",
+      "group": "belt_specs",
+      "label_ar": "طول الحزام",
+      "label_am": "የቀበቶ ርዝመት",
+      "am_status": "needs_native_review",
+      "label_en": "Belt Length",
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "min_max_supported": { "min": 65, "max": 160 },
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000004"],
+      "example_values": ["95 cm", "105 cm", "115 cm", "125 cm"],
+      "source_ids": ["SRC-09-001", "SRC-09-016"]
+    },
+    {
+      "attribute_id": "ATTR-09-014",
+      "group": "belt_specs",
+      "label_ar": "عرض الحزام",
+      "label_am": "የቀበቶ ስፋት",
+      "am_status": "needs_native_review",
+      "label_en": "Belt Strap Width",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "min_max_supported": { "min": 15, "max": 55 },
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000004", "PT-09-000005"],
+      "example_values": ["28 mm", "32 mm", "35 mm", "38 mm"],
+      "source_ids": ["SRC-09-001", "SRC-09-016"]
+    },
+    {
+      "attribute_id": "ATTR-09-015",
+      "group": "belt_specs",
+      "label_ar": "نوع الإبزيم",
+      "label_am": "የዘለበት ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Buckle Type",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000004", "PT-09-000005"],
+      "example_values": ["Single-Prong Pin", "Automatic Ratchet", "Plaque / Slide", "Tactical Quick-Release", "Double-Ring"],
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "attribute_id": "ATTR-09-016",
+      "group": "wallet_specs",
+      "label_ar": "سعة البطاقات",
+      "label_am": "የካርድ መያዣ አቅም",
+      "am_status": "needs_native_review",
+      "label_en": "Card Slot Capacity",
+      "data_type": "integer",
+      "unit_id": "UNIT-COUNT",
+      "min_max_supported": { "min": 1, "max": 30 },
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000006", "PT-09-000007"],
+      "example_values": [4, 6, 8, 12],
+      "source_ids": ["SRC-09-017", "SRC-09-021"]
+    },
+    {
+      "attribute_id": "ATTR-09-017",
+      "group": "wallet_specs",
+      "label_ar": "حماية RFID",
+      "label_am": "የRFID መከላከያ",
+      "am_status": "needs_native_review",
+      "label_en": "RFID Blocking",
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000006", "PT-09-000007"],
+      "example_values": [true, false],
+      "source_ids": ["SRC-09-017"]
+    },
+    {
+      "attribute_id": "ATTR-09-018",
+      "group": "dimensions",
+      "label_ar": "الأبعاد (الطول × العرض)",
+      "label_am": "መጠን (ርዝመት × ስፋት)",
+      "am_status": "needs_native_review",
+      "label_en": "Dimensions (Length x Width)",
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-09-000006','PT-09-000007','PT-09-000008','PT-09-000009']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000006", "PT-09-000007", "PT-09-000008", "PT-09-000009", "PT-09-000014", "PT-09-000016"],
+      "example_values": ["11 x 9 cm (Wallet)", "180 x 70 cm (Shawl)", "148 x 7.5 cm (Necktie)"],
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "attribute_id": "ATTR-09-019",
+      "group": "headwear_specs",
+      "label_ar": "محيط الرأس / مقاس القبعة",
+      "label_am": "የራስ ዙሪያ / የኮፍያ መጠን",
+      "am_status": "needs_native_review",
+      "label_en": "Head Circumference / Hat Size",
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "min_max_supported": { "min": 48, "max": 64 },
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000010", "PT-09-000011"],
+      "example_values": ["55-59 cm (Adjustable)", "57 cm (M)", "59 cm (L)", "One Size Stretch"],
+      "source_ids": ["SRC-09-018"]
+    },
+    {
+      "attribute_id": "ATTR-09-020",
+      "group": "headwear_specs",
+      "label_ar": "آلية إغلاق القبعة",
+      "label_am": "የኮፍያ ማስተካከያ ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Closure / Adjustment Mechanism",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000010", "PT-09-000011"],
+      "example_values": ["Snapback", "Strapback Buckle", "Velcro", "Fitted", "Stretch-Fit"],
+      "source_ids": ["SRC-09-018"]
+    },
+    {
+      "attribute_id": "ATTR-09-021",
+      "group": "glove_specs",
+      "label_ar": "مقاس القفاز",
+      "label_am": "የጓንት መጠን",
+      "am_status": "needs_native_review",
+      "label_en": "Glove Size",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000012"],
+      "example_values": ["S", "M", "L", "XL", "One Size"],
+      "source_ids": ["SRC-09-001", "SRC-09-004"]
+    },
+    {
+      "attribute_id": "ATTR-09-022",
+      "group": "umbrella_specs",
+      "label_ar": "قطر المظلة وعدد الأضلاع",
+      "label_am": "የጃንጥላ ስፋት እና የሽቦ ብዛት",
+      "am_status": "needs_native_review",
+      "label_en": "Umbrella Canopy Diameter & Rib Count",
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000013"],
+      "example_values": ["98 cm / 8 ribs", "105 cm / 10 ribs (Windproof)", "90 cm / 6 ribs (Mini Pocket UV)"],
+      "source_ids": ["SRC-09-019"]
+    },
+    {
+      "attribute_id": "ATTR-09-023",
+      "group": "umbrella_specs",
+      "label_ar": "آلية فتح المظلة",
+      "label_am": "የጃንጥላ መክፈቻ ዘዴ",
+      "am_status": "needs_native_review",
+      "label_en": "Umbrella Open/Close Mechanism",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000013"],
+      "example_values": ["Manual Open/Close", "Auto-Open", "Auto-Open & Auto-Close"],
+      "source_ids": ["SRC-09-007", "SRC-09-019"]
+    },
+    {
+      "attribute_id": "ATTR-09-024",
+      "group": "packaging",
+      "label_ar": "عدد القطع في العبوة",
+      "label_am": "በጥቅል ውስጥ ያለው ብዛት",
+      "am_status": "needs_native_review",
+      "label_en": "Pack Quantity",
+      "data_type": "integer",
+      "unit_id": "UNIT-PIECE",
+      "min_max_supported": { "min": 1, "max": 100 },
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-09-000004", "PT-09-000014", "PT-09-000015", "PT-09-000016"],
+      "example_values": [1, 2, 5, 12],
+      "source_ids": ["SRC-09-016", "SRC-09-019"]
+    }
+  ],
+  "variant_rules": {
+    "master_product_grouping": "Group under one Master Product when Brand, Model, Product Type, Primary Material, and core design are identical.",
+    "allowed_variant_axes_by_product_type": [
+      {
+        "product_type_ids": ["PT-09-000001", "PT-09-000002", "PT-09-000003"],
+        "axes": ["ATTR-09-002 (Frame Color)", "ATTR-09-012 (Lens Color)", "ATTR-09-005 (Lens Width mm)", "ATTR-09-010 (Polarized)"],
+        "split_master_rule": "Different model codes (e.g., Ray-Ban RB3025 vs RB3479 Folding Aviator) or different frame materials (Acetate vs Titanium) must be separate Master Products."
+      },
+      {
+        "product_type_ids": ["PT-09-000004"],
+        "axes": ["ATTR-09-002 (Color)", "ATTR-09-013 (Belt Length cm)", "ATTR-09-024 (Pack Quantity)"],
+        "split_master_rule": "Different buckle types (Ratchet vs Pin) or different strap materials (Full-Grain Leather vs Canvas Webbing) must be separate Master Products."
+      },
+      {
+        "product_type_ids": ["PT-09-000006", "PT-09-000007", "PT-09-000008", "PT-09-000009", "PT-09-000013", "PT-09-000015", "PT-09-000016"],
+        "axes": ["ATTR-09-002 (Color)", "ATTR-09-024 (Pack Quantity)"],
+        "split_master_rule": "Different structural designs (e.g., Bifold vs Pop-Up Aluminum Cardholder, Manual vs Auto-Open Umbrella) must be separate Master Products."
+      },
+      {
+        "product_type_ids": ["PT-09-000010", "PT-09-000011", "PT-09-000012"],
+        "axes": ["ATTR-09-002 (Color)", "ATTR-09-019 (Hat Size)", "ATTR-09-021 (Glove Size)"],
+        "split_master_rule": "One-size adjustable caps vary by Color only; fitted hats and sized gloves vary by Color x Size."
+      },
+      {
+        "product_type_ids": ["PT-09-000014"],
+        "axes": ["ATTR-09-002 (Color)", "ATTR-09-024 (Pack Quantity)"],
+        "split_master_rule": "Claw clips, headbands, and scrunchies are separate Master Products even within the same brand."
+      }
+    ],
+    "cartesian_product_guardrail": "Never auto-generate invalid Color x Size combinations; merchants attach offers only to explicitly existing variants.",
+    "offer_layer_separation": "Price (ETB/USD), Stock Quantity, Condition (New/Used), Merchant SKU, and Stock Location belong strictly to the Merchant Offer layer, never to the Master Product or Variant identity."
+  },
+  "naming_rules": {
+    "canonical_pattern_en": "[Brand] [Model/Line if known] [Gender/Unisex if applicable] [Key Material/Feature] [Product Type] [Key Dimension/Spec] - [Color]",
+    "canonical_pattern_ar": "[نوع المنتج] [العلامة التجارية] [الموديل إن وجد] [الخامة/الميزة الأساسية] [الفئة] [المقاس/البعد] - [اللون]",
+    "canonical_pattern_am": "[ብራንድ] [ሞዴል] [ቁሳቁስ/ባህሪ] [የምርት ዓይነት] [መጠን] - [ቀለም]",
+    "am_status": "needs_native_review",
+    "prohibited_tokens_in_master_title": [
+      "Price or currency (ETB, Br, USD, $)",
+      "Merchant or shop name (e.g., Prime Hub Ethiopia, Bole Shop)",
+      "Promotional hype ('Original!!', 'Best Quality', 'Discount', 'Bulk prices')",
+      "Medical claims ('Prescription', 'Cures eye strain', 'Weight loss', 'Postpartum recovery')"
+    ],
+    "model_preservation_rule": "Preserve alphanumeric model numbers (e.g., RB3025, RB3741, 9FIFTY) verbatim across AR/AM/EN without transliteration.",
+    "examples": [
+      {
+        "product_type_id": "PT-09-000001",
+        "title_en": "Ray-Ban RB3025 Unisex Metal Polarized Aviator Sunglasses 58-14-135 mm - Gold / Green",
+        "title_ar": "نظارة شمسية راي بان RB3025 طيار معدنية مستقطبة للجنسين 58-14-135 مم - ذهبي / أخضر",
+        "title_am": "Ray-Ban RB3025 የብረት ፖላራይዝድ አቪዬተር የፀሐይ መነጽር 58-14-135 ሚሜ - ወርቃማ / አረንጓዴ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-09-000004",
+        "title_en": "Remer Deri Men's Full-Grain Leather Pin-Buckle Belt 115 cm - Black",
+        "title_ar": "حزام خصر ريمير ديري رجالي جلد طبيعي بإبزيم دبوس 115 سم - أسود",
+        "title_am": "Remer Deri የወንድ ንጹህ ቆዳ ቀበቶ 115 ሴሜ - ጥቁር",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-09-000007",
+        "title_en": "ZAAF Unisex Handcrafted Ethiopian Leather Cardholder - Cognac",
+        "title_ar": "حاملة بطاقات زاف جلد إثيوبي يدوي الصنع للجنسين - بني كونياك",
+        "title_am": "ZAAF በእጅ የተሰራ የኢትዮጵያ ቆዳ የካርድ መያዣ - ቡናማ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      }
+    ]
+  },
+  "brands_observed": [
+    {
+      "brand_name": "Ray-Ban",
+      "origin_type": "International",
+      "observed_categories": ["CAT-09-S0001", "CAT-09-S0002"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Widely listed on Jiji Ethiopia (ETB 3,100-29,999); requires authenticity/brand-authorization verification due to replica prevalence.",
+      "source_ids": ["SRC-09-008", "SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "brand_name": "Maui Jim",
+      "origin_type": "International",
+      "observed_categories": ["CAT-09-S0001"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Observed in Jiji Ethiopia polarized sunglasses listings (ETB 4,300-4,999).",
+      "source_ids": ["SRC-09-014"]
+    },
+    {
+      "brand_name": "Xiaomi (Mi)",
+      "origin_type": "International",
+      "observed_categories": ["CAT-09-S0001"],
+      "counterfeit_risk": "MEDIUM",
+      "evidence_note": "Observed on Jiji Ethiopia for Mi Polarized Explorer Sunglasses (ETB 2,999-9,500).",
+      "source_ids": ["SRC-09-014"]
+    },
+    {
+      "brand_name": "Carrera",
+      "origin_type": "International",
+      "observed_categories": ["CAT-09-S0001", "CAT-09-S0002"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Observed on Jiji Ethiopia eyeglass frames and sunglasses listings.",
+      "source_ids": ["SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "brand_name": "Tom Ford",
+      "origin_type": "International Luxury",
+      "observed_categories": ["CAT-09-S0001", "CAT-09-S0002"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Observed on Jiji Ethiopia sunglasses/frames (ETB 2,999-3,500); extreme price gap vs global MSRP indicates replica screening needed.",
+      "source_ids": ["SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "brand_name": "Remer Deri",
+      "origin_type": "Regional Import (Turkey)",
+      "observed_categories": ["CAT-09-C0002"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Frequently listed Turkish leather belt brand in Addis Ababa (ETB 2,100).",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "brand_name": "Kalanxi / Kalewensen",
+      "origin_type": "Mass Import (China)",
+      "observed_categories": ["CAT-09-C0002"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Widely distributed automatic ratchet leather belts in Addis Ketema/Merkato (ETB 1,100-1,350).",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "brand_name": "ZAAF Collection",
+      "origin_type": "Ethiopian Local Artisan",
+      "observed_categories": ["CAT-09-C0003", "CAT-09-C0005"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Addis Ababa leather goods brand producing handcrafted credit card holders and accessories.",
+      "source_ids": ["SRC-09-021"]
+    },
+    {
+      "brand_name": "Sabawiyan",
+      "origin_type": "Ethiopian Local Artisan",
+      "observed_categories": ["CAT-09-C0003"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Addis Ababa handcrafted Ethiopian leather wallets and personal accessories.",
+      "source_ids": ["SRC-09-021"]
+    },
+    {
+      "brand_name": "Ker Ezhi Ethiopia Leather",
+      "origin_type": "Ethiopian Local Manufacturer",
+      "observed_categories": ["CAT-09-C0002", "CAT-09-C0003"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Addis Ababa leather workshop producing locally sourced Ethiopian leather accessories.",
+      "source_ids": ["SRC-09-020"]
+    },
+    {
+      "brand_name": "Amour Leather / Meron Addis Ababa",
+      "origin_type": "Ethiopian Local Manufacturer",
+      "observed_categories": ["CAT-09-C0002", "CAT-09-C0003"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Addis Ababa women-led Ethiopian leather manufacturers producing belts and small leather accessories.",
+      "source_ids": ["SRC-09-020"]
+    },
+    {
+      "brand_name": "New Era / Kangol / Nike / Ralph Lauren",
+      "origin_type": "International",
+      "observed_categories": ["CAT-09-C0005"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Observed on Jiji Ethiopia caps/hats (9FIFTY snapbacks, berets, baseball caps, ETB 1,750-2,499).",
+      "source_ids": ["SRC-09-018"]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-09-001",
+      "label_ar": "حماية UV400",
+      "label_am": "UV400 መከላከያ",
+      "am_status": "needs_native_review",
+      "label_en": "UV400 Protection",
+      "assignment_rule": "Assign only when ATTR-09-008 == 'UV400 (100% UVA/UVB)' or umbrella has verified UV-blocking canopy coating."
+    },
+    {
+      "tag_id": "TAG-09-002",
+      "label_ar": "عدسة مستقطبة",
+      "label_am": "ፖላራይዝድ",
+      "am_status": "needs_native_review",
+      "label_en": "Polarized",
+      "assignment_rule": "Assign when product_type_id == 'PT-09-000001' and ATTR-09-010 == true."
+    },
+    {
+      "tag_id": "TAG-09-003",
+      "label_ar": "حجب الضوء الأزرق",
+      "label_am": "ሰማያዊ ብርሃን መከላከያ",
+      "am_status": "needs_native_review",
+      "label_en": "Blue-Light Blocking",
+      "assignment_rule": "Assign to PT-09-000003 plano computer glasses."
+    },
+    {
+      "tag_id": "TAG-09-004",
+      "label_ar": "حماية RFID",
+      "label_am": "RFID መከላከያ",
+      "am_status": "needs_native_review",
+      "label_en": "RFID Blocking",
+      "assignment_rule": "Assign to PT-09-000006 or PT-09-000007 when ATTR-09-017 == true."
+    },
+    {
+      "tag_id": "TAG-09-005",
+      "label_ar": "صناعة جلد إثيوبي",
+      "label_am": "የኢትዮጵያ ቆዳ ምርት",
+      "am_status": "needs_native_review",
+      "label_en": "Ethiopian Handcrafted Leather",
+      "assignment_rule": "Assign to verified Ethiopian-origin leather belts, wallets, cardholders, or keychains."
+    },
+    {
+      "tag_id": "TAG-09-006",
+      "label_ar": "موسم الأمطار",
+      "label_am": "የክረምት ወቅት",
+      "am_status": "needs_native_review",
+      "label_en": "Rainy Season Essential",
+      "assignment_rule": "Assign to windproof personal umbrellas (PT-09-000013) and water-resistant headwear."
+    },
+    {
+      "tag_id": "TAG-09-007",
+      "label_ar": "إطلالة رسمية وأعمال",
+      "label_am": "መደበኛ እና የቢሮ",
+      "am_status": "needs_native_review",
+      "label_en": "Formal & Business",
+      "assignment_rule": "Assign to dress belts, neckties/bowties, pocket squares, cufflinks, and tie clips."
+    },
+    {
+      "tag_id": "TAG-09-008",
+      "label_ar": "مناسب للهدايا",
+      "label_am": "ለስጦታ ተስማሚ",
+      "am_status": "needs_native_review",
+      "label_en": "Gift-Ready",
+      "assignment_rule": "Assign to boxed personal accessories or CAT-09 combo sets (e.g., Belt + Wallet) without duplicating into CAT-20."
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-09-001",
+      "type": "automatic",
+      "name_ar": "أساسيات الشمس في المرتفعات الإثيوبية",
+      "name_am": "የፀሐይ መከላከያ ምርጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Highland Sun Protection",
+      "inclusion_rule": "department_id == 'CAT-09' AND (product_type_id in ['PT-09-000001','PT-09-000010'] OR 'TAG-09-001' in tags)",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-09-002",
+      "type": "automatic",
+      "name_ar": "موسم الأمطار (كيرمت) والشتاء",
+      "name_am": "የክረምት እና የብርድ መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Kiremt Rain & Cool Evening Essentials",
+      "inclusion_rule": "product_type_id in ['PT-09-000013','PT-09-000011','PT-09-000012','PT-09-000008']",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-09-003",
+      "type": "manual",
+      "name_ar": "جلود إثيوبية أصلية",
+      "name_am": "የኢትዮጵያ ንጹህ ቆዳ መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Made in Ethiopia: Artisan Leather",
+      "inclusion_rule": "Curated products from verified Ethiopian leather workshops tagged TAG-09-005.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-09-004",
+      "type": "automatic",
+      "name_ar": "إكسسوارات البدلات والمناسبات الرسمية",
+      "name_am": "የመደበኛ ልብስ እና ቢሮ መለዋወጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Executive & Formal Accents",
+      "inclusion_rule": "product_type_id in ['PT-09-000009','PT-09-000015'] OR ('TAG-09-007' in tags AND product_type_id == 'PT-09-000004')",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "normalization_rules": [
+      "Normalize Arabic Alif/Ta-Marbuta/Ya variants (إكسسوارات/اكسسوارات, نظارة/نظاره).",
+      "Normalize Amharic fidel homophones where applicable and preserve Latin transliterations observed on Jiji Ethiopia (e.g., 'kebeto' -> ቀበቶ, 'menetsir' -> መነጽር, 'jantila' -> ጃንጥላ).",
+      "Scope synonyms strictly to CAT-09 context so ambiguous terms ('frame', 'clip', 'belt') do not bleed into CAT-10 Furniture, CAT-14 Automotive timing belts, or CAT-01 Mobile accessories."
+    ],
+    "synonym_groups": [
+      {
+        "canonical_en": "Sunglasses",
+        "en_synonyms": ["shades", "sun glasses", "polarized glasses", "UV400 glasses", "aviators"],
+        "ar_synonyms": ["نظارة شمسية", "نظارات شمس", "نضارة شمسية", "نظارة بولارايزد"],
+        "am_synonyms": ["የፀሐይ መነጽር", "መነጽር", "ዘናጭ መነፅር"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-S0001"]
+      },
+      {
+        "canonical_en": "Non-Prescription Eyeglass Frame",
+        "en_synonyms": ["eyeglasses frame", "fashion glasses", "clear lens glasses", "blue cut glasses", "blue light glasses"],
+        "ar_synonyms": ["إطار نظارة", "شنبر نظارة", "نظارة زينة", "نظارة حماية من الشاشة", "نظارة بلو كت"],
+        "am_synonyms": ["የመነጽር ክፈፍ", "ብሉ ከት መነጽር"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-S0002"]
+      },
+      {
+        "canonical_en": "Belt",
+        "en_synonyms": ["leather belt", "ratchet belt", "automatic belt", "waist belt", "kebeto"],
+        "ar_synonyms": ["حزام", "حزام جلد", "قشاط", "حزام أوتوماتيك", "حزام خصر"],
+        "am_synonyms": ["ቀበቶ", "የቆዳ ቀበቶ", "የጨርቅ ቀበቶ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0002"]
+      },
+      {
+        "canonical_en": "Wallet & Cardholder",
+        "en_synonyms": ["billfold", "bifold wallet", "card holder", "pop-up wallet", "smart card wallet", "money clip"],
+        "ar_synonyms": ["محفظة", "بوك", "محفظة رجالية", "حاملة بطاقات", "حافظة كروت"],
+        "am_synonyms": ["የኪስ ቦርሳ", "ዋሌት", "የካርድ መያዣ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0003"]
+      },
+      {
+        "canonical_en": "Hat / Cap / Beanie",
+        "en_synonyms": ["baseball cap", "snapback", "fedora", "docker cap", "skull cap", "beanie", "sun hat", "kufi"],
+        "ar_synonyms": ["قبعة", "كاب", "طاقية", "بيني", "قبعة شمسية", "كوفية"],
+        "am_synonyms": ["ኮፍያ", "ካፕ", "ቢኒ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0005"]
+      },
+      {
+        "canonical_en": "Scarf / Shawl / Necktie",
+        "en_synonyms": ["scarf", "shawl", "pashmina", "muffler", "necktie", "tie", "bowtie", "pocket square"],
+        "ar_synonyms": ["وشاح", "شال", "سكارف", "كوفية", "ربطة عنق", "كرافة", "فيونكة", "بابيون"],
+        "am_synonyms": ["ሻርፕ", "ሻል", "ክራባት", "ቦውታይ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0004"]
+      },
+      {
+        "canonical_en": "Umbrella",
+        "en_synonyms": ["rain umbrella", "UV umbrella", "folding umbrella", "parasol", "pocket umbrella"],
+        "ar_synonyms": ["مظلة", "شمسية", "مظلة مطر", "مظلة قابلة للطي"],
+        "am_synonyms": ["ጃንጥላ", "የዝናብ ጃንጥላ", "የፀሐይ ጃንጥላ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0007"]
+      },
+      {
+        "canonical_en": "Hair Accessories & Formal Accents",
+        "en_synonyms": ["hair clip", "claw clip", "headband", "scrunchie", "cufflinks", "tie clip", "tie bar", "keychain", "key ring"],
+        "ar_synonyms": ["مشبك شعر", "بكلة شعر", "طوق شعر", "ربطة شعر", "أزرار أكمام", "كبك", "دبوس كرافة", "سلسلة مفاتيح", "ميدالية مفاتيح"],
+        "am_synonyms": ["የፀጉር መያዣ", "ካፍሊንክ", "የክራባት ክሊፕ", "የቁልፍ ሰንሰለት"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-09-C0008", "CAT-09-C0009"]
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "CMP-09-001",
+      "relation_type": "component_fitment",
+      "source_product_type": "PT-09-000005 (Replacement Belt Buckle)",
+      "target_product_type": "PT-09-000004 (Waist Belt Strap)",
+      "matching_constraint": "Buckle inner loop width (mm) must match strap width ATTR-09-014 within +/- 1 mm, and attachment type (ratchet track vs snap-pin vs clamp) must match explicitly; mark 'unknown' if strap width is absent.",
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "CMP-09-002",
+      "relation_type": "optical_clip_on_fitment",
+      "source_product_type": "PT-09-000001 (Magnetic Clip-On Sun Lens)",
+      "target_product_type": "PT-09-000002 (Base Non-Prescription Frame)",
+      "matching_constraint": "Magnetic 3-in-1/5-in-1 clip-on lenses (widely sold on Jiji Ethiopia) are compatible ONLY with the exact matching base frame model code and identical lens-bridge geometry; never infer compatibility across different frames.",
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "CMP-09-003",
+      "relation_type": "garment_fitment",
+      "source_product_type": "PT-09-000015 (Cufflinks & Tie Clips)",
+      "target_product_type": "CAT-05 Dress Shirts & PT-09-000009 Neckties",
+      "matching_constraint": "Cufflinks require French-cuff/convertible-cuff shirts; tie clip length should be 70-80% of necktie blade width (e.g., 5.5 cm clip for 7.5-8 cm tie).",
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "CMP-09-004",
+      "relation_type": "accessory_storage_fitment",
+      "source_product_type": "PT-09-000001 / PT-09-000002 (Eyewear)",
+      "target_product_type": "CAT-07 Eyewear Hard Cases (if sold separately)",
+      "matching_constraint": "Case internal width/depth must exceed frame total front width and folded height; never claim universal fit for oversized/wraparound sunglasses.",
+      "status": "PROPOSED"
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-09-001",
+      "topic": "Strict Exclusion of Prescription Ophthalmic Medical Devices (EX-10)",
+      "authority_or_standard": "EFDA Ethiopia (https://www.eris.efda.gov.et/guidelines) & Mutaz Baseline EX-10",
+      "requirement": "Prescription eyeglasses, reading glasses with positive/negative diopters (+1.00 to +3.50 etc.), contact lenses, and contact lens solutions are regulated medical supplies and strictly prohibited in CAT-09. Only zero-power (plano, 0.00 D) fashion frames, non-prescription blue-light glasses, and non-prescription sunglasses are permitted.",
+      "enforcement": "Automated keyword blocklist ('prescription', 'diopter', '+1.5', 'reading glasses', 'contact lens') + mandatory merchant attestation of 0.00 D plano lenses.",
+      "source_ids": ["SRC-09-013"]
+    },
+    {
+      "rule_id": "REG-09-002",
+      "topic": "UV400 & ISO 12312-1 Sunglasses Safety Claims",
+      "authority_or_standard": "ISO 12312-1:2022 & University of Gondar Ethiopian Market Study (PMC7797341)",
+      "requirement": "Empirical testing in Ethiopia showed 27% of market sunglasses failed strict 400nm UV protection despite brand tags. Merchants claiming 'UV400' or '100% UV' must declare ISO 12312-1 Filter Category (0-4). Category 4 lenses (3-8% VLT) MUST carry an explicit 'Not suitable for driving and road use' warning.",
+      "enforcement": "Conditional warning badge on Category 4; disallow unsubstantiated medical/therapeutic eye-disease claims.",
+      "source_ids": ["SRC-09-010", "SRC-09-011", "SRC-09-012"]
+    },
+    {
+      "rule_id": "REG-09-003",
+      "topic": "Strict Exclusion of Perfumes & Cosmetics (EX-04)",
+      "authority_or_standard": "Mutaz Baseline EX-04",
+      "requirement": "Exclude scented/perfumed hair mists, hair oils, sprays, cosmetic kits, and gift sets bundling CAT-09 accessories (e.g., wallet/belt) with perfume bottles or cologne.",
+      "enforcement": "Component-level bundle screening rejects any multi-item bundle containing an EX-04 or EX-10 item.",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "rule_id": "REG-09-004",
+      "topic": "Counterfeit Luxury Brand & Material Misrepresentation Controls",
+      "authority_or_standard": "Mutaz MDM Brand Governance & Ethiopian Market Evidence",
+      "requirement": "Jiji Ethiopia exhibits widespread luxury-inspired replicas (Ray-Ban, Tom Ford, Gucci, Cartier, LV) and ambiguous 'genuine leather' claims. Unverified sellers may not list trademarked luxury brands without authorization; PU/bonded leather must be labeled 'PU Synthetic Leather', not 'Full-Grain Leather'.",
+      "enforcement": "Brand-gating queue for high-risk luxury brands and material honesty audit.",
+      "source_ids": ["SRC-09-012", "SRC-09-014", "SRC-09-016"]
+    },
+    {
+      "rule_id": "REG-09-005",
+      "topic": "Child Choking Hazard & Nickel/Skin-Contact Disclosure",
+      "authority_or_standard": "General Consumer Product Safety Best Practice",
+      "requirement": "Small hair clips, pins, cufflinks, and keychains with detachable small parts must carry an age-appropriateness warning (not for children under 3 years). Base-metal buckles, frames, and cufflinks should disclose alloy/nickel-free status when known.",
+      "enforcement": "Mandatory warning attribute for kids-targeted hair accessories and small metal hardware.",
+      "source_ids": ["SRC-09-019"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-05",
+      "other_department_name": "Fashion (الملابس والأزياء)",
+      "overlap_items": ["Shawls vs Ethiopian traditional Netela/Gabi garments", "Scarves vs hijabs/kaftans/ponchos", "Belts bundled with dresses/trousers"],
+      "boundary_rule": "Primary body-covering garments (dresses, suits, Habesha Kemis, full-length traditional Netela/Gabi attire, ponchos) belong in CAT-05. Standalone fashion scarves, light shawls, belts, hats, and neckties belong in CAT-09. Belts permanently included as part of a dress/trouser SKU stay with the garment in CAT-05.",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "other_department_id": "CAT-07",
+      "other_department_name": "Bags & Luggage (الحقائب ومستلزمات السفر)",
+      "overlap_items": ["Wallets vs clutch handbags/wristlets", "Passport/travel document organizers", "Waist/belt bags (fanny packs)", "Keychains vs bag charms/luggage tags"],
+      "boundary_rule": "Pocket-sized wallets, cardholders, and money clips without shoulder/crossbody straps belong in CAT-09. Clutches with straps, wristlets marketed as handbags, belt/fanny bags, travel/passport pouches, and standalone bag straps/luggage tags belong in CAT-07. Pocket keychains belong in CAT-09; decorative purse-handle charms marketed specifically for handbags belong in CAT-07.",
+      "source_ids": ["SRC-09-002", "SRC-09-007", "SRC-09-017"]
+    },
+    {
+      "other_department_id": "CAT-08",
+      "other_department_name": "Watches & Jewelry (الساعات والمجوهرات)",
+      "overlap_items": ["Cufflinks & tie clips", "Waist chains & body chains", "Bejeweled bridal hair tiaras/pins", "Watch straps"],
+      "boundary_rule": "Non-precious/base-metal cufflinks, tie clips, and everyday hair clips belong in CAT-09. Solid gold, silver, platinum, or fine-gemstone cufflinks/tie pins, fine bridal jewelry, waist/body jewelry chains, and all watches/watch straps belong in CAT-08.",
+      "source_ids": ["SRC-09-001", "SRC-09-007", "SRC-09-019"]
+    },
+    {
+      "other_department_id": "CAT-19",
+      "other_department_name": "Personal Care Tools (أدوات العناية الشخصية)",
+      "overlap_items": ["Hair clips/headbands vs hairbrushes, combs, and electric styling tools", "Makeup/grooming headbands"],
+      "boundary_rule": "Non-electric wearable hair adornment/holding accessories (clips, scrunchies, fashion headbands) belong in CAT-09. Hairbrushes, detangling combs, salon sectioning/grooming kits, and all electric hair dryers, straighteners, and curlers belong in CAT-19.",
+      "source_ids": ["SRC-09-001", "SRC-09-019"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "Electronics (الإلكترونيات)",
+      "overlap_items": ["Bluetooth audio sunglasses & camera smart glasses (observed on Jiji Ethiopia as 'Smart Glass V5.3', 'Haino Teko SG-1')"],
+      "boundary_rule": "Any eyewear containing batteries, Bluetooth speakers, microphones, or cameras belongs in CAT-03 (Electronics) and triggers battery-shipping controls; CAT-09 accepts passive non-electric eyewear only.",
+      "source_ids": ["SRC-09-014"]
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "Tools & Equipment (الأدوات والمعدات)",
+      "overlap_items": ["Safety/industrial work gloves (nitrile, welding, cut-resistant)", "Tool belts", "Industrial safety goggles"],
+      "boundary_rule": "PPE and industrial work gear (heavily listed on Jiji Ethiopia under Safety Gloves) belong in CAT-13; CAT-09 is strictly everyday fashion and cold-weather personal gloves.",
+      "source_ids": ["SRC-09-019"]
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness (الرياضة واللياقة البدنية)",
+      "overlap_items": ["Waist-trainer/sauna slimming belts", "Gym/cycling/boxing gloves", "Ski/swim/ballistic sports goggles"],
+      "boundary_rule": "Athletic protective or fitness-performance gear (including sweat/slimming waist belts frequently mislisted under Belts on Jiji Ethiopia) belongs in CAT-15, never CAT-09.",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "Gifts & Occasions (الهدايا والمناسبات)",
+      "overlap_items": ["Belt + Wallet gift combo boxes (very common on Jiji Ethiopia)"],
+      "boundary_rule": "Pure CAT-09 combos (e.g., Belt + Wallet) reside primarily in CAT-09 (under the higher-value primary component or combo rule) and are surfaced via TAG-09-008 ('Gift-Ready') without duplicating into CAT-20. Combos containing perfumes (EX-04) are rejected.",
+      "source_ids": ["SRC-09-016"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-09-001",
+      "scenario": "3-in-1 / 5-in-1 Magnetic Clip-On Eyeglasses (observed on Jiji Ethiopia)",
+      "resolution": "Permitted in CAT-09-S0002 (PT-09-000002) ONLY if base lenses are 0.00 D plano demo/clear lenses; merchant must list clip-on count in specifications and cannot advertise prescription lens fitting.",
+      "source_ids": ["SRC-09-014", "SRC-09-015"]
+    },
+    {
+      "case_id": "EC-09-002",
+      "scenario": "Postpartum Belly Wrap / Posture Corrector listed under Belts (observed on Jiji Ethiopia)",
+      "resolution": "Reject from CAT-09-C0002. Route orthopedic/medical posture correctors and postpartum binders to EX-10 (Excluded Medical Supplies) and fitness sweat/slimming trainers to CAT-15.",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "case_id": "EC-09-003",
+      "scenario": "Bluetooth Audio Smart Sunglasses (e.g., Haino Teko SG-1 observed on Jiji Ethiopia)",
+      "resolution": "Reject from CAT-09-S0001 because of embedded lithium battery and Bluetooth audio electronics; reclassify to CAT-03 (Electronics).",
+      "source_ids": ["SRC-09-014"]
+    },
+    {
+      "case_id": "EC-09-004",
+      "scenario": "Reading Glasses (+1.00 to +3.00 magnification) vs Non-Prescription Blue-Light Glasses",
+      "resolution": "Reject any eyewear with positive or negative diopter magnification under EX-10 (Medical Supplies); allow only verified 0.00 D plano blue-light glasses under PT-09-000003.",
+      "source_ids": ["SRC-09-013", "SRC-09-015"]
+    },
+    {
+      "case_id": "EC-09-005",
+      "scenario": "Luxury Gift Box bundling Leather Belt + Wallet + Perfume Bottle",
+      "resolution": "Reject the entire bundle under Mutaz mixed-bundle eligibility rule because Perfume belongs to excluded category EX-04; seller must unbundle and list only the Belt + Wallet combo in CAT-09.",
+      "source_ids": ["SRC-09-016"]
+    },
+    {
+      "case_id": "EC-09-006",
+      "scenario": "Unbranded / Local Artisan Ethiopian Leather Wallet without GTIN",
+      "resolution": "Allow onboarding via MDM no-GTIN artisan workflow using Brand ('Unbranded' or verified local workshop name like Sabawiyan/Ker Ezhi), Country of Origin ('Ethiopia'), Material ('Full-Grain Leather'), and Dimensions.",
+      "source_ids": ["SRC-09-020", "SRC-09-021"]
+    },
+    {
+      "case_id": "EC-09-007",
+      "scenario": "Category 4 Very Dark Glacier/High-Altitude Sunglasses",
+      "resolution": "Permit in PT-09-000001 only with ATTR-09-009 == 'Category 4 (3-8% VLT — Not for Driving)' and mandatory PDP driving-hazard notice per ISO 12312-1.",
+      "source_ids": ["SRC-09-010", "SRC-09-011"]
+    },
+    {
+      "case_id": "EC-09-008",
+      "scenario": "Multi-Variant Cross-Filter Leakage (Red 105 cm Belt + Black 115 cm Belt)",
+      "resolution": "Faceted search must evaluate Variant attributes atomically on the same variant record so filtering for Color=Red AND Belt Length=115 cm returns zero match rather than a false positive.",
+      "source_ids": ["SRC-09-004", "SRC-09-016"]
+    }
+  ]
+}

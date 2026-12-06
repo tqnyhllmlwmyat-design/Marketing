@@ -1,0 +1,15 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-13,01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md),"Mutaz Marketplace Baseline (ADR-0002, DOC-0005/0007)",https://github.com/tqnyhllmlwmyat-design/Marketing/pull/5,2026-12-01,APPROVED_BASELINE
+CAT-13,02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md),"Mutaz Marketplace Baseline (ADR-0003, DOC-0008)",https://github.com/tqnyhllmlwmyat-design/Marketing,2026-12-01,APPROVED_BASELINE
+CAT-13,Shopify Standard Product Taxonomy (Release 2026-02) & Product Category Guide,Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,Google Product Taxonomy — Hardware (632) > Tools (1167),Google / WISEPIM Reference,https://wisepim.com/guides/product-taxonomy/gpc/1167-tools,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,GS1 Global Product Classification (GPC) — Tools/Equipment (Hand & Power) Archive,GS1,https://www.gs1.org/gpc/gpc-tools-equipment-hand/archive,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,Ethiopia Power Plugs & Sockets — 220V / 50Hz Standard,Power Plugs & Sockets,https://www.power-plugs-sockets.com/ethiopia/,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,ANSI/ISEA Z87.1-2025 Standard for Occupational Eye and Face Protection,ANSI,https://blog.ansi.org/ansi/ansi-isea-z87-1-2025-safety-glasses-eye-protection/,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,EN 397:2025 Industrial Safety Helmet Standard Guide,BBU Safety,https://bbusafety.com/en/en-397-2025-safety-helmet-standard/,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,Bosch GSB 13 RE Professional Impact Drill Specifications,Robert Bosch Power Tools,https://pt-pro.resource.bosch.com/media/gsb-13-re-100009801-preview-pdf-51062.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,INGCO 20V P20S Cordless Tools & Brushless Angle Grinder Specifications,INGCO,https://www.ingco.com/mx-en/products/cordless-tools,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,TOTAL Tools 20V Brushless Cordless Angle Grinder (TAGLI1152 / TAGLI211542),TOTAL Tools,https://www.totalbusiness.com/iq-en/product/cordless-angle-grinder/TAGLI211542,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,"Jiji Ethiopia — Bosch Electrical Hand Tools, Drills & Grinders (Kirkos / Bole)",Jiji Ethiopia,https://jiji.com.et/kirkos/power-tools/bosch,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,Jiji Ethiopia — INGCO Electrical Hand Tools & Angle Grinders (Arada / Kirkos),Jiji Ethiopia,https://jiji.com.et/kirkos/power-tools/ingco,2026-12-01,VERIFIED_EVIDENCE
+CAT-13,Jiji Ethiopia — Safety Equipment & Protective Gear / Safety Gloves (Ethiopia & Arada),Jiji Ethiopia,https://jiji.com.et/safety-equipment,2026-12-01,VERIFIED_EVIDENCE

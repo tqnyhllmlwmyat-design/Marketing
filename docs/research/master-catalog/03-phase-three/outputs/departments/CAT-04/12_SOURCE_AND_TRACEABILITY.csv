@@ -1,0 +1,17 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-04,Shopify Standard Product Taxonomy (GitHub Repository & Release 2026-02),Shopify,https://github.com/Shopify/product-taxonomy,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Google Product Taxonomy: Household Appliances (ID 604) & Kitchen Appliances (ID 730),Google Merchant Center (via WISEPIM & Productcategory.net reference indexes),https://wisepim.com/guides/product-taxonomy/gpc/604-household-appliances,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,GS1 Global Product Classification (GPC) Segments & Brick Mappings,GS1 / Open Product Data,https://product.okfn.org/gs1-product-classification/index.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,LG East Africa & Africa Official Refrigerators and Washing Machines Specifications,LG Electronics,https://www.lg.com/eastafrica/refrigerators,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,LG Front-Load vs Top-Load Washing Machines Technical Guide & Refrigerator Coretech,LG Electronics,https://www.lg.com/ae/lg-story/helpful-guide/front-load-vs-top-load-washing-machines/,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,"Samsung Africa Refrigerators, Buying Guide & 35L Convection Microwave Technical Specifications",Samsung Electronics / Brands SA,https://www.samsung.com/za/refrigerators/all-refrigerators/,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Bosch Built-In Dishwashers Specifications,BSH Home Appliances (Bosch),https://www.bosch-home.com/mt/en/mkt-category-page/dishwashers/builtindishwashers,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Hisense Official Chest Freezer Technical Datasheets (H175CF 142L & H399CFS 297L),Hisense South Africa,https://hisense.co.za/products/hisense-h399cfs-297l-chest-freezer/,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Midea Africa Refrigerators & Freestanding Combi Fridge-Freezer Specification Sheet,Midea Group,https://www.midea.com/africa/refrigerators,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Jiji Ethiopia Kitchen Appliances & Blenders Marketplace Listings,Jiji Ethiopia,https://jiji.com.et/kitchen-appliances,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,"Jiji Ethiopia Home Appliances (Bole, Hisense, Geepas) & Electric Mitad Listings",Jiji Ethiopia,https://jiji.com.et/bole/home-appliances,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Design and Development of Electromagnetic Induction Injera Mitad (Ethiopia Technical Study),IRJET / Adama Science and Technology University (via ResearchGate),https://www.researchgate.net/publication/366238340_Design_and_development_of_Electromagnetic_Induction_Injera_Mitad,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,"Ethiopia Electrical Grid, Voltage, Frequency & Plug/Socket Standards",WorldStandards / Power-Plugs-Sockets,https://www.power-plugs-sockets.com/lr/ethiopia/,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Institute of Ethiopian Standards (IES) 2025 Compulsory Catalogue & Ethiopia CoC/PVoC Programme,Institute of Ethiopian Standards (IES) / Sanyog Conformity,https://www.ethiostandards.org/sites/default/files/2025-10/IES%20-%202025%20Compulsory%20Ethiopian%20standards%20Catalogue%20.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,IEC 60335-1:2020 Household and Similar Electrical Appliances - Safety - Part 1,IECEE / International Electrotechnical Commission,https://www.iecee.org/certification/iec-standards/iec-60335-12020,2026-12-01,VERIFIED_EVIDENCE
+CAT-04,Mutaz Marketplace Approved Baseline Requirements (ADR-0002 to ADR-0006),Mutaz Project Internal Governance (Attached Marketing_AI_Research_Kit.zip),https://github.com/tqnyhllmlwmyat-design/Marketing,2026-12-01,APPROVED_BASELINE

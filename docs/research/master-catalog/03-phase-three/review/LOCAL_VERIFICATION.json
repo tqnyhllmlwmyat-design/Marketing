@@ -1,0 +1,69 @@
+{
+  "doc": "DOC-0019",
+  "source_crc": "PASS",
+  "manifest_matched": 499,
+  "phase2_manifest_matched": 403,
+  "snapshot_matched": 42,
+  "protocol_matched": true,
+  "local_rerun": {
+    "attribute_shape_pass": 497,
+    "functional_pass": 47,
+    "integrity_pass": 37,
+    "mutation_pass": 13,
+    "edge_contract_pass": 24,
+    "edge_not_run": 131,
+    "fails": 0
+  },
+  "original_database": {
+    "sha256": "20aeef6ddc4437e60746928d6923895b35db15784c128c5e538984509a5aeba3",
+    "bytes": 31526912,
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "counts": {
+      "department": 20,
+      "category": 288,
+      "product_type": 351,
+      "unit": 43,
+      "attribute": 497,
+      "filter": 68,
+      "department_filter": 182,
+      "binding": 7623,
+      "explicit_scope_binding": 2522,
+      "held_scope_binding": 5101,
+      "keyword": 912,
+      "translation": 2397,
+      "external_mapping": 420,
+      "reference_record": 22473
+    }
+  },
+  "rebuilt_database": {
+    "sha256": "b06d8786d2b8f527aa47bc7dce6891900e206940ae4a7dfd3dd73f3a401ecd4a",
+    "byte_identical": false,
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "counts": {
+      "department": 20,
+      "category": 288,
+      "product_type": 351,
+      "unit": 43,
+      "attribute": 497,
+      "filter": 68,
+      "department_filter": 182,
+      "binding": 7623,
+      "explicit_scope_binding": 2522,
+      "held_scope_binding": 5101,
+      "keyword": 912,
+      "translation": 2397,
+      "external_mapping": 420,
+      "reference_record": 22473
+    }
+  },
+  "path_comparison": {
+    "unchanged": 169,
+    "changed": 235,
+    "added": 96,
+    "deleted": 0
+  },
+  "privacy_screen": "No matches in regex scan for common key/token patterns, email addresses or secret assignments; not comprehensive privacy or licensing audit.",
+  "limitations": "Local checks only; no external provider validation or native-language review."
+}

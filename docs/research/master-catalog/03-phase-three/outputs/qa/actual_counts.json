@@ -1,0 +1,82 @@
+{
+  "phase2_files_verified": 403,
+  "departments": 20,
+  "categories_l2": 129,
+  "categories_l3": 159,
+  "product_types": 351,
+  "raw_attributes_recovered": 533,
+  "attributes_total": 497,
+  "attributes_active_candidate": 497,
+  "attributes_unbound_preserved": 0,
+  "new_attribute_ids": 109,
+  "bindings": 7623,
+  "bindings_needing_scope_review": 5101,
+  "filter_applicability_rows": 182,
+  "specialized_filters_with_bindings": 62,
+  "specialized_filters_total": 62,
+  "bad_filter_refs": 0,
+  "measurement_units": 43,
+  "unit_review_rows": 8,
+  "keywords": 912,
+  "types_with_keywords": 351,
+  "synonym_records": 501,
+  "legacy_synonyms_held": 136,
+  "canonical_synonyms": 351,
+  "translations": 2397,
+  "translations_missing_any": 0,
+  "tags": 130,
+  "tags_blank": 0,
+  "collections": 81,
+  "collections_blank": 0,
+  "external_mappings": 420,
+  "external_code_path_checked": 113,
+  "external_pending": 307,
+  "manufacturers": 13,
+  "models": 91,
+  "new_observed_models": 79,
+  "boundary_holds": 35,
+  "new_web_sources": 9,
+  "external_checked_departments": 20,
+  "curated_alias_candidates": 14,
+  "scope_explicit_bindings": 2522,
+  "tests": {
+    "attribute_shape": {
+      "PASS": 497,
+      "FAIL": 0
+    },
+    "functional": {
+      "PASS": 47,
+      "FAIL": 0
+    },
+    "integrity": {
+      "PASS": 37,
+      "FAIL": 0
+    },
+    "mutation": {
+      "PASS": 13,
+      "FAIL": 0
+    }
+  },
+  "edge_cases": {
+    "PASS_LOCAL_CONTRACT": 24,
+    "FAIL_LOCAL_CONTRACT": 0,
+    "NOT_RUN_PHASE3": 131
+  },
+  "staging": {
+    "department": 20,
+    "category": 288,
+    "product_type": 351,
+    "unit": 43,
+    "attribute": 497,
+    "filter": 68,
+    "department_filter": 182,
+    "binding": 7623,
+    "explicit_scope_binding": 2522,
+    "held_scope_binding": 5101,
+    "keyword": 912,
+    "translation": 2397,
+    "external_mapping": 420,
+    "reference_record": 22473
+  },
+  "phase2_source_registry_records_historical": 256
+}

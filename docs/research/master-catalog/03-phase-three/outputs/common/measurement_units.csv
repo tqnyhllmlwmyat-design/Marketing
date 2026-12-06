@@ -1,0 +1,44 @@
+unit_id,canonical_key,symbol,label_ar,dimension,precision_and_rule,status,dimension_key,si_factor
+UOM-001,gb_decimal,GB,جيجابايت (عشري 10^9),Storage / RAM,Decimal SI (distinct from GiB 2^30),VERIFIED_EVIDENCE,digital_storage,1000000000
+UOM-002,gib_binary,GiB,جيبي بايت (ثنائي 2^30),Memory / OS Reporting,Binary IEC (never mix with GB),VERIFIED_EVIDENCE,digital_storage,1073741824
+UOM-003,watt,W,واط (القدرة الكهربائية),Electrical Power,Power rate (distinct from energy Wh),VERIFIED_EVIDENCE,power,1
+UOM-004,watt_hour,Wh,واط-ساعة (الطاقة),Battery Energy,IATA battery threshold (e.g. <=100 Wh),VERIFIED_EVIDENCE,energy,3600
+UOM-005,mah,mAh,مللي أمبير-ساعة,Battery Charge Capacity,Must pair with nominal voltage (V) to derive Wh,VERIFIED_EVIDENCE,charge,3.6
+UOM-006,volt,V,فولت,Voltage,Ethiopia mains 220-240V,VERIFIED_EVIDENCE,voltage,1
+UOM-007,hertz,Hz,هرتز,Frequency,Ethiopia mains 50Hz / Display refresh Hz,VERIFIED_EVIDENCE,frequency,1
+UOM-008,centimeter,cm,سنتيمتر,Length / Dimensions,1 m = 100 cm = 1000 mm,APPROVED_BASELINE,length,0.01
+UOM-009,millimeter,mm,مليمتر,Precision Length,"Watch lugs, eyewear, paper, fasteners",APPROVED_BASELINE,length,0.001
+UOM-010,inch,in,بوصة,Screen / Luggage / Rim Size,1 in = 2.54 cm,APPROVED_BASELINE,length,0.0254
+UOM-011,kilogram,kg,كيلوجرام,Mass / Weight / Load Capacity,Separate item_weight_kg from max_load_kg,APPROVED_BASELINE,mass,1
+UOM-012,gram,g,جرام,Small Mass / GSM,"Devices, jewelry, paper GSM (g/m2)",APPROVED_BASELINE,mass,0.001
+UOM-013,liter,L,لتر,Volume / Liquid Capacity,"Fridges, backpacks, cookware (distinct from kg)",APPROVED_BASELINE,volume,0.001
+UOM-014,btu_per_hour,BTU/h,وحدة حرارية/ساعة,Cooling Capacity,Air conditioners (9000/12000/18000 BTU/h),VERIFIED_EVIDENCE,thermal_power,0.29307107
+UOM-015,rpm,RPM,دورة/دقيقة,Rotational Speed,Washing machine spin / HDD / Power tools,VERIFIED_EVIDENCE,rotational_speed,0.016666666666666666
+UOM-016,m_length,m,m,length,Explicit unit; do not mix dimensions,PROPOSED,length,1
+UOM-017,mp_image_resolution,MP,MP,image_resolution,Explicit unit; do not mix dimensions,PROPOSED,image_resolution,1000000
+UOM-018,px_pixel_count,px,px,pixel_count,Explicit unit; do not mix dimensions,PROPOSED,pixel_count,1
+UOM-019,mbps_data_rate,Mbps,Mbps,data_rate,Explicit unit; do not mix dimensions,PROPOSED,data_rate,1000000
+UOM-020,lm_luminous_flux,lm,lm,luminous_flux,Explicit unit; do not mix dimensions,PROPOSED,luminous_flux,1
+UOM-021,g_m2_areal_density,g/m2,g/m2,areal_density,Explicit unit; do not mix dimensions,PROPOSED,areal_density,0.001
+UOM-022,kwh_year_annual_energy,kWh/year,kWh/year,annual_energy,Explicit unit; do not mix dimensions,PROPOSED,annual_energy,1
+UOM-023,dba_acoustic_level,dBA,dBA,acoustic_level,Explicit unit; do not mix dimensions,PROPOSED,acoustic_level,
+UOM-024,a_current,A,A,current,Explicit unit; do not mix dimensions,PROPOSED,current,1
+UOM-025,ct_mass,ct,ct,mass,Explicit unit; do not mix dimensions,PROPOSED,mass,0.0002
+UOM-026,tc_thread_count,TC,TC,thread_count,Explicit unit; do not mix dimensions,PROPOSED,thread_count,
+UOM-027,count_count,count,count,count,Explicit unit; do not mix dimensions,PROPOSED,count,1
+UOM-028,person_person_count,person,person,person_count,Explicit unit; do not mix dimensions,PROPOSED,person_count,1
+UOM-029,year_calendar_year,year,year,calendar_year,Explicit unit; do not mix dimensions,PROPOSED,calendar_year,
+UOM-030,_ratio,%,%,ratio,Explicit unit; do not mix dimensions,PROPOSED,ratio,0.01
+UOM-031,hp_mechanical_power,hp,hp,mechanical_power,Explicit unit; do not mix dimensions,PROPOSED,mechanical_power,745.699872
+UOM-032,ml_volume,mL,mL,volume,Explicit unit; do not mix dimensions,PROPOSED,volume,1e-06
+UOM-033,month_age_month,month,month,age_month,Explicit unit; do not mix dimensions,PROPOSED,age_month,1
+UOM-034,min_duration,min,min,duration,Explicit unit; do not mix dimensions,PROPOSED,duration,60
+UOM-035,h_duration,h,h,duration,Explicit unit; do not mix dimensions,PROPOSED,duration,3600
+UOM-036,n_m_torque,N·m,N·m,torque,Explicit unit; do not mix dimensions,PROPOSED,torque,1
+UOM-037,c_temperature,°C,°C,temperature,Explicit unit; do not mix dimensions,PROPOSED,temperature,
+UOM-038,place_setting_place_setting_count,place setting,place setting,place_setting_count,Explicit unit; do not mix dimensions,PROPOSED,place_setting_count,1
+UOM-039,atm_pressure,atm,atm,pressure,Explicit unit; do not mix dimensions,PROPOSED,pressure,101325
+UOM-040,cup_cup_count,cup,cup,cup_count,Explicit unit; do not mix dimensions,PROPOSED,cup_count,1
+UOM-041,tier_tier_count,tier,tier,tier_count,Explicit unit; do not mix dimensions,PROPOSED,tier_count,1
+UOM-042,bottle_bottle_count,bottle,bottle,bottle_count,Explicit unit; do not mix dimensions,PROPOSED,bottle_count,1
+UOM-043,position_position_count,position,position,position_count,Explicit unit; do not mix dimensions,PROPOSED,position_count,1

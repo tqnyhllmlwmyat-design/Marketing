@@ -1,0 +1,425 @@
+{
+  "track_id": "track_B6_F",
+  "scope": [
+    "CAT-06 (Footwear)",
+    "CAT-16 (Toys & Entertainment)",
+    "Track F (6 Org Methods, Search/Filter/Sort & Negative Fixtures)"
+  ],
+  "generated_at": "2026-12-01T18:35:00+03:00",
+  "search_fixtures_expanded": {
+    "is_synthetic_example": true,
+    "synthetic_test_exchange_rate_note": "TEST_ONLY_RATE_1_USD_EQ_120_ETB (not a live NBE rate)",
+    "search_policy_note": "Deterministic lexical, normalized-key, and scoped-synonym matching only; NO semantic/vector search.",
+    "test_cases": [
+      {
+        "id": "FIX-OR-AND-01",
+        "department_id": "CAT-01",
+        "query": {
+          "color": ["CLR-008"],
+          "storage_gb": [128]
+        },
+        "expected_matching_variants": [],
+        "expected_master_count": 0,
+        "rule_tested": "OR within facet, AND across facets on the SAME variant: Red 64GB + Blue 128GB must NOT match Red AND 128GB."
+      },
+      {
+        "id": "FIX-OFFER-01",
+        "department_id": "CAT-01",
+        "query": {
+          "max_price_etb": 30000,
+          "city": "Bole"
+        },
+        "expected_matching_offers": [],
+        "expected_master_count": 0,
+        "rule_tested": "Single-offer binding: Cheap offer in Hawassa + expensive offer in Bole must NOT match Price<=30000 AND City=Bole."
+      },
+      {
+        "id": "FIX-DEDUP-01",
+        "department_id": "CAT-01",
+        "query": {
+          "color": ["CLR-007"],
+          "storage_gb": [128]
+        },
+        "expected_master_count": 1,
+        "expected_offer_count": 2,
+        "rule_tested": "Master Product deduplication: single Master Product returned once even with 2 matching merchant offers and 3 UI languages."
+      },
+      {
+        "id": "FIX-CURR-01",
+        "department_id": "CAT-01",
+        "query": {
+          "sort": "price_asc",
+          "compare_currency": "ETB",
+          "test_rate_usd_to_etb": 120
+        },
+        "expected_order": [
+          "OFR-EX-000003 (29000 ETB)",
+          "OFR-EX-000001 (42000 ETB)",
+          "OFR-EX-000004 (350 USD = 42000 ETB)",
+          "OFR-EX-000002 (44500 ETB)"
+        ],
+        "rule_tested": "Unified comparison currency sorting using TEST_ONLY_RATE_1_USD_EQ_120_ETB with deterministic tie-breaker."
+      },
+      {
+        "id": "FIX-CAT06-SIZE-01",
+        "department_id": "CAT-06",
+        "query": {
+          "brand": ["Nike"],
+          "gender": ["Men"],
+          "size_system": ["US_MEN"],
+          "size_value": ["9"]
+        },
+        "fixture_variants": [
+          { "brand": "Nike", "gender": "Men", "size_system": "US_MEN", "size_value": "9", "eu": "42.5", "foot_length_cm": 26.2 },
+          { "brand": "adidas", "gender": "Men", "size_system": "US_MEN", "size_value": "9", "eu": "42 2/3", "foot_length_cm": 26.3 }
+        ],
+        "expected_matching_variants": ["Nike Men US 9 (EU 42.5 / 26.2 cm)"],
+        "expected_master_count": 1,
+        "rule_tested": "No universal EU-to-US auto-conversion: preserve brand-native size_system + gender + foot_length_cm."
+      },
+      {
+        "id": "FIX-CAT06-VAR-02",
+        "department_id": "CAT-06",
+        "query": {
+          "color": ["Black"],
+          "size_system": ["EU"],
+          "size_value": ["42", "43"],
+          "condition": ["New"]
+        },
+        "fixture_variants": [
+          { "variant_id": "VAR-06-A", "color": "Black", "size_system": "EU", "size_value": "44", "offers": [{ "condition": "New", "stock": 3 }] },
+          { "variant_id": "VAR-06-B", "color": "White", "size_system": "EU", "size_value": "42", "offers": [{ "condition": "New", "stock": 2 }] },
+          { "variant_id": "VAR-06-C", "color": "Black", "size_system": "EU", "size_value": "42", "offers": [{ "condition": "Used", "stock": 1 }] }
+        ],
+        "expected_matching_variants": [],
+        "expected_master_count": 0,
+        "rule_tested": "OR within Size (42 OR 43), AND across Color (Black) AND Condition (New) on the SAME variant+offer."
+      },
+      {
+        "id": "FIX-CAT06-TYPO-03",
+        "department_id": "CAT-06",
+        "query": {
+          "q": "anbessa safty shose",
+          "department_id": "CAT-06"
+        },
+        "expected_normalized_tokens": ["anbessa", "safety", "shoes"],
+        "expected_scoped_synonyms": ["SYN-0013", "SYN-0015"],
+        "expected_master_count_min": 1,
+        "rule_tested": "Deterministic typo normalization ('shose'->'shoes', 'safty'->'safety') + scoped synonym expansion without semantic search."
+      },
+      {
+        "id": "FIX-CAT18-COND-01",
+        "department_id": "CAT-18",
+        "query": {
+          "subcategory_id": "CAT-18-C0002",
+          "product_type_id": "PT-18-Stationery-Notebook"
+        },
+        "expected_visible_specialized_filters": ["FLT-CAT-18-53", "FLT-CAT-18-56"],
+        "expected_hidden_specialized_filters": ["FLT-CAT-18-55"],
+        "rule_tested": "Conditional Author filter (FLT-CAT-18-55) is hidden/disabled for Stationery (notebooks/pens) and shown only for Books."
+      },
+      {
+        "id": "FIX-CAT14-FIT-01",
+        "department_id": "CAT-14",
+        "query": {
+          "car_make": "Toyota",
+          "car_model": "Corolla",
+          "model_year": 2018,
+          "compatibility_status_filter": ["compatible"]
+        },
+        "fixture_items": [
+          { "sku": "BP-TOY-18", "fitment_status": "compatible", "makes": ["Toyota"], "models": ["Corolla"], "years": [2017, 2018, 2019] },
+          { "sku": "BP-GEN-UNK", "fitment_status": "unknown", "makes": ["Toyota"], "models": [], "years": [] }
+        ],
+        "expected_matching_skus": ["BP-TOY-18"],
+        "excluded_skus": ["BP-GEN-UNK"],
+        "rule_tested": "Automotive Make/Model/Year typed fitment: 'unknown' compatibility must NEVER be returned as 'compatible'."
+      },
+      {
+        "id": "FIX-CAT04-UNIT-01",
+        "department_id": "CAT-04",
+        "query": {
+          "power_watts_min": 1500,
+          "power_watts_max": 2500
+        },
+        "fixture_items": [
+          { "sku": "MITAD-2000W", "power_w": 2000, "battery_wh": null },
+          { "sku": "SOLAR-UPS-1800WH", "power_w": 600, "battery_wh": 1800 }
+        ],
+        "expected_matching_skus": ["MITAD-2000W"],
+        "excluded_skus": ["SOLAR-UPS-1800WH"],
+        "rule_tested": "Unit dimension isolation: Power (W) filter must NEVER match Energy capacity (Wh)."
+      },
+      {
+        "id": "FIX-CAT16-AGE-01",
+        "department_id": "CAT-16",
+        "query": {
+          "type": ["Building Blocks"],
+          "recommended_age": ["1-2 Years"]
+        },
+        "fixture_items": [
+          { "sku": "BLK-MINI-200", "choking_hazard_small_parts": true, "min_age_months": 36, "recommended_age": "3-5 Years" },
+          { "sku": "BLK-DUPLO-BIG", "choking_hazard_small_parts": false, "min_age_months": 18, "recommended_age": "1-2 Years" }
+        ],
+        "expected_matching_skus": ["BLK-DUPLO-BIG"],
+        "excluded_skus": ["BLK-MINI-200"],
+        "rule_tested": "CAT-16 Age filter + EN 71/ASTM F963 small-parts safety separation."
+      },
+      {
+        "id": "FIX-CAT16-RELAX-02",
+        "department_id": "CAT-16",
+        "query": {
+          "q": "gebeta",
+          "recommended_age": ["6-8 Years"],
+          "city": "Hawassa",
+          "max_price_etb": 500
+        },
+        "initial_result_count": 0,
+        "expected_relaxation_suggestions": [
+          { "remove_filter": "max_price_etb", "estimated_results": 2 },
+          { "remove_filter": "city", "estimated_results": 4 }
+        ],
+        "rule_tested": "Zero-result filter relaxation: preserve search query ('gebeta'->'ገበጣ') and suggest relaxing restrictive offer filters."
+      },
+      {
+        "id": "FIX-CAT16-SYN-03",
+        "department_id": "CAT-16",
+        "query": {
+          "q": "ps4 joustick",
+          "department_id": "CAT-16"
+        },
+        "expected_normalized_tokens": ["playstation 4", "joystick"],
+        "expected_scoped_synonyms": ["SYN-0024"],
+        "expected_excluded_keywords": ["jailbreak"],
+        "rule_tested": "Typo + scoped synonym expansion ('joustick'->'joystick'->'controller') in CAT-16 without semantic search or pirated listings."
+      }
+    ]
+  },
+  "keywords": [
+    { "keyword_id": "KW-000033", "department_id": "CAT-06", "scope_id": "CAT-06", "term_ar": "أحذية", "term_am": "ጫማ", "term_en": "shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000034", "department_id": "CAT-06", "scope_id": "PT-06-000001", "term_ar": "سنيكرز كاجوال", "term_am": "ስኒከር ጫማ", "term_en": "sneakers", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000035", "department_id": "CAT-06", "scope_id": "PT-06-000002", "term_ar": "أحذية جلدية رسمية", "term_am": "መደበኛ የቆዳ ጫማ", "term_en": "leather dress shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000036", "department_id": "CAT-06", "scope_id": "CAT-06", "term_ar": "أحذية أنبيسا الإثيوبية", "term_am": "አንበሳ ጫማ", "term_en": "Anbessa shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000037", "department_id": "CAT-06", "scope_id": "CAT-06", "term_ar": "أحذية تيكور أباي", "term_am": "ጥቁር አባይ ጫማ", "term_en": "Tikur Abay shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000038", "department_id": "CAT-06", "scope_id": "CAT-06", "term_ar": "أحذية سول ريبيلز", "term_am": "ሶል ሬብልስ ጫማ", "term_en": "SoleRebels shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000039", "department_id": "CAT-06", "scope_id": "PT-06-000011", "term_ar": "أحذية السلامة المهنية", "term_am": "የደህንነት ጫማ", "term_en": "safety boots", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000040", "department_id": "CAT-06", "scope_id": "PT-06-000004", "term_ar": "أحذية كعب عالي", "term_am": "ባለ ተረከዝ ጫማ", "term_en": "high heels", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000041", "department_id": "CAT-06", "scope_id": "PT-06-000007", "term_ar": "صنادل وشباشب", "term_am": "ሰንደል እና ስሊፐር", "term_en": "sandals and slides", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000042", "department_id": "CAT-06", "scope_id": "PT-06-000013", "term_ar": "أحذية مدرسية للأطفال", "term_am": "የልጆች የትምህርት ቤት ጫማ", "term_en": "kids school shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000043", "department_id": "CAT-06", "scope_id": "PT-06-000009", "term_ar": "أحذية جري رياضية", "term_am": "የሩጫ ጫማ", "term_en": "running shoes", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000044", "department_id": "CAT-06", "scope_id": "PT-06-000003", "term_ar": "أحذية لوفر بدون أربطة", "term_am": "ሎፈር ጫማ", "term_en": "loafers slip-on", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000045", "department_id": "CAT-06", "scope_id": "PT-06-000016", "term_ar": "أغطية أحذية مقاومة للماء", "term_am": "የዝናብ የጫማ መሸፈኛ", "term_en": "waterproof shoe cover", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000046", "department_id": "CAT-16", "scope_id": "CAT-16-C0001", "term_ar": "ألعاب أطفال", "term_am": "የልጆች መጫወቻ", "term_en": "kids toys", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000047", "department_id": "CAT-16", "scope_id": "PT-16-000009", "term_ar": "لعبة جبيتا الإثيوبية", "term_am": "ገበጣ ጨዋታ", "term_en": "Gebeta mancala board game", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000048", "department_id": "CAT-16", "scope_id": "PT-16-000012", "term_ar": "بلايستيشن 4 و 5", "term_am": "ፕሌይስቴሽን ኮንሶል", "term_en": "PlayStation console", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000049", "department_id": "CAT-16", "scope_id": "PT-16-000012", "term_ar": "إكس بوكس سيريس إس", "term_am": "ኤክስቦክስ ኮንሶል", "term_en": "Xbox Series S console", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000050", "department_id": "CAT-16", "scope_id": "PT-16-000001", "term_ar": "مكعبات بناء وتركيب", "term_am": "የግንባታ ብሎኮች", "term_en": "building blocks LEGO", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000051", "department_id": "CAT-16", "scope_id": "PT-16-000005", "term_ar": "ألعاب تعليمية للأطفال", "term_am": "ትምህርታዊ መጫወቻ", "term_en": "educational STEM toys", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000052", "department_id": "CAT-16", "scope_id": "PT-16-000004", "term_ar": "دمى قطنية ودباديب", "term_am": "ቴዲ ድብ እና የታሸጉ መጫወቻዎች", "term_en": "plush teddy bear", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000053", "department_id": "CAT-16", "scope_id": "PT-16-000006", "term_ar": "سيارات تحكم عن بعد", "term_am": "በሪሞት የሚሰራ መኪና", "term_en": "RC remote control car", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000054", "department_id": "CAT-16", "scope_id": "PT-16-000008", "term_ar": "دراجة ثلاثية وسكوتر للأطفال", "term_am": "የልጆች ትራይሲክል እና ስኩተር", "term_en": "kids tricycle scooter", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000055", "department_id": "CAT-16", "scope_id": "PT-16-000010", "term_ar": "أحجية ومكعب روبيك", "term_am": "ፓዝል እና ሩቢክስ ኪዩብ", "term_en": "jigsaw puzzle Rubik cube", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000056", "department_id": "CAT-16", "scope_id": "PT-16-000016", "term_ar": "آلة كرار الإثيوبية", "term_am": "ክራር", "term_en": "Ethiopian Krar lyre", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000057", "department_id": "CAT-16", "scope_id": "PT-16-000016", "term_ar": "آلة ماسينكو الإثيوبية", "term_am": "ማሲንቆ", "term_en": "Ethiopian Masinko fiddle", "am_status": "needs_native_review", "status": "PROPOSED" },
+    { "keyword_id": "KW-000058", "department_id": "CAT-16", "scope_id": "PT-16-000015", "term_ar": "غيتار وكيبورد موسيقي", "term_am": "ጊታር እና ኪቦርድ", "term_en": "guitar and musical keyboard", "am_status": "needs_native_review", "status": "PROPOSED" }
+  ],
+  "synonyms": [
+    {
+      "synonym_id": "SYN-0013",
+      "department_scope": "CAT-06",
+      "canonical_term": "shoes",
+      "variants_ar": "أحذية | حذاء | جزمة | جزم | شوز",
+      "variants_am": "ጫማ | ጫማዎች | chama",
+      "variants_en": "shoes | footwear | shose",
+      "context_scope": "CAT-06",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0014",
+      "department_scope": "CAT-06",
+      "canonical_term": "sneakers",
+      "variants_ar": "سنيكرز | كوتشي | حذاء رياضي كاجوال",
+      "variants_am": "ስኒከር | ስኒከርስ | ሸራ ጫማ",
+      "variants_en": "sneakers | trainers | canvas shoes | kicks",
+      "context_scope": "CAT-06-S0001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0015",
+      "department_scope": "CAT-06",
+      "canonical_term": "safety_boots",
+      "variants_ar": "أحذية سلامة | حذاء سيفتي | بوت عمل واقي",
+      "variants_am": "የደህንነት ጫማ | ሴፍቲ ጫማ | የስራ ቦት",
+      "variants_en": "safety boots | safety shoes | steel toe boots | work boots | safty",
+      "context_scope": "CAT-06-C0005",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0016",
+      "department_scope": "CAT-06",
+      "canonical_term": "heels",
+      "variants_ar": "كعب عالي | كعب عالٍ | أحذية سهرة | بامب",
+      "variants_am": "ባለ ተረከዝ ጫማ | ሂል ጫማ | hill chama",
+      "variants_en": "heels | high heels | pumps | stilettos | wedges",
+      "context_scope": "CAT-06-S0006",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0017",
+      "department_scope": "CAT-06",
+      "canonical_term": "sandals_slippers",
+      "variants_ar": "صندل | شبشب | شباشب | سلايدز | نعال",
+      "variants_am": "ሰንደል | ስሊፐር | የቤት ጫማ | ባርባሶ",
+      "variants_en": "sandals | slides | flip-flops | slippers | mules | clogs",
+      "context_scope": "CAT-06-S0004",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0018",
+      "department_scope": "CAT-06",
+      "canonical_term": "boots",
+      "variants_ar": "بوت | جزمة برقبة | هاف بوت | تشيلسي بوت",
+      "variants_am": "ቦት | ቦት ጫማ | ከስክስ",
+      "variants_en": "boots | ankle boots | chelsea boots | knee-high boots",
+      "context_scope": "CAT-06 ONLY (excludes CAT-14 car trunk boot)",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0019",
+      "department_scope": "CAT-06",
+      "canonical_term": "hook_and_loop",
+      "variants_ar": "فيلكرو | شريط لاصق قماشي",
+      "variants_am": "መለጠፊያ ማሰሪያ",
+      "variants_en": "hook-and-loop | velcro | strap closure",
+      "context_scope": "CAT-06",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0020",
+      "department_scope": "CAT-16",
+      "canonical_term": "toys",
+      "variants_ar": "ألعاب أطفال | لعبة | لعب",
+      "variants_am": "መጫወቻ | የልጆች መጫወቻ | መጫወቻዎች",
+      "variants_en": "toys | playthings | kids toys",
+      "context_scope": "CAT-16-C0001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0021",
+      "department_scope": "CAT-16",
+      "canonical_term": "gebeta_mancala",
+      "variants_ar": "جبيتا | مانكالا | لعبة المنقلة",
+      "variants_am": "ገበጣ | gebeta | gabata | sadeqa | gamacha",
+      "variants_en": "gebeta | mancala | ethiopian mancala board",
+      "context_scope": "CAT-16-S0006",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0022",
+      "department_scope": "CAT-16",
+      "canonical_term": "krar",
+      "variants_ar": "كرار | قيثارة إثيوبية",
+      "variants_am": "ክራር | krar | kirar",
+      "variants_en": "krar | kirar | ethiopian lyre",
+      "context_scope": "CAT-16-S0013",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0023",
+      "department_scope": "CAT-16",
+      "canonical_term": "masinko",
+      "variants_ar": "ماسينكو | ربابة إثيوبية",
+      "variants_am": "ማሲንቆ | መሰንቆ | masinko | masenqo | mesnqo",
+      "variants_en": "masinko | masenqo | ethiopian fiddle",
+      "context_scope": "CAT-16-S0013",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0024",
+      "department_scope": "CAT-16",
+      "canonical_term": "game_controller",
+      "variants_ar": "يد تحكم | ذراع ألعاب | جويستيك | كونترولر",
+      "variants_am": "ጆይስቲክ | የጌም መቆጣጠሪያ",
+      "variants_en": "controller | gamepad | joystick | joustick | dualsense | dualshock",
+      "context_scope": "CAT-16-S0010",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0025",
+      "department_scope": "CAT-16",
+      "canonical_term": "building_blocks",
+      "variants_ar": "مكعبات | ليغو | ألعاب تركيب",
+      "variants_am": "ብሎኮች | ሌጎ",
+      "variants_en": "building blocks | bricks | construction toys | lego",
+      "context_scope": "CAT-16-S0001",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-0026",
+      "department_scope": "CAT-16",
+      "canonical_term": "video_game_console",
+      "variants_ar": "كونسول | جهاز ألعاب فيديو | بلايستيشن | إكس بوكس",
+      "variants_am": "የቪዲዮ ጌም ኮንሶል | ፕሌይስቴሽን | ኤክስቦክስ",
+      "variants_en": "video game console | gaming console | ps4 | ps5 | xbox",
+      "context_scope": "CAT-16-S0009",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat06_cat16_findings": {
+    "critical_common_filter_applicability_bug": {
+      "file": "common/filter_applicability.csv",
+      "finding": "603 out of 785 rows are cross-department specialized filter leaks where FLT-CAT-01-*, FLT-CAT-02-*, FLT-CAT-03-*, and FLT-CAT-04-* were incorrectly replicated into other departments (including CAT-04, CAT-05, CAT-06, CAT-16) with filter_scope='general'.",
+      "impact": "Violates ADR-0003 specialized filter isolation (e.g., showing RAM/CPU/Storage filters on Shoes and Toys).",
+      "recommended_fix": "Purge all rows where filter_id starts with 'FLT-CAT-' and does not match the row's department_id."
+    },
+    "filter_definitions_localization_gap": {
+      "file": "common/filter_definitions.csv",
+      "finding": "Specialized filter rows FLT-CAT-01-01 through FLT-CAT-20-62 have Arabic text copied into label_am and label_en columns (e.g., FLT-CAT-06-18..20 and FLT-CAT-16-48..49 all show Arabic strings in Amharic and English fields).",
+      "recommended_fix": "Populate proper EN labels (Gender, Size, Color; Type, Recommended Age) and Amharic drafts marked needs_native_review."
+    },
+    "keywords_and_synonyms_coverage_gap": {
+      "files": ["common/keywords.csv", "common/synonyms.csv"],
+      "finding": "Prior to this patch, common/keywords.csv (32 rows) and common/synonyms.csv (12 rows) had 0 entries for CAT-06 and CAT-16.",
+      "recommended_fix": "Ingest KW-000033..KW-000058 (13 per dept) and SYN-0013..SYN-0026 (7 per dept) from this patch."
+    },
+    "search_fixtures_coverage_gap": {
+      "file": "examples/search_test_fixtures.json",
+      "finding": "Baseline file contained only 4 test cases, all scoped to CAT-01 smartphones.",
+      "recommended_fix": "Expand to 13 fixtures covering CAT-01, CAT-04, CAT-06, CAT-14, CAT-16, and CAT-18, including zero-result relaxation and typo/synonym normalization."
+    },
+    "cat06_department_status": {
+      "product_types_count": 16,
+      "attribute_rows_count": 268,
+      "specialized_filters_verified": ["الجنس (Gender)", "المقاس (Size)", "اللون (Color)"],
+      "key_guardrails": [
+        "No universal EU-to-US auto-conversion; store size_system + gender + foot_length_cm.",
+        "Exclude EX-06/EX-09 chemical shoe polishes/glues and EX-10 medical orthopedic shoes.",
+        "Block 'Master Quality' replica listings from merging into verified brand Master Products."
+      ]
+    },
+    "cat16_department_status": {
+      "product_types_count": 17,
+      "attribute_rows_count": 269,
+      "specialized_filters_verified": ["النوع (Type)", "العمر المناسب (Recommended Age)"],
+      "key_guardrails": [
+        "Exclude EX-11/EX-12 digital game codes/gift cards/subscriptions and EX-13 fireworks/replica weapons/chemical slime.",
+        "Block 'Jailbreak' consoles with pirated games.",
+        "Enforce EN 71-1 / ASTM F963 min_age_months >= 36 when choking_hazard_small_parts == true."
+      ]
+    }
+  }
+}

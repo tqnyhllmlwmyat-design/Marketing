@@ -1,0 +1,57 @@
+{
+  "encoding": "raw DEFLATE stream, split into ordered binary segments",
+  "original_path": "outputs/staging/MUTAZ_PHASE3_STAGING.sqlite",
+  "original_bytes": 31526912,
+  "original_sha256": "20aeef6ddc4437e60746928d6923895b35db15784c128c5e538984509a5aeba3",
+  "original_git_blob_sha1": "8cdcc2fa078f1f4c07e21a4968a50460365112a6",
+  "parts": [
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-01.deflate",
+      "bytes": 675000,
+      "sha256": "df5578d397438f7213086d680049c887016958437cc9b06e467eb1e86bce959c",
+      "git_blob_sha1": "bcbe9e1af76c3951e7b038c30f89499f11a8fe2c",
+      "start_line": 1,
+      "end_line": 900
+    },
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-02.deflate",
+      "bytes": 675000,
+      "sha256": "036e059f4f1f3480a5da7366dacfbe795913eb1584109c361b858a7393169966",
+      "git_blob_sha1": "65cddee80172a83c817a2149b7d2b411dc69e241",
+      "start_line": 901,
+      "end_line": 1800
+    },
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-03.deflate",
+      "bytes": 675000,
+      "sha256": "7e7672389e42c9fd7a92af9e72bdc7cc97fc47112aea72882b57350ae6ae4e8f",
+      "git_blob_sha1": "d1970158f97d2555188ada238466170a4172b3e4",
+      "start_line": 1801,
+      "end_line": 2700
+    },
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-04.deflate",
+      "bytes": 675000,
+      "sha256": "d6dadb377d24092dc3040c4c4f361662870d142c76b17d9b53cb4a08860ba1b5",
+      "git_blob_sha1": "9076ee9d012c194ab1c14b8a162ef7527026de2d",
+      "start_line": 2701,
+      "end_line": 3600
+    },
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-05.deflate",
+      "bytes": 675000,
+      "sha256": "63058d313aad3f11dfe031cab2fba63e02aa13c828b81c4805762adf92061bf6",
+      "git_blob_sha1": "4b3fce10076135bb0ac8d6c2b3bc3214fdcafe4f",
+      "start_line": 3601,
+      "end_line": 4500
+    },
+    {
+      "path": "docs/research/master-catalog/03-phase-three/review/staging-parts/part-06.deflate",
+      "bytes": 48374,
+      "sha256": "9d384e91644e5cef5ce831a092ef0231bcefb33ba5c1a0dfc984222ca2108d08",
+      "git_blob_sha1": "16e04c99d31021f5e1be14b31fea4826c6a8cd73",
+      "start_line": 4501,
+      "end_line": 4565
+    }
+  ]
+}

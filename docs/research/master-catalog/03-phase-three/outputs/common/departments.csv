@@ -1,0 +1,21 @@
+department_id,canonical_key,label_ar,label_am,label_en,am_status,specialized_filters_ar,status,version
+CAT-01,mobiles_tablets,الهواتف والأجهزة اللوحية,ሞባይል ስልኮች እና ታብሌቶች,Mobiles & Tablets,needs_native_review,التخزين | RAM | نظام التشغيل,APPROVED_BASELINE,1.0.0
+CAT-02,computers_it,الحواسيب وتقنية المعلومات,ኮምፒውተሮች እና የመረጃ ቴክኖሎጂ,Computers & IT,needs_native_review,المعالج | RAM | التخزين | كرت الشاشة,APPROVED_BASELINE,1.0.0
+CAT-03,electronics,الإلكترونيات,ኤሌክትሮኒክስ,Electronics,needs_native_review,النوع | الدقة | الحجم | الاتصال,APPROVED_BASELINE,1.0.0
+CAT-04,home_appliances,الأجهزة المنزلية,የቤት ዕቃዎች (ኤሌክትሪክ),Home Appliances,needs_native_review,النوع | السعة | القدرة,APPROVED_BASELINE,1.0.0
+CAT-05,fashion,الملابس والأزياء,ልብሶች እና ፋሽን,Fashion,needs_native_review,الجنس | المقاس | اللون,APPROVED_BASELINE,1.0.0
+CAT-06,footwear,الأحذية,ጫማዎች,Footwear,needs_native_review,الجنس | المقاس | اللون,APPROVED_BASELINE,1.0.0
+CAT-07,bags_luggage,الحقائب ومستلزمات السفر,ቦርሳዎች እና የጉዞ ዕቃዎች,Bags & Luggage,needs_native_review,النوع | الحجم | اللون,APPROVED_BASELINE,1.0.0
+CAT-08,watches_jewelry,الساعات والمجوهرات,ሰዓቶች እና ጌጣጌጦች,Watches & Jewelry,needs_native_review,النوع | الجنس | الخامة,APPROVED_BASELINE,1.0.0
+CAT-09,personal_accessories,الإكسسوارات الشخصية,የግል መለዋወጫዎች,Personal Accessories,needs_native_review,النوع | اللون | الخامة,APPROVED_BASELINE,1.0.0
+CAT-10,furniture,الأثاث,የቤት ዕቃዎች (ፈርኒቸር),Furniture,needs_native_review,الخامة | الأبعاد | اللون,APPROVED_BASELINE,1.0.0
+CAT-11,home_textiles,المفروشات والمنسوجات المنزلية,የቤት ጨርቃጨርቅ እና ምንጣፎች,Home Textiles,needs_native_review,المقاس | اللون | الخامة,APPROVED_BASELINE,1.0.0
+CAT-12,home_kitchen,الأدوات المنزلية والمطبخ,የቤት እና የኩሽና ዕቃዎች,Home & Kitchen,needs_native_review,النوع | الخامة | السعة,APPROVED_BASELINE,1.0.0
+CAT-13,tools_equipment,الأدوات والمعدات,መሳሪያዎች እና መገልገያዎች,Tools & Equipment,needs_native_review,النوع | القدرة | الاستخدام,APPROVED_BASELINE,1.0.0
+CAT-14,automotive,السيارات وملحقاتها,መኪኖች እና መለዋወጫዎች,Automotive,needs_native_review,ماركة السيارة | الموديل | سنة الصنع,APPROVED_BASELINE,1.0.0
+CAT-15,sports_fitness,الرياضة واللياقة البدنية,ስፖርት እና የአካል ብቃት,Sports & Fitness,needs_native_review,نوع الرياضة | المقاس | الاستخدام,APPROVED_BASELINE,1.0.0
+CAT-16,toys_entertainment,الألعاب والترفيه,መጫወቻዎች እና መዝናኛ,Toys & Entertainment,needs_native_review,النوع | العمر المناسب,APPROVED_BASELINE,1.0.0
+CAT-17,mother_baby,الأمومة والطفولة,እናቶች እና ሕፃናት,Mother & Baby,needs_native_review,النوع | العمر | المقاس,APPROVED_BASELINE,1.0.0
+CAT-18,books_stationery,الكتب والقرطاسية,መጻሕፍት እና የጽሕፈት መሳሪያዎች,Books & Stationery,needs_native_review,المجال | اللغة | المؤلف | المقاس حسب النوع,APPROVED_BASELINE,1.0.0
+CAT-19,personal_care_tools,أدوات العناية الشخصية,የግል እንክብካቤ መሳሪያዎች,Personal Care Tools,needs_native_review,النوع | الاستخدام | مصدر الطاقة,APPROVED_BASELINE,1.0.0
+CAT-20,gifts_occasions,الهدايا والمناسبات,ስጦታዎች እና አጋጣሚዎች,Gifts & Occasions,needs_native_review,المناسبة | المستفيد | النوع,APPROVED_BASELINE,1.0.0

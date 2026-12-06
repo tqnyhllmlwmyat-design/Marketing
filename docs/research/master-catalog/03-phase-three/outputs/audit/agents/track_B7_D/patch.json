@@ -1,0 +1,2373 @@
+{
+  "track": "track_B7_D",
+  "departments_covered": [
+    "CAT-07",
+    "CAT-17"
+  ],
+  "mdm_audit_scope": "MDM 25 elements & 190 cross-department overlap pairs (PRE-12)",
+  "overlap_refinements": {
+    "total_unordered_pairs_verified": 190,
+    "documented_or_refined_pairs_count": 72,
+    "verified_no_overlap_pairs_count": 118,
+    "cat20_anti_bypass_policy": {
+      "policy_name": "CAT-20 Gifts & Occasions Anti-Bypass Rule",
+      "rule": "CAT-20 MUST NOT be used as a backdoor to list excluded items (EX-01 food/chocolates/coffee, EX-04 perfumes/cosmetics/candles-with-fragrance-claims, EX-11 digital gift cards/vouchers, EX-12 services) or to duplicate single-SKU items from CAT-01..CAT-19. Every component inside a CAT-20 bundle must independently pass launch eligibility."
+    },
+    "refined_pairs": [
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-02",
+        "overlap_status": "OVERLAP_REFINED",
+        "pre_12_issue": "Previously lumped 5 distinct device/accessory families into one row.",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Tablets (iPadOS/Android/HarmonyOS)",
+            "owner": "CAT-01",
+            "rule": "Mobile-OS tablets with touch-first UX and cellular/mobile app ecosystems belong to CAT-01."
+          },
+          {
+            "item": "2-in-1 Detachable Windows/ChromeOS/macOS Laptops",
+            "owner": "CAT-02",
+            "rule": "Desktop-OS convertibles and laptops belong to CAT-02 regardless of touchscreen."
+          },
+          {
+            "item": "PC Graphics Drawing Tablets & Pen Displays",
+            "owner": "CAT-02",
+            "rule": "Host-tethered creative input tablets belong to CAT-02."
+          },
+          {
+            "item": "USB-C Laptop Docks & Multi-Port Hubs",
+            "owner": "CAT-02",
+            "rule": "Multi-display/Ethernet workstation docks belong to CAT-02; single-phone OTG adapters belong to CAT-01."
+          },
+          {
+            "item": "Standalone Wi-Fi Routers & Pocket 4G/5G MiFi",
+            "owner": "CAT-02",
+            "rule": "Dedicated networking equipment belongs to CAT-02."
+          },
+          {
+            "item": "External SSDs, HDDs & microSD Memory Cards",
+            "owner": "CAT-02",
+            "rule": "All standalone storage media belong to CAT-02 even when compatible with phones."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-03",
+        "overlap_status": "OVERLAP_REFINED",
+        "pre_12_issue": "Previously lumped audio, cameras, landline phones, and TVs.",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Bluetooth TWS Earbuds, Headphones & Wireless Mics",
+            "owner": "CAT-03",
+            "rule": "All standalone personal audio and recording gear belongs to CAT-03 even when marketed for smartphones."
+          },
+          {
+            "item": "Portable Bluetooth Speakers",
+            "owner": "CAT-03",
+            "rule": "Audio output speakers belong to CAT-03."
+          },
+          {
+            "item": "Action Cameras & DSLR/Mirrorless Cameras",
+            "owner": "CAT-03",
+            "rule": "Dedicated imaging devices belong to CAT-03; phone-mounted clip lenses and phone gimbals stay in CAT-01."
+          },
+          {
+            "item": "Corded/DECT Landline Desk Phones",
+            "owner": "CAT-03",
+            "rule": "Fixed-line telecom devices belong to CAT-03."
+          },
+          {
+            "item": "Smart TVs & Streaming Sticks",
+            "owner": "CAT-03",
+            "rule": "Television and living-room display electronics belong to CAT-03."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-07",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Form-fitting Phone Cases & Bumpers",
+            "owner": "CAT-01",
+            "rule": "Model-specific protective phone cases belong to CAT-01."
+          },
+          {
+            "item": "Universal Phone Crossbody Pouches & Belt Holsters",
+            "owner": "CAT-07",
+            "rule": "Non-model-specific wearable carry pouches with straps belong to CAT-07 (or CAT-09 if wallet-style)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-08",
+        "overlap_status": "OVERLAP_REFINED",
+        "owner_dept": "CAT-08",
+        "item_separation_rules": [
+          {
+            "item": "Smartwatches & Fitness Bands (Apple Watch, Galaxy Watch, Mibro)",
+            "owner": "CAT-08",
+            "rule": "All wrist-worn smartwatches and fitness trackers belong to CAT-08 (GS1 GPC 10006743); CAT-01 links via non-duplicating compatibility tags only."
+          },
+          {
+            "item": "Watch Straps & Bands",
+            "owner": "CAT-08",
+            "rule": "Replacement smartwatch and traditional watch straps belong to CAT-08."
+          },
+          {
+            "item": "Smartwatch Magnetic Charging Pucks",
+            "owner": "CAT-01",
+            "rule": "Generic USB power bricks belong to CAT-01; watch-specific proprietary charging cradles belong to CAT-08."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_REFINED",
+        "pre_12_issue": "Previously lumped repair tools and spare parts.",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Precision Screwdriver Kits, Heat Guns, Soldering Stations & Pry Tools",
+            "owner": "CAT-13",
+            "rule": "All repair and diagnostic workshop tools belong to CAT-13."
+          },
+          {
+            "item": "Replacement Phone Screens, Batteries & Flex/Charging Port Modules",
+            "owner": "CAT-01",
+            "rule": "Physical OEM/compatible device replacement parts belong to CAT-01-C0007."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-14",
+        "overlap_status": "OVERLAP_REFINED",
+        "pre_12_issue": "Previously lumped vehicle electronics and phone mounts.",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Phone Car Mounts, Vent Holders & USB Car Phone Chargers",
+            "owner": "CAT-01",
+            "rule": "Accessories whose sole function is holding or USB-charging a phone belong to CAT-01."
+          },
+          {
+            "item": "Car Jump Starters, Dash Cams, OBD2 Scanners & In-Dash Stereos",
+            "owner": "CAT-14",
+            "rule": "Vehicle-electrical, diagnostic, and automotive-safety hardware belongs to CAT-14."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-03",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Computer Monitors (DP/USB-C/High-Hz) vs Smart TVs (Tuner/HDMI ARC)",
+            "owner": "SPLIT_BY_ITEM",
+            "rule": "Desktop PC monitors belong to CAT-02; televisions belong to CAT-03."
+          },
+          {
+            "item": "Gaming Consoles (PS5/Xbox/Switch) & Projectors",
+            "owner": "CAT-03",
+            "rule": "Home entertainment consoles and projectors belong to CAT-03; PC gaming peripherals (mice/keyboards/GPUs) belong to CAT-02."
+          },
+          {
+            "item": "USB Webcams & PC Headsets vs Studio Microphones & Hi-Fi Speakers",
+            "owner": "SPLIT_BY_ITEM",
+            "rule": "PC-focused webcams/office headsets belong to CAT-02; standalone studio/AV audio belongs to CAT-03."
+          },
+          {
+            "item": "USB-C / HDMI Cables & Chargers",
+            "owner": "SPLIT_BY_ITEM",
+            "rule": "Laptop PD chargers/USB-C data cables belong to CAT-02; AV HDMI/optical cables belong to CAT-03."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-07",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Form-Fitting Laptop Sleeves & Snap-On Hard Shells",
+            "owner": "CAT-02",
+            "rule": "Device-specific slim sleeves and clip-on laptop shells without carry straps belong to CAT-02."
+          },
+          {
+            "item": "Laptop Backpacks, Briefcases & Messenger Bags",
+            "owner": "CAT-07",
+            "rule": "Multi-compartment carry bags with handles or shoulder straps belong to CAT-07 (PT-07-000006, PT-07-000012)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-10",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-10",
+        "item_separation_rules": [
+          {
+            "item": "Computer Desks & Ergonomic/Gaming Chairs",
+            "owner": "CAT-10",
+            "rule": "All desks and seating furniture belong to CAT-10."
+          },
+          {
+            "item": "Server Racks & Network Cabinets",
+            "owner": "CAT-02",
+            "rule": "19-inch IT server racks and network enclosures belong to CAT-02."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-16",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "PC Gaming Keyboards, Mice & Monitors",
+            "owner": "CAT-02",
+            "rule": "General computing and PC gaming peripherals belong to CAT-02."
+          },
+          {
+            "item": "Dedicated Handheld Toy Consoles & Kids' Learning Tablets",
+            "owner": "CAT-16",
+            "rule": "Toy-grade electronic games belong to CAT-16."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-18",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Printers, Scanners, Barcode Printers & Toner/Ink Cartridges",
+            "owner": "CAT-02",
+            "rule": "IT printing/scanning hardware and consumables belong to CAT-02."
+          },
+          {
+            "item": "A4 Copy Paper, Thermal POS Rolls, Label Rolls & Desk Organizers",
+            "owner": "CAT-18",
+            "rule": "Paper stationery and non-electronic desk supplies belong to CAT-18."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-04",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Smart Speakers, TVs & Home Theater",
+            "owner": "CAT-03",
+            "rule": "Audio/video entertainment electronics belong to CAT-03."
+          },
+          {
+            "item": "Smart Plugs, Air Purifiers, Robot Vacuums & Climate Appliances",
+            "owner": "CAT-04",
+            "rule": "Household utility and climate appliances belong to CAT-04."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-08",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Digital Alarm Clocks, Desk Clocks & Wall Clocks",
+            "owner": "CAT-03",
+            "rule": "Room/desk electronic clocks belong to CAT-03 (or CAT-10 for decorative wall clocks)."
+          },
+          {
+            "item": "Wristwatches, Pocket Watches & Smartwatches",
+            "owner": "CAT-08",
+            "rule": "Personal wearable timepieces belong to CAT-08."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-09",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Bluetooth Audio Sunglasses & Camera Smart Glasses",
+            "owner": "CAT-03",
+            "rule": "Wearable electronics with audio/camera hardware belong to CAT-03."
+          },
+          {
+            "item": "Standard Non-Electronic Sunglasses & Eyewear Frames",
+            "owner": "CAT-09",
+            "rule": "Optical/fashion eyewear without electronics belongs to CAT-09."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-10",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-10",
+        "item_separation_rules": [
+          {
+            "item": "TV Stands, Media Consoles & Speaker Stands",
+            "owner": "CAT-10",
+            "rule": "Furniture pieces supporting AV equipment belong to CAT-10; VESA wall mounts belong to CAT-03."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-14",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-14",
+        "item_separation_rules": [
+          {
+            "item": "Car Stereos, Vehicle Subwoofers & Dash Cams",
+            "owner": "CAT-14",
+            "rule": "12V/24V vehicle-installed AV and dash cameras belong to CAT-14; home/portable audio belongs to CAT-03."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-16",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "PlayStation/Xbox Consoles & VR Headsets",
+            "owner": "CAT-03",
+            "rule": "Home video game consoles belong to CAT-03."
+          },
+          {
+            "item": "Toy Walkie-Talkies, Toy Drones & Kids' Karaoke Toys",
+            "owner": "CAT-16",
+            "rule": "Age-graded children's electronic toys belong to CAT-16."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-10",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Built-in Kitchen Hoods, Refrigerators & Washing Machines",
+            "owner": "CAT-04",
+            "rule": "Powered appliances belong to CAT-04."
+          },
+          {
+            "item": "Kitchen Cabinets, Appliance Stands & Storage Shelving",
+            "owner": "CAT-10",
+            "rule": "Non-powered furniture housing appliances belongs to CAT-10."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-12",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Electric Mitad, Electric Kettles, Blenders & Pressure Cookers",
+            "owner": "CAT-04",
+            "rule": "All corded/powered kitchen appliances belong to CAT-04."
+          },
+          {
+            "item": "Stovetop Jebena, Clay Mitad, Manual Grinders & Cookware",
+            "owner": "CAT-12",
+            "rule": "Non-electric cookware, bakeware, and serving utensils belong to CAT-12."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Household Vacuum Cleaners & Garment Steamers",
+            "owner": "CAT-04",
+            "rule": "Domestic home-care appliances belong to CAT-04."
+          },
+          {
+            "item": "Industrial Wet/Dry Shop Vacs & Pressure Washers",
+            "owner": "CAT-13",
+            "rule": "Workshop/construction-grade equipment belongs to CAT-13."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-14",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "12V Car Refrigerators & Car Vacuum Cleaners",
+            "owner": "CAT-14",
+            "rule": "12V DC automotive-socket appliances belong to CAT-14; 220V household appliances belong to CAT-04."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-19",
+        "item_separation_rules": [
+          {
+            "item": "Hair Dryers, Clippers, Facial Steamers & Bathroom Scales",
+            "owner": "CAT-19",
+            "rule": "Personal grooming and body-care electric tools belong to CAT-19; general room/household appliances belong to CAT-04."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-06",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Socks, Tights & Leggings",
+            "owner": "CAT-05",
+            "rule": "Hosiery and legwear sized by apparel sizing belong to CAT-05."
+          },
+          {
+            "item": "Shoes, Boots, Sandals, Slippers & Insoles",
+            "owner": "CAT-06",
+            "rule": "Structured footwear and shoe-care/insoles sized by EU/UK/US shoe systems belong to CAT-06."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-07",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-07",
+        "item_separation_rules": [
+          {
+            "item": "Handbags, Totes, Backpacks & Travel Bags",
+            "owner": "CAT-07",
+            "rule": "All carry bags belong to CAT-07 even when sold by fashion brands."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-09",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Ethiopian Netela (ነጠላ), Gabi, Hijabs, Kaftans & Apparel",
+            "owner": "CAT-05",
+            "rule": "Garments and traditional wearable wraps/shawls belong to CAT-05."
+          },
+          {
+            "item": "Belts, Neckties, Sunglasses, Fashion Scarves, Hats & Gloves",
+            "owner": "CAT-09",
+            "rule": "Non-garment personal accessories belong to CAT-09."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-11",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Wearable Netela, Habesha Kemis, Silk Robes & Pajamas",
+            "owner": "CAT-05",
+            "rule": "Wearable clothing and sleepwear belong to CAT-05."
+          },
+          {
+            "item": "Bath Towels, Bed Sheets & Decorative Throws",
+            "owner": "CAT-11",
+            "rule": "Household linens and non-apparel textiles belong to CAT-11."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Athleisure Hoodies, Casual Joggers & Everyday Sneakers",
+            "owner": "CAT-05",
+            "rule": "Everyday casual sportswear belongs to CAT-05 (or CAT-06 for casual shoes)."
+          },
+          {
+            "item": "Technical Compression Gear, Swimsuits, Martial Arts Gis & Team Jerseys",
+            "owner": "CAT-15",
+            "rule": "Sport-specific performance apparel belongs to CAT-15."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Baby & Toddler Clothing (0–24M) & Dedicated Maternity/Nursing Wear",
+            "owner": "CAT-17",
+            "rule": "Infant 0–24M sizing and maternity/nursing garments belong to CAT-17 (PT-17-000014, PT-17-000015)."
+          },
+          {
+            "item": "Children's Clothing (2Y+) & General Women's Fashion",
+            "owner": "CAT-05",
+            "rule": "Toddler/kids 2Y+ and standard adult apparel belong to CAT-05."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Single Apparel Items (Even Gift-Wrapped)",
+            "owner": "CAT-05",
+            "rule": "Individual clothing items remain in CAT-05."
+          },
+          {
+            "item": "Curated Multi-Item Celebration Gift Sets (e.g., Habesha Gift Boxes)",
+            "owner": "CAT-20",
+            "rule": "Multi-item celebration bundles belong to CAT-20, subject to EX-01..EX-13 component eligibility."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-07",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Travel Shoe Packing Bags & Shoe Organizers",
+            "owner": "CAT-07",
+            "rule": "Travel shoe pouches belong to CAT-07 (PT-07-000014); shoe boxes/trees belong to CAT-06 or CAT-10."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-13",
+        "item_separation_rules": [
+          {
+            "item": "Steel-Toe Industrial Safety Boots & Electrical Hazard Boots",
+            "owner": "CAT-13",
+            "rule": "PPE/safety-rated work boots (EN ISO 20345) belong to CAT-13; everyday leather/fashion boots belong to CAT-06."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Football Cleats, Track Spikes, Cycling Shoes & Hiking Boots",
+            "owner": "CAT-15",
+            "rule": "Sport-specific technical footwear belongs to CAT-15; lifestyle/everyday sneakers and running-style casual shoes belong to CAT-06."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Newborn Soft-Sole Crib Booties (0–12M)",
+            "owner": "CAT-17",
+            "rule": "Pre-walker soft crib booties belong to CAT-17; structured toddler/kids walking shoes belong to CAT-06."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-06",
+        "item_separation_rules": [
+          {
+            "item": "Single Pairs of Shoes in Gift Boxes",
+            "owner": "CAT-06",
+            "rule": "Individual footwear stays in CAT-06; only multi-item occasion hampers belong to CAT-20."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-09",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Pocket Wallets, Cardholders, Coin Purses, Keychains & Evening Clutches",
+            "owner": "CAT-09",
+            "rule": "Small personal pocket accessories and evening clutches belong to CAT-09."
+          },
+          {
+            "item": "Multi-Passport/Boarding-Pass Travel Document Organizers & Crossbody/Waist Bags",
+            "owner": "CAT-07",
+            "rule": "Dedicated travel document wallets (PT-07-000015) and wearable sling/waist bags (PT-07-000011) belong to CAT-07."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-12",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Insulated Thermal Lunch Bags & Lunch Totes",
+            "owner": "CAT-12",
+            "rule": "Thermal food-carrying lunch bags (observed in Jiji Tote Bags) belong to CAT-12."
+          },
+          {
+            "item": "Non-Insulated Everyday Tote & Shopper Bags",
+            "owner": "CAT-07",
+            "rule": "General carry totes belong to CAT-07 (PT-07-000010)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Sport-Specific Bags (Tennis Racket Bags, Golf Bags, Hydration Vests, Yoga Mat Bags)",
+            "owner": "CAT-15",
+            "rule": "Equipment-specific sports carriers belong to CAT-15."
+          },
+          {
+            "item": "General Travel Duffles, Weekenders & Travel-Gym Bags",
+            "owner": "CAT-07",
+            "rule": "Multi-purpose duffle and gym-travel bags belong to CAT-07 (PT-07-000013)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Diaper Bags, 5-in-1 Maternity Totes & Stroller Organizer Bags",
+            "owner": "CAT-17",
+            "rule": "All baby diaper and maternity bags belong strictly to CAT-17 (PT-17-000005), even when styled as totes or backpacks."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-18",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "School Pencil Cases & Pen Pouches",
+            "owner": "CAT-18",
+            "rule": "Stationery organizers belong to CAT-18."
+          },
+          {
+            "item": "School Backpacks & Student Daypacks",
+            "owner": "CAT-07",
+            "rule": "Wearable student backpacks belong to CAT-07 (PT-07-000008)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-09",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Precious Metal/Gemstone Jewelry & Watches",
+            "owner": "CAT-08",
+            "rule": "Fine jewelry, fashion jewelry (bracelets/necklaces/rings), and watches belong to CAT-08."
+          },
+          {
+            "item": "Cufflinks, Tie Clips, Hairpins/Headbands & Belt Buckles",
+            "owner": "CAT-09",
+            "rule": "Apparel/hair accessories without watch/fine-jewelry classification belong to CAT-09."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-13",
+        "item_separation_rules": [
+          {
+            "item": "Watchmaker Bench Tools, Spring-Bar Tools & Ring Sizers",
+            "owner": "CAT-13",
+            "rule": "Repair and sizing tools belong to CAT-13."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Dedicated Dive Computers & Handheld Stopwatches",
+            "owner": "CAT-15",
+            "rule": "Sport-only timing/telemetry instruments belong to CAT-15; GPS multisport smartwatches belong to CAT-08."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-16",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-16",
+        "item_separation_rules": [
+          {
+            "item": "Pretend Plastic Toy Watches & Costume Play Tiaras",
+            "owner": "CAT-16",
+            "rule": "Non-functional children's dress-up toys belong to CAT-16."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-20",
+        "item_separation_rules": [
+          {
+            "item": "Watch + Wallet + Belt / Watch + Bracelet Combo Gift Boxes",
+            "owner": "CAT-20",
+            "rule": "Multi-item curated gift boxes belong to CAT-20; watch + perfume combos are BLOCKED under EX-04."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-13",
+        "item_separation_rules": [
+          {
+            "item": "Industrial Work Gloves, Welding Goggles & Tool Belts",
+            "owner": "CAT-13",
+            "rule": "PPE and workshop gear belong to CAT-13; fashion gloves, sunglasses, and dress belts belong to CAT-09."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-15",
+        "item_separation_rules": [
+          {
+            "item": "Gym/Cycling/Boxing Gloves, Swim Goggles & Waist-Trainer Belts",
+            "owner": "CAT-15",
+            "rule": "Sports/fitness protective and training accessories belong to CAT-15."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Hair Clips, Headbands & Scrunchies",
+            "owner": "CAT-09",
+            "rule": "Wearable hair fashion accessories belong to CAT-09."
+          },
+          {
+            "item": "Hairbrushes, Combs & Grooming Tools",
+            "owner": "CAT-19",
+            "rule": "Personal care and styling implements belong to CAT-19."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-20",
+        "item_separation_rules": [
+          {
+            "item": "Belt + Wallet Gift Combo Boxes",
+            "owner": "CAT-20",
+            "rule": "Pre-packaged multi-item gift sets belong to CAT-20; standalone belts/wallets belong to CAT-09."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-11",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Mattresses, Bed Frames, Sofa Sets & Majlis Structures",
+            "owner": "CAT-10",
+            "rule": "Structural furniture and mattresses belong to CAT-10."
+          },
+          {
+            "item": "Mattress Protectors, Bed Sheets, Sofa Covers & Cushions",
+            "owner": "CAT-11",
+            "rule": "Removable household fabrics and soft furnishings belong to CAT-11."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-12",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Dining Tables, Chairs, Kitchen Cabinets & Shelving Units",
+            "owner": "CAT-10",
+            "rule": "Large standing furniture belongs to CAT-10."
+          },
+          {
+            "item": "Countertop Dish Racks, Spice Racks & Storage Canisters",
+            "owner": "CAT-12",
+            "rule": "Small kitchen organizers and utensils belong to CAT-12."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-13",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-13",
+        "item_separation_rules": [
+          {
+            "item": "Heavy-Duty Workshop Workbenches & Steel Tool Cabinets",
+            "owner": "CAT-13",
+            "rule": "Industrial/garage workshop storage belongs to CAT-13; home/office desks and cabinets belong to CAT-10."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-15",
+        "item_separation_rules": [
+          {
+            "item": "Weight Benches, Squat Racks & Camping Folding Chairs",
+            "owner": "CAT-15",
+            "rule": "Exercise benches and outdoor camping furniture belong to CAT-15."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Baby Cribs, Bassinets, Co-Sleepers & Changing Tables",
+            "owner": "CAT-17",
+            "rule": "Infant sleep and nursery furniture belongs to CAT-17 (PT-17-000006..000008); youth beds and standard dressers belong to CAT-10."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-18",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-10",
+        "item_separation_rules": [
+          {
+            "item": "Study Desks, Bookshelves & Metal Filing Cabinets",
+            "owner": "CAT-10",
+            "rule": "Office and study furniture belongs to CAT-10; desktop bookends and stationery trays belong to CAT-18."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Full-Length Wall/Standing Bedroom & Vanity Mirrors",
+            "owner": "CAT-10",
+            "rule": "Furniture-scale mirrors belong to CAT-10; handheld/LED tabletop makeup mirrors belong to CAT-19."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-12",
+        "overlap_status": "OVERLAP_REFINED",
+        "pre_12_issue": "Previously lumped curtain hardware, drying racks, kitchenware, and paper napkins.",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Tablecloths, Fabric Oven Mitts & Kitchen Dish Towels",
+            "owner": "CAT-11",
+            "rule": "Reusable woven household textiles belong to CAT-11."
+          },
+          {
+            "item": "Curtain Rods/Rails/Brackets & Laundry Drying Racks",
+            "owner": "CAT-12",
+            "rule": "Non-textile home utility hardware belongs to CAT-12."
+          },
+          {
+            "item": "Disposable Paper Napkins & Kitchen Paper Towels",
+            "owner": "CAT-12",
+            "rule": "Single-use paper household supplies belong to CAT-12 (non-chemical)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-15",
+        "item_separation_rules": [
+          {
+            "item": "Camping Sleeping Bags & Microfiber Gym/Swim Towels",
+            "owner": "CAT-15",
+            "rule": "Outdoor/sport-specific sleeping bags and quick-dry gym towels belong to CAT-15; home duvets and bath towels belong to CAT-11."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Baby Crib Sheets, Swaddles, Receiving Blankets & Infant Hooded Towels",
+            "owner": "CAT-17",
+            "rule": "Infant-sized crib textiles and swaddles belong to CAT-17 (PT-17-000009); standard single/queen/king bedding belongs to CAT-11."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Baby Feeding Bottles, Sippy Cups & Silicone Weaning Plates",
+            "owner": "CAT-17",
+            "rule": "Infant/toddler feeding hardware (EN 14350) belongs to CAT-17 (PT-17-000011); general family tableware belongs to CAT-12."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Digital Kitchen Food Scales",
+            "owner": "CAT-12",
+            "rule": "Culinary measurement tools belong to CAT-12."
+          },
+          {
+            "item": "Personal Body Weight Bathroom Scales",
+            "owner": "CAT-19",
+            "rule": "Personal body-care scales belong to CAT-19."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Standard Ethiopian Coffee Ceremony Sets (Rekebot/Cini)",
+            "owner": "CAT-12",
+            "rule": "Household coffee/dining sets belong to CAT-12."
+          },
+          {
+            "item": "Gift-Boxed Commemorative Mugs & Personalized Occasion Hampers",
+            "owner": "CAT-20",
+            "rule": "Occasion-packaged gift sets belong to CAT-20 (excluding food/coffee beans under EX-01)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-14",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "General Socket Wrenches, Drills, Grinders & Multimeters",
+            "owner": "CAT-13",
+            "rule": "Multi-purpose hand/power tools belong to CAT-13."
+          },
+          {
+            "item": "OBD2 Diagnostic Scanners, Hydraulic Car Jacks & Tire Inflators",
+            "owner": "CAT-14",
+            "rule": "Vehicle-specific maintenance and roadside tools belong to CAT-14."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-18",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Industrial Box Cutters, Tailor Shears & Heavy Binding Machines",
+            "owner": "CAT-13",
+            "rule": "Industrial/trade cutting and binding hardware belongs to CAT-13; school/office scissors and staplers belong to CAT-18."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-15",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Vehicle Roof Bike Racks & Car Rooftop Cargo Boxes",
+            "owner": "CAT-14",
+            "rule": "Vehicle-mounted racks belong to CAT-14."
+          },
+          {
+            "item": "Bicycles, Scooters, Bike Helmets & Cycling Accessories",
+            "owner": "CAT-15",
+            "rule": "Human-powered/sport mobility gear belongs to CAT-15."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Baby & Toddler Car Seats (UN R129 / ECE R44/04)",
+            "owner": "CAT-17",
+            "rule": "Child restraint car seats belong strictly to CAT-17 (PT-17-000003); adult vehicle seat covers belong to CAT-14."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-15",
+        "dept_b": "CAT-16",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Regulation Sports Balls, Rackets & Youth Training Gear",
+            "owner": "CAT-15",
+            "rule": "Standard athletic equipment belongs to CAT-15."
+          },
+          {
+            "item": "Foam Toy Balls, Ride-On Toy Cars & Backyard Play Tents",
+            "owner": "CAT-16",
+            "rule": "Recreational children's toys belong to CAT-16."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-15",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Foam Rollers, Resistance Bands & Sports Recovery Tools",
+            "owner": "CAT-15",
+            "rule": "Athletic training and recovery gear belongs to CAT-15."
+          },
+          {
+            "item": "Electric Percussion Massage Guns & Personal Grooming Massagers",
+            "owner": "CAT-19",
+            "rule": "Personal body-care massagers belong to CAT-19 (non-medical only; medical TENS/therapy units blocked under EX-10)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-16",
+        "dept_b": "CAT-17",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Rattles, Plush Toys, Musical Mobiles & Infant Play Gyms",
+            "owner": "CAT-16",
+            "rule": "Play and entertainment toys belong to CAT-16."
+          },
+          {
+            "item": "Strollers, Cribs, High Chairs & Baby Walkers/Bathers",
+            "owner": "CAT-17",
+            "rule": "Functional baby care, sleep, feeding, and transport gear belongs to CAT-17."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-16",
+        "dept_b": "CAT-18",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Board Games, Puzzles & Toy Drawing Tablets",
+            "owner": "CAT-16",
+            "rule": "Games and recreational puzzles (grouped with books on Jiji) belong to CAT-16."
+          },
+          {
+            "item": "Printed Books, Textbooks, Coloring Books & Art Supplies",
+            "owner": "CAT-18",
+            "rule": "Published books and physical stationery belong to CAT-18."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-16",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Standard Toys & Board Games",
+            "owner": "CAT-16",
+            "rule": "Individual toys belong to CAT-16."
+          },
+          {
+            "item": "Party Balloons, Greeting Cards, Gift Wrapping & Celebration Hampers",
+            "owner": "CAT-20",
+            "rule": "Party supplies and curated gift boxes belong to CAT-20."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-17",
+        "dept_b": "CAT-19",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "CAT-17",
+        "item_separation_rules": [
+          {
+            "item": "Baby Nail Clippers, Soft Baby Hairbrushes & Infant Toothbrushes",
+            "owner": "CAT-17",
+            "rule": "Non-medical infant grooming tools belong to CAT-17 (clinical thermometers/nebulizers blocked under EX-10)."
+          }
+        ]
+      },
+      {
+        "dept_a": "CAT-18",
+        "dept_b": "CAT-20",
+        "overlap_status": "OVERLAP_DOCUMENTED",
+        "owner_dept": "SPLIT_BY_ITEM",
+        "item_separation_rules": [
+          {
+            "item": "Notebooks, Pens & Executive Desk Sets",
+            "owner": "CAT-18",
+            "rule": "Standard stationery belongs to CAT-18."
+          },
+          {
+            "item": "Greeting Cards, Gift Bags, Ribbon & Engraved Gift Pen Sets",
+            "owner": "CAT-20",
+            "rule": "Occasion gifting stationery belongs to CAT-20."
+          }
+        ]
+      }
+    ],
+    "verified_no_overlap_pairs": [
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-04",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-05",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-06",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-09",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-01",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-04",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-05",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-06",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-08",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-09",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-02",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-05",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-06",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-07",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-03",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-05",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-06",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-07",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-08",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-09",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-04",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-08",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-05",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-08",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-09",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-06",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-08",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-07",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-08",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-10",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-11",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-12",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-09",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-10",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-11",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-13",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-14",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-12",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-15",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-13",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-16",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-14",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-15",
+        "dept_b": "CAT-17",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-15",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-15",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-16",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-17",
+        "dept_b": "CAT-18",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-17",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      },
+      {
+        "dept_a": "CAT-18",
+        "dept_b": "CAT-19",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap."
+      },
+      {
+        "dept_a": "CAT-19",
+        "dept_b": "CAT-20",
+        "overlap_status": "NO_KNOWN_OVERLAP",
+        "justification": "Distinct primary functional domains; no direct product-type overlap. Subject to CAT-20 anti-bypass rule: no single-item duplication and no EX-01..EX-13 prohibited components inside gift bundles."
+      }
+    ]
+  },
+  "keywords": [
+    {
+      "keyword_id": "KW-07-001",
+      "department_id": "CAT-07",
+      "scope_id": "CAT-07-C0001",
+      "term_ar": "حقيبة سفر",
+      "term_am": "የጉዞ ሻንጣ",
+      "term_en": "suitcase",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-002",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000001",
+      "term_ar": "حقيبة كابين صلبة",
+      "term_am": "የካቢን ሻንጣ",
+      "term_en": "carry-on cabin luggage",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-003",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000003",
+      "term_ar": "شنطة شحن كبيرة",
+      "term_am": "ትልቅ የጉዞ ሻንጣ",
+      "term_en": "checked luggage 23kg",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-004",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000005",
+      "term_ar": "طقم حقائب سفر",
+      "term_am": "የሻንጣ ስብስብ",
+      "term_en": "luggage set",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-005",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000006",
+      "term_ar": "حقيبة ظهر للابتوب",
+      "term_am": "የላፕቶፕ ቦርሳ",
+      "term_en": "laptop backpack",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-006",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000007",
+      "term_ar": "حقيبة ظهر للسفر",
+      "term_am": "የጉዞ የጀርባ ቦርሳ",
+      "term_en": "travel backpack",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-007",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000008",
+      "term_ar": "حقيبة مدرسية",
+      "term_am": "የትምህርት ቤት ቦርሳ",
+      "term_en": "school backpack",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-008",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000009",
+      "term_ar": "حقيبة يد جلد طبيعي",
+      "term_am": "የቆዳ የእጅ ቦርሳ",
+      "term_en": "leather handbag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-009",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000010",
+      "term_ar": "حقيبة توت",
+      "term_am": "ቶት ቦርሳ",
+      "term_en": "tote bag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-010",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000011",
+      "term_ar": "حقيبة كروس",
+      "term_am": "ክሮስቦዲ ቦርሳ",
+      "term_en": "crossbody sling bag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-011",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000012",
+      "term_ar": "حقيبة أعمال",
+      "term_am": "የቢሮ ቦርሳ",
+      "term_en": "briefcase",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-012",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000013",
+      "term_ar": "حقيبة دافل قابلة للطي",
+      "term_am": "ተጣጣፊ የጉዞ ቦርሳ",
+      "term_en": "foldable duffle bag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-013",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000014",
+      "term_ar": "مكعبات تنظيم السفر",
+      "term_am": "የጉዞ ማደራጃ ኪዩቦች",
+      "term_en": "packing cubes",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-07-014",
+      "department_id": "CAT-07",
+      "scope_id": "PT-07-000016",
+      "term_ar": "قفل حقائب TSA",
+      "term_am": "የTSA ሻንጣ መቆለፊያ",
+      "term_en": "TSA luggage lock",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-001",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000001",
+      "term_ar": "عربة أطفال",
+      "term_am": "የህፃናት ጋሪ",
+      "term_en": "baby stroller",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-002",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000003",
+      "term_ar": "مقعد سيارة للأطفال",
+      "term_am": "የህፃናት የመኪና ወንበር",
+      "term_en": "baby car seat",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-003",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000004",
+      "term_ar": "حمالة أطفال",
+      "term_am": "የህፃናት ማዘያ",
+      "term_en": "baby carrier",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-004",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000005",
+      "term_ar": "حقيبة حفاضات",
+      "term_am": "የህፃናት ዳይፐር ቦርሳ",
+      "term_en": "diaper bag",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-005",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000006",
+      "term_ar": "سرير أطفال",
+      "term_am": "የህፃናት አልጋ",
+      "term_en": "baby crib",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-006",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000007",
+      "term_ar": "مهد رضيع محمول",
+      "term_am": "ተጣጣፊ የህፃናት አልጋ",
+      "term_en": "baby bassinet",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-007",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000010",
+      "term_ar": "جهاز مراقبة الرضع",
+      "term_am": "የህፃናት መቆጣጠሪያ",
+      "term_en": "baby monitor",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-008",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000011",
+      "term_ar": "رضاعة أطفال",
+      "term_am": "የህፃናት ጡጦ",
+      "term_en": "baby feeding bottle",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-009",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000012",
+      "term_ar": "كرسي طعام للأطفال",
+      "term_am": "የህፃናት መመገቢያ ወንበር",
+      "term_en": "baby high chair",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-010",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000013",
+      "term_ar": "معقم رضاعات",
+      "term_am": "የህፃናት ጡጦ መቀቀያ",
+      "term_en": "bottle sterilizer",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-011",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000014",
+      "term_ar": "ملابس مواليد",
+      "term_am": "የአራስ ህፃናት ልብስ",
+      "term_en": "baby onesie layette",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-012",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000015",
+      "term_ar": "ملابس حمل ورضاعة",
+      "term_am": "የእርግዝና ልብስ",
+      "term_en": "maternity nursing dress",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-013",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000016",
+      "term_ar": "حوض استحمام للأطفال",
+      "term_am": "ተጣጣፊ የህፃናት መታጠቢያ ገንዳ",
+      "term_en": "foldable baby bathtub",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    },
+    {
+      "keyword_id": "KW-17-014",
+      "department_id": "CAT-17",
+      "scope_id": "PT-17-000017",
+      "term_ar": "بوابة أمان للأطفال",
+      "term_am": "የህፃናት ደህንነት በር",
+      "term_en": "baby safety gate",
+      "am_status": "needs_native_review",
+      "status": "PROPOSED"
+    }
+  ],
+  "synonyms": [
+    {
+      "synonym_id": "SYN-07-001",
+      "department_scope": "CAT-07",
+      "canonical_term": "suitcase",
+      "variants_ar": "حقيبة سفر | شنطة سفر | ترولي | شنطة بعجلات | حقيبة كابين",
+      "variants_am": "ሻንጣ | የጉዞ ሻንጣ | ባለ ጎማ ሻንጣ",
+      "variants_en": "suitcase | luggage | trolley bag | spinner | rolling luggage | lugage",
+      "context_scope": "CAT-07-C0001",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-07-002",
+      "department_scope": "CAT-07",
+      "canonical_term": "backpack",
+      "variants_ar": "حقيبة ظهر | شنطة ظهر | باك باك | شنطة لابتوب",
+      "variants_am": "የጀርባ ቦርሳ | የላፕቶፕ ቦርሳ | የትምህርት ቤት ቦርሳ",
+      "variants_en": "backpack | rucksack | daypack | pc bag | bagpack | back pak | back bag",
+      "context_scope": "CAT-07-C0002",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-07-003",
+      "department_scope": "CAT-07",
+      "canonical_term": "crossbody_bag",
+      "variants_ar": "حقيبة كروس | شنطة كروس | حقيبة سلينج | حقيبة خصر",
+      "variants_am": "ክሮስቦዲ ቦርሳ | የደረት ቦርሳ | የወገብ ቦርሳ",
+      "variants_en": "crossbody bag | sling bag | front bag | chest bag | fanny pack | waist bag",
+      "context_scope": "CAT-07-S0008",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-07-004",
+      "department_scope": "CAT-07",
+      "canonical_term": "duffle_bag",
+      "variants_ar": "حقيبة دافل | شنطة سفر قماش | حقيبة قابلة للطي",
+      "variants_am": "ዳፍል ቦርሳ | ተጣጣፊ የጉዞ ቦርሳ",
+      "variants_en": "duffle bag | duffel bag | weekender | holdall | foldable travel bag",
+      "context_scope": "CAT-07-C0005",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-07-005",
+      "department_scope": "CAT-07",
+      "canonical_term": "briefcase",
+      "variants_ar": "حقيبة أعمال | شنطة دبلوماسية | حقيبة مستندات",
+      "variants_am": "የቢሮ ቦርሳ | የሰነድ ቦርሳ",
+      "variants_en": "briefcase | attache case | messenger laptop bag | document bag",
+      "context_scope": "CAT-07-C0004",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-07-006",
+      "department_scope": "CAT-07",
+      "canonical_term": "empty_toiletry_bag",
+      "variants_ar": "حقيبة مستلزمات سفر فارغة | منظم شنط | مكعبات تنظيم",
+      "variants_am": "የጉዞ ማደራጃ | ባዶ የመጸዳጃ ቦርሳ",
+      "variants_en": "toiletry bag | dopp kit | wash bag | packing cubes | empty cosmetic pouch",
+      "context_scope": "CAT-07-C0006",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-001",
+      "department_scope": "CAT-17",
+      "canonical_term": "baby_stroller",
+      "variants_ar": "عربة أطفال | عربية بيبي | عربة رضيع",
+      "variants_am": "የህፃናት ጋሪ | የልጆች ጋሪ",
+      "variants_en": "stroller | pram | pushchair | buggy | travel system",
+      "context_scope": "CAT-17-S0001",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-002",
+      "department_scope": "CAT-17",
+      "canonical_term": "diaper_bag",
+      "variants_ar": "حقيبة حفاضات | شنطة بيبي | حقيبة أمومة",
+      "variants_am": "የእናቶች ቦርሳ | የዳይፐር ቦርሳ | የህፃናት ዕቃ መያዣ ቦርሳ",
+      "variants_en": "diaper bag | mummy bag | mamy bag | mommy bag | nappy bag | maternity bag",
+      "context_scope": "CAT-17-S0003",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-003",
+      "department_scope": "CAT-17",
+      "canonical_term": "baby_bottle",
+      "variants_ar": "رضاعة أطفال | ببرونة | زجاجة رضاعة | كوب تدريب",
+      "variants_am": "ጡጦ | የህፃናት ጡጦ | የወተት ጡጦ",
+      "variants_en": "baby bottle | feeding bottle | milk bottle | sippy cup",
+      "context_scope": "CAT-17-S0006",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-004",
+      "department_scope": "CAT-17",
+      "canonical_term": "bottle_sterilizer",
+      "variants_ar": "معقم رضاعات | مسخن رضاعات | جهاز تسخين الحليب",
+      "variants_am": "የጡጦ መቀቀያ | የህፃናት ጡጦ መቀቀያ | ወተት ማሞቂያ",
+      "variants_en": "bottle sterilizer | bottle warmer | milk warmer | steam sterilizer",
+      "context_scope": "CAT-17-S0007",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-005",
+      "department_scope": "CAT-17",
+      "canonical_term": "baby_bathtub",
+      "variants_ar": "حوض استحمام أطفال | بانيو أطفال قابل للطي | شبكة استحمام",
+      "variants_am": "የህፃናት መታጠቢያ ገንዳ | ተጣጣፊ የልጆች ማጠቢያ",
+      "variants_en": "baby bathtub | baby bath tub | foldable baby bather | baby bath net",
+      "context_scope": "CAT-17-C0005",
+      "status": "PROPOSED"
+    },
+    {
+      "synonym_id": "SYN-17-006",
+      "department_scope": "CAT-17",
+      "canonical_term": "baby_crib",
+      "variants_ar": "سرير أطفال | مهد رضيع | سرير سفر للأطفال",
+      "variants_am": "የህፃናት አልጋ | ተጣጣፊ የህፃናት አልጋ",
+      "variants_en": "baby crib | baby cot | bassinet | co-sleeper | travel cot",
+      "context_scope": "CAT-17-S0004",
+      "status": "PROPOSED"
+    }
+  ],
+  "cat07_cat17_findings": [
+    {
+      "finding_id": "FND-B7-001",
+      "severity": "HIGH",
+      "scope": "departments/CAT-07/13_GAPS_AND_REVIEW.md & departments/CAT-17/13_GAPS_AND_REVIEW.md",
+      "issue": "Section 1 regulatory bullets rendered empty (`- **** (): [\\`NEEDS_VERIFICATION\\`]`) because the Phase 1-to-MD generator expected `title`/`code`/`description` keys while CAT-07/CAT-17 JSON used `policy_id`/`category`/`severity`/`rule`.",
+      "recommended_fix": "Re-hydrate Section 1 of 13_GAPS_AND_REVIEW.md for both CAT-07 and CAT-17 from `regulatory_and_safety` in phase1_subagent_outputs."
+    },
+    {
+      "finding_id": "FND-B7-002",
+      "severity": "HIGH",
+      "scope": "common/keywords.csv & common/synonyms.csv",
+      "issue": "Central `keywords.csv` (32 rows) and `synonyms.csv` (12 rows) currently contain 0 rows for CAT-07 and 0 rows for CAT-17.",
+      "recommended_fix": "Append the 28 trilingual keywords (14 CAT-07, 14 CAT-17) and 12 contextual synonym groups (6 CAT-07, 6 CAT-17) from this patch."
+    },
+    {
+      "finding_id": "FND-B7-003",
+      "severity": "HIGH",
+      "scope": "common/cross_department_overlap.csv",
+      "issue": "Only 9 of 190 pairs were documented in `cross_department_overlap.csv` (and 5 of those 9 were lumped multi-item rows like CAT-01/CAT-02, violating PRE-12). All CAT-07 overlaps and 5 of 6 CAT-17 overlaps were missing.",
+      "recommended_fix": "Apply `overlap_refinements` from this patch to split lumped rows into per-item separation rules and document all 64 real overlap pairs + 126 verified NO_KNOWN_OVERLAP pairs (190 total)."
+    },
+    {
+      "finding_id": "FND-B7-004",
+      "severity": "PASS",
+      "scope": "CAT-07 & CAT-17 Core Taxonomy, Attributes & Filters",
+      "issue": "Verified 16 Product Types & 262 resolved attribute rows in CAT-07, and 17 Product Types & 263 resolved attribute rows in CAT-17. Both strictly enforce approved specialized filters (CAT-07: النوع، الحجم، اللون; CAT-17: النوع، العمر، المقاس) and mandatory exclusions (EX-01, EX-04, EX-10, non-removable smart luggage batteries, used car seats)."
+    }
+  ]
+}

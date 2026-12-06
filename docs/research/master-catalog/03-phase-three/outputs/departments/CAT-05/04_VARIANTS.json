@@ -1,0 +1,98 @@
+{
+  "department_id": "CAT-05",
+  "variant_rules": {
+    "purchasable_variant_axes": [
+      {
+        "axis": "purchasable_color_variant",
+        "attribute_id": "ATTR-05-005",
+        "rule": "Use only when buyers select among distinct physical colorways of the same style/model. Map each purchasable_color_variant to one or more normalized color_family values (ATTR-05-003) for the approved اللون filter, and attach a localized display_color_name (ATTR-05-004) for PDP display."
+      },
+      {
+        "axis": "size_value",
+        "attribute_id": "ATTR-05-002",
+        "rule": "Must be scoped by master size_system (ATTR-05-006), gender (ATTR-05-001), and age_group (ATTR-05-008). Never mix EU and US labels inside the same product's size axis."
+      },
+      {
+        "axis": "inseam_cm",
+        "attribute_id": "ATTR-05-012",
+        "rule": "Optional secondary size axis strictly for Jeans (PT-05-000005) and Trousers (PT-05-000006) sold in distinct waist × length combinations (e.g., W32/L30 vs W32/L32)."
+      }
+    ],
+    "display_color_vs_purchasable_color_policy": {
+      "separation_rule": "display_color_name (e.g., 'White with Emerald & Gold Tibeb') is descriptive PDP text; purchasable_color_variant (e.g., 'WHT-EMR-TIBEB') is the SKU option key; color_family (['white', 'green', 'gold']) powers the approved اللون filter.",
+      "prohibition": "Do not split two identical colorways into separate variants merely because two merchants typed different marketing adjectives ('Off-White' vs 'Ivory Cream')."
+    },
+    "anti_cartesian_product_enforcement": {
+      "rule": "STRICTLY FORBIDDEN to auto-generate full Color × Size Cartesian products.",
+      "implementation": "Catalog MDM and Merchant Offer APIs must accept an explicit sparse array of valid variant tuples `[(purchasable_color_variant, size_value, optional_inseam)]` with per-tuple existence validation. Inactive or unmanufactured combinations (e.g., XXL in a limited-run emerald colorway) must never be instantiated as zero-stock phantom SKUs."
+    },
+    "separate_master_product_triggers": [
+      "Different gender (Men's vs Women's cut of a similar T-shirt -> separate master products).",
+      "Different age_group (Adult vs Kids 2–14Y -> separate master products).",
+      "Different primary_fabric_material or weave construction (Handwoven Shemma Kemis vs Chiffon Shifon Kemis -> separate master products).",
+      "Different silhouette, sleeve length, or embroidery motif family (Gonder dense tibeb vs Tigrinya Zuria panel -> separate master products).",
+      "Different piece_count_in_set (Standalone Habesha Kemis vs 2-Piece Kemis + Matching Netela -> separate master products)."
+    ],
+    "source_ids": [
+      "SRC-05-002",
+      "SRC-05-004",
+      "SRC-05-005"
+    ]
+  },
+  "naming_rules": {
+    "master_title_policies": [
+      "Include Brand (or 'Traditional Ethiopian / Artisan' when unbranded) + Gender/Audience + Product Type + Key Differentiator (Primary Fabric, Fit, or Tibeb/Tilfi Style) + Model/Style Code if available.",
+      "NEVER include price (ETB/USD), stock count, merchant shop name, discount claims, or delivery promises in the central master product name.",
+      "Preserve manufacturer model/style codes verbatim across Arabic, Amharic, and English titles; translate only generic garment terms.",
+      "Separate Master Title (canonical unique identity), Marketing Display Title (localized storefront headline), and Searchable Keywords."
+    ],
+    "templates_by_family": [
+      {
+        "family": "Standard Apparel (Tops, Dresses, Outerwear)",
+        "pattern_en": "[Brand] [Gender] [Fit] [Fabric] [Product Type] [Key Feature] [Model Code?]",
+        "pattern_ar": "[النوع] [الجنس] [الماركة] [الخامة] [القصة] [ميزة مميزة] [الموديل؟]",
+        "pattern_am": "[ብራንድ] [ጾታ] [ጨርቅ] [የልብስ ዓይነት] [ቅርጽ]",
+        "am_status": "needs_native_review"
+      },
+      {
+        "family": "Denim & Trousers",
+        "pattern_en": "[Brand] [Gender] [Fit] [Product Type] [Wash/Fabric] [Model Code?]",
+        "pattern_ar": "[النوع] [الجنس] [الماركة] [القصة] [الخامة] [الموديل؟]",
+        "pattern_am": "[ብራንድ] [ጾታ] [ቅርጽ] [ሱሪ ዓይነት]",
+        "am_status": "needs_native_review"
+      },
+      {
+        "family": "Traditional Ethiopian Apparel",
+        "pattern_en": "[Regional/Craft Style] [Gender] [Product Type] — [Fabric] with [Tibeb/Tilfi Detail] ([Piece Count]-Piece)",
+        "pattern_ar": "[النوع التقليدي] [الجنس] — [الخامة] مع [تفاصيل التطريز] ([عدد القطع] قطعة)",
+        "pattern_am": "[የባህል ልብስ ዓይነት] [ጾታ] — [ጨርቅ] ከ[ጥበብ/ጥልፍ] ጋር ([ብዛት] ቁራጭ)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "examples": [
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-05-008",
+        "en": "Zara Men's Knitted Polo Shirt",
+        "ar": "قميص بولو تريكو رجالي من زارا",
+        "am": "ዛራ የወንዶች የተሸመነ ፖሎ ቲሸርት",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-05-007",
+        "en": "Traditional Ethiopian Women's Habesha Kemis — Handwoven Cotton with Emerald & Gold Tibeb (2-Piece with Netela)",
+        "ar": "فستان هبيشا كميس إثيوبي تقليدي نسائي — قطن منسوج يدويًا بتطريز طيبب زمردي وذهبي (قطعتان مع نطيلا)",
+        "am": "የኢትዮጵያ የሴቶች ሀበሻ ቀሚስ — በእጅ የተሸመነ ጥጥ ከኤመራልድና ወርቃማ ጥበብ ጋር (ባለ 2 ቁራጭ ከነጠላ ጋር)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "synthetic_test_example",
+        "en": "Ambassador Garment Men's Tailored 2-Piece Wool-Blend Suit",
+        "ar": "بدلة رسمية رجالية من قطعتين بخامة صوف مخلوط من أمباسادور جارمنت",
+        "am": "አምባሳደር ጋርመንት የወንዶች ባለ 2 ቁራጭ ሱፍ",
+        "am_status": "needs_native_review"
+      }
+    ]
+  }
+}

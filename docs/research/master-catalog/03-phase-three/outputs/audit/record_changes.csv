@@ -1,0 +1,7 @@
+change_id,file_path,change_type,old_count,new_count,reason
+CHG-001,common/keywords.csv,ENRICHED,32,272,Closed PRE-02 gap across all 20 departments
+CHG-002,common/synonyms.csv,ENRICHED,12,136,Closed PRE-03 gap across all 20 departments with anti-overexpansion
+CHG-003,common/translations.csv,EXPANDED,150,1562,Closed PRE-09 gap covering all translatable entities
+CHG-004,common/type_attribute_map.csv,REFACTORED,4977,2527,Closed PRE-07 by separating template rules from derived resolved_type_attributes.csv
+CHG-005,common/external_taxonomy_mappings.csv,CLEANED,334,334,Closed PRE-08 by populating blank external_id/version/path fields
+CHG-006,common/validation_rules.json,ADDED,0,1,Added executable VR-XXXX rules

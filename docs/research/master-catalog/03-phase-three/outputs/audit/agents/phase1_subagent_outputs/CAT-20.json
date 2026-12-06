@@ -1,0 +1,1393 @@
+{
+  "department_id": "CAT-20",
+  "sources": [
+    {
+      "source_id": "SRC-CAT20-001",
+      "title": "Shopify Standard Product Taxonomy — Party & Celebration (ae-3)",
+      "publisher": "Shopify / Norlif Taxonomy Reference",
+      "url": "https://norlif.com/shopify-taxonomy/party-celebration-ae-3",
+      "access_date": "2026-12-01",
+      "version": "2026-11",
+      "scope": "Shopify category ae-3 (Arts & Entertainment > Party & Celebration) mapping to Google 5709 and subcategories Gift Giving, Party Supplies, Special Effects, Trophies & Awards",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-002",
+      "title": "Shopify Standard Product Taxonomy Repository",
+      "publisher": "Shopify",
+      "url": "https://github.com/Shopify/product-taxonomy",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Open-source standardized product taxonomy structure and metafield conventions",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-003",
+      "title": "Google Product Taxonomy with IDs (en-GB / en-US)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-GB.txt",
+      "access_date": "2026-12-01",
+      "version": "2021-09-21",
+      "scope": "Canonical Google IDs under 5709 (Party & Celebration): 2559, 94, 5838, 5091, 8213, 6712, 2816, 95, 96, 2587, 6311, 2531, 4730, 505763, 2781, 1371, 5452, 5453, 5472, 5868",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-004",
+      "title": "Party & Celebration Google Product Category ID 5709 Reference",
+      "publisher": "WISEPIM",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/5709-party-celebration",
+      "access_date": "2026-12-01",
+      "version": "2026",
+      "scope": "Full 57-node breakdown of Google 5709 including excluded items (2899 Fresh Cut Flowers, 53 Gift Cards, 4914 Fireworks)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-005",
+      "title": "Google Merchant Center — Google Product Category Policy (Bundles & Gift Cards)",
+      "publisher": "Google",
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Bundle categorization rules and separation of Gift Cards (ID 53) and Alcoholic Beverages (ID 499676)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-006",
+      "title": "GS1 GPC Code List — Segment 62000000 / Family 62050000 (Greeting Cards/Gift Wrap/Occasion Supplies)",
+      "publisher": "GS1",
+      "url": "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+      "access_date": "2026-12-01",
+      "version": "GPC Standard",
+      "scope": "GS1 GPC Classes 62050100 (Gift Wrap/Accessories), 62050200 (Variety Packs), 62050300 (Greeting Cards/Invitations), and Bricks 10001201, 10001203, 10001204, 10001205, 10001209, plus excluded 10005813 Electronic Gift Cards",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-007",
+      "title": "Jiji Ethiopia — Wedding Souvenirs & Gift Packages (Addis Ababa)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/addis-ababa/159-wedding-souvenirs",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Observed Addis Ababa listings for decorative gift baskets, gift packages, and market boundary risks (live flowers, cake pops, and service-listed packages)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-008",
+      "title": "Jiji Ethiopia — Signature Craft Addis Ketema (Custom Gifts, Wooden Gift Boxes & Trophies)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/shop/signature-craft-dm",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Observed physical keepsake & award listings in Addis Ababa: Wooden Gift/Ring Boxes, Trophies, Graduation Photo Frames, Father's Day wooden gifts, Prayer Signs",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-009",
+      "title": "Where to Buy Ethiopian Souvenirs in Addis Ababa (Shiro Meda & Merkato)",
+      "publisher": "Addis Ababa Tour",
+      "url": "https://www.addisababatour.com/post/where-to-buy-ethiopian-souvenirs-in-addis-ababa-markets-crafts-and-shopping-tips",
+      "access_date": "2026-12-01",
+      "version": "2026",
+      "scope": "Local Ethiopian cultural souvenir landscape and boundary between handicrafts, traditional textiles (CAT-05/11), and coffee/spices (EX-01)",
+      "confidence": "MEDIUM",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-010",
+      "title": "Ethiop Gift Shop & Addis Ababa Craft/Souvenir Directory",
+      "publisher": "LetsGoToEthiopia",
+      "url": "https://letsgotoethiopia.com/ServiceDetail?id=6b00ee0857358f6ab8c1d7da",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Local Addis Ababa gift & handicraft shops: Ethiop Gift Shop, Sebli Craft Gift Shop, Orna's Handcraft Ethiopia, Dara Craft (ዳራ ዕደ ጥበብ), Entoto Beth Artisan, Ensira Pottery Center",
+      "confidence": "MEDIUM",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-011",
+      "title": "Roots Ethiopia — Ethiopian Handmade Goods & Gifts",
+      "publisher": "Roots Ethiopia",
+      "url": "https://www.rootsethiopia.org/ways-to-give/store/store.html",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Handwoven Ethiopian baskets, cultural home gifts, and artisan craft conventions",
+      "confidence": "MEDIUM",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-012",
+      "title": "Balloon Product Safety (EN 71-1/2/3/12, Choking Hazard & Foil Balloon Rules)",
+      "publisher": "BAPIA Ireland",
+      "url": "https://www.bapia.ie/news/blog-post-balloon-product-safety-l4yzs",
+      "access_date": "2026-12-01",
+      "version": "2025",
+      "scope": "EN 71 balloon safety testing, choking warnings for children under 8, foil conductivity warnings",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-013",
+      "title": "Helium Cylinder & Latex Balloon Safety Guidelines",
+      "publisher": "Bonza Balloons / Balloons.co.za",
+      "url": "https://bonzaballoons.co.uk/guides/balloon-safety",
+      "access_date": "2026-12-01",
+      "version": "2026",
+      "scope": "Safety rationale for excluding pressurized helium gas cylinders (EX-13) and enforcing uninflated latex choking warnings",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT20-014",
+      "title": "Mutaz Approved Baseline — Product Classification (DOC-0007 / ADR-0002) & Search/Filter/Sort (DOC-0008 / ADR-0003)",
+      "publisher": "Mutaz Marketplace Project",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md",
+      "access_date": "2026-12-01",
+      "version": "0.5.1 / 0.6.0",
+      "scope": "Authoritative baseline: CAT-20 scope, 13 excluded groups (EX-01, EX-04, EX-08, EX-11, EX-12, EX-13), 2-level + optional L3 (no L4), approved specialized filters ONLY (المناسبة، المستفيد، النوع)",
+      "confidence": "HIGH",
+      "status": "APPROVED_BASELINE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-20",
+      "parent_id": null,
+      "level": 1,
+      "node_type": "Department",
+      "labels": {
+        "ar": "الهدايا والمناسبات",
+        "en": "Gifts & Occasions",
+        "am": "ስጦታዎች እና በዓላት"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Dedicated physical gift packaging, greeting cards, invitations, non-hazardous party and celebration supplies, awards/keepsakes, Ethiopian cultural souvenirs, and compliant physical gift hampers.",
+      "inclusions": [
+        "Gift boxes, gift bags, wrapping paper, tissue paper, ribbons, bows, and gift tags",
+        "Physical greeting cards, invitations, and envelopes for weddings, birthdays, graduations, Eid, and Ethiopian holidays (Enkutatash, Genna, Fasika, Timkat, Meskel)",
+        "Non-pressurized party balloons, banners, garlands, cake toppers, disposable party tableware, and wedding/event table decor",
+        "Physical keepsakes, plaques, trophies, Ethiopian cultural handicraft souvenirs, and component-verified non-excluded gift sets"
+      ],
+      "exclusions": [
+        "Chocolates, sweets, cakes, coffee beans, spices, honey, wine, or any food/beverage inside or outside gift baskets (EX-01)",
+        "Perfumes, fragrances, cosmetics, and skincare gift sets (EX-04)",
+        "Fresh cut flowers, floral bouquets, live plants, and seeds (EX-08)",
+        "Digital gift cards, e-vouchers, and downloadable printable invitations (EX-11)",
+        "Event planning, hall decoration hire, catering, and custom printing/engraving labor services (EX-12)",
+        "Pressurized helium cylinders/tanks, fireworks, sparklers, firecrackers, and pyrotechnics (EX-13)",
+        "Standalone products whose primary department is CAT-01..CAT-19 (must stay in their primary department and appear in Gifts via Tags/Collections)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_id": "5709",
+          "path": "Arts & Entertainment > Party & Celebration",
+          "match_type": "broader",
+          "rationale": "Google 5709 includes Fresh Cut Flowers (2899), Gift Cards (53), and Fireworks (4914), all strictly excluded in Mutaz."
+        },
+        {
+          "system": "Shopify Standard Product Taxonomy",
+          "external_id": "ae-3",
+          "path": "Arts & Entertainment > Party & Celebration",
+          "match_type": "broader",
+          "rationale": "Shopify ae-3 maps to Google 5709 and includes excluded digital gift cards, fresh flowers, and special effects/pyrotechnics."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_id": "62050000",
+          "path": "62000000 > 62050000 Greeting Cards/Gift Wrap/Occasion Supplies",
+          "match_type": "narrower",
+          "rationale": "Covers gift wrap, greeting cards, and occasion supplies; excludes Electronic Gift Cards (10005813) and does not cover trophies/souvenirs."
+        }
+      ],
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT20-001", "SRC-CAT20-003", "SRC-CAT20-006", "SRC-CAT20-014"]
+    },
+    {
+      "category_id": "CAT-20-C0001",
+      "parent_id": "CAT-20",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "تغليف الهدايا والتعبئة",
+        "en": "Gift Wrapping & Packaging",
+        "am": "የስጦታ መጠቅለያ እና ማሸጊያ"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Empty physical gift containers and wrapping accessories including rigid gift boxes, decorative baskets, gift bags, wrapping paper, tissue, ribbons, bows, and gift tags.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006", "SRC-CAT20-007"]
+    },
+    {
+      "category_id": "CAT-20-C0002",
+      "parent_id": "CAT-20",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "بطاقات التهنئة والدعوات",
+        "en": "Greeting Cards & Invitations",
+        "am": "የመልካም ምኞት ካርዶች እና የጥሪ ወረቀቶች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Printed physical greeting cards, holiday cards, wedding and event invitation sets, and matching envelopes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006"]
+    },
+    {
+      "category_id": "CAT-20-C0003",
+      "parent_id": "CAT-20",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "مستلزمات الحفلات والاحتفالات",
+        "en": "Party & Celebration Supplies",
+        "am": "የድግስ እና የበዓል ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Physical, non-hazardous celebration decorations, non-pressurized balloons, cake toppers, disposable party tableware, and wedding/event table decor.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-004", "SRC-CAT20-012"]
+    },
+    {
+      "category_id": "CAT-20-S0001",
+      "parent_id": "CAT-20-C0003",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Separates hanging/air-filled party decorations (balloons, banners, garlands) from dining-table party disposables and wedding table decor.",
+      "labels": {
+        "ar": "البالونات وزينة الحفلات",
+        "en": "Balloons, Banners & Party Decor",
+        "am": "ፊኛዎች እና የድግስ ማስጌጫዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-012"]
+    },
+    {
+      "category_id": "CAT-20-S0002",
+      "parent_id": "CAT-20-C0003",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Groups occasion-specific disposable tableware, cake toppers, and wedding table accents with distinct food-contact/pack-count specs.",
+      "labels": {
+        "ar": "أدوات مائدة الحفلات وزينة الكيك والأعراس",
+        "en": "Party Tableware, Cake Toppers & Wedding Decor",
+        "am": "የድግስ ጠረጴዛ ዕቃዎች እና የሰርግ ማስጌጫዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-004"]
+    },
+    {
+      "category_id": "CAT-20-C0004",
+      "parent_id": "CAT-20",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أطقم الهدايا والتذكارات والدروع",
+        "en": "Gift Sets, Souvenirs & Awards",
+        "am": "የስጦታ ስብስቦች፣ ቅርሶች እና ሽልማቶች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Component-compliant curated physical gift hampers, Ethiopian cultural handicrafts/souvenirs, celebratory keepsakes, plaques, and trophies.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004", "SRC-CAT20-008", "SRC-CAT20-009", "SRC-CAT20-010"]
+    },
+    {
+      "category_id": "CAT-20-S0003",
+      "parent_id": "CAT-20-C0004",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Isolates multi-component gift hampers/sets requiring mandatory component-level anti-bypass moderation.",
+      "labels": {
+        "ar": "أطقم وصناديق الهدايا الجاهزة",
+        "en": "Curated Physical Gift Sets & Hampers",
+        "am": "የተዘጋጁ የስጦታ ስብስቦች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-005", "SRC-CAT20-007", "SRC-CAT20-014"]
+    },
+    {
+      "category_id": "CAT-20-S0004",
+      "parent_id": "CAT-20-C0004",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Groups cultural souvenirs, commemorative plaques, trophies, and wedding favors distinct from multi-item gift hampers.",
+      "labels": {
+        "ar": "التذكارات الثقافية والدروع والكؤوس",
+        "en": "Cultural Souvenirs, Keepsakes & Trophies",
+        "am": "ባህላዊ ቅርሶች፣ የመታሰቢያ ዕቃዎች እና ዋንጫዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004", "SRC-CAT20-008", "SRC-CAT20-009", "SRC-CAT20-010"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-20-000001",
+      "primary_category_id": "CAT-20-C0001",
+      "labels": { "ar": "صندوق وسلة هدايا فارغة", "en": "Gift Box & Decorative Hamper Basket", "am": "የስጦታ ሳጥን እና ቅርጫት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Empty rigid cardboard, wooden, metal tin, or woven decorative baskets designed specifically for presenting gifts.",
+      "examples": ["Magnetic-Closure Rigid Gift Box", "Wooden Ring & Keepsake Gift Box", "Woven Decorative Hamper Basket (Empty)"],
+      "counter_examples": ["Corrugated industrial shipping carton (CAT-18)", "Filled chocolate/flower basket (EX-01/EX-08)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5091", "path": "Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Boxes & Tins", "match_type": "exact" },
+        { "system": "GS1 GPC", "external_id": "10001201", "path": "62050100 > 10001201 Gift Wrap", "match_type": "broader" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-007"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006", "SRC-CAT20-007", "SRC-CAT20-008"]
+    },
+    {
+      "product_type_id": "PT-20-000002",
+      "primary_category_id": "CAT-20-C0001",
+      "labels": { "ar": "حقيبة هدايا", "en": "Gift Bag", "am": "የስጦታ ቦርሳ (ከረጢት)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Decorative paper, kraft, organza, or laminated gift bags with handles or drawstrings.",
+      "examples": ["Gold-Foil Medium Paper Gift Bag (Pack of 10)", "Organza Wedding Favor Pouch"],
+      "counter_examples": ["Reusable leather tote handbag (CAT-07)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5838", "path": "Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Bags", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-007"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-004"]
+    },
+    {
+      "product_type_id": "PT-20-000003",
+      "primary_category_id": "CAT-20-C0001",
+      "labels": { "ar": "ورق تغليف هدايا وورق مناديل زينة", "en": "Wrapping Paper & Gift Tissue", "am": "የስጦታ መጠቅለያ ወረቀት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Rolls or folded sheets of printed/foil gift wrapping paper and colored tissue paper for gift presentation.",
+      "examples": ["70×200 cm Foil Birthday Wrapping Paper Roll", "Shredded Crinkle Gift Box Filler Paper"],
+      "counter_examples": ["A4 office printer paper (CAT-18)", "Wall wallpaper roll (CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2816", "path": "Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Wrapping Paper", "match_type": "exact" },
+        { "system": "GS1 GPC", "external_id": "10001201", "path": "62050100 > 10001201 Gift Wrap", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-007"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006"]
+    },
+    {
+      "product_type_id": "PT-20-000004",
+      "primary_category_id": "CAT-20-C0001",
+      "labels": { "ar": "شرائط وفيونكات وبطاقات تعليق للهدايا", "en": "Gift Ribbons, Bows & Gift Tags", "am": "የስጦታ ሪባን፣ ቦው እና መለያ ታግ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Satin/grosgrain gift ribbons, pull-bows, decorative twine, and hang-tags/labels for gift wrapping.",
+      "examples": ["25mm Satin Gift Ribbon Roll (22m)", "Self-Adhesive Metallic Pull Bows (Pack of 12)", "Kraft 'Happy Eid / መልካም በዓል' Gift Tags"],
+      "counter_examples": ["Sewing haberdashery elastic/zippers (CAT-12/CAT-05)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "8213", "path": "Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Tags & Labels", "match_type": "related" },
+        { "system": "GS1 GPC", "external_id": "10001203", "path": "62050100 > 10001203 Gift Wrap Accessories", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-007"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006"]
+    },
+    {
+      "product_type_id": "PT-20-000005",
+      "primary_category_id": "CAT-20-C0002",
+      "labels": { "ar": "بطاقة تهنئة مطبوعة", "en": "Physical Greeting Card", "am": "የመልካም ምኞት ካርድ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Folded or flat printed paper greeting cards (including 3D pop-up cards) for birthdays, graduations, Eid, and Ethiopian holidays (Enkutatash, Genna, Fasika, Timkat, Meskel).",
+      "examples": ["Enkutatash (እንቁጣጣሽ) Floral Greeting Card with Envelope", "Eid Mubarak Foil-Stamped Greeting Card", "3D Pop-Up Graduation Greeting Card"],
+      "counter_examples": ["Digital e-card or downloadable PDF card (EX-11)", "Prepaid store/digital gift voucher card (EX-11/EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "95", "path": "Arts & Entertainment > Party & Celebration > Gift Giving > Greeting & Note Cards", "match_type": "exact" },
+        { "system": "GS1 GPC", "external_id": "10001209", "path": "62050300 > 10001209 Greeting Cards/Invitations", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-006", "ATTR-20-007", "ATTR-20-010", "ATTR-20-011"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-006"]
+    },
+    {
+      "product_type_id": "PT-20-000006",
+      "primary_category_id": "CAT-20-C0002",
+      "labels": { "ar": "بطاقة دعوة مناسبات وأعراس", "en": "Event & Wedding Invitation Card", "am": "የሰርግ እና የድግስ ጥሪ ካርድ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Physical blank or pre-printed invitation cards, laser-cut wedding invitation sleeves, and matching RSVP envelopes.",
+      "examples": ["Laser-Cut Gold Wedding Invitation Set (Pack of 50)", "Graduation Party Invitation Cards with Envelopes"],
+      "counter_examples": ["Bespoke graphic design & printing service fee (EX-12)", "Digital WhatsApp video invitation (EX-11)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "1371", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Invitations", "match_type": "exact" },
+        { "system": "GS1 GPC", "external_id": "10001209", "path": "62050300 > 10001209 Greeting Cards/Invitations", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-006", "ATTR-20-007", "ATTR-20-010", "ATTR-20-011"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004", "SRC-CAT20-006"]
+    },
+    {
+      "product_type_id": "PT-20-000007",
+      "primary_category_id": "CAT-20-S0001",
+      "labels": { "ar": "بالونات حفلات غير مضغوطة", "en": "Non-Pressurized Party Balloons & Kits", "am": "የድግስ ፊኛዎች" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Uninflated latex or foil (Mylar) decorative balloons and balloon arch kits sold strictly without pressurized gas cylinders.",
+      "examples": ["100-Piece Pastel Latex Balloon Arch Garland Kit", "Gold Foil Number '18' Balloon (Air-Fill)"],
+      "counter_examples": ["Pressurized helium tank or disposable helium cylinder (EX-13)", "Water-balloon toy launcher gun (CAT-16)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2587", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Balloons", "match_type": "exact" },
+        { "system": "Google Product Taxonomy", "external_id": "6311", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Balloon Kits", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-007", "ATTR-20-013", "ATTR-20-014", "ATTR-20-021"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-012", "SRC-CAT20-013"]
+    },
+    {
+      "product_type_id": "PT-20-000008",
+      "primary_category_id": "CAT-20-S0001",
+      "labels": { "ar": "لافتات وأكاليل وزينة حفلات", "en": "Party Banners, Garlands & Backdrops", "am": "የድግስ ባነሮች እና ማስጌጫዎች" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Hanging celebration banners, bunting garlands, foil fringe curtains, paper pom-poms, and non-pyrotechnic paper confetti.",
+      "examples": ["'Happy Birthday' Glitter Paper Banner", "Eid Mubarak Crescent & Star Garland", "Metallic Foil Fringe Photo Backdrop Curtain"],
+      "counter_examples": ["Pressurized CO2 confetti cannon or fireworks/sparklers (EX-13)", "Commercial outdoor vinyl billboard printing service (EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2531", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Banners", "match_type": "exact" },
+        { "system": "Google Product Taxonomy", "external_id": "502981", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Party Streamers & Curtains", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-007", "ATTR-20-010"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-004"]
+    },
+    {
+      "product_type_id": "PT-20-000009",
+      "primary_category_id": "CAT-20-S0002",
+      "labels": { "ar": "زينة كيك وشموع أعياد ميلاد", "en": "Cake Toppers & Birthday Candles", "am": "የኬክ ማስጌጫ እና የልደት ሻማዎች" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Non-edible acrylic/wooden/paper cake toppers, cupcake wrappers, and standard wax birthday number/spiral candles.",
+      "examples": ["Gold Acrylic 'Happy Birthday' Cake Topper", "Number Wax Birthday Candles (Non-Sparkler)"],
+      "counter_examples": ["Edible fondant/sugar cake toppers or cake pops (EX-01)", "Pyrotechnic fountain sparkler candles (EX-13)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "4730", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Birthday Candles", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-007", "ATTR-20-015"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-004"]
+    },
+    {
+      "product_type_id": "PT-20-000010",
+      "primary_category_id": "CAT-20-S0002",
+      "labels": { "ar": "أدوات مائدة حفلات للاستخدام الواحد", "en": "Disposable Party Tableware", "am": "ለአንድ ጊዜ የሚውሉ የድግስ ሳህኖች እና ኩባያዎች" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Themed disposable paper/plastic party plates, cups, napkins, straws, and disposable plastic party table covers.",
+      "examples": ["Gold-Dot Disposable Paper Party Plates & Cups Set (24 Guests)", "Kids Birthday Themed Disposable Tableware Kit"],
+      "counter_examples": ["Reusable ceramic/porcelain dinnerware sets (CAT-12)", "Reusable woven fabric tablecloths (CAT-11)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "502972", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Party Supply Kits", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-007", "ATTR-20-015", "ATTR-20-016"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004"]
+    },
+    {
+      "product_type_id": "PT-20-000011",
+      "primary_category_id": "CAT-20-S0002",
+      "labels": { "ar": "زينة طاولات ومستلزمات الأعراس", "en": "Wedding & Event Table Decor", "am": "የሰርግ እና የድግስ ጠረጴዛ ማስጌጫ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Physical event-only table decor sold as retail items: chair sashes, place card holders, ring pillows, artificial silk wedding boutonnieres, and wedding guestbooks.",
+      "examples": ["Satin Wedding Chair Sashes (Pack of 20)", "Acrylic Table Number & Place Card Holders", "Artificial Silk Bridal Corsage & Boutonniere Set"],
+      "counter_examples": ["Fresh cut floral centerpieces (EX-08)", "Wedding hall decoration rental/setup service (EX-12)", "Everyday living room ceramic vase (CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "505763", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Chair Sashes", "match_type": "related" },
+        { "system": "Google Product Taxonomy", "external_id": "5472", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Place Card Holders", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-007"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004", "SRC-CAT20-007"]
+    },
+    {
+      "product_type_id": "PT-20-000012",
+      "primary_category_id": "CAT-20-S0003",
+      "labels": { "ar": "طقم هدايا مادي منسق (هامبر)", "en": "Curated Physical Gift Set & Hamper", "am": "የተዘጋጀ የስጦታ ቅርጫት / ስብስብ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Pre-assembled gift boxes or hampers combining multiple compliant non-excluded physical items (e.g., mug + notebook + pen + greeting card in a gift box) verified at component level.",
+      "examples": ["Corporate Executive Gift Box (Insulated Mug + Hardcover Notebook + Metal Pen)", "Graduation Gift Box (Photo Frame + Keepsake Plaque + Greeting Card)"],
+      "counter_examples": ["Chocolate & wine hamper (EX-01)", "Perfume & lotion gift box (EX-04)", "Fresh flower & cake gift package (EX-08/EX-01)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2559", "path": "Arts & Entertainment > Party & Celebration > Gift Giving", "match_type": "broader" },
+        { "system": "GS1 GPC", "external_id": "10001205", "path": "62050200 > 10001205 Greeting Cards/Gift Wrap/Occasion Supplies Variety Packs", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-006", "ATTR-20-007", "ATTR-20-017", "ATTR-20-018", "ATTR-20-022"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-005", "SRC-CAT20-007", "SRC-CAT20-014"]
+    },
+    {
+      "product_type_id": "PT-20-000013",
+      "primary_category_id": "CAT-20-S0004",
+      "labels": { "ar": "تذكار وحرفة يدوية إثيوبية", "en": "Ethiopian Cultural Handicraft & Souvenir", "am": "የኢትዮጵያ ባህላዊ ቅርስ እና የእጅ ሥራ ስጦታ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Physical decorative cultural souvenirs and traditional Ethiopian artisanal keepsakes (e.g., decorative miniature mesob, hand-carved wooden crosses, souvenir pottery/clay figurines, commemorative wall art).",
+      "examples": ["Hand-Carved Ethiopian Lalibela Wooden Cross Keepsake", "Decorative Miniature Woven Mesob Souvenir", "Addis Ababa Commemorative Magnet & Keychain Souvenir Set"],
+      "counter_examples": ["Roasted Ethiopian coffee beans or berbere spice pack (EX-01)", "Wearable Habesha Kemis dress (CAT-05)", "Functional full-size cooking jebena/kitchenware (CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2559", "path": "Arts & Entertainment > Party & Celebration > Gift Giving", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-019", "ATTR-20-020"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-009", "SRC-CAT20-010", "SRC-CAT20-011"]
+    },
+    {
+      "product_type_id": "PT-20-000014",
+      "primary_category_id": "CAT-20-S0004",
+      "labels": { "ar": "درع تكريم وكأس وميدالية", "en": "Trophy, Plaque & Award Medal", "am": "ዋንጫ፣ የክብር ሽልማት እና ሜዳሊያ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Commemorative trophies, crystal/wooden appreciation plaques, and celebration award medals for graduations, corporate recognition, and personal milestones.",
+      "examples": ["Wooden Appreciation Plaque ('Best Father / Best Husband')", "Crystal Corporate Recognition Award", "Gold-Tone Graduation & Achievement Trophy"],
+      "counter_examples": ["Standalone engraving labor service without physical item (EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5868", "path": "Arts & Entertainment > Party & Celebration > Trophies & Awards", "match_type": "exact" },
+        { "system": "Shopify Standard Product Taxonomy", "external_id": "ae-3", "path": "Arts & Entertainment > Party & Celebration > Trophies & Awards", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-006", "ATTR-20-012"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-001", "SRC-CAT20-004", "SRC-CAT20-008"]
+    },
+    {
+      "product_type_id": "PT-20-000015",
+      "primary_category_id": "CAT-20-S0004",
+      "labels": { "ar": "توزيعات مناسبات وهدايا تذكارية للضيوف", "en": "Party & Wedding Favors", "am": "የሰርግ እና የድግስ የእንግዳ ስጦታዎች" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Bulk non-edible small keepsake favors distributed to guests at weddings, baby showers, graduations, and holiday gatherings.",
+      "examples": ["Mini Decorative Keychain Wedding Favors (Pack of 50)", "Empty Laser-Cut Wedding Favor Boxes (Pack of 50)", "Commemorative Graduation Keepsake Frames (Pack of 12)"],
+      "counter_examples": ["Jordan almond candy favors or chocolate favors (EX-01)", "Mini perfume vial favors (EX-04)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5453", "path": "Arts & Entertainment > Party & Celebration > Party Supplies > Party Favors > Wedding Favors", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-20-001", "ATTR-20-002", "ATTR-20-003", "ATTR-20-004", "ATTR-20-005", "ATTR-20-007", "ATTR-20-018"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004", "SRC-CAT20-007", "SRC-CAT20-008"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-20-001",
+      "canonical_key": "occasion",
+      "group": "occasion_and_gifting",
+      "labels": { "ar": "المناسبة", "en": "Occasion", "am": "በዓል / አጋጣሚ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT20-OCCASION",
+      "example_values": ["Wedding (ሰርግ)", "Birthday (ልደት)", "Graduation (ምረቃ)", "Enkutatash (እንቁጣጣሽ)", "Genna / Ethiopian Christmas (ገና)", "Fasika / Easter (ፋሲካ)", "Timkat (ጥምቀት)", "Meskel (መስቀል)", "Eid al-Fitr / Eid al-Adha (ዒድ)", "Baby Shower", "Mother's / Father's Day", "Corporate Appreciation", "All Occasions"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT20-008", "SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-002",
+      "canonical_key": "recipient",
+      "group": "occasion_and_gifting",
+      "labels": { "ar": "المستفيد", "en": "Recipient", "am": "ተቀባይ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT20-RECIPIENT",
+      "example_values": ["For Her", "For Him", "Couples / Bride & Groom", "Kids", "Parents (Mother / Father)", "Graduates", "Corporate / Colleagues", "Guests / All Recipients"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT20-008", "SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-003",
+      "canonical_key": "gift_occasion_type",
+      "group": "classification",
+      "labels": { "ar": "النوع", "en": "Type", "am": "ዓይነት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT20-TYPE",
+      "example_values": ["Gift Box", "Gift Bag", "Wrapping Paper", "Ribbon / Bow", "Greeting Card", "Invitation Card", "Balloons", "Banner / Garland", "Cake Topper", "Disposable Tableware", "Wedding Table Decor", "Curated Gift Set", "Cultural Souvenir", "Trophy / Plaque", "Party Favors"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT20-003", "SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-004",
+      "canonical_key": "color_and_theme",
+      "group": "appearance",
+      "labels": { "ar": "اللون والنمط", "en": "Color & Design Theme", "am": "ቀለም እና ንድፍ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Gold & White", "Ethiopian Flag Tricolor", "Pastel Pink", "Royal Blue", "Kraft Brown", "Floral", "Geometric"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-001"]
+    },
+    {
+      "attribute_id": "ATTR-20-005",
+      "canonical_key": "primary_material",
+      "group": "materials",
+      "labels": { "ar": "الخامة الأساسية", "en": "Primary Material", "am": "ዋና ቁሳቁስ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Cardstock / Rigid Paperboard", "Kraft Paper", "Natural Wood", "Acrylic", "Crystal / Glass", "Natural Rubber Latex", "Mylar Foil", "Satin Fabric", "Woven Grass / Reed (Sefed/Mesob)", "Metal / Brass"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-008", "SRC-CAT20-011", "SRC-CAT20-012"]
+    },
+    {
+      "attribute_id": "ATTR-20-006",
+      "canonical_key": "dimensions_lwh_cm",
+      "group": "dimensions",
+      "labels": { "ar": "الأبعاد (طول × عرض × ارتفاع سم)", "en": "Dimensions (L×W×H cm)", "am": "መጠን (ርዝመት×ስፋት×ቁመት ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000001, PT-20-000002, PT-20-000003, PT-20-000005, PT-20-000006, PT-20-000008, PT-20-000011, PT-20-000012, PT-20-000013, PT-20-000014]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["25×20×10 cm (Medium Gift Box)", "15×10.5 cm (A6 Greeting Card)", "70×200 cm (Wrap Roll)"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    },
+    {
+      "attribute_id": "ATTR-20-007",
+      "canonical_key": "pack_quantity",
+      "group": "packaging",
+      "labels": { "ar": "عدد القطع في العبوة", "en": "Pack Quantity / Piece Count", "am": "በጥቅል ውስጥ ያለው ብዛት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "integer",
+      "unit_id": "UNIT-PIECE",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [1, 5, 10, 25, 50, 100],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    },
+    {
+      "attribute_id": "ATTR-20-008",
+      "canonical_key": "size_tier",
+      "group": "dimensions",
+      "labels": { "ar": "فئة المقاس", "en": "Size Tier", "am": "የመጠን ደረጃ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Mini / Ring Size", "Small", "Medium", "Large", "Extra Large"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-008"]
+    },
+    {
+      "attribute_id": "ATTR-20-009",
+      "canonical_key": "paper_weight_gsm",
+      "group": "materials",
+      "labels": { "ar": "سماكة الورق (جم/م²)", "en": "Paper Weight (gsm)", "am": "የወረቀት ክብደት (gsm)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-GSM",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [80, 120, 250, 300, 350],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    },
+    {
+      "attribute_id": "ATTR-20-010",
+      "canonical_key": "printed_language",
+      "group": "localization",
+      "labels": { "ar": "لغة النص المطبوع", "en": "Printed Message Language", "am": "የታተመው ጽሑፍ ቋንቋ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000005, PT-20-000006, PT-20-000008, PT-20-000009, PT-20-000014]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Amharic (አማርኛ)", "Arabic (العربية)", "English", "Afaan Oromo", "Tigrinya", "Blank / No Text"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-008", "SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-011",
+      "canonical_key": "envelope_included",
+      "group": "packaging",
+      "labels": { "ar": "يتضمن مظروفًا", "en": "Envelope Included", "am": "ፖስታ ያካትታል" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000005, PT-20-000006]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    },
+    {
+      "attribute_id": "ATTR-20-012",
+      "canonical_key": "pre_inscribed_message",
+      "group": "appearance",
+      "labels": { "ar": "العبارة الجاهزة المطبوعة", "en": "Pre-Inscribed / Pre-Printed Text", "am": "የተጻፈው መልዕክት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "localized_text",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Happy Birthday", "Melkam Addis Amet (መልካም አዲስ ዓመት)", "Eid Mubarak (عيد مبارك)", "Congratulations Graduate", "Blank (Ready for DIY)"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-008"]
+    },
+    {
+      "attribute_id": "ATTR-20-013",
+      "canonical_key": "balloon_inflated_size_inch",
+      "group": "dimensions",
+      "labels": { "ar": "مقاس البالون بعد النفخ (بوصة)", "en": "Inflated Balloon Size (inch)", "am": "የፊኛ መጠን ሲነፋ (ኢንች)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-INCH",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-20-000007",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [5, 10, 12, 18, 32],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-012"]
+    },
+    {
+      "attribute_id": "ATTR-20-014",
+      "canonical_key": "balloon_inflation_method",
+      "group": "safety",
+      "labels": { "ar": "طريقة النفخ المسموحة", "en": "Inflation Method (Non-Pressurized Only)", "am": "የመንፋት ዘዴ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-20-000007",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Air Pump / Hand Pump Only", "Air or Buyer-Sourced Helium (No Gas Cylinder Included)"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-012", "SRC-CAT20-013"]
+    },
+    {
+      "attribute_id": "ATTR-20-015",
+      "canonical_key": "food_contact_safe",
+      "group": "safety",
+      "labels": { "ar": "آمن لملامسة الطعام", "en": "Food-Contact Safe", "am": "ለምግብ ንክኪ ደህንነቱ የተጠበቀ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000009, PT-20-000010]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-016",
+      "canonical_key": "guest_serving_count",
+      "group": "capacity",
+      "labels": { "ar": "عدد الضيوف المخدومين", "en": "Guest Serving Count", "am": "የእንግዶች ብዛት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "integer",
+      "unit_id": "UNIT-PERSON",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-20-000010",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [8, 12, 16, 24, 50],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004"]
+    },
+    {
+      "attribute_id": "ATTR-20-017",
+      "canonical_key": "included_components_manifest",
+      "group": "compliance_and_bundle",
+      "labels": { "ar": "قائمة المكونات المادية داخل الطقم", "en": "Included Physical Components Manifest", "am": "በስብስቡ ውስጥ የተካተቱ ዕቃዎች ዝርዝር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Mandatory structured itemization of EVERY component in a gift set/hamper, mapping each component to an allowed department (CAT-01..CAT-20) to block EX-01/EX-04/EX-08/EX-11/EX-12/EX-13 bypasses.",
+      "data_type": "structured_object",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-20-000012",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["[{\"item\": \"Rigid Gift Box\", \"dept\": \"CAT-20\"}, {\"item\": \"Ceramic Mug\", \"dept\": \"CAT-12\"}, {\"item\": \"Hardcover Notebook\", \"dept\": \"CAT-18\"}]"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-005", "SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-018",
+      "canonical_key": "exclusion_compliance_verified",
+      "group": "compliance_and_bundle",
+      "labels": { "ar": "تأكيد خلو الطقم من المواد المستبعدة", "en": "No-Excluded-Items Compliance Verified", "am": "ከተከለከሉ ዕቃዎች ነፃ መሆኑ የተረጋገጠ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Moderation boolean attesting zero food/beverages (EX-01), perfumes/cosmetics (EX-04), live flowers (EX-08), digital vouchers (EX-11), services (EX-12), or pressurized/pyrotechnic hazards (EX-13).",
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000012, PT-20-000015]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [true],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-014"]
+    },
+    {
+      "attribute_id": "ATTR-20-019",
+      "canonical_key": "cultural_origin_region",
+      "group": "heritage",
+      "labels": { "ar": "المنطقة الثقافية / التراثية", "en": "Ethiopian Cultural Origin / Craft Tradition", "am": "ባህላዊ የመነሻ ክልል / ቅርስ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-20-000013",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Lalibela Style", "Axumite Motif", "Harar Basketry", "Gondar Style", "Shiro Meda / Addis Ababa Craft"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-009", "SRC-CAT20-011"]
+    },
+    {
+      "attribute_id": "ATTR-20-020",
+      "canonical_key": "handmade_craft_indicator",
+      "group": "heritage",
+      "labels": { "ar": "صناعة يدوية", "en": "Handmade / Artisan Crafted", "am": "በእጅ የተሰራ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-009", "SRC-CAT20-011"]
+    },
+    {
+      "attribute_id": "ATTR-20-021",
+      "canonical_key": "choking_and_age_warning",
+      "group": "safety",
+      "labels": { "ar": "تحذير الاختناق والفئة العمرية", "en": "Choking Hazard & Minimum Age Warning", "am": "የመታነቅ ማስጠንቀቂያ እና የዕድሜ ገደብ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-20-000007, PT-20-000009, PT-20-000015]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["CHOKING HAZARD: Children under 8 years can choke or suffocate on uninflated or broken balloons. Adult supervision required."],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-012", "SRC-CAT20-013"]
+    },
+    {
+      "attribute_id": "ATTR-20-022",
+      "canonical_key": "gift_ready_presentation",
+      "group": "packaging",
+      "labels": { "ar": "تغليف جاهز للإهداء", "en": "Gift-Ready Boxed Presentation", "am": "ለስጦታ ዝግጁ የሆነ ማሸጊያ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    },
+    {
+      "attribute_id": "ATTR-20-023",
+      "canonical_key": "reusable_or_disposable",
+      "group": "durability",
+      "labels": { "ar": "قابل لإعادة الاستخدام أم للاستخدام الواحد", "en": "Reusable vs Disposable", "am": "በድጋሚ ጥቅም ላይ የሚውል / ለአንድ ጊዜ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Disposable", "Reusable", "Keepsake / Permanent"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-004"]
+    },
+    {
+      "attribute_id": "ATTR-20-024",
+      "canonical_key": "item_net_weight_g",
+      "group": "logistics",
+      "labels": { "ar": "الوزن الصافي (جم)", "en": "Item Net Weight (g)", "am": "የዕቃው ክብደት (ግራም)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-G",
+      "allowed_unit_dimension": "mass",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [50, 180, 450, 1200],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-006"]
+    }
+  ],
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "ATTR-20-004 (Color & Design Theme)",
+        "applies_to": "All CAT-20 product types",
+        "rule": "Use for colorways or holiday print motifs of the exact same physical box, bag, balloon pack, or banner."
+      },
+      {
+        "axis": "ATTR-20-006 / ATTR-20-008 (Dimensions / Size Tier)",
+        "applies_to": ["PT-20-000001", "PT-20-000002", "PT-20-000003", "PT-20-000007", "PT-20-000014"],
+        "rule": "Use for Small/Medium/Large gift boxes or 10-inch vs 18-inch balloons of the same model."
+      },
+      {
+        "axis": "ATTR-20-007 (Pack Quantity) / ATTR-20-016 (Guest Serving Count)",
+        "applies_to": ["PT-20-000002", "PT-20-000004", "PT-20-000006", "PT-20-000007", "PT-20-000010", "PT-20-000015"],
+        "rule": "Permitted for distinct retail pack counts (e.g., Pack of 10 vs Pack of 50)."
+      },
+      {
+        "axis": "ATTR-20-010 (Printed Message Language) & ATTR-20-012 (Pre-Inscribed Text)",
+        "applies_to": ["PT-20-000005", "PT-20-000006", "PT-20-000008", "PT-20-000009", "PT-20-000014"],
+        "rule": "Permitted when physical card/banner/plaque is identical except for Amharic, Arabic, or English printed greeting."
+      }
+    ],
+    "split_to_new_master_product_triggers": [
+      "Different component manifest in a Curated Gift Set (PT-20-000012) MUST be a separate Master Product.",
+      "Different primary material (e.g., Wooden Gift Box vs Cardboard Gift Box; Latex Balloon vs Foil Mylar Balloon)."
+    ],
+    "exact_match_filter_rule": "AND across Occasion, Recipient, and Type must evaluate against the same master product/variant; OR applies within a single filter (e.g., Occasion = Wedding OR Graduation)."
+  },
+  "naming_rules": {
+    "master_title_formula": "[Brand / Artisan if verified] + [Occasion/Theme] + [Material] + [Product Type] + [Key Spec: Dimensions / Pack Count / Language]",
+    "examples": [
+      {
+        "en": "Enkutatash Floral Folded Greeting Card with Envelope – Amharic (Pack of 5)",
+        "ar": "بطاقة تهنئة إنكوتاتاش مطوية مع مظروف – بالأمهرية (عبوة 5 قطع)",
+        "am": "የእንቁጣጣሽ አበባ የመልካም ምኞት ካርድ ከፖስታ ጋር – አማርኛ (5 ቁራጮች)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Signature Craft Wooden Appreciation Plaque – 'Best Father' (20×15 cm)",
+        "ar": "سيجنتشر كرافت درع تقدير خشبي – 'أفضل أب' (20×15 سم)",
+        "am": "ሲግኔቸር ክራፍት የእንጨት የክብር ሽልማት – 'ምርጥ አባት' (20×15 ሴ.ሜ)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Gold & White Latex Party Balloon Arch Kit – Non-Pressurized (100 Pieces)",
+        "ar": "طقم قوس بالونات حفلات لاتكس ذهبي وأبيض – غير مضغوط (100 قطعة)",
+        "am": "ወርቃማ እና ነጭ የድግስ ላቴክስ ፊኛ ስብስብ (100 ቁራጮች)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "prohibited_in_master_title": [
+      "Service wording ('For Hire', 'Per Service', 'Hall Decoration Package', 'Custom Printing Fee')",
+      "Excluded item references ('With Fresh Roses', 'With Swiss Chocolate', 'With Helium Tank', 'With Perfume')",
+      "Prices, phone numbers, or merchant names"
+    ]
+  },
+  "brands_observed": [
+    {
+      "brand_name": "Signature Craft (Addis Ketema)",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (Addis Ketema; observed on Jiji Ethiopia)",
+      "observed_product_types": ["PT-20-000001", "PT-20-000013", "PT-20-000014"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-008"]
+    },
+    {
+      "brand_name": "Entoto Beth Artisan",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (Fair Trade artisan gift & handicraft collective)",
+      "observed_product_types": ["PT-20-000012", "PT-20-000013"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-010"]
+    },
+    {
+      "brand_name": "Dara Craft (ዳራ ዕደ ጥበብ)",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (local Ethiopian souvenir & handicraft shop)",
+      "observed_product_types": ["PT-20-000013"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-010"]
+    },
+    {
+      "brand_name": "Orna's Handcraft Ethiopia",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (souvenir & handcraft retailer)",
+      "observed_product_types": ["PT-20-000013"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-010"]
+    },
+    {
+      "brand_name": "Ensira Pottery Center",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (traditional Ethiopian pottery & ceramic souvenir crafts)",
+      "observed_product_types": ["PT-20-000013"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-010"]
+    },
+    {
+      "brand_name": "Unbranded / Local Addis Ababa Craft & Party Suppliers",
+      "origin_country": "Ethiopia / Imported",
+      "local_presence": "Shiro Meda, Merkato, Bole, and Nifas Silk-Lafto markets",
+      "observed_product_types": ["PT-20-000001", "PT-20-000002", "PT-20-000007", "PT-20-000008", "PT-20-000011", "PT-20-000015"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT20-007", "SRC-CAT20-009"]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-20-001",
+      "labels": { "ar": "هدايا الزفاف", "en": "Wedding Gifts & Decor", "am": "የሰርግ ስጦታዎች" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Cross-department discovery tag usable on CAT-20 items AND giftable standalone items in CAT-04/08/11/12 without duplicating them into CAT-20."
+    },
+    {
+      "tag_id": "TAG-20-002",
+      "labels": { "ar": "هدايا إنكوتاتاش ورأس السنة الإثيوبية", "en": "Enkutatash (Ethiopian New Year)", "am": "እንቁጣጣሽ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to greeting cards, wrapping, decor, and compliant gift sets for Enkutatash (Meskerem 1)."
+    },
+    {
+      "tag_id": "TAG-20-003",
+      "labels": { "ar": "هدايا العيد", "en": "Eid Celebrations", "am": "የዒድ በዓል" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to Eid al-Fitr and Eid al-Adha cards, garlands, gift boxes, and non-food gift sets."
+    },
+    {
+      "tag_id": "TAG-20-004",
+      "labels": { "ar": "هدايا جينا وفاسيكا وتمقت", "en": "Genna, Fasika & Timkat", "am": "ገና፣ ፋሲካ እና ጥምቀት" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to Ethiopian Orthodox holiday greeting cards, keepsakes, and celebration decor."
+    },
+    {
+      "tag_id": "TAG-20-005",
+      "labels": { "ar": "هدايا التخرج", "en": "Graduation Gifts", "am": "የምረቃ ስጦታዎች" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to graduation plaques, frames, cards, banners, and cross-department giftable items."
+    },
+    {
+      "tag_id": "TAG-20-006",
+      "labels": { "ar": "تذكارات إثيوبية يدوية", "en": "Ethiopian Handmade Souvenir", "am": "የኢትዮጵያ የእጅ ሥራ ቅርስ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to PT-20-000013 items with handmade_craft_indicator == true."
+    },
+    {
+      "tag_id": "TAG-20-007",
+      "labels": { "ar": "هدايا الشركات", "en": "Corporate Gifting", "am": "የድርጅት ስጦታዎች" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to appreciation plaques, executive gift boxes, and bulk-pack awards."
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-20-001",
+      "type": "automatic",
+      "labels": { "ar": "موسم إنكوتاتاش والأعياد الإثيوبية", "en": "Ethiopian Holidays & Enkutatash", "am": "የኢትዮጵያ በዓላት እና እንቁጣጣሽ" },
+      "am_status": "needs_native_review",
+      "rule": "TAG-20-002 in tags OR TAG-20-004 in tags (may surface cross-department giftable items via tags without moving their primary category)",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-20-002",
+      "type": "automatic",
+      "labels": { "ar": "أفكار هدايا عبر جميع الأقسام", "en": "Cross-Department Gift Ideas", "am": "ከሁሉም ክፍሎች የተመረጡ ስጦታዎች" },
+      "am_status": "needs_native_review",
+      "rule": "Curated cross-department collection pulling gift-tagged standalone watches (CAT-08), leather wallets (CAT-09), books (CAT-18), and homeware (CAT-12) alongside CAT-20 packaging — zero product duplication.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-20-003",
+      "type": "automatic",
+      "labels": { "ar": "مستلزمات الأعراس والخطوبة", "en": "Wedding & Engagement Essentials", "am": "የሰርግ እና የእጮኝነት ዕቃዎች" },
+      "am_status": "needs_native_review",
+      "rule": "department_id == 'CAT-20' AND 'Wedding (ሰርግ)' in ATTR-20-001",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-20-004",
+      "type": "curated_manual",
+      "labels": { "ar": "تذكارات وحرف إثيوبية أصيلة", "en": "Authentic Ethiopian Souvenirs & Crafts", "am": "ኦሪጅናል የኢትዮጵያ ባህላዊ ቅርሶች" },
+      "am_status": "needs_native_review",
+      "rule": "Review-approved handmade souvenirs (PT-20-000013) verified free of EX-01 coffee/spices.",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "normalization_rules": [
+      "Map Ethiopian holiday spellings: 'Enkutatash' / 'Inkutataš' / 'Ethiopian New Year' <-> 'እንቁጣጣሽ'.",
+      "Map 'Genna' / 'Gena' / 'Ethiopian Christmas' <-> 'ገና'; 'Fasika' / 'Ethiopian Easter' <-> 'ፋሲካ'; 'Timkat' / 'Timket' <-> 'ጥምቀት'; 'Meskel' / 'Meskal' <-> 'መስቀል'.",
+      "Block or flag search-to-intake submissions containing 'helium tank', 'sparkler', 'fireworks', 'fresh roses', 'chocolate hamper', 'perfume gift set', 'e-voucher'."
+    ],
+    "synonym_groups": [
+      {
+        "canonical_concept": "Gift Box",
+        "scope": "PT-20-000001",
+        "en": ["gift box", "present box", "hamper basket", "ring box", "gift tin"],
+        "ar": ["صندوق هدايا", "علبة هدايا", "سلة هدايا فارغة", "بوكس هدايا"],
+        "am": ["የስጦታ ሳጥን", "የስጦታ ቅርጫት"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Greeting Card",
+        "scope": "PT-20-000005",
+        "en": ["greeting card", "holiday card", "birthday card", "eid card", "wish card"],
+        "ar": ["بطاقة تهنئة", "كرت معايدة", "كارت عيد ميلاد"],
+        "am": ["የመልካም ምኞት ካርድ", "የበዓል ካርድ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Invitation Card",
+        "scope": "PT-20-000006",
+        "en": ["invitation", "wedding card", "wedding invitation", "party invite"],
+        "ar": ["بطاقة دعوة", "كرت دعوة زواج", "دعوة فرح"],
+        "am": ["የጥሪ ካርድ", "የሰርግ ጥሪ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Party Balloons",
+        "scope": "PT-20-000007",
+        "en": ["balloons", "balloon arch", "foil balloons", "latex balloons", "party balloons"],
+        "ar": ["بالونات", "بلالين حفلات", "قوس بالونات", "بالونات هيليوم فارغة"],
+        "am": ["ፊኛ", "የድግስ ፊኛዎች"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Trophy & Plaque",
+        "scope": "PT-20-000014",
+        "en": ["trophy", "award plaque", "appreciation shield", "medal", "crystal award"],
+        "ar": ["درع تكريم", "كأس", "ميدالية", "لوحة تقدير"],
+        "am": ["ዋንጫ", "የክብር ሽልማት", "ሜዳሊያ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Ethiopian Souvenir",
+        "scope": "PT-20-000013",
+        "en": ["ethiopian souvenir", "habesha handicraft", "wooden cross", "mini mesob", "cultural keepsake"],
+        "ar": ["تذكار إثيوبي", "حرف يدوية إثيوبية", "هدية تراثية"],
+        "am": ["ባህላዊ ቅርስ", "የእጅ ሥራ ስጦታ", "መሶብ ቅርስ"],
+        "am_status": "needs_native_review"
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-20-001",
+      "relation_type": "gift_box_to_contained_item_fit",
+      "source_product_type": "PT-20-000001",
+      "target_product_type": "Any physical item (CAT-01..CAT-20)",
+      "matching_logic": "Gift Box internal L, W, H (cm) MUST each be >= Target Item boxed L, W, H (cm) + 1.5 cm padding clearance.",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"]
+    },
+    {
+      "rule_id": "COMP-20-002",
+      "relation_type": "greeting_card_to_envelope_fit",
+      "source_product_type": "PT-20-000005",
+      "target_product_type": "PT-20-000006 / Envelope",
+      "matching_logic": "Envelope internal width and height MUST exceed folded card dimensions by >= 0.5 cm (e.g., A6 card 10.5×14.8 cm fits C6 envelope 11.4×16.2 cm).",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"]
+    },
+    {
+      "rule_id": "COMP-20-003",
+      "relation_type": "gift_set_component_eligibility_gate",
+      "source_product_type": "PT-20-000012",
+      "target_product_type": "Component Manifest Items",
+      "matching_logic": "EVERY component in ATTR-20-017 MUST belong to an approved department (CAT-01..CAT-20) and pass all 13 exclusion checks (EX-01..EX-13). If ANY single component fails (e.g., chocolate EX-01, perfume EX-04, live flower EX-08), the ENTIRE gift set is INCOMPATIBLE / REJECTED.",
+      "states": ["COMPATIBLE", "INCOMPATIBLE"]
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "area": "Anti-Bypass Component-Level Exclusion Enforcement (CRITICAL)",
+      "excluded_codes": [
+        "EX-01 (Chocolates, Sweets, Cakes, Coffee, Spices, Honey, Wine/Alcohol)",
+        "EX-04 (Perfumes, Fragrances, Cosmetics, Skincare)",
+        "EX-08 (Fresh Cut Flowers, Live Plants, Seeds)",
+        "EX-11 (Digital Gift Cards, E-Vouchers, Digital Printable Files)",
+        "EX-12 (Event Planning, Decoration Rental, Catering, Custom Printing/Engraving Services)",
+        "EX-13 (Pressurized Helium Cylinders, Fireworks, Sparklers, Confetti Cannons)"
+      ],
+      "catalog_enforcement": "Hard moderation gate requiring ATTR-20-017 (included_components_manifest) and ATTR-20-018 (exclusion_compliance_verified == true) for all gift sets and favors.",
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT20-005", "SRC-CAT20-014"]
+    },
+    {
+      "area": "Balloon & Small Party Part Choking / Electrical Safety",
+      "standards_referenced": ["EN 71-1/2/3/12 (Toy/Balloon mechanical, flammability & chemical safety)", "ASTM F963 choking hazard labeling"],
+      "catalog_enforcement": "Require ATTR-20-021 (choking_and_age_warning) for latex balloons (children under 8 years) and small party favors; require foil balloon power-line conductivity disclaimer; strictly prohibit pressurized helium gas cylinders under EX-13.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-012", "SRC-CAT20-013"]
+    },
+    {
+      "area": "Food-Contact Compliance for Disposable Party Tableware & Cake Toppers",
+      "standards_referenced": ["Food-grade paper/plastic contact safety (no toxic inks/dyes)"],
+      "catalog_enforcement": "Require ATTR-20-015 (food_contact_safe == true) for PT-20-000009 (Cake Toppers) and PT-20-000010 (Disposable Party Tableware); prohibit edible toppings under EX-01.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT20-014"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-08",
+      "other_department_name": "Watches & Jewelry (الساعات والمجوهرات)",
+      "boundary_rule": "Standalone watches, rings, and necklaces stay in CAT-08 (surfaced in Gifts via Tags/Collections). CAT-20 owns empty jewelry/ring gift boxes (PT-20-000001) and multi-category curated gift hampers (PT-20-000012)."
+    },
+    {
+      "other_department_id": "CAT-05 / CAT-11",
+      "other_department_name": "Fashion (الملابس والأزياء) & Home Textiles (المفروشات)",
+      "boundary_rule": "Wearable Ethiopian Habesha Kemis, Netela, Gabi, and scarves stay in CAT-05; reusable tablecloths and cushions stay in CAT-11. CAT-20 owns disposable party table covers (PT-20-000010), wedding chair sashes (PT-20-000011), and decorative handicraft souvenirs (PT-20-000013)."
+    },
+    {
+      "other_department_id": "CAT-12",
+      "other_department_name": "Home & Kitchen (الأدوات المنزلية والمطبخ)",
+      "boundary_rule": "Everyday ceramic mugs, vases, picture frames, and functional Ethiopian jebena coffee pots stay in CAT-12. CAT-20 owns occasion-specific graduation/milestone frames/plaques (PT-20-000014), wedding table decor (PT-20-000011), and decorative miniature souvenir handicrafts (PT-20-000013)."
+    },
+    {
+      "other_department_id": "CAT-18",
+      "other_department_name": "Books & Stationery (الكتب والقرطاسية)",
+      "boundary_rule": "Everyday notebooks, pens, office envelopes, and school supplies stay in CAT-18. CAT-20 owns festive greeting cards (PT-20-000005), event/wedding invitations (PT-20-000006), and gift-wrapping paper/ribbons (PT-20-000003/000004)."
+    },
+    {
+      "other_department_id": "CAT-16",
+      "other_department_name": "Toys & Entertainment (الألعاب والترفيه)",
+      "boundary_rule": "Plush teddy bears, board games, and children's toys stay in CAT-16 (discoverable as gifts via Tags/Collections), not duplicated into CAT-20."
+    }
+  ],
+  "edge_cases": [
+    {
+      "edge_case_id": "EC-20-001",
+      "scenario": "Merchant submits an 'Addis Ababa Luxury Gift Basket' containing a mug, greeting card, Ethiopian roasted coffee beans, and a box of chocolates",
+      "resolution": "REJECT under EX-01 (Food & Beverages) via COMP-20-003. Mixed gift hampers CANNOT bypass any of the 13 excluded groups; merchant must remove coffee and chocolates to list the remaining physical items."
+    },
+    {
+      "edge_case_id": "EC-20-002",
+      "scenario": "Merchant lists a 'Valentine / Mother's Day Gift Box with Perfume + Fresh Red Roses + Teddy Bear'",
+      "resolution": "REJECT under EX-04 (Perfumes/Cosmetics) AND EX-08 (Fresh Cut Flowers). Standalone plush bear belongs in CAT-16 with gift tags."
+    },
+    {
+      "edge_case_id": "EC-20-003",
+      "scenario": "Merchant lists a 'Mutaz Digital E-Gift Card (ETB 5,000)' or 'Printable PDF Wedding Invitation Template'",
+      "resolution": "REJECT under EX-11 (Digital Products) and EX-12 (Services/Vouchers). Only physical printed cards/invitations shipped as tangible goods are permitted."
+    },
+    {
+      "edge_case_id": "EC-20-004",
+      "scenario": "Merchant lists a 'Birthday Balloon Kit with Disposable Helium Gas Tank' or 'Wedding Cake Sparkler Candles'",
+      "resolution": "REJECT under EX-13 (Hazardous/Pressurized/Pyrotechnic Materials). Uninflated balloons with a manual hand air pump and standard wax candles are allowed."
+    },
+    {
+      "edge_case_id": "EC-20-005",
+      "scenario": "Merchant lists 'Wedding Hall Decoration Package (ETB 9,000 per service)' or 'Custom Wood & Leather Engraving Service' (as observed on Jiji Ethiopia)",
+      "resolution": "REJECT under EX-12 (Services). Only ready-to-ship physical decor items and finished physical plaques/boxes with fixed unit SKUs are allowed."
+    },
+    {
+      "edge_case_id": "EC-20-006",
+      "scenario": "Merchant tries to list a standalone wristwatch or men's leather wallet directly under CAT-20 ('Gifts for Him')",
+      "resolution": "Redirect to primary department (CAT-08 for Watch, CAT-09 for Wallet) and attach TAG-20-001/gift tags so it appears in COL-20-002 without duplicating the product in CAT-20."
+    },
+    {
+      "edge_case_id": "EC-20-007",
+      "scenario": "Storefront filter leak — attempting to expose 'Color', 'Material', or 'Pack Quantity' as approved specialized filters in CAT-20",
+      "resolution": "Block at UI/filter governance layer. Per DOC-0008 / ADR-0003, CAT-20 approved specialized filters are STRICTLY limited to المناسبة (Occasion), المستفيد (Recipient), and النوع (Type) alongside the 6 general filters."
+    }
+  ]
+}

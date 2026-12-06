@@ -1,10 +1,10 @@
 {
   "doc": "DOC-0016",
-  "status": "READING_GUIDE_PROPOSED",
+  "status": "READING_GUIDE_MERGED",
   "date": "2026-12-06",
   "base_develop": "8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c",
   "stable_main": "86daa2e6192f9683beae770151e75e376547ae4e",
-  "verification": "DOC-0016 جرد الحزم؛ DOC-0017 حفظ المرحلة الأولى المعتمد؛ DOC-0018 حفظ المرحلة الثانية المقترح مع إعادة التحقق. المرحلة الثالثة لم ترفع في هذه الدفعة.",
+  "verification": "DOC-0016 جرد الحزم؛ DOC-0017 وDOC-0018 حفظ معتمد؛ DOC-0019 حفظ مقترح للمرحلة الثالثة: 499 أصلًا مباشرًا وSQLite قابل للاستعادة حرفيًا من ستة أجزاء.",
   "packages": [
     {
       "name": "MUTAZ_MASTER_CATALOG.zip",
@@ -35,7 +35,12 @@
       "status": "PARTIAL_REVIEW_CANDIDATE",
       "executive_summary_sha256": "e2e32adf95eefd083b8d95a892e73e6a41de964adb3809a615a2ad81859c548e",
       "sha256": "8591b3f00c4d4f052869fc5a6927efc2d0a0ef112948c404d9e90465ddc146c2",
-      "uncompressed_bytes": 51092304
+      "uncompressed_bytes": 51092304,
+      "repository_path": "03-phase-three/outputs/",
+      "archive_doc": "DOC-0019",
+      "original_files_preserved": 500,
+      "direct_original_files": 499,
+      "binary_storage": "03-phase-three/review/STAGING_PARTS.json"
     }
   ],
   "prompts": [
@@ -73,10 +78,18 @@
     },
     {
       "doc": "DOC-0018",
+      "status": "MERGED",
+      "scope": "Phase II original outputs and input/reference kit; Phase III excluded",
+      "pr": 18,
+      "commit": "1d362e8e068ccf56e83d2b6a37cf08df75e31ddc"
+    },
+    {
+      "doc": "DOC-0019",
       "status": "PROPOSED_FOR_REVIEW",
-      "scope": "Phase II original outputs and input/reference kit; Phase III excluded"
+      "scope": "Phase III originals, exact SQLite reconstructed from 6 binary parts; no implementation approval"
     }
   ],
   "phase1_file_index": "01-phase-one/ORIGINAL_FILE_INDEX.json",
-  "phase2_file_index": "02-phase-two/ORIGINAL_FILE_INDEX.json"
+  "phase2_file_index": "02-phase-two/ORIGINAL_FILE_INDEX.json",
+  "phase3_file_index": "03-phase-three/ORIGINAL_FILE_INDEX.json"
 }

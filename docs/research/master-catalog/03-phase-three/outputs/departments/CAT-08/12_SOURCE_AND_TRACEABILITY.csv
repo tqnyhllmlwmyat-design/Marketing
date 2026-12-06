@@ -1,0 +1,15 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-08,Shopify Standard Product Taxonomy (Repository & 2026-02 Release),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google Merchant Center,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,GS1 Global Product Classification (GPC) Browser & Implementation Guide,GS1,https://gpc-browser.gs1.org/,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Casio G-SHOCK GA-2100-1A Official Technical Specifications,Casio America,https://www.casio.com/us/watches/gshock/product.GA-2100-1A/,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Seiko 5 Sports SRPD55 Official Technical Specifications,Seiko Watch Corporation,https://www.seikowatches.com/us-en/products/5sports/srpd55,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Tissot PRX 41mm Chronograph (T1374171104100) Official Specifications,Tissot,https://www.tissotwatches.com/en-se/T1374171104100.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Jiji Ethiopia — Men's Watches in Addis Ababa,Jiji.com.et,https://jiji.com.et/addis-ababa/mens-watches,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Jiji Ethiopia — Women's Watches in Addis Ababa,Jiji.com.et,https://jiji.com.et/addis-ababa/watches,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Jiji Ethiopia — Women's Jewelry & Jewellery Sets in Ethiopia / Addis Ababa,Jiji.com.et,https://jiji.com.et/addis-ababa/jewellery-and-watches,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,Transaction of Precious Minerals Proclamation No. 651/2009 (FDRE Ethiopia),Federal Democratic Republic of Ethiopia (via African Mining Legislation Atlas),https://www.a-mla.org/sites/default/files/amla-import/A%20Proclamation%20on%20Transaction%20of%20Precious%20minerals_0.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,ISO 9202:2014 — Jewellery — Fineness of Precious Metal Alloys,ISO (preview via iTeh Standards),https://cdn.standards.iteh.ai/samples/57656/69028920936047a0966ed085102534c8/ISO-9202-2014.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,"ISO 6425:2018 — Horology — Divers' Watches (referencing ISO 22810:2010, ISO 764, ISO 1413)",ISO (preview via iTeh Standards),https://cdn.standards.iteh.ai/samples/66517/e437c422d9394ba6affe6e4c08512c07/ISO-6425-2018.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,"ISO 8653:2016 — Jewellery — Ring-Sizes — Definition, Measurement and Designation",ISO (preview via iTeh Standards),https://cdn.standards.iteh.ai/samples/65408/3a0e7031aeea462e8e3157757e89edcf/ISO-8653-2016.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-08,"GIA 4Cs of Diamond Quality (Carat, Color, Clarity, Cut)",Gemological Institute of America (GIA),https://4cs.gia.edu/en-us/,2026-12-01,VERIFIED_EVIDENCE

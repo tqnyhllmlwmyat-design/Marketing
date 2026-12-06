@@ -1,0 +1,79 @@
+{
+  "department_id": "CAT-20",
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "ATTR-20-004 (Color & Design Theme)",
+        "applies_to": "All CAT-20 product types",
+        "rule": "Use for colorways or holiday print motifs of the exact same physical box, bag, balloon pack, or banner."
+      },
+      {
+        "axis": "ATTR-20-006 / ATTR-20-008 (Dimensions / Size Tier)",
+        "applies_to": [
+          "PT-20-000001",
+          "PT-20-000002",
+          "PT-20-000003",
+          "PT-20-000007",
+          "PT-20-000014"
+        ],
+        "rule": "Use for Small/Medium/Large gift boxes or 10-inch vs 18-inch balloons of the same model."
+      },
+      {
+        "axis": "ATTR-20-007 (Pack Quantity) / ATTR-20-016 (Guest Serving Count)",
+        "applies_to": [
+          "PT-20-000002",
+          "PT-20-000004",
+          "PT-20-000006",
+          "PT-20-000007",
+          "PT-20-000010",
+          "PT-20-000015"
+        ],
+        "rule": "Permitted for distinct retail pack counts (e.g., Pack of 10 vs Pack of 50)."
+      },
+      {
+        "axis": "ATTR-20-010 (Printed Message Language) & ATTR-20-012 (Pre-Inscribed Text)",
+        "applies_to": [
+          "PT-20-000005",
+          "PT-20-000006",
+          "PT-20-000008",
+          "PT-20-000009",
+          "PT-20-000014"
+        ],
+        "rule": "Permitted when physical card/banner/plaque is identical except for Amharic, Arabic, or English printed greeting."
+      }
+    ],
+    "split_to_new_master_product_triggers": [
+      "Different component manifest in a Curated Gift Set (PT-20-000012) MUST be a separate Master Product.",
+      "Different primary material (e.g., Wooden Gift Box vs Cardboard Gift Box; Latex Balloon vs Foil Mylar Balloon)."
+    ],
+    "exact_match_filter_rule": "AND across Occasion, Recipient, and Type must evaluate against the same master product/variant; OR applies within a single filter (e.g., Occasion = Wedding OR Graduation)."
+  },
+  "naming_rules": {
+    "master_title_formula": "[Brand / Artisan if verified] + [Occasion/Theme] + [Material] + [Product Type] + [Key Spec: Dimensions / Pack Count / Language]",
+    "examples": [
+      {
+        "en": "Enkutatash Floral Folded Greeting Card with Envelope – Amharic (Pack of 5)",
+        "ar": "بطاقة تهنئة إنكوتاتاش مطوية مع مظروف – بالأمهرية (عبوة 5 قطع)",
+        "am": "የእንቁጣጣሽ አበባ የመልካም ምኞት ካርድ ከፖስታ ጋር – አማርኛ (5 ቁራጮች)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Signature Craft Wooden Appreciation Plaque – 'Best Father' (20×15 cm)",
+        "ar": "سيجنتشر كرافت درع تقدير خشبي – 'أفضل أب' (20×15 سم)",
+        "am": "ሲግኔቸር ክራፍት የእንጨት የክብር ሽልማት – 'ምርጥ አባት' (20×15 ሴ.ሜ)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Gold & White Latex Party Balloon Arch Kit – Non-Pressurized (100 Pieces)",
+        "ar": "طقم قوس بالونات حفلات لاتكس ذهبي وأبيض – غير مضغوط (100 قطعة)",
+        "am": "ወርቃማ እና ነጭ የድግስ ላቴክስ ፊኛ ስብስብ (100 ቁራጮች)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "prohibited_in_master_title": [
+      "Service wording ('For Hire', 'Per Service', 'Hall Decoration Package', 'Custom Printing Fee')",
+      "Excluded item references ('With Fresh Roses', 'With Swiss Chocolate', 'With Helium Tank', 'With Perfume')",
+      "Prices, phone numbers, or merchant names"
+    ]
+  }
+}

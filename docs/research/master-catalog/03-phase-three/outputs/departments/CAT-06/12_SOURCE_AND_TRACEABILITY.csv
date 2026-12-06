@@ -1,0 +1,28 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-06,Shopify Standard Product Taxonomy (GitHub Repository),Shopify,https://github.com/Shopify/product-taxonomy,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Shopify Standard Product Taxonomy (Release 2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Shoes Google Product Category ID 187 & Shopify Crosswalk,WISEPIM (citing Shopify 2026-08 crosswalk to Google 2021-09-21),https://wisepim.com/guides/product-taxonomy/gpc/187-shoes,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Google product category [google_product_category] - Merchant Center Help,Google,https://support.google.com/merchants/answer/6324436?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,GS1 GPC Bricks Mapping To GDS (Segment 63000000 Footwear),GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,GS1 GPC Brick Codes: Global Product Classification Guide,WISEPIM,https://wisepim.com/guides/product-taxonomy/gs1-gpc,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,ISO 9407:2019 Footwear sizing — Mondopoint system of sizing and marking,International Organization for Standardization (ISO),https://cdn.standards.iteh.ai/samples/71594/d598a540c28541a9b6035aee81bd965f/ISO-9407-2019.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,"Nike Shoe Size Chart (US, UK, EU, Inches & cm)",Sizely (compiled from official Nike size guide),https://www.size.ly/size-chart/nike,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,"Nike All Footwear Size Charts (Women, Infant/Toddler, Preschool, Grade School)",Academy Sports / Nike Product Documents,https://academy.scene7.com/is/content/academy/ProductDocuments/sizechart/Nike_All_Footwear_sizechart,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,adidas Size Chart for Men's & Women's Shoes,adidas,https://www.adidas.com/us/help/size_charts/men-shoes,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,"Adidas Shoe Size Chart (Men, Women, Children 10.5k–3, Youth 3.5–7.5)",Sizely (compiled from official adidas size guide),https://www.size.ly/size-chart/adidas,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Clarks Shoe Size Chart & Width Fit Guide,Clarks,https://www.clarks.com/en-gb/fitguide,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,"Clarks Size Guide & Width Fittings (D, E, F, G, H)",Walsh Brothers Shoes,https://www.walshbrothersshoes.ie/pages/clarks-size-guide,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Men's Shoes in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/mens-shoes,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Women's Shoes in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/shoes,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Children's Shoes in Ethiopia for Sale,Jiji Ethiopia,https://jiji.com.et/childrens-shoes,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Safety Boots in Addis Ketema for Sale,Jiji Ethiopia,https://jiji.com.et/addis-ketema/55-safety-boots,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,"Anbessa Safety Shoes Listing (Bole, Addis Ababa)",Jiji Ethiopia,https://jiji.com.et/bole/shoes/anbessa-safety-shoes-Bw1zLNQjWyHym6N1964PyGO4.html,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Anbessa Shoe Share Company — Official Product Catalog,Anbessa Shoe Share Company,https://anbessashoesc.com/products,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Tikur Abay Shoe S.C. — Addis Ababa Business Profile,2Merkato.com,https://www.2merkato.com/directory/3345-tikur-abay-shoe-sc,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,SoleRebels — Ethiopian Footwear Company,Wikipedia,https://en.wikipedia.org/wiki/SoleRebels,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Oliberté Handmade Fair Trade Leather Footwear (Ethiopia),Eco Escape Travel,https://ecoescapetravel.com/eco_product/oliberte-shoes-gear-handmade-fairtrade/,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,ISO 20345:2021 Personal protective equipment — Safety footwear,International Organization for Standardization (ISO),https://cdn.standards.iteh.ai/samples/73222/18e150f9beda42279b91e10cc4d0c564/ISO-20345-2021.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,ASTM F2413 Safety Footwear Standard Overview,ECQA,https://ecqa.com/astm-f2413-safety-footwear-standard/,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,Ethiopian Standard ES 1180:2021 Leather — Terminology,Ethiopian Standards Agency (ESA / IES),https://www.ethiostandards.org/sites/default/files/2021-03/ES%201180-2021.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-06,EFDA Guideline for Marketing Authorization of Low-Risk Medical Devices,Ethiopian Food and Drug Authority (EFDA),https://www.ethiobiomedical.com/wp-content/uploads/2025/11/Guideline-for-Marketing-Authorization-of-Low-risk-Medical-devices_EFDA.pdf,2026-12-01,VERIFIED_EVIDENCE

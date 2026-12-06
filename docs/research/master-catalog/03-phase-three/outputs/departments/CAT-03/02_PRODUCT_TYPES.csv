@@ -1,0 +1,22 @@
+product_type_id,department_id,parent_node_id,canonical_key,label_ar,label_am,label_en,am_status,definition,separation_rationale,status
+PT-03-000001,CAT-03,CAT-03-S0001,television,جهاز تلفاز,ቴሌቪዥን,Television,needs_native_review,,,PROPOSED
+PT-03-000002,CAT-03,CAT-03-S0002,streaming_media_player,جهاز بث تلفزيوني (TV Box / Stick),አንድሮይድ ቲቪ ቦክስ / ስትሪሚንግ መሳሪያ,Streaming Media Player,needs_native_review,,,PROPOSED
+PT-03-000003,CAT-03,CAT-03-S0002,digital_satellite_receiver_decoder,رسيفر فضائي رقمي (أجهزة فقط),ዲጂታል ሳተላይት ሪሲቨር / ዲኮደር,Digital Satellite Receiver / Decoder,needs_native_review,,,PROPOSED
+PT-03-000004,CAT-03,CAT-03-S0003,tv_wall_mount_stand,حامل جداري أو أرضي للتلفاز,የቴሌቪዥን ግድግዳ መስቀያ (VESA),TV Wall Mount / Stand,needs_native_review,,,PROPOSED
+PT-03-000005,CAT-03,CAT-03-S0003,remote_control,جهاز تحكم عن بُعد (ريموت),የቴሌቪዥን ሪሞት ኮንትሮል,Remote Control,needs_native_review,,,PROPOSED
+PT-03-000006,CAT-03,CAT-03-S0004,video_projector,جهاز عرض ضوئي (بروجكتر),ፕሮጀክተር,Video Projector,needs_native_review,,,PROPOSED
+PT-03-000007,CAT-03,CAT-03-S0005,projection_screen,شاشة عرض ضوئي,የፕሮጀክተር ስክሪን,Projection Screen,needs_native_review,,,PROPOSED
+PT-03-000008,CAT-03,CAT-03-S0006,over_ear_on_ear_headphones,سماعة رأس (فوق/على الأذن),ሄድፎን,Over-Ear / On-Ear Headphones,needs_native_review,,,PROPOSED
+PT-03-000009,CAT-03,CAT-03-S0007,earbuds_in_ear_earphones,سماعة أذن داخلية (TWS/سلكية),ኢርባድስ / የጆሮ ማዳመጫ,Earbuds & In-Ear Earphones,needs_native_review,,,PROPOSED
+PT-03-000010,CAT-03,CAT-03-S0008,portable_bluetooth_speaker,مكبر صوت بلوتوث محمول,ተንቀሳቃሽ ብሉቱዝ ስፒከር,Portable Bluetooth Speaker,needs_native_review,,,PROPOSED
+PT-03-000011,CAT-03,CAT-03-S0009,soundbar_home_theater_system,ساوند بار / نظام مسرح منزلي,ሳውንድባር / የቤት ቲያትር ሲስተም,Soundbar & Home Theater System,needs_native_review,,,PROPOSED
+PT-03-000012,CAT-03,CAT-03-S0010,audio_amplifier_pa_speaker,مضخم صوت / مكبر نداء عام (PA),አምፕሊፋየር / የPA ስፒከር,Audio Amplifier & PA Speaker,needs_native_review,,,PROPOSED
+PT-03-000013,CAT-03,CAT-03-S0011,microphone,ميكروفون (لاسلكي/استوديو/USB),ማይክሮፎን,Microphone,needs_native_review,,,PROPOSED
+PT-03-000014,CAT-03,CAT-03-S0012,audio_interface_digital_voice_recorder,واجهة صوت / مسجل صوت رقمي,የድምጽ ኢንተርፌስ / ድምጽ መቅረጫ,Audio Interface & Digital Voice Recorder,needs_native_review,,,PROPOSED
+PT-03-000015,CAT-03,CAT-03-S0013,digital_camera,كاميرا رقمية (Mirrorless/DSLR/أكشن),ዲጂታል ካሜራ (ሚረርለስ/DSLR/አክሽን),Digital Camera,needs_native_review,,,PROPOSED
+PT-03-000016,CAT-03,CAT-03-S0014,camera_lens_mount_adapter,عدسة كاميرا / محول عدسة,የካሜራ ሌንስ / የሌንስ አዳፕተር,Camera Lens & Mount Adapter,needs_native_review,,,PROPOSED
+PT-03-000017,CAT-03,CAT-03-S0015,photography_lighting_flash_tripod_gimbal,إضاءة تصوير / فلاش / حامل / جيمبال,የፎቶ መብራት / ፍላሽ / ትራይፖድ / ጂምባል,"Photography Lighting, Flash, Tripod & Gimbal",needs_native_review,,,PROPOSED
+PT-03-000018,CAT-03,CAT-03-S0016,cctv_security_camera,كاميرا مراقبة CCTV,የደህንነት ሲሲቲቪ ካሜራ,CCTV Security Camera,needs_native_review,,,PROPOSED
+PT-03-000019,CAT-03,CAT-03-S0017,nvr_dvr_recorder_cctv_surveillance_kit,جهاز تسجيل NVR/DVR أو طقم مراقبة كامل,NVR/DVR መቅረጫ ወይም ሙሉ የሲሲቲቪ ኪት,NVR/DVR Recorder & CCTV Surveillance Kit,needs_native_review,,,PROPOSED
+PT-03-000020,CAT-03,CAT-03-S0018,surge_protector_avr_stabilizer_power_strip,مشترك حماية / منظم جهد كهربائي (AVR),የቮልቴጅ ስታብላይዘር (AVR) / የኃይል ዲቫይደር,"Surge Protector, AVR Stabilizer & Power Strip",needs_native_review,,,PROPOSED
+PT-03-000021,CAT-03,CAT-03-S0019,av_cable_splitter_signal_adapter,كابل أو محول أو موزع صوت وصورة,የድምጽ እና ቪዲዮ ገመድ / አዳፕተር,"AV Cable, Splitter & Signal Adapter",needs_native_review,,,PROPOSED
