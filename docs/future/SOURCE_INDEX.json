@@ -1,0 +1,54 @@
+{
+  "doc": "DOC-0013",
+  "status": "PROPOSED_INDEX_ONLY",
+  "date": "2026-12-06",
+  "historical_head": "318acdc3cce427bcec0abf8ac1db8a8e1ded5937",
+  "base_develop": "253b1f766fce1f6fe03224e7a9035dc8c22c2944",
+  "source_count": 6,
+  "unique_topics": 5,
+  "method": "Git blob SHA-1 comparison of work copies against archived originals; no duplication of contents in develop",
+  "files": [
+    {
+      "doc": "DOC-0005",
+      "historical_path": "docs/future/product-classification-future-DOC-0005.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0005/product-classification-future.md",
+      "active_requirement": "docs/requirements/product-classification.md",
+      "git_blob_sha1": "326e4749f36a901f4b68db076cf204d42efe0f96"
+    },
+    {
+      "doc": "DOC-0007",
+      "historical_path": "docs/future/product-classification-future-DOC-0007.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0007/product-classification-future.md",
+      "active_requirement": "docs/requirements/product-classification.md",
+      "git_blob_sha1": "42f0690de10f0037e6eb364b1ddf9007ae26d95d"
+    },
+    {
+      "doc": "DOC-0008",
+      "historical_path": "docs/future/search-filter-sort-future.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0008/search-filter-sort-future.md",
+      "active_requirement": "docs/requirements/search-filter-sort.md",
+      "git_blob_sha1": "b682502a9ca608040ffab291b4a09c7eeb5541d3"
+    },
+    {
+      "doc": "DOC-0009",
+      "historical_path": "docs/future/languages-currencies-future.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0009/languages-currencies-future.md",
+      "active_requirement": "docs/requirements/languages-currencies.md",
+      "git_blob_sha1": "afdb2feed6057c6872fbd94ea95651d95a224c0b"
+    },
+    {
+      "doc": "DOC-0010",
+      "historical_path": "docs/future/accounts-users-permissions-future.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0010/accounts-users-permissions-future.md",
+      "active_requirement": "docs/requirements/accounts-users-permissions.md",
+      "git_blob_sha1": "ec13678e26495ab78218af81b244ffaf78e2dc67"
+    },
+    {
+      "doc": "DOC-0011",
+      "historical_path": "docs/future/central-product-catalog-mdm-future.md",
+      "archive_path": "archive/branch-consolidation-2026-12-01/deferred/DOC-0011/central-product-catalog-mdm-future.md",
+      "active_requirement": "docs/requirements/central-product-catalog-mdm.md",
+      "git_blob_sha1": "11cf2c6eb371bcba77d2800bae70194532021337"
+    }
+  ]
+}
