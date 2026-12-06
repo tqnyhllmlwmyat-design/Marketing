@@ -1,0 +1,18 @@
+size_id,size_system_id,code,gender_or_scope,physical_measurement_note,status
+SIZ-0001,SZS-001,XS,Unisex/Apparel,Chest 82-87 cm,PROPOSED
+SIZ-0002,SZS-001,S,Unisex/Apparel,Chest 88-93 cm,PROPOSED
+SIZ-0003,SZS-001,M,Unisex/Apparel,Chest 94-101 cm,PROPOSED
+SIZ-0004,SZS-001,L,Unisex/Apparel,Chest 102-109 cm,PROPOSED
+SIZ-0005,SZS-001,XL,Unisex/Apparel,Chest 110-118 cm,PROPOSED
+SIZ-0006,SZS-001,XXL,Unisex/Apparel,Chest 119-128 cm,PROPOSED
+SIZ-0007,SZS-002,EU 38,Adult Footwear,Brand-dependent (see size_conversions.csv),PROPOSED
+SIZ-0008,SZS-002,EU 40,Adult Footwear,Brand-dependent (see size_conversions.csv),PROPOSED
+SIZ-0009,SZS-002,EU 42,Adult Footwear,Brand-dependent (see size_conversions.csv),PROPOSED
+SIZ-0010,SZS-002,EU 44,Adult Footwear,Brand-dependent (see size_conversions.csv),PROPOSED
+SIZ-0011,SZS-006,90x190 cm (Single),Ethiopia Bed/Mattress,Single bed,VERIFIED_EVIDENCE
+SIZ-0012,SZS-006,120x190 cm (Small Double),Ethiopia Bed/Mattress,1.20m bed,VERIFIED_EVIDENCE
+SIZ-0013,SZS-006,150x190 cm (Queen/1.50m),Ethiopia Bed/Mattress,1.50m bed,VERIFIED_EVIDENCE
+SIZ-0014,SZS-006,180x200 cm (King/1.80m),Ethiopia Bed/Mattress,1.80m bed,VERIFIED_EVIDENCE
+SIZ-0015,SZS-009,A4 (210x297 mm),Paper/Notebooks,ISO 216,VERIFIED_EVIDENCE
+SIZ-0016,SZS-010,Cabin 20-22 in (55x40x23 cm),Carry-On Luggage,Ethiopian Airlines Cabin Max,VERIFIED_EVIDENCE
+SIZ-0017,SZS-011,0-3M / 3-6M / 6-12M / 12-18M / 18-24M,Infant Apparel,CAT-17 Only,PROPOSED

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mutaz Global Taxonomy Schema",
+  "type": "object",
+  "required": [
+    "version",
+    "status",
+    "departments"
+  ],
+  "properties": {
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "departments": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "canonical_key",
+          "labels",
+          "categories"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^CAT-(0[1-9]|1[0-9]|20)$"
+          },
+          "canonical_key": {
+            "type": "string"
+          },
+          "labels": {
+            "type": "object",
+            "required": [
+              "ar",
+              "am",
+              "en"
+            ]
+          },
+          "categories": {
+            "type": "array"
+          }
+        }
+      }
+    }
+  }
+}

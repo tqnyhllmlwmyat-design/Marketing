@@ -1,0 +1,1181 @@
+{
+  "department_id": "CAT-15",
+  "sources": [
+    {
+      "source_id": "SRC-15-001",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02) & Sporting Goods Vertical",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "related_urls": [
+        "https://github.com/Shopify/product-taxonomy/blob/main/CHANGELOG.md"
+      ],
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "license": "MIT",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines the Sporting Goods top-level vertical covering Exercise & Fitness, Outdoor Recreation, Cycling, Team Sports, and Racket Sports."
+    },
+    {
+      "source_id": "SRC-15-002",
+      "title": "Google Product Category & Product Data Specification",
+      "publisher": "Google Merchant Center Help",
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "related_urls": [
+        "https://support.google.com/merchants/answer/7052112?hl=en"
+      ],
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Proprietary Documentation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines google_product_category taxonomy assignment, item_group_id variant grouping, shipping weight vs product attributes, and product identifiers."
+    },
+    {
+      "source_id": "SRC-15-003",
+      "title": "GS1 Global Product Classification (GPC) — Segment 71000000 Sports Equipment & Segment 74000000 Camping",
+      "publisher": "GS1",
+      "url": "https://gpc-browser.gs1.org/",
+      "related_urls": [
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+        "https://product.okfn.org/gs1-product-classification/index.html"
+      ],
+      "access_date": "2026-12-01",
+      "version": "GDSN 3.1 / GPC Live",
+      "license": "GS1 Standard",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Separates Sports Equipment (Segment 71000000; e.g., Class 71010800 Cycle Sports Equipment) and Camping (Segment 74000000; e.g., 10002088 Camping Water Equipment, 10002091 Non-Powered Cool Boxes) from Clothing (67000000) and Footwear (63000000)."
+    },
+    {
+      "source_id": "SRC-15-004",
+      "title": "Jiji Ethiopia — Treadmills & Cardio Equipment Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/40-treadmills",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Public Marketplace Observation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "792+ listings in Ethiopia showing Adidas T-700 Commercial Treadmill, Reebok Jet300 Foldable 3.5 HP, Reebok FR30/FR30z Floatride 4 HP, and 150 kg user-weight rated treadmills alongside Exercise Bikes, Cross Trainers, Dumbbells, Barbells, and Basketballs."
+    },
+    {
+      "source_id": "SRC-15-005",
+      "title": "Jiji Ethiopia — Gym Equipment, Weights, Bicycles & Yoga Mats",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kolfe-keranio/40-gym-equipment",
+      "related_urls": [
+        "https://jiji.com.et/addis-ababa/40-aerobic-yoga-mats"
+      ],
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Public Marketplace Observation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes York adjustable dumbbells & curl/straight barbells, resistance bands, 4mm/8mm EVA yoga mats (173 cm x 60 cm), Ergendo yoga mats, exercise ropes, agility ladders, badminton nets, and sport bicycles."
+    },
+    {
+      "source_id": "SRC-15-006",
+      "title": "Jiji Ethiopia — Outdoor & Camping Gear (Tents & Sleeping Bags)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/camping-gear",
+      "related_urls": [
+        "https://jiji.com.et/addis-ababa/76-sleeping-bags",
+        "https://jiji.com.et/nifas-silk-lafto/camping-gear/sleeping-bag"
+      ],
+      "access_date": "2026-12-01",
+      "version": "live",
+      "license": "Public Marketplace Observation",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "446+ outdoor listings including automatic folding camping tents (የጉዞ ድንኳን / መስክ ድንኳን), waterproof 2m sleeping bags (የመስክ መኝታ ከረጢት), Bestway and Pro Camp sleeping bags, camping mats, lanterns/headlamps, and compasses."
+    },
+    {
+      "source_id": "SRC-15-007",
+      "title": "ISO 20957-6:2021 & EN ISO 20957 Series — Stationary Training Equipment Safety Standards",
+      "publisher": "ISO / iTeh Standards / Light In Fitness",
+      "url": "https://standards.iteh.ai/catalog/standards/iso/57a1de11-4b29-44fb-ab50-e52bbe17c2ef/iso-20957-6-2021",
+      "related_urls": [
+        "https://lightinfitness.com/en/equipment-standards-and-compliance/"
+      ],
+      "access_date": "2026-12-01",
+      "version": "ISO 20957-1:2024 / 20957-6:2021 / 20957-4:2016",
+      "license": "International Standard Summary",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes mechanical usage classes (H = Home, S = Studio/Commercial, I = Institutional), emergency stop requirements for treadmills, max user weight and structural load testing for benches and cardio machines."
+    },
+    {
+      "source_id": "SRC-15-008",
+      "title": "EN 1078:2012+A1:2012 & EN 1078:2025 Bicycle Helmet Safety Standards",
+      "publisher": "CEN / iTeh Standards / Lazer Sport",
+      "url": "https://standards.iteh.ai/catalog/standards/cen/85e82d31-7c72-4b4a-b427-7d5c6a89713d/en-1078-2012a1-2012",
+      "related_urls": [
+        "https://lazersport.com/pages/safety-standards"
+      ],
+      "access_date": "2026-12-01",
+      "version": "EN 1078:2012+A1:2012 / 2025",
+      "license": "International Standard Summary",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Specifies shock absorption (peak linear acceleration <= 250g), retention strap strength, field of vision, and EN 1080 child helmet anti-strangulation rules for cycling helmets."
+    },
+    {
+      "source_id": "SRC-15-009",
+      "title": "Ethiopia - Trade Standards (ESA, ECAE, ENAO)",
+      "publisher": "U.S. International Trade Administration (trade.gov)",
+      "url": "https://www.trade.gov/country-commercial-guides/ethiopia-trade-standards",
+      "access_date": "2026-12-01",
+      "version": "2024-01-18",
+      "license": "Public Government Guide",
+      "status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Ethiopian Standards Agency (ESA) technical regulations and ECAE conformity assessment framework for imported electrical and consumer equipment."
+    }
+  ],
+  "categories": {
+    "hierarchy_policy": {
+      "primary_levels": 2,
+      "optional_level_3": true,
+      "level_4_allowed": false,
+      "product_type_role": "internal_unified_classification_not_navigation_level_4",
+      "approved_specialized_filters_only": [
+        { "key": "sport_type", "label_ar": "نوع الرياضة", "label_en": "Sport Type", "label_am": "የስፖርት ዓይነት", "am_status": "needs_native_review" },
+        { "key": "size", "label_ar": "المقاس", "label_en": "Size", "label_am": "መጠን", "am_status": "needs_native_review" },
+        { "key": "usage", "label_ar": "الاستخدام", "label_en": "Usage", "label_am": "አጠቃቀም", "am_status": "needs_native_review" }
+      ],
+      "global_filters_inherited": ["Category", "Brand", "Price", "Rating", "Condition (New/Used)", "Geographic Location (Region/City)"]
+    },
+    "nodes": [
+      {
+        "id": "CAT-15",
+        "parent_id": null,
+        "level": 1,
+        "labels": {
+          "ar": "الرياضة واللياقة البدنية",
+          "en": "Sports & Fitness",
+          "am": "ስፖርትና የአካል ብቃት",
+          "am_status": "needs_native_review"
+        },
+        "definition": "Physical sports equipment, home/commercial gym machinery, strength weights, yoga/pilates gear, team & racket sports gear, bicycles & cycling hardware, and non-hazardous outdoor/camping gear. Strictly excludes supplements/energy drinks (EX-01/EX-03), medical orthopedic braces (EX-10), pressurized gas canisters/airguns (EX-13), gym memberships/coaching (EX-12), activewear (CAT-05), athletic footwear (CAT-06), and general duffle bags (CAT-07).",
+        "status": "APPROVED_BASELINE",
+        "external_mappings": [
+          { "system": "Shopify", "version": "2026-02", "path": "Sporting Goods", "match_type": "broader", "source_id": "SRC-15-001" },
+          { "system": "GS1_GPC", "version": "GDSN 3.1", "code": "71000000", "label": "Sports Equipment", "match_type": "broader", "source_id": "SRC-15-003" },
+          { "system": "GS1_GPC", "version": "GDSN 3.1", "code": "74000000", "label": "Camping", "match_type": "related", "source_id": "SRC-15-003" }
+        ]
+      },
+      {
+        "id": "CAT-15-C0001",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "معدات القوة وبناء الأجسام", "en": "Home Gym & Strength Training", "am": "የቤት ጂምና የጥንካሬ መሣሪያዎች", "am_status": "needs_native_review" },
+        "definition": "Free weights, weight benches, pull-up bars, resistance bands, and home/commercial strength hardware.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-001", "SRC-15-005"]
+      },
+      {
+        "id": "CAT-15-S0001",
+        "parent_id": "CAT-15-C0001",
+        "level": 3,
+        "labels": { "ar": "الأثقال والدمبل والبارات", "en": "Dumbbells, Barbells & Kettlebells", "am": "ዳምቤል፣ ባርቤልና ኬትልቤል", "am_status": "needs_native_review" },
+        "definition": "Fixed and adjustable dumbbells, Olympic/standard barbells, weight plates, and kettlebells.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-004", "SRC-15-005"]
+      },
+      {
+        "id": "CAT-15-S0002",
+        "parent_id": "CAT-15-C0001",
+        "level": 3,
+        "labels": { "ar": "بنشات التمرين وعقل السحب والأحزمة", "en": "Weight Benches, Pull-Up Bars & Resistance Bands", "am": "የአካል ብቃት ቤንች፣ ፑል-አፕ ባርና ላስቲክ", "am_status": "needs_native_review" },
+        "definition": "Adjustable/flat weight benches, power racks, doorway/wall pull-up bars, and resistance training bands.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-005", "SRC-15-007"]
+      },
+      {
+        "id": "CAT-15-C0002",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "أجهزة الكارديو واللياقة الهوائية", "en": "Cardio Machines & Conditioning", "am": "የካርዲዮ ማሽኖች", "am_status": "needs_native_review" },
+        "definition": "Motorized and manual treadmills, stationary exercise bikes, cross trainers, and conditioning jump ropes.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-004", "SRC-15-007"]
+      },
+      {
+        "id": "CAT-15-C0003",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "اليوغا والبيلاتس والتمدد", "en": "Yoga, Pilates & Mobility", "am": "ዮጋና ፒላቴስ", "am_status": "needs_native_review" },
+        "definition": "Yoga mats, pilates blocks, foam rollers, stability balls, and stretching straps.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-005"]
+      },
+      {
+        "id": "CAT-15-C0004",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "الرياضات الجماعية والكرات", "en": "Team Sports", "am": "የቡድን ስፖርቶች", "am_status": "needs_native_review" },
+        "definition": "Regulation footballs (soccer), basketballs, volleyballs, goal/court nets, ball pumps, cones, and non-medical shin guards.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-001", "SRC-15-004", "SRC-15-005"]
+      },
+      {
+        "id": "CAT-15-C0005",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "رياضات المضرب", "en": "Racket Sports", "am": "የራኬት ስፖርቶች", "am_status": "needs_native_review" },
+        "definition": "Tennis, badminton, and table tennis rackets/paddles, balls, shuttlecocks, and court nets.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-001", "SRC-15-005"]
+      },
+      {
+        "id": "CAT-15-C0006",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "الدراجات الهوائية وملحقاتها", "en": "Cycling", "am": "ብስክሌትና ቁሳቁሶች", "am_status": "needs_native_review" },
+        "definition": "Non-motorized mountain, road, hybrid, and youth bicycles, EN 1078 cycling helmets, bike pumps, locks, and bicycle lights.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-003", "SRC-15-005", "SRC-15-008"]
+      },
+      {
+        "id": "CAT-15-C0007",
+        "parent_id": "CAT-15",
+        "level": 2,
+        "labels": { "ar": "التخييم والرحلات والمشي الجبلي", "en": "Outdoor, Camping & Hiking", "am": "የካምፒንግና የእግር ጉዞ ቁሳቁሶች", "am_status": "needs_native_review" },
+        "definition": "Non-hazardous outdoor gear: camping tents, sleeping bags, sleeping mats, trekking poles, and sports hydration bottles. Strictly excludes pressurized gas canisters and airguns (EX-13).",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-003", "SRC-15-006"]
+      },
+      {
+        "id": "CAT-15-S0003",
+        "parent_id": "CAT-15-C0007",
+        "level": 3,
+        "labels": { "ar": "خيام التخييم وأكياس النوم", "en": "Tents & Sleeping Bags", "am": "የጉዞ ድንኳኖችና የመኝታ ከረጢቶች", "am_status": "needs_native_review" },
+        "definition": "Automatic pop-up and pole-frame camping tents, outdoor sleeping bags, and insulated camping mats.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-006"]
+      },
+      {
+        "id": "CAT-15-S0004",
+        "parent_id": "CAT-15-C0007",
+        "level": 3,
+        "labels": { "ar": "عصي المشي وقوارير الترطيب الرياضي", "en": "Trekking Poles & Sports Hydration", "am": "የእግር ጉዞ ዘንጎችና የውሃ ጠርሙሶች", "am_status": "needs_native_review" },
+        "definition": "Telescopic hiking/trekking poles, BPA-free sports squeeze/insulated hydration bottles, and hydration bladders.",
+        "status": "PROPOSED",
+        "source_ids": ["SRC-15-003", "SRC-15-006"]
+      }
+    ]
+  },
+  "product_types": [
+    {
+      "product_type_id": "PT-15-000001",
+      "primary_category_id": "CAT-15-S0001",
+      "labels": { "ar": "دمبل وأوزان حرة", "en": "Dumbbell & Dumbbell Set", "am": "ዳምቤል", "am_status": "needs_native_review" },
+      "definition": "Fixed-weight hex/neoprene dumbbells or adjustable spinlock/selectorized dumbbell sets.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Weight Lifting > Dumbbells", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-014", "ATTR-15-024"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-009", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000002",
+      "primary_category_id": "CAT-15-S0001",
+      "labels": { "ar": "بار أوزان وأقراص حديد", "en": "Barbell & Weight Plates", "am": "ባርቤልና የክብደት ሳህኖች", "am_status": "needs_native_review" },
+      "definition": "Straight or EZ-curl barbells (25mm/28mm standard or 50mm Olympic sleeve) and compatible weight plates.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Weight Lifting > Weight Bars", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-007", "ATTR-15-008", "ATTR-15-015", "ATTR-15-024"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-009", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000003",
+      "primary_category_id": "CAT-15-S0001",
+      "labels": { "ar": "كيتل بيل", "en": "Kettlebell", "am": "ኬትልቤል", "am_status": "needs_native_review" },
+      "definition": "Cast-iron, vinyl-coated, or competition steel kettlebell with offset handle for ballistic strength training.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Weight Lifting > Kettlebells", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000004",
+      "primary_category_id": "CAT-15-S0002",
+      "labels": { "ar": "بنش تمرين أوزان", "en": "Weight Bench", "am": "የአካል ብቃት ቤንች", "am_status": "needs_native_review" },
+      "definition": "Flat, incline, decline, or multi-adjustable strength training bench rated under ISO 20957-4.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Weight Lifting > Weight Benches", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-006", "ATTR-15-007", "ATTR-15-008", "ATTR-15-009", "ATTR-15-010", "ATTR-15-022"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-023", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000005",
+      "primary_category_id": "CAT-15-S0002",
+      "labels": { "ar": "عقلة سحب وحبال مقاومة", "en": "Pull-Up Bar & Resistance Band", "am": "ፑል-አፕ ባርና የመለጠጥ ላስቲክ", "am_status": "needs_native_review" },
+      "definition": "Doorway/wall-mounted pull-up bars (requiring max user load kg) and latex/fabric resistance bands (requiring tension kg rating).",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Exercise Bands", "match_type": "related", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-006", "ATTR-15-008", "ATTR-15-016"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-009", "ATTR-15-024"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000006",
+      "primary_category_id": "CAT-15-C0002",
+      "labels": { "ar": "جهاز مشي كهربائي / يدوي (تريدميل)", "en": "Treadmill", "am": "ትሬድሚል (የመሮጫ ማሽን)", "am_status": "needs_native_review" },
+      "definition": "Motorized or manual running/walking treadmill rated under ISO 20957-6 with explicit machine net weight vs max user weight capacity, motor HP, and 220-240V/50Hz Ethiopia mains spec.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Cardio > Treadmills", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-006", "ATTR-15-009", "ATTR-15-010", "ATTR-15-011", "ATTR-15-012", "ATTR-15-013", "ATTR-15-022", "ATTR-15-023"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-008", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000007",
+      "primary_category_id": "CAT-15-C0002",
+      "labels": { "ar": "دراجة تمرين ثابتة وأوربتراك", "en": "Exercise Bike & Cross Trainer", "am": "የቤት ውስጥ ብስክሌትና ኤሊፕቲካል", "am_status": "needs_native_review" },
+      "definition": "Stationary upright, recumbent, spin bikes, and elliptical cross trainers rated under ISO 20957-5/-9.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Cardio > Exercise Bikes", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-006", "ATTR-15-009", "ATTR-15-010", "ATTR-15-016", "ATTR-15-022", "ATTR-15-023"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-008", "ATTR-15-012", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000008",
+      "primary_category_id": "CAT-15-C0002",
+      "labels": { "ar": "حبل قفز رياضي", "en": "Jump Rope / Speed Rope", "am": "የዝላይ ገመድ", "am_status": "needs_native_review" },
+      "definition": "Weighted, beaded, or bearing speed jump rope for cardio conditioning.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Jump Ropes", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-009"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-014"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000009",
+      "primary_category_id": "CAT-15-C0003",
+      "labels": { "ar": "بساط يوغا وبيلاتس ومكعبات تمرين", "en": "Yoga Mat & Pilates Block", "am": "የዮጋ ምንጣፍና ብሎክ", "am_status": "needs_native_review" },
+      "definition": "Non-slip EVA, TPE, cork, or rubber yoga/exercise mats (e.g., 4mm–10mm thickness) and yoga/pilates support blocks.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Exercise & Fitness > Yoga & Pilates > Yoga & Pilates Mats", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-009", "ATTR-15-017"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000010",
+      "primary_category_id": "CAT-15-C0004",
+      "labels": { "ar": "كرات الرياضات الجماعية (قدم / سلة / طائرة)", "en": "Team Sports Ball (Football, Basketball, Volleyball)", "am": "የእግር ኳስ፣ የቅርጫት ኳስና የመረብ ኳስ", "am_status": "needs_native_review" },
+      "definition": "Regulation and training balls sized by official ball size (Size 3/4/5 football, Size 5/6/7 basketball, Size 5 volleyball).",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Athletics > Team Sports", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-018"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000011",
+      "primary_category_id": "CAT-15-C0004",
+      "labels": { "ar": "شباك رياضية ومضخات كرات وأدوات تدريب", "en": "Sports Nets, Ball Pumps & Training Cones", "am": "የስፖርት መረቦችና የኳስ ፓምፕ", "am_status": "needs_native_review" },
+      "definition": "Football goal nets, basketball hoops/nets, volleyball nets, hand ball pumps with inflation needles, agility ladders, and cones.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Athletics > Team Sports", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-009"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-024"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000012",
+      "primary_category_id": "CAT-15-C0005",
+      "labels": { "ar": "مضرب وكرات التنس والريشة وتنس الطاولة", "en": "Racket, Paddle & Shuttlecock Set", "am": "የቴኒስና ባድሚንተን ራኬት", "am_status": "needs_native_review" },
+      "definition": "Tennis rackets, badminton rackets/nets/shuttlecocks, and table tennis paddles/balls.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Athletics > Racquet Sports", "match_type": "narrower", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-024"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-009", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000013",
+      "primary_category_id": "CAT-15-C0006",
+      "labels": { "ar": "دراجة هوائية", "en": "Bicycle (Mountain, Road, Hybrid, Youth)", "am": "ብስክሌት", "am_status": "needs_native_review" },
+      "definition": "Human-powered pedal bicycle sized by wheel diameter (inches) and frame size, with separate bike net weight and max rider load kg.",
+      "external_mappings": [
+        { "system": "Shopify", "path": "Sporting Goods > Outdoor Recreation > Cycling > Bicycles", "match_type": "exact", "source_id": "SRC-15-001" },
+        { "system": "GS1_GPC", "code": "71010800", "label": "Cycle Sports Equipment", "match_type": "narrower", "source_id": "SRC-15-003" }
+      ],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-006", "ATTR-15-008", "ATTR-15-019", "ATTR-15-020"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-010", "ATTR-15-023", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000014",
+      "primary_category_id": "CAT-15-C0006",
+      "labels": { "ar": "خوذة ومضخة وإضاءة دراجة", "en": "Cycling Helmet, Bike Pump & Bike Light", "am": "የብስክሌት ሄልሜት፣ ፓምፕና መብራት", "am_status": "needs_native_review" },
+      "definition": "EN 1078 / CPSC certified cycling helmets (sized by head circumference cm), Presta/Schrader bike pumps, anti-theft locks, and rechargeable/battery bike lights.",
+      "external_mappings": [{ "system": "GS1_GPC", "code": "10006392", "label": "Cycle Anti-theft Device (related class 71010800)", "match_type": "related", "source_id": "SRC-15-003" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-022"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-018", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000015",
+      "primary_category_id": "CAT-15-S0003",
+      "labels": { "ar": "خيمة تخييم", "en": "Camping Tent", "am": "የጉዞ ድንኳን", "am_status": "needs_native_review" },
+      "definition": "Portable manual-pole or automatic pop-up camping tent sized by person capacity (1P, 2P, 4P, 6P) and waterproof hydrostatic head rating.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Outdoor Recreation > Camping & Hiking > Tents", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-009", "ATTR-15-021"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-010", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000016",
+      "primary_category_id": "CAT-15-S0003",
+      "labels": { "ar": "كيس نوم وبساط تخييم", "en": "Sleeping Bag & Camping Mat", "am": "የመስክ መኝታ ከረጢትና ምንጣፍ", "am_status": "needs_native_review" },
+      "definition": "Insulated outdoor sleeping bags (rated by comfort temperature °C and length cm) and portable roll/inflatable camping sleeping pads.",
+      "external_mappings": [{ "system": "Shopify", "path": "Sporting Goods > Outdoor Recreation > Camping & Hiking > Sleeping Bags", "match_type": "exact", "source_id": "SRC-15-001" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-009", "ATTR-15-021"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-017", "ATTR-15-025"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-15-000017",
+      "primary_category_id": "CAT-15-S0004",
+      "labels": { "ar": "عصي المشي الجبلي وقوارير الترطيب الرياضي", "en": "Trekking Pole & Sports Hydration Bottle", "am": "የእግር ጉዞ ዘንግና የስፖርት ውሃ ጠርሙስ", "am_status": "needs_native_review" },
+      "definition": "Collapsible aluminum/carbon trekking poles and reusable sports hydration bottles/bladders (capacity in mL/L). Excludes beverage/energy drinks (EX-01).",
+      "external_mappings": [{ "system": "GS1_GPC", "code": "10002088", "label": "Camping Water Equipment", "match_type": "related", "source_id": "SRC-15-003" }],
+      "required_attribute_ids": ["ATTR-15-001", "ATTR-15-002", "ATTR-15-003", "ATTR-15-005", "ATTR-15-008", "ATTR-15-026"],
+      "optional_attribute_ids": ["ATTR-15-004", "ATTR-15-009", "ATTR-15-010", "ATTR-15-024"],
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-15-001",
+      "canonical_key": "sport_type",
+      "group": "Core Discovery & Filtering",
+      "labels": { "ar": "نوع الرياضة", "en": "Sport Type", "am": "የስፖርት ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "multi",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT15-SPORT-TYPE (نوع الرياضة)",
+      "example_values": ["strength_training", "cardio_running", "yoga_pilates", "football_soccer", "basketball", "volleyball", "tennis", "badminton", "table_tennis", "cycling", "camping_hiking"],
+      "source_ids": ["SRC-15-001", "SRC-15-004", "SRC-15-006"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-15-002",
+      "canonical_key": "equipment_size",
+      "group": "Core Discovery & Filtering",
+      "labels": { "ar": "المقاس", "en": "Size", "am": "መጠን", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT15-SIZE (المقاس)",
+      "example_values": ["5 kg", "10 kg", "20 kg", "Size 5 (Football)", "Size 7 (Basketball)", "26 inch (Wheel)", "29 inch (Wheel)", "M (55-58 cm Helmet)", "2-Person Tent", "4-Person Tent", "173x60 cm (Mat)", "750 mL"],
+      "notes": "Domain-specific normalized size descriptor (weight tier, ball size, wheel inch, head cm, person capacity, or bottle volume).",
+      "source_ids": ["SRC-15-002", "SRC-15-005", "SRC-15-006"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-15-003",
+      "canonical_key": "usage_environment_and_grade",
+      "group": "Core Discovery & Filtering",
+      "labels": { "ar": "الاستخدام", "en": "Usage", "am": "አጠቃቀም", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "multi",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT15-USAGE (الاستخدام)",
+      "example_values": ["home_fitness", "commercial_gym", "indoor_court", "outdoor_field", "trail_mountain", "camping_expedition", "training_beginner", "match_competition"],
+      "source_ids": ["SRC-15-004", "SRC-15-007"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-15-004",
+      "canonical_key": "color_family",
+      "group": "Appearance",
+      "labels": { "ar": "اللون", "en": "Color", "am": "ቀለም", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["black", "blue", "green", "red", "grey", "orange", "camouflage"],
+      "notes": "NOT an approved specialized filter in CAT-15; searchable and usable as purchasable variant where buyers choose color (e.g., yoga mats, tents, helmets).",
+      "source_ids": ["SRC-15-002"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-005",
+      "canonical_key": "product_net_weight_kg",
+      "group": "Weight & Load Separation",
+      "labels": { "ar": "وزن المنتج الصافي (كجم)", "en": "Item Net Weight (kg)", "am": "የዕቃው የተጣራ ክብደት (ኪ.ግ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["2.5 kg", "10 kg", "14.5 kg (Bicycle)", "85 kg (Treadmill)"],
+      "notes": "Physical mass of the product itself (used for shipping & free-weight selection). STRICTLY SEPARATED from max_user_load_capacity_kg (ATTR-15-006).",
+      "source_ids": ["SRC-15-004", "SRC-15-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-006",
+      "canonical_key": "max_user_load_capacity_kg",
+      "group": "Weight & Load Separation",
+      "labels": { "ar": "أقصى وزن للمستخدم (كجم)", "en": "Max User Load Capacity (kg)", "am": "ከፍተኛ የተጠቃሚ ክብደት መጠን (ኪ.ግ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000004, PT-15-000005, PT-15-000006, PT-15-000007, PT-15-000013]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["120 kg", "150 kg", "180 kg"],
+      "notes": "Maximum safe human body weight supported by a treadmill, exercise bike, bench, pull-up bar, or bicycle. NEVER conflate with product_net_weight_kg.",
+      "source_ids": ["SRC-15-004", "SRC-15-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-007",
+      "canonical_key": "max_total_structural_load_kg",
+      "group": "Weight & Load Separation",
+      "labels": { "ar": "أقصى حمولة هيكلية إجمالية (كجم)", "en": "Max Total Structural Load (kg)", "am": "ከፍተኛ አጠቃላይ የጭነት አቅም (ኪ.ግ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000002, PT-15-000004]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["250 kg (Bench: user + barbell)", "300 kg (Olympic barbell rating)"],
+      "notes": "Combined static/dynamic rating (user + loaded weights on benches, or max plates on a barbell).",
+      "source_ids": ["SRC-15-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-008",
+      "canonical_key": "primary_material",
+      "group": "Materials & Construction",
+      "labels": { "ar": "الخامة الرئيسية", "en": "Primary Material", "am": "ዋና ቁሳቁስ", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["steel", "aluminum_alloy", "cast_iron", "rubber_coated_iron", "eva_foam", "tpe", "pu_leather", "ripstop_polyester", "carbon_fiber", "stainless_steel", "bpa_free_tritan"],
+      "source_ids": ["SRC-15-005", "SRC-15-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-009",
+      "canonical_key": "assembled_dimensions_cm",
+      "group": "Dimensions & Portability",
+      "labels": { "ar": "الأبعاد عند الاستخدام (سم)", "en": "Assembled Dimensions (L×W×H cm)", "am": "ልኬቶች (ርዝመት×ስፋት×ቁመት ሴ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000004, PT-15-000006, PT-15-000007, PT-15-000009, PT-15-000015, PT-15-000016]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["173 × 60 × 0.8 cm (Yoga Mat)", "210 × 150 × 130 cm (2P Tent)", "180 × 85 × 140 cm (Treadmill)"],
+      "source_ids": ["SRC-15-005", "SRC-15-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-010",
+      "canonical_key": "foldable_or_collapsible",
+      "group": "Dimensions & Portability",
+      "labels": { "ar": "قابل للطي", "en": "Foldable / Collapsible", "am": "ተጣጣፊ", "am_status": "needs_native_review" },
+      "data_type": "boolean",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "source_ids": ["SRC-15-004", "SRC-15-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-011",
+      "canonical_key": "motor_power_hp",
+      "group": "Cardio Technical Specs",
+      "labels": { "ar": "قدرة المحرك (حصان HP)", "en": "Motor Power (Continuous HP)", "am": "የሞተር ኃይል (HP)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-HP",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000006 and power_source == mains_electric",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["2.5 HP", "3.5 HP", "4.0 HP"],
+      "source_ids": ["SRC-15-004"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-012",
+      "canonical_key": "electrical_voltage_frequency",
+      "group": "Cardio Technical Specs",
+      "labels": { "ar": "الجهد والتردد الكهربائي", "en": "Electrical Voltage & Frequency (Ethiopia 220-240V / 50Hz)", "am": "የኤሌክትሪክ ቮልቴጅና ፍሪኩዌንሲ", "am_status": "needs_native_review" },
+      "data_type": "string",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "equipment is mains-powered",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["220-240V AC, 50Hz (Type C/E/F/L compatible)", "Manual / Non-electric"],
+      "source_ids": ["SRC-15-007", "SRC-15-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-013",
+      "canonical_key": "max_speed_kmh_and_incline_pct",
+      "group": "Cardio Technical Specs",
+      "labels": { "ar": "السرعة القصوى والميلان", "en": "Max Speed (km/h) & Incline (%)", "am": "ከፍተኛ ፍጥነትና ቁልቁለት", "am_status": "needs_native_review" },
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000006",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Max 18 km/h, 15% motorized incline", "Max 20 km/h, 12 levels"],
+      "source_ids": ["SRC-15-004"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-014",
+      "canonical_key": "adjustable_weight_mechanism",
+      "group": "Strength Specs",
+      "labels": { "ar": "قابلية تعديل الوزن", "en": "Adjustable Weight Mechanism", "am": "የሚስተካከል ክብደት", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000001, PT-15-000003]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["fixed", "spinlock_plate_adjustable", "selectorized_dial"],
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-015",
+      "canonical_key": "bar_sleeve_diameter_mm",
+      "group": "Strength Specs",
+      "labels": { "ar": "قطر عمود البار / فتحة القرص (مم)", "en": "Barbell Sleeve / Plate Bore Diameter (mm)", "am": "የባርቤል ዲያሜትር (ሚ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000002",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["25 mm (Standard)", "28 mm (Standard)", "50 mm (Olympic)"],
+      "notes": "Critical compatibility key ensuring plates fit the user's barbell.",
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-016",
+      "canonical_key": "resistance_level_or_system",
+      "group": "Strength & Cardio Specs",
+      "labels": { "ar": "مستوى أو نظام المقاومة", "en": "Resistance Level / System", "am": "የመቋቋም ደረጃ / ስርዓት", "am_status": "needs_native_review" },
+      "data_type": "string",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000005, PT-15-000007]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Light (5-10 kg)", "Medium (10-20 kg)", "Heavy (20-35 kg)", "Magnetic 16-Level"],
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-017",
+      "canonical_key": "mat_thickness_mm",
+      "group": "Yoga & Outdoor Specs",
+      "labels": { "ar": "سماكة البساط (مم)", "en": "Mat Thickness (mm)", "am": "የምንጣፍ ውፍረት (ሚ.ሜ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000009, PT-15-000016]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["4 mm", "6 mm", "8 mm", "10 mm"],
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-018",
+      "canonical_key": "inflation_pressure_or_valve_type",
+      "group": "Balls & Cycling Specs",
+      "labels": { "ar": "ضغط الهواء أو نوع الصمام", "en": "Recommended Pressure (PSI/Bar) / Valve Type", "am": "የአየር ግፊት / የቫልቭ ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "string",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["8.5–15.6 PSI (Football)", "7–9 PSI (Basketball)", "Presta & Schrader Dual Valve"],
+      "source_ids": ["SRC-15-001"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-019",
+      "canonical_key": "bicycle_wheel_size_in",
+      "group": "Cycling Specs",
+      "labels": { "ar": "مقاس عجلة الدراجة (بوصة)", "en": "Wheel Diameter (inches)", "am": "የብስክሌት ጎማ መጠን (ኢንች)", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000013",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["20 in", "24 in", "26 in", "27.5 in", "29 in", "700c"],
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-020",
+      "canonical_key": "bicycle_speed_and_brake_type",
+      "group": "Cycling Specs",
+      "labels": { "ar": "عدد السرعات ونوع الفرامل", "en": "Gear Speeds & Brake System", "am": "የጊር ብዛትና የፍሬን ዓይነት", "am_status": "needs_native_review" },
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000013",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["21-Speed, Mechanical Disc Brake", "24-Speed, Hydraulic Disc Brake", "Single-Speed, V-Brake"],
+      "source_ids": ["SRC-15-001"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-021",
+      "canonical_key": "weather_or_temperature_rating",
+      "group": "Outdoor & Camping Specs",
+      "labels": { "ar": "تصنيف مقاومة الماء أو درجة الحرارة", "en": "Waterproof Rating (mm) / Comfort Temp (°C)", "am": "የውሃ መከላከያ / የሙቀት መጠን", "am_status": "needs_native_review" },
+      "data_type": "string",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000015, PT-15-000016]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["2000 mm Waterproof Flysheet (3-Season)", "Comfort 5°C to 15°C (Highland Night)"],
+      "source_ids": ["SRC-15-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-022",
+      "canonical_key": "safety_standard_certification",
+      "group": "Safety & Compliance",
+      "labels": { "ar": "معيار السلامة والشهادة", "en": "Safety Standard / Certification", "am": "የደህንነት መስፈርት", "am_status": "needs_native_review" },
+      "data_type": "multi_reference",
+      "cardinality": "multi",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000004, PT-15-000006, PT-15-000007, PT-15-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["EN ISO 20957-6 (Class H)", "EN ISO 20957-6 (Class S)", "EN ISO 20957-4", "CE EN 1078", "CPSC 16 CFR 1203"],
+      "source_ids": ["SRC-15-007", "SRC-15-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-023",
+      "canonical_key": "assembly_required",
+      "group": "Logistics & Setup",
+      "labels": { "ar": "يتطلب تركيبًا", "en": "Assembly Required", "am": "መገጣጠም ያስፈልጋል", "am_status": "needs_native_review" },
+      "data_type": "boolean",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type in [PT-15-000004, PT-15-000006, PT-15-000007, PT-15-000013]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "source_ids": ["SRC-15-004"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-024",
+      "canonical_key": "piece_count_in_pack",
+      "group": "Packaging & Sale Unit",
+      "labels": { "ar": "عدد القطع في العبوة", "en": "Piece Count / Pack Quantity", "am": "የቁራጮች ብዛት", "am_status": "needs_native_review" },
+      "data_type": "integer",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "sold as pair or set (e.g., 2 dumbbells, 2 trekking poles, 5 resistance bands)",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [1, 2, 5, 12],
+      "notes": "Prevents ambiguity on whether a 10 kg dumbbell listing is 1 single dumbbell (10 kg) or a pair (2 × 5 kg).",
+      "source_ids": ["SRC-15-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-025",
+      "canonical_key": "country_of_manufacture",
+      "group": "Origin & Provenance",
+      "labels": { "ar": "بلد التصنيع", "en": "Country of Manufacture", "am": "የተመረተበት ሀገር", "am_status": "needs_native_review" },
+      "data_type": "enum_reference",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["China", "Taiwan", "Ethiopia", "Germany", "Pakistan", "India"],
+      "source_ids": ["SRC-15-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-15-026",
+      "canonical_key": "hydration_capacity_ml",
+      "group": "Outdoor & Camping Specs",
+      "labels": { "ar": "سعة القارورة (مل)", "en": "Hydration Capacity (mL)", "am": "የጠርሙስ መጠን (ሚ.ሊ)", "am_status": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-ML",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "product_type == PT-15-000017 and item is a bottle or bladder",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["500 mL", "750 mL", "1000 mL", "2000 mL"],
+      "source_ids": ["SRC-15-003"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "purchasable_variant_axes": [
+      {
+        "axis": "equipment_size",
+        "attribute_id": "ATTR-15-002",
+        "rule": "Primary purchasable axis for free weights (5 kg / 10 kg / 15 kg), ball sizes (Size 4 / Size 5), helmet sizes (S/M/L head cm), tent capacities (2P / 4P), or bike wheel sizes."
+      },
+      {
+        "axis": "color_family",
+        "attribute_id": "ATTR-15-004",
+        "rule": "Secondary purchasable axis only when identical hardware is offered in multiple colorways (yoga mats, helmets, bottles, tents)."
+      },
+      {
+        "axis": "mat_thickness_mm",
+        "attribute_id": "ATTR-15-017",
+        "rule": "Purchasable axis for yoga/pilates mats offered in distinct cushion thicknesses (4 mm vs 6 mm vs 8 mm)."
+      }
+    ],
+    "anti_cartesian_product_enforcement": {
+      "rule": "Never auto-generate full Weight/Size × Color Cartesian products; register explicit valid SKU combinations only.",
+      "example": "A neoprene dumbbell line where 2 kg is pink, 5 kg is blue, and 10 kg is black must only instantiate those 3 valid tuples—never 9 phantom combinations."
+    },
+    "separate_master_product_triggers": [
+      "Different motor HP or ISO 20957 class (Home 3.5 HP treadmill vs Commercial 4.0 HP treadmill -> separate master products).",
+      "Single dumbbell vs Pair/Set of dumbbells with different piece_count_in_pack -> separate master products.",
+      "Different barbell sleeve diameter (28 mm Standard vs 50 mm Olympic -> separate master products).",
+      "Manual vs Motorized treadmill -> separate master products."
+    ],
+    "source_ids": ["SRC-15-002", "SRC-15-004", "SRC-15-005"]
+  },
+  "naming_rules": {
+    "master_title_policies": [
+      "Format: [Brand] [Model Code] [Product Type] — [Key Spec: Weight/HP/Capacity/Size] ([Usage Grade if relevant]).",
+      "Always state unit explicitly (kg, HP, mm, cm, mL, Person) and distinguish single unit vs pair/set.",
+      "NEVER include ETB/USD price, merchant shop name, or promotional spam ('best price', 'free delivery') in the central master name.",
+      "Preserve exact manufacturer model codes (e.g., 'Jet300', 'FR30z', 'T-700') verbatim across AR/AM/EN."
+    ],
+    "examples": [
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-15-004",
+        "en": "Reebok Jet300 Foldable Motorized Treadmill — 3.5 HP, Home Use",
+        "ar": "جهاز مشي كهربائي قابل للطي ريبوك Jet300 — محرك 3.5 حصان للاستخدام المنزلي",
+        "am": "ሪቦክ Jet300 ተጣጣፊ የኤሌክትሪክ ትሬድሚል — 3.5 HP (ለቤት አጠቃቀም)",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "observed_market_normalized",
+        "source_id": "SRC-15-005",
+        "en": "York Adjustable Cast-Iron Dumbbell & Barbell Weight Set — 50 kg",
+        "ar": "طقم دمبل وبار أوزان قابل للتعديل من يورك — 50 كجم",
+        "am": "ዮርክ የሚስተካከል የዳምቤልና ባርቤል ስብስብ — 50 ኪ.ግ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "synthetic_test_example",
+        "en": "Bestway All-Season Waterproof Outdoor Camping Sleeping Bag — 200 cm",
+        "ar": "كيس نوم للتخييم مقاوم للماء لجميع الفصول من بيست واي — 200 سم",
+        "am": "ቤስትዌይ ውሃ የማያስገባ የመስክ መኝታ ከረጢት — 200 ሴ.ሜ",
+        "am_status": "needs_native_review"
+      }
+    ]
+  },
+  "brands_observed": [
+    { "brand_name": "Reebok", "origin_note": "Observed on Jiji Ethiopia in Jet300 and FR30/FR30z Floatride treadmills", "observed_categories": ["CAT-15-C0002"], "source_ids": ["SRC-15-004"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Adidas", "origin_note": "Observed on Jiji Ethiopia in T-700 commercial/professional treadmills", "observed_categories": ["CAT-15-C0002"], "source_ids": ["SRC-15-004"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "York", "origin_note": "Observed on Jiji Ethiopia in adjustable dumbbell and barbell sets", "observed_categories": ["CAT-15-S0001"], "source_ids": ["SRC-15-005"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Bestway", "origin_note": "Observed on Jiji Ethiopia in outdoor sleeping bags", "observed_categories": ["CAT-15-S0003"], "source_ids": ["SRC-15-006"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Ergendo", "origin_note": "Observed on Jiji Ethiopia in large yoga mats", "observed_categories": ["CAT-15-C0003"], "source_ids": ["SRC-15-005"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Pro Camp", "origin_note": "Observed on Jiji Ethiopia in portable outdoor sleeping bags", "observed_categories": ["CAT-15-S0003"], "source_ids": ["SRC-15-006"], "status": "VERIFIED_EVIDENCE" },
+    { "brand_name": "Unbranded / Local Ethiopian Manufacturer", "origin_note": "Observed on Jiji Ethiopia (e.g., Ethiopian-made outdoor sleeping bags and local steel racks)", "observed_categories": ["CAT-15-S0003", "CAT-15-C0001"], "source_ids": ["SRC-15-006"], "status": "VERIFIED_EVIDENCE" }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-15-001",
+      "canonical_key": "foldable_space_saving",
+      "labels": { "ar": "قابل للطي وموفر للمساحة", "en": "Foldable & Space-Saving", "am": "ተጣጣፊና ቦታ ቆጣቢ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when foldable_or_collapsible == true (treadmills, weight benches, automatic tents, trekking poles).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-15-002",
+      "canonical_key": "heavy_duty_commercial_grade",
+      "labels": { "ar": "تحمل عالٍ للنوادي", "en": "Heavy-Duty Commercial Grade", "am": "ለጂምና ለከባድ አገልግሎት", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when usage includes commercial_gym AND safety_standard includes ISO 20957 Class S.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-15-003",
+      "canonical_key": "waterproof_outdoor",
+      "labels": { "ar": "مقاوم للماء للرحلات", "en": "Waterproof Outdoor", "am": "ውሃ የማያስገባ", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign to camping tents and sleeping bags with verified waterproof rating.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-15-004",
+      "canonical_key": "heavy_freight_delivery",
+      "labels": { "ar": "شحن ثقيل / يحتاج توصيل خاص", "en": "Heavy Freight / Bulky Delivery", "am": "ከባድ ጭነት", "am_status": "needs_native_review" },
+      "assignment_rule": "Assign when product_net_weight_kg >= 25 kg (treadmills, multi-gyms, heavy weight sets, bicycles).",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-15-001",
+      "type": "automated_reviewed",
+      "labels": { "ar": "تجهيز النادي المنزلي", "en": "Complete Home Gym Setup", "am": "የቤት ውስጥ ጂም ቁሳቁሶች", "am_status": "needs_native_review" },
+      "inclusion_rule": "usage includes home_fitness AND category in [CAT-15-C0001, CAT-15-C0002, CAT-15-C0003]",
+      "exclusion_rule": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-15-002",
+      "type": "automated_reviewed",
+      "labels": { "ar": "معدات كرة القدم في إثيوبيا", "en": "Ethiopian Football & Pitch Gear", "am": "የእግር ኳስ መሣሪያዎች", "am_status": "needs_native_review" },
+      "inclusion_rule": "sport_type includes football_soccer AND category == CAT-15-C0004",
+      "exclusion_rule": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-15-003",
+      "type": "automated_reviewed",
+      "labels": { "ar": "مستلزمات التخييم والرحلات الإثيوبية", "en": "Ethiopian Highlands Camping & Trekking", "am": "የጉዞና ካምፒንግ ቁሳቁሶች", "am_status": "needs_native_review" },
+      "inclusion_rule": "category == CAT-15-C0007",
+      "exclusion_rule": "hazardous_gas_or_weapon == true",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "search_policy": "Rule-based text normalization and scoped multilingual synonyms only; semantic/AI search is explicitly deferred.",
+    "synonym_groups": [
+      {
+        "canonical_term": "treadmill",
+        "scope": "CAT-15-C0002",
+        "en": ["treadmill", "running machine", "walking pad", "trademill"],
+        "ar": ["تريدميل", "جهاز مشي", "سير كهربائي", "مشاية كهربائية"],
+        "am": ["ትሬድሚል", "የመሮጫ ማሽን"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-004"]
+      },
+      {
+        "canonical_term": "dumbbell",
+        "scope": "CAT-15-S0001",
+        "en": ["dumbbell", "dumbell", "hand weight", "free weights"],
+        "ar": ["دمبل", "أوزان يدوية", "أثقال"],
+        "am": ["ዳምቤል", "የእጅ ክብደት"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-005"]
+      },
+      {
+        "canonical_term": "yoga_mat",
+        "scope": "CAT-15-C0003",
+        "en": ["yoga mat", "exercise mat", "pilates mat", "gym mat"],
+        "ar": ["بساط يوغا", "فرشة رياضة", "سجادة يوغا"],
+        "am": ["የዮጋ ምንጣፍ", "የስፖርት ምንጣፍ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-005"]
+      },
+      {
+        "canonical_term": "camping_tent",
+        "scope": "CAT-15-S0003",
+        "en": ["camping tent", "travel tent", "folding tent", "pop-up tent"],
+        "ar": ["خيمة تخييم", "خيمة رحلات"],
+        "am": ["የጉዞ ድንኳን", "መስክ ድንኳን", "ድንኳን"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-006"]
+      },
+      {
+        "canonical_term": "sleeping_bag",
+        "scope": "CAT-15-S0003",
+        "en": ["sleeping bag", "camping sleeping bag", "hiking sleeping bag"],
+        "ar": ["كيس نوم", "حقيبة نوم للتخييم"],
+        "am": ["የመስክ መኝታ ከረጢት", "የመኝታ ቦርሳ"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-006"]
+      },
+      {
+        "canonical_term": "bicycle",
+        "scope": "CAT-15-C0006",
+        "en": ["bicycle", "bike", "mountain bike", "MTB", "road bike"],
+        "ar": ["دراجة هوائية", "سيكل", "دراجة جبلية"],
+        "am": ["ብስክሌት"],
+        "am_status": "needs_native_review",
+        "source_ids": ["SRC-15-005"]
+      }
+    ]
+  },
+  "compatibility_rules": {
+    "weight_vs_load_separation_rule": "All load-bearing CAT-15 products MUST store product_net_weight_kg (ATTR-15-005) and max_user_load_capacity_kg (ATTR-15-006) as distinct numeric fields with kg units; weight benches additionally require max_total_structural_load_kg (ATTR-15-007).",
+    "mechanical_compatibility_rules": [
+      "Barbell plates must match barbell sleeve diameter (ATTR-15-015): 25/28 mm Standard plates do NOT fit 50 mm Olympic barbells.",
+      "Bike pumps (PT-15-000014) must declare valve compatibility (Presta vs Schrader).",
+      "Motorized cardio machines (PT-15-000006, PT-15-000007) sold in Ethiopia must support 220–240V AC / 50Hz mains or clearly state if a step-down transformer is required.",
+      "Cycling helmets (PT-15-000014) must map S/M/L labels to exact head circumference ranges in cm (e.g., M = 55–58 cm)."
+    ],
+    "source_ids": ["SRC-15-004", "SRC-15-005", "SRC-15-007", "SRC-15-008"]
+  },
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-15-001",
+      "topic": "Strict Platform Exclusions (EX-01, EX-03, EX-10, EX-12, EX-13)",
+      "requirement": "STRICTLY EXCLUDE: (1) Protein powders, creatine, BCAAs, dietary supplements, and energy drinks (EX-01/EX-03); (2) Medical orthopedic braces, splints, and physiotherapy medical devices (EX-10); (3) Pressurized camping gas canisters, butane/propane fuel cartridges, airguns, BB guns, and hunting weapons (EX-13); (4) Gym memberships, personal training, and digital coaching subscriptions (EX-12).",
+      "marketplace_control": "Hard blocklist on keywords, product types, and merchant submissions attempting to list excluded consumables, medical braces, pressurized fuel, or services under CAT-15.",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "rule_id": "REG-15-002",
+      "topic": "Stationary Fitness Equipment Safety (ISO 20957 Series)",
+      "requirement": "Treadmills (ISO 20957-6), weight benches (ISO 20957-4), and exercise bikes (ISO 20957-5) must disclose usage class (Home Class H vs Commercial Class S), emergency stop key (treadmills), and verified max user load capacity (kg).",
+      "source_ids": ["SRC-15-007"],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "rule_id": "REG-15-003",
+      "topic": "Bicycle Helmet Impact Safety (EN 1078 / CPSC)",
+      "requirement": "Cycling helmets must state applicable impact certification (CE EN 1078 or US CPSC 16 CFR 1203; EN 1080 for young children); uncertified novelty shells must not be marketed as protective cycling helmets.",
+      "source_ids": ["SRC-15-008"],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "rule_id": "REG-15-004",
+      "topic": "Ethiopian Electrical & Import Standards (ESA / ECAE)",
+      "requirement": "Motorized fitness equipment imported into Ethiopia must comply with 220–240V/50Hz electrical safety and applicable ESA/ECAE conformity requirements.",
+      "source_ids": ["SRC-15-009"],
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-05",
+      "other_department_name": "الملابس والأزياء | Fashion",
+      "overlap_area": "Activewear, tracksuits, gym T-shirts, football jerseys, yoga leggings",
+      "boundary_rule": "CAT-05 owns all wearable athletic and athleisure apparel (including fan/training jerseys). CAT-15 owns physical sports equipment, machines, balls, nets, and protective hardware (helmets, shin guards).",
+      "owner_assignment": "CAT-05 for activewear; CAT-15 for sports equipment and protective gear."
+    },
+    {
+      "other_department_id": "CAT-06",
+      "other_department_name": "الأحذية | Footwear",
+      "overlap_area": "Running shoes, football boots/cleats, basketball sneakers, cycling shoes, hiking boots",
+      "boundary_rule": "CAT-06 owns ALL athletic and outdoor footwear without exception.",
+      "owner_assignment": "CAT-06"
+    },
+    {
+      "other_department_id": "CAT-07",
+      "other_department_name": "الحقائب ومستلزمات السفر | Bags & Luggage",
+      "overlap_area": "General gym duffle bags, travel backpacks, luggage",
+      "boundary_rule": "CAT-07 owns general duffle bags, gym totes, and travel backpacks. CAT-15 only retains sport-specific hardware cases/hydration packs directly integral to technical equipment if explicitly designated.",
+      "owner_assignment": "CAT-07 for general duffle/gym bags and backpacks."
+    },
+    {
+      "other_department_id": "CAT-11",
+      "other_department_name": "المفروشات والمنسوجات المنزلية | Home Textiles",
+      "overlap_area": "Home blankets/quilts vs outdoor camping sleeping bags",
+      "boundary_rule": "Outdoor weather-rated portable sleeping bags and roll camping mats belong in CAT-15 (PT-15-000016). Home bedding, pillows, and blankets belong in CAT-11.",
+      "owner_assignment": "CAT-15 for outdoor sleeping bags; CAT-11 for home bedding."
+    },
+    {
+      "other_department_id": "CAT-16",
+      "other_department_name": "الألعاب والترفيه | Toys & Entertainment",
+      "overlap_area": "Toy plastic balls, kids' balance/novelty ride-ons, air hockey tables",
+      "boundary_rule": "Regulation sports balls, fitness equipment, and functional pedal bicycles belong in CAT-15. Novelty toy balls, indoor arcade/board games, and kids' toys belong in CAT-16.",
+      "owner_assignment": "CAT-15 for sports gear/bicycles; CAT-16 for toys and games."
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-15-001",
+      "title": "Single Dumbbell vs Pair of Dumbbells Weight Ambiguity",
+      "scenario": "A merchant lists '10 kg Dumbbells' without clarifying whether each dumbbell is 10 kg (20 kg total) or 2 × 5 kg.",
+      "resolution": "Enforce piece_count_in_pack (ATTR-15-024) alongside product_net_weight_kg (ATTR-15-005) and state per-piece vs total set weight in the master title."
+    },
+    {
+      "case_id": "EDGE-15-002",
+      "title": "Treadmill Machine Weight vs Max User Weight Confusion",
+      "scenario": "Listings on Jiji Ethiopia frequently write '150kg Treadmill' referring to max user weight rather than machine shipping weight.",
+      "resolution": "Mandate separate validation of product_net_weight_kg (machine mass, e.g., 85 kg) and max_user_load_capacity_kg (user limit, e.g., 150 kg)."
+    },
+    {
+      "case_id": "EDGE-15-003",
+      "title": "Camping Stove Bundles Containing Pressurized Gas Canisters",
+      "scenario": "A merchant attempts to list a portable camping stove bundled with a pressurized butane canister.",
+      "resolution": "Reject any listing containing pressurized gas canisters under EX-13 (Hazardous/Pressurized Materials); only non-pressurized physical camping hardware is eligible after review."
+    },
+    {
+      "case_id": "EDGE-15-004",
+      "title": "Sports Knee Sleeves vs Medical Orthopedic Braces",
+      "scenario": "Merchants list hinged orthopedic knee braces with medical rehabilitation claims under Sports & Fitness.",
+      "resolution": "Block all medical/orthopedic rehabilitation braces under EX-10 (Medical Supplies); permit only non-medical athletic protective pads (e.g., football shin guards) without medical claims."
+    },
+    {
+      "case_id": "EDGE-15-005",
+      "title": "Electric Bikes (E-Bikes) & Lithium-Battery Cargo Constraints",
+      "scenario": "Bicycles with high-capacity lithium-ion battery packs introduce logistics and regulatory constraints beyond standard human-powered bicycles.",
+      "resolution": "Isolate e-bikes as conditionally regulated (battery shipping & electrical compliance review) rather than auto-approving them inside standard non-motorized PT-15-000013."
+    }
+  ]
+}

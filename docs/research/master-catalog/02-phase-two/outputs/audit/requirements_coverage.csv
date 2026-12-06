@@ -1,0 +1,38 @@
+requirement_id,coverage_status,artifact_path,test_ref,notes
+REQ-PC-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,قبول المنتجات المادية غير الغذائية وغير الدوائية دون تاريخ صلاحية أو تبريد على مستوى نوع المنتج
+REQ-PC-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,اعتماد 20 تصنيفًا رئيسيًا بالضبط للإطلاق (CAT-01 إلى CAT-20)
+REQ-PC-003,EXCLUDED,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,استبعاد المجموعات الـ13 من نطاق الإطلاق وعدم إعادة إدراجها تحت أي قسم مسموح
+REQ-PC-004,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,مستويان أساسيان Department→Category، ومستوى ثالث Subcategory اختياري، وإلغاء الرابع الإلزامي، وProduct Type داخلي موحد
+REQ-PC-005,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق الأساليب الستة: الهرمي، الوسوم المضبوطة، متعدد الخصائص، المجموعات، الكلمات المفتاحية، المرادفات التلقائية
+REQ-PC-006,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,إدارة مركزية، منع تصنيفات التجار والوسوم العشوائية، السماح باقتراح عناصر جديدة واعتمادها بعد المراجعة، منع تكرار المنتج
+REQ-PC-007,DEFERRED,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,إبقاء التصنيفات المستقبلية الـ23 والتصنيف الذكي والبحث الدلالي مؤجلة وغير مفعلة
+REQ-SFS-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,اعتماد أنظمة التصنيف والتصفية والتصفية متعددة الخصائص والفرز وترتيب الصلة
+REQ-SFS-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق الفلاتر العامة الستة: التصنيف، العلامة التجارية، السعر، التقييم، الحالة (جديد/مستعمل)، الموقع الجغرافي (الإقليم والمدينة)
+REQ-SFS-003,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق الفلاتر المتخصصة الواردة حرفيًا لكل قسم من 01 إلى 20 واستخراج قيمها من بيانات المنتجات الفعلية
+REQ-SFS-004,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق خيارات فرز المنتجات الستة: الأكثر صلة، الأكثر مبيعًا، الأحدث، الأعلى تقييمًا، السعر تصاعديًا وتنازليًا
+REQ-SFS-005,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق خيارات ترتيب التصنيفات الثلاثة: الإداري الافتراضي، الأكثر رواجًا، الأبجدي
+REQ-SFS-006,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق سياقات العرض السبعة للفلاتر: السوق، القسم، الفرع، المستوى الثالث، نتائج البحث، صفحة المتجر، صفحات المجموعات
+REQ-SFS-007,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق عناصر واجهة البحث العشرة بما فيها شريط البحث وزر التصفية والترتيب وإزالة فلتر ومسح الجميع
+REQ-SFS-008,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق أدوات التصفية الـ11 (Single/Multi/Numeric/Price/Color/Size/Rating/Location/Searchable/Hierarchical/Boolean)
+REQ-SFS-009,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق OR داخل الخاصية وAND بين الخصائص، المطابقة الدقيقة داخل المتغير الواحد والعرض الواحد، منع التكرار، توحيد الوحدات والعملة
+REQ-SFS-010,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق آليات البحث الـ18 بما فيها التوافق والمرادفات التلقائية وتصحيح الأخطاء الإملائية والبحث باللغات الثلاث
+REQ-SFS-011,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,ظهور المنتج المركزي مرة واحدة مع ربط عروض التجار ومنع التكرار بسبب التاجر أو اللغة أو الوسوم
+REQ-SFS-012,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,"تطبيق المحركات السبعة: Taxonomy, Attribute, Faceting, Sorting, Compatibility, Ranking, Indexing"
+REQ-LC-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,دعم العربية AR (RTL) والأمهرية AM (LTR افتراضية) والإنجليزية EN (LTR) بمعرفات بيانات موحدة وثابتة
+REQ-LC-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,دعم البر الإثيوبي ETB (افتراضي) والدولار الأمريكي USD مع استقلال اختيار اللغة عن العملة
+REQ-LC-003,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,إدارة سعر الصرف مركزيًا، تثبيت السعر والعملة عند تأكيد الطلب، الدفع والتسوية بالعملتين مشروطان قانونيًا وتنفيذيًا
+REQ-LC-004,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,شمولية اللغات الثلاث والعملتين للكتالوج والبحث والفواتير ولوحات العملاء والتجار والإدارة
+REQ-AUP-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق أنواع الحسابات الأربعة: الزائر، العميل، التاجر، الإدارة
+REQ-AUP-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق أنواع التجار الثلاثة (فرد/مؤسسة/شركة) والصفات التجارية الخمس مع السماح بالجمع بينها
+REQ-AUP-003,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,دعم طرق الدخول الأربع (هاتف/بريد/Google/Apple)، OTP، و2FA إلزامية للتجار والإدارة ومدعومة للعملاء
+REQ-AUP-004,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,حساب موحد متعدد الأدوار والكيانات والمتاجر مع 7 أدوار للمتجر و8 أدوار للإدارة وعزل صارم لصلاحيات المتاجر والكيانات
+REQ-AUP-005,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق حالات الحساب الست ومستويات التوثيق الأربع وإلزامية توثيق التاجر قبل البيع
+REQ-AUP-006,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق خيارات حساب العميل التسعة، السماح للزائر بالتصفح والسلة، ومنع الشراء والدفع دون تسجيل
+REQ-MDM-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تطبيق جميع عناصر القاموس التجاري المركزي الـ25 حرفيًا دون إسقاط أي عنصر
+REQ-MDM-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,الفصل التام بين البيانات المركزية الموحدة والبيانات المستقلة لكل تاجر (السعر/المخزون/الضمان/الحالة/الموقع/SKU التاجر)
+REQ-MDM-003,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,مراجعة واعتماد العناصر المركزية الجديدة، اكتشاف التكرار والدمج مع حفظ التاريخ، تعطيل دون حذف، وربط أنظمة التجار، والسماح بقيم الخصائص الفعلية دون اعتماد مركزي لكل قيمة
+REQ-MDM-004,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,وسوم موحدة مضبوطة، مجموعات يدوية وتلقائية معتمدة بعد المراجعة، منع الوسوم العشوائية، السماح بتعدد الوسوم والمجموعات
+REQ-GOV-001,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,فصل main المستقر عن develop التكاملي؛ لا كتابة مباشرة على الفرعين
+REQ-GOV-002,IMPLEMENTED_IN_DRAFT,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,تصنيف المحتوى إلى معتمد/مستقبلي/مؤجل/مستبعد دون تفعيل المؤجل
+REQ-TECH-001,PARTIAL,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,مرجع تقني لتصميم SKU ومستودع المنصة/التاجر دون اعتماد تشغيلي
+REQ-REF-001,PARTIAL,common/; departments/; examples/; delivery/,tests/run_phase2_tests.py,حفظ BNK/WAL/GEO/LOG كمرشحات دراسة أولية دون ترقيتها لشركاء

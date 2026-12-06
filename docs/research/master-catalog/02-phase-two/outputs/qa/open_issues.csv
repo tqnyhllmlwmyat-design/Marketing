@@ -1,0 +1,7 @@
+issue_id,category,severity,description,status,owner_action_required
+ISS-001,Source Freshness,LOW,Local develop@8e15b69 snapshot (42 files) verified; live GitHub post-export commits unverified,BLOCKED_EXTERNAL,Verify live repo HEAD when merging
+ISS-002,Localization,HIGH,"1,562 Amharic translations tagged needs_native_review across all tables",OWNER_DECISION_REQUIRED,Assign native Amharic reviewer
+ISS-003,Regulatory,HIGH,"NBE FXD/01/2024 USD settlement, ECA Type Approval, IES PVoC/CoC, and MoTRI merchant docs",OWNER_DECISION_REQUIRED,Legal & payment gateway verification
+ISS-004,Condition Candidate,MEDIUM,Refurbished isolated as PROPOSED candidate CND-03_CANDIDATE in conditions.csv,OWNER_DECISION_REQUIRED,Approve or reject Refurbished condition
+ISS-005,Architecture Reference,MEDIUM,TECH-0001 dual-SKU vs fixed-SKU+LocationID and multi-source order routing,OWNER_DECISION_REQUIRED,Decide routing policy in MKT-01
+ISS-006,Reference Verification,LOW,GEO-005 (Jema vs Jimma) and LOG-001 (Hudhud Cargo vs Express) unverified,OPEN,Field verification required

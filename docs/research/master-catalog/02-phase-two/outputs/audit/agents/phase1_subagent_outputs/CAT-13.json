@@ -1,0 +1,2197 @@
+{
+  "department_id": "CAT-13",
+  "sources": [
+    {
+      "source_id": "SRC-BASE-01",
+      "title": "01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md)",
+      "publisher": "Mutaz Marketplace Baseline (ADR-0002, DOC-0005/0007)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing/pull/5",
+      "access_date": "2026-12-01",
+      "scope": "Approved launch scope for CAT-13 (الأدوات والمعدات | Tools & Equipment) and 13 excluded groups (EX-05 oils/lubricants, EX-08 seeds/plants, EX-09 adhesives/paints, EX-12 services, EX-13 hazardous/prohibited)",
+      "evidence_summary": "Defines physical non-hazardous scope for CAT-13 and mandates strict exclusion of industrial lubricants, paints/adhesives, fuels/torches, live seeds, and repair services.",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "source_id": "SRC-BASE-02",
+      "title": "02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md)",
+      "publisher": "Mutaz Marketplace Baseline (ADR-0003, DOC-0008)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+      "access_date": "2026-12-01",
+      "scope": "Approved CAT-13 specialized storefront filters",
+      "evidence_summary": "Locks CAT-13 specialized filters strictly to: النوع (Type), القدرة (Power), الاستخدام (Usage).",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "source_id": "SRC-TAX-01",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02) & Product Category Guide",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "scope": "Hardware > Tools (Hand Tools, Power Tools, Measuring Tools, Ladders, Hardware & Fasteners, Safety Gear)",
+      "evidence_summary": "Reference hierarchy and attribute structure for Hardware and Tools categories.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-TAX-02",
+      "title": "Google Product Taxonomy — Hardware (632) > Tools (1167)",
+      "publisher": "Google / WISEPIM Reference",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/1167-tools",
+      "access_date": "2026-12-01",
+      "scope": "Google Product Category ID 1167 (Hardware > Tools): Drills (1217), Grinders (1219), Hammers (1186), Cutters (1180), Ladders (6928), Heat Guns (1220)",
+      "evidence_summary": "Maps 175 tool subcategories and confirms separation of hardware tools from building materials/paints/lubricants.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-TAX-03",
+      "title": "GS1 Global Product Classification (GPC) — Tools/Equipment (Hand & Power) Archive",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/gpc/gpc-tools-equipment-hand/archive",
+      "access_date": "2026-12-01",
+      "scope": "GS1 GPC segments: Tools Equipment - Hand, Tools Equipment - Power, Tool Storage Workshop Aids, Safety Protection - DIY",
+      "evidence_summary": "Establishes global segment boundaries separating hand tools, power tools, workshop storage, and DIY PPE.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-REG-01",
+      "title": "Ethiopia Power Plugs & Sockets — 220V / 50Hz Standard",
+      "publisher": "Power Plugs & Sockets",
+      "url": "https://www.power-plugs-sockets.com/ethiopia/",
+      "access_date": "2026-12-01",
+      "scope": "Ethiopian mains voltage (220V / 50Hz) and plug types (C, E, F, L) for corded power tools and battery chargers",
+      "evidence_summary": "Confirms all corded tools and cordless tool chargers for Ethiopia must support 220–240V / 50Hz with Type C/E/F/L plugs.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-STD-01",
+      "title": "ANSI/ISEA Z87.1-2025 Standard for Occupational Eye and Face Protection",
+      "publisher": "ANSI",
+      "url": "https://blog.ansi.org/ansi/ansi-isea-z87-1-2025-safety-glasses-eye-protection/",
+      "access_date": "2026-12-01",
+      "scope": "Safety glasses, goggles, and face shield impact markings (Z87 / Z87+)",
+      "evidence_summary": "Defines impact protection grading for workplace safety eyewear.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-STD-02",
+      "title": "EN 397:2025 Industrial Safety Helmet Standard Guide",
+      "publisher": "BBU Safety",
+      "url": "https://bbusafety.com/en/en-397-2025-safety-helmet-standard/",
+      "access_date": "2026-12-01",
+      "scope": "Industrial hard hats Type 1/Type 2, impact & electrical insulation ratings",
+      "evidence_summary": "Defines certification requirements for industrial safety helmets.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-01",
+      "title": "Bosch GSB 13 RE Professional Impact Drill Specifications",
+      "publisher": "Robert Bosch Power Tools",
+      "url": "https://pt-pro.resource.bosch.com/media/gsb-13-re-100009801-preview-pdf-51062.pdf",
+      "access_date": "2026-12-01",
+      "scope": "600W impact drill, 0-2800 RPM, 1.5-13mm chuck, masonry/wood/steel drilling diameters, distinct 110V vs 240V part numbers",
+      "evidence_summary": "Primary OEM reference proving 110V and 240V power tools carry distinct MPNs and must be modeled as separate Master Products.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-02",
+      "title": "INGCO 20V P20S Cordless Tools & Brushless Angle Grinder Specifications",
+      "publisher": "INGCO",
+      "url": "https://www.ingco.com/mx-en/products/cordless-tools",
+      "access_date": "2026-12-01",
+      "scope": "20V P20S brushless drill (55Nm, 0-2000 RPM) and 115mm cordless angle grinder (M14 spindle, body-only vs kit)",
+      "evidence_summary": "Primary OEM reference for P20S battery platform compatibility and bare-tool vs battery-kit variants (also via https://superingco.co.uk/products/cordless-angle-grinder).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-03",
+      "title": "TOTAL Tools 20V Brushless Cordless Angle Grinder (TAGLI1152 / TAGLI211542)",
+      "publisher": "TOTAL Tools",
+      "url": "https://www.totalbusiness.com/iq-en/product/cordless-angle-grinder/TAGLI211542",
+      "access_date": "2026-12-01",
+      "scope": "20V brushless grinder, 115mm disc, M14 spindle, 4.0Ah battery pack (TFBLI2002), 220-240V~50/60Hz charger (TFCLI2001)",
+      "evidence_summary": "Primary OEM reference for TOTAL P20S battery platform, M14 spindle compatibility, and 220-240V/50Hz charger specs.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-01",
+      "title": "Jiji Ethiopia — Bosch Electrical Hand Tools, Drills & Grinders (Kirkos / Bole)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kirkos/power-tools/bosch",
+      "access_date": "2026-12-01",
+      "scope": "Bosch GSB 570, GBH 2-26 DFR Rotary Hammer, GWS 700/710W/2200W Grinders, GHG 180 Heat Gun, 2200W Cut-Off Machine",
+      "evidence_summary": "Observed high local demand for 550W–2400W corded tools and rechargeable drills in Addis Ababa (also https://jiji.com.et/bole/294-drilling-machines/bosch).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-02",
+      "title": "Jiji Ethiopia — INGCO Electrical Hand Tools & Angle Grinders (Arada / Kirkos)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kirkos/power-tools/ingco",
+      "access_date": "2026-12-01",
+      "scope": "INGCO 750W/900W/1100W/2400W Grinders (220V, 125mm), 320W Sander, 800W Jigsaw, 2200W Circular Saw, 2000W Heat Gun, Demolition Hammer",
+      "evidence_summary": "Observed real Ethiopian listings and Amharic terms: ኢንኮ 750ዋት ግራይንደር, ኢንኮ 800ዋት ጂግሶዎ, ኢንኮ 2200w መቁረጫ ማሽን (also https://jiji.com.et/arada/power-tools/ingco-grinder-1100-watt-4YfmWIOxH3mA5ZiuYDrK57CD.html).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-03",
+      "title": "Jiji Ethiopia — Safety Equipment & Protective Gear / Safety Gloves (Ethiopia & Arada)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/safety-equipment",
+      "access_date": "2026-12-01",
+      "scope": "Total Latex/Leather Work Gloves (TSP14101), Nitrile Gloves, Maxstrike, Vido, Safety Helmets, Safety Goggles, Reflective Vests, Welding Helmets",
+      "evidence_summary": "Observed active Ethiopian PPE market and Amharic category wording የደህንነት መሳሪያዎችና መከላከያ እቃዎች / የደህንነት ጓንቶች (also https://jiji.com.et/am/arada/303-safety-gloves).",
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-13-C0001",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "الأدوات اليدوية وصناديق العدد",
+      "name_am": "የእጅ መሳሪያዎች እና የመሳሪያ ሳጥኖች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Hand Tools & Tool Storage",
+      "definition": "Non-powered mechanical hand tools including wrenches, screwdrivers, hammers, pliers, hand saws, utility cutters, and toolboxes/organizers.",
+      "included_examples": [
+        "Combination Wrench & Socket Sets",
+        "Insulated Screwdriver Sets",
+        "Claw & Sledge Hammers",
+        "Pliers & Wire Cutters",
+        "Hand Saws & Hack Saws",
+        "Metal/Plastic Toolboxes"
+      ],
+      "excluded_examples": [
+        "Automotive Diagnostic Scanners & Car Jacks (CAT-14)",
+        "Kitchen Knives & Shears (CAT-12)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Hardware > Tools > Hand Tools",
+          "match_type": "broader"
+        },
+        {
+          "system": "Google",
+          "path": "Hardware > Tools (1167)",
+          "match_type": "narrower"
+        },
+        {
+          "system": "GS1_GPC",
+          "path": "Tools Equipment - Hand",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-01",
+        "SRC-TAX-02",
+        "SRC-TAX-03"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0001",
+          "parent_id": "CAT-13-C0001",
+          "level": 3,
+          "name_ar": "المفاتيح والمفكات والكماشات والمطارق",
+          "name_am": "መፍቻዎች፣ ዊንች፣ ፕላየር እና መዶሻዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Wrenches, Screwdrivers, Pliers & Hammers",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0002",
+          "parent_id": "CAT-13-C0001",
+          "level": 3,
+          "name_ar": "المناشير اليدوية والقواطع وحقائب العدد",
+          "name_am": "የእጅ መጋዞች፣ መቁረጫዎች እና የመሳሪያ ሳጥኖች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Hand Saws, Cutters & Toolboxes",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0002",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "الأدوات الكهربائية وملحقاتها",
+      "name_am": "የኤሌክትሪክ እና ባትሪ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Tools & Accessories",
+      "definition": "Corded 220V/50Hz and cordless battery-powered drills, rotary hammers, angle grinders, circular saws, jigsaws, sanders, heat guns, and consumable bits/discs.",
+      "included_examples": [
+        "Impact & Cordless Drills",
+        "SDS-Plus Rotary & Demolition Hammers",
+        "115mm/125mm/230mm Angle Grinders",
+        "Circular Saws & Jigsaws",
+        "Orbital Sanders & Heat Guns",
+        "Drill Bits & Cutting Discs"
+      ],
+      "excluded_examples": [
+        "Gasoline/Fuel-Powered Chainsaws with Fuel Included (EX-13)",
+        "Pressurized Gas Torches & Cylinders (EX-13)",
+        "Tool Repair Services (EX-12)",
+        "Industrial Cutting Oils/Lubricants (EX-05)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Hardware > Tools > Power Tools",
+          "match_type": "exact"
+        },
+        {
+          "system": "Google",
+          "path": "Hardware > Tools > Drills (1217) / Grinders (1219)",
+          "match_type": "broader"
+        },
+        {
+          "system": "GS1_GPC",
+          "path": "Tools Equipment - Power",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-02",
+        "SRC-TAX-03",
+        "SRC-OEM-01",
+        "SRC-OEM-02",
+        "SRC-OEM-03",
+        "SRC-ET-01",
+        "SRC-ET-02"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0003",
+          "parent_id": "CAT-13-C0002",
+          "level": 3,
+          "name_ar": "المثاقب والهيلتي ومفكات الصدمات",
+          "name_am": "ድሪሎች እና ሃመር ድሪሎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Drills, Rotary Hammers & Impact Drivers",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0004",
+          "parent_id": "CAT-13-C0002",
+          "level": 3,
+          "name_ar": "الصواريخ والمناشير الكهربائية والصنفرة",
+          "name_am": "ግራይንደሮች፣ የኤሌክትሪክ መጋዞች እና ሳንደሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Angle Grinders, Saws, Sanders & Heat Guns",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0005",
+          "parent_id": "CAT-13-C0002",
+          "level": 3,
+          "name_ar": "ريش الثقب وأقراص القطع والبطاريات الأصلية المغلقة",
+          "name_am": "የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና ባትሪዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Drill Bits, Cutting Discs & OEM Battery Packs",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0003",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "أدوات القياس والاختبار الكهربائي",
+      "name_am": "የመለኪያ እና የኤሌክትሪክ መፈተሻ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Measuring, Layout & Electrical Testing Tools",
+      "definition": "Precision dimensional measuring instruments, laser/spirit levels, digital multimeters, clamp meters, and non-contact voltage testers.",
+      "included_examples": [
+        "Steel Tape Measures (3m–50m)",
+        "Cross-Line Laser Levels & Laser Distance Meters",
+        "Digital Multimeters (CAT III/IV)",
+        "AC/DC Clamp Meters & Voltage Testers"
+      ],
+      "excluded_examples": [
+        "Medical Thermometers & Clinical Instruments (EX-10)",
+        "Kitchen Scales (CAT-12)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Hardware > Tools > Measuring Tools & Sensors",
+          "match_type": "exact"
+        },
+        {
+          "system": "Google",
+          "path": "Hardware > Tools > Measuring Tools & Sensors",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-01",
+        "SRC-TAX-02"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0006",
+          "parent_id": "CAT-13-C0003",
+          "level": 3,
+          "name_ar": "أشرطة القياس وموازين الليزر والماء",
+          "name_am": "የመለኪያ ሜትሮች እና ሌዘር ሌቭሎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Tape Measures, Spirit & Laser Levels",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0007",
+          "parent_id": "CAT-13-C0003",
+          "level": 3,
+          "name_ar": "أجهزة الملتيميتر وفحص الكهرباء",
+          "name_am": "ዲጂታል መልቲሜትሮች እና የቮልቴጅ ቴስተሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Multimeters, Clamp Meters & Electrical Testers",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0004",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "الخردوات والأقفال ومستلزمات التثبيت",
+      "name_am": "ቁልፎች፣ ማጠፊያዎች እና ማሰሪያዎች (ሃርድዌር)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Hardware, Locks & Fasteners",
+      "definition": "Mechanical padlocks, door mortise/cylinder locks, cabinet and door hinges, brackets, screws, bolts, nuts, and wall anchors.",
+      "included_examples": [
+        "Heavy-Duty Brass/Steel Padlocks",
+        "Door Cylinder & Mortise Locks",
+        "Stainless Steel Door Hinges",
+        "Assorted Screws, Bolts & Masonry Anchors"
+      ],
+      "excluded_examples": [
+        "Silicone Sealants, Glues, Paints & Wood Varnishes (EX-09)",
+        "Electronic Biometric/CCTV Intercom Systems (CAT-03)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Hardware > Locks & Keys / Fasteners",
+          "match_type": "broader"
+        },
+        {
+          "system": "Google",
+          "path": "Hardware > Locks & Keys",
+          "match_type": "broader"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-01",
+        "SRC-BASE-01"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0008",
+          "parent_id": "CAT-13-C0004",
+          "level": 3,
+          "name_ar": "الأقفال والمفصلات ومقابض الأبواب",
+          "name_am": "ቁልፎች እና የበር ማጠፊያዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Padlocks, Door Locks & Hinges",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0009",
+          "parent_id": "CAT-13-C0004",
+          "level": 3,
+          "name_ar": "البراغي والمسامير والخابور",
+          "name_am": "ብሎኖች፣ ሚስማሮች እና ማሰሪያዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Screws, Bolts, Anchors & Fasteners",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0005",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "السلالم ومعدات الورش",
+      "name_am": "መሰላሎች እና የዎርክሾፕ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Ladders & Workshop Equipment",
+      "definition": "Aluminum/fiberglass step and telescopic ladders, folding workbenches, bench vises, bar clamps, and material-handling hand trucks/dollies.",
+      "included_examples": [
+        "Aluminum Step & Telescopic Ladders",
+        "Fiberglass Insulated Electrician Ladders",
+        "Cast-Iron Bench Vises & F-Clamps",
+        "Folding Hand Trucks / Trolleys"
+      ],
+      "excluded_examples": [
+        "Heavy Commercial Scaffolding Rental Services (EX-12)",
+        "Industrial Air Compressors with Uncertified Pressurized Tanks (Review EX-13)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Hardware > Tools > Ladders & Scaffolding",
+          "match_type": "broader"
+        },
+        {
+          "system": "Google",
+          "path": "Hardware > Tools > Ladders & Scaffolding (130)",
+          "match_type": "broader"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-02",
+        "SRC-TAX-03"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0010",
+          "parent_id": "CAT-13-C0005",
+          "level": 3,
+          "name_ar": "السلالم المنزلية والمهنية",
+          "name_am": "የአሉሚኒየም እና ፋይበርግላስ መሰላሎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Step, Extension & Telescopic Ladders",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0011",
+          "parent_id": "CAT-13-C0005",
+          "level": 3,
+          "name_ar": "طاولات الورش والملازم وعربات النقل اليدوية",
+          "name_am": "የዎርክሾፕ ጠረጴዛዎች፣ ቫይሶች እና ትሮሊዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Workbenches, Vises, Clamps & Hand Trucks",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0006",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "معدات الوقاية الشخصية للعمل (PPE)",
+      "name_am": "የደህንነት መሳሪያዎችና መከላከያ እቃዎች (PPE)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Personal Protective Equipment (PPE Workwear)",
+      "definition": "Occupational safety gear for construction, electrical, and workshop use: hard hats, safety goggles, welding helmets, ear defenders, work gloves, and reflective vests.",
+      "included_examples": [
+        "EN 397 Safety Helmets / Hard Hats",
+        "ANSI Z87.1 Safety Goggles & Face Shields",
+        "Nitrile/Leather/Latex Work Gloves",
+        "High-Visibility Reflective Vests",
+        "Auto-Darkening Welding Helmets"
+      ],
+      "excluded_examples": [
+        "Steel-Toe Safety Boots (CAT-06 Footwear)",
+        "Medical Surgical Masks & Clinical PPE (EX-10)",
+        "Pressurized CO2/Chemical Fire Extinguishers (EX-13 Hazardous)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Business & Industrial > Work Safety Protective Gear",
+          "match_type": "exact"
+        },
+        {
+          "system": "GS1_GPC",
+          "path": "Safety Protection - DIY",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-03",
+        "SRC-STD-01",
+        "SRC-STD-02",
+        "SRC-ET-03"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0012",
+          "parent_id": "CAT-13-C0006",
+          "level": 3,
+          "name_ar": "خوذات السلامة ونظارات الوقاية وواقيات السمع",
+          "name_am": "የደህንነት ሄልሜቶች እና መነጽሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Hard Hats, Safety Goggles & Ear Protection",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-13-S0013",
+          "parent_id": "CAT-13-C0006",
+          "level": 3,
+          "name_ar": "قفازات العمل والسترات العاكسة",
+          "name_am": "የደህንነት ጓንቶች እና አንጸባራቂ ቬስቶች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Work Gloves & High-Visibility Vests",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-13-C0007",
+      "parent_id": "CAT-13",
+      "level": 2,
+      "name_ar": "أدوات الحدائق اليدوية والكهربائية",
+      "name_am": "የአትክልት ስራ የእጅ እና የኤሌክትሪክ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Manual & Electric Garden Tools",
+      "definition": "Physical manual and corded/cordless electric garden maintenance tools including pruning shears, loppers, shovels, rakes, electric grass trimmers, and leaf blowers.",
+      "included_examples": [
+        "Bypass Pruning Shears & Hedge Shears",
+        "Steel Shovels, Spades & Rakes",
+        "220V / 20V Electric Grass Trimmers & Leaf Blowers",
+        "Garden Hose Nozzles & Manual Sprayers (Empty Hardware Only)"
+      ],
+      "excluded_examples": [
+        "Live Seeds, Plants & Soil (EX-08)",
+        "Chemical Fertilizers, Pesticides & Herbicides (EX-06/EX-13)",
+        "Fuel/Petrol-Engine Brush Cutters with Fuel (EX-13)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Shopify",
+          "path": "Home & Garden > Lawn & Garden > Gardening > Gardening Tools",
+          "match_type": "exact"
+        },
+        {
+          "system": "GS1_GPC",
+          "path": "Lawn/Garden Supplies",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": [
+        "SRC-TAX-01",
+        "SRC-TAX-03",
+        "SRC-BASE-01"
+      ],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-13-S0014",
+          "parent_id": "CAT-13-C0007",
+          "level": 3,
+          "name_ar": "مقصات التقليم والمجارف وأجهزة تشذيب الأعشاب الكهربائية",
+          "name_am": "የአትክልት መቀሶች፣ አካፋዎች እና የኤሌክትሪክ መቁረጫዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Pruning Shears, Shovels & Electric Trimmers",
+          "status": "PROPOSED"
+        }
+      ]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-13-000001",
+      "primary_category_id": "CAT-13-S0001",
+      "name_ar": "مفاتيح ربط وأطقم سوكيت",
+      "name_am": "መፍቻ እና ሶኬት ሴት",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Wrench & Socket Set",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000002",
+      "primary_category_id": "CAT-13-S0001",
+      "name_ar": "مفكات براغي ومطارق وكماشات",
+      "name_am": "ስክሩድራይቨር፣ መዶሻ እና ፕላየር",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Screwdriver, Hammer & Pliers",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000003",
+      "primary_category_id": "CAT-13-S0002",
+      "name_ar": "منشار يدوي أو قاطع أنابيب/بلاط",
+      "name_am": "የእጅ መጋዝ ወይም መቁረጫ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Hand Saw & Manual Cutter",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000004",
+      "primary_category_id": "CAT-13-S0002",
+      "name_ar": "صندوق أو حقيبة عدد (فارغة أو طقم)",
+      "name_am": "የመሳሪያ ሳጥን / ቱልቦክስ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Toolbox & Hand Tool Kit",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-ET-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000005",
+      "primary_category_id": "CAT-13-S0003",
+      "name_ar": "مثقاب كهربائي أو لاسلكي / هيلتي",
+      "name_am": "ድሪል / ሃመር ድሪል (ባለገመድ ወይም ቻርጄብል)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Drill & Rotary Hammer",
+      "power_mode": "corded_or_cordless",
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-OEM-02",
+        "SRC-ET-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000006",
+      "primary_category_id": "CAT-13-S0004",
+      "name_ar": "صاروخ قص وجلخ (Angle Grinder)",
+      "name_am": "አንግል ግራይንደር",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Angle Grinder",
+      "power_mode": "corded_or_cordless",
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-OEM-03",
+        "SRC-ET-01",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000007",
+      "primary_category_id": "CAT-13-S0004",
+      "name_ar": "منشار كهربائي (دائري / أركت / ميتري)",
+      "name_am": "የኤሌክትሪክ መጋዝ (ሰርኩላር / ጂግሶው)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Saw (Circular, Jigsaw, Miter)",
+      "power_mode": "corded_or_cordless",
+      "source_ids": [
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000008",
+      "primary_category_id": "CAT-13-S0004",
+      "name_ar": "جهاز صنفرة أو مسدس هواء ساخن كهربائي",
+      "name_am": "ሳንደር ወይም የኤሌክትሪክ ሙቀት ማውጫ (Heat Gun)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Sander & Electric Heat Gun",
+      "power_mode": "corded_or_cordless",
+      "source_ids": [
+        "SRC-ET-01",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000009",
+      "primary_category_id": "CAT-13-S0005",
+      "name_ar": "ريش ثقب وأقراص قص وبطارية أداة أصلية مغلقة",
+      "name_am": "የድሪል ቢቶች፣ መቁረጫ ዲስኮች እና የመሳሪያ ባትሪ ፓክ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Tool Consumables & Sealed OEM Battery Pack",
+      "power_mode": "accessory",
+      "source_ids": [
+        "SRC-OEM-03",
+        "SRC-ET-01",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000010",
+      "primary_category_id": "CAT-13-S0006",
+      "name_ar": "شريط قياس أو ميزان ماء أو ميزان ليزر",
+      "name_am": "የመለኪያ ሜትር / ሌዘር ሌቭል",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Tape Measure & Laser/Spirit Level",
+      "power_mode": "manual_or_battery",
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000011",
+      "primary_category_id": "CAT-13-S0007",
+      "name_ar": "ملتيميتر رقمي أو جهاز فحص تيار",
+      "name_am": "ዲጂታል መልቲሜትር / የቮልቴጅ ቴስተር",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Digital Multimeter & Electrical Tester",
+      "power_mode": "battery",
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000012",
+      "primary_category_id": "CAT-13-S0008",
+      "name_ar": "قفل أو كالون باب أو مفصلات",
+      "name_am": "ቁልፍ / የበር ቁልፍ / ማጠፊያ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Padlock, Door Lock & Hinge",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000013",
+      "primary_category_id": "CAT-13-S0009",
+      "name_ar": "أطقم براغي ومسامير وخابور تثبيت",
+      "name_am": "ብሎኖች፣ ሚስማሮች እና የግድግዳ ማሰሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Fasteners, Screws, Bolts & Anchors",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000014",
+      "primary_category_id": "CAT-13-S0010",
+      "name_ar": "سلم ألمنيوم أو فايبرجلاس",
+      "name_am": "የአሉሚኒየም ወይም ፋይበርግላስ መሰላል",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Step, Extension & Telescopic Ladder",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000015",
+      "primary_category_id": "CAT-13-S0011",
+      "name_ar": "طاولة ورشة / ملزمة / عربة نقل يدوية",
+      "name_am": "የዎርክሾፕ ጠረጴዛ / ቫይስ / የእጅ ትሮሊ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Workbench, Vise, Clamp & Hand Truck",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000016",
+      "primary_category_id": "CAT-13-S0012",
+      "name_ar": "خوذة سلامة / نظارة وقاية / قناع لحام",
+      "name_am": "የደህንነት ሄልሜት / መነጽር / የብየዳ መከላከያ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Safety Helmet, Goggles & Welding Shield",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-STD-01",
+        "SRC-STD-02",
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000017",
+      "primary_category_id": "CAT-13-S0013",
+      "name_ar": "قفازات عمل وسترة عاكسة للسلامة",
+      "name_am": "የደህንነት ጓንት እና አንጸባራቂ ቬስት",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Work Gloves & High-Visibility Safety Vest",
+      "power_mode": "manual",
+      "source_ids": [
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "product_type_id": "PT-13-000018",
+      "primary_category_id": "CAT-13-S0014",
+      "name_ar": "أداة حدائق يدوية أو كهربائية",
+      "name_am": "የአትክልት ስራ መሳሪያ (የእጅ / የኤሌክትሪክ)",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Manual & Electric Garden Tool",
+      "power_mode": "manual_or_electric",
+      "source_ids": [
+        "SRC-TAX-03",
+        "SRC-ET-02"
+      ]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATT-13-001",
+      "canonical_key": "tool_type",
+      "label_ar": "النوع",
+      "label_am": "ዓይነት",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Type",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "النوع (Type)",
+      "applicable_product_types": [
+        "ALL_CAT_13"
+      ],
+      "example_values": [
+        "Impact Drill",
+        "Rotary Hammer",
+        "Angle Grinder",
+        "Circular Saw",
+        "Digital Multimeter",
+        "Telescopic Ladder",
+        "Safety Helmet",
+        "Nitrile Work Gloves",
+        "Pruning Shears"
+      ],
+      "source_ids": [
+        "SRC-BASE-02",
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-002",
+      "canonical_key": "power_rating",
+      "label_ar": "القدرة",
+      "label_am": "ኃይል (ዋት / ቮልት)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Power",
+      "data_type": "measurement",
+      "unit": "W / V",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "القدرة (Power)",
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000009",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "570W",
+        "600W",
+        "750W",
+        "1100W",
+        "2200W",
+        "20V Cordless",
+        "18V Cordless",
+        "Manual (Non-Powered)"
+      ],
+      "source_ids": [
+        "SRC-BASE-02",
+        "SRC-OEM-01",
+        "SRC-OEM-02",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-003",
+      "canonical_key": "usage_application",
+      "label_ar": "الاستخدام",
+      "label_am": "አገልግሎት / አጠቃቀም",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Usage",
+      "data_type": "multi-reference",
+      "cardinality": "multiple",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "الاستخدام (Usage)",
+      "applicable_product_types": [
+        "ALL_CAT_13"
+      ],
+      "example_values": [
+        "Woodworking",
+        "Metalworking",
+        "Masonry & Concrete",
+        "Electrical Work",
+        "Plumbing",
+        "Home DIY",
+        "Construction & Industrial",
+        "Gardening"
+      ],
+      "source_ids": [
+        "SRC-BASE-02",
+        "SRC-OEM-01",
+        "SRC-OEM-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-004",
+      "canonical_key": "power_source",
+      "label_ar": "مصدر الطاقة",
+      "label_am": "የኃይል ምንጭ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Power Source",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000010",
+        "PT-13-000011",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Corded Electric (220V/50Hz)",
+        "Cordless Li-Ion Battery",
+        "AA/AAA/9V Battery",
+        "Manual"
+      ],
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-OEM-03",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-005",
+      "canonical_key": "mains_voltage_frequency",
+      "label_ar": "الجهد والتردد الكهربائي",
+      "label_am": "የኤሌክትሪክ ቮልቴጅ እና ፍሪኩዌንሲ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Mains Voltage & Frequency",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000009",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "220–240V ~ 50/60Hz (Ethiopia Compatible)",
+        "110–120V ~ 60Hz (Incompatible without Transformer)"
+      ],
+      "source_ids": [
+        "SRC-REG-01",
+        "SRC-OEM-01",
+        "SRC-OEM-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-006",
+      "canonical_key": "plug_type_ethiopia",
+      "label_ar": "نوع القابس الكهربائي",
+      "label_am": "የሶኬት ዓይነት",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Plug Type (Ethiopia Compatibility)",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000009",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Type C (Native ET)",
+        "Type F Schuko (Native ET)",
+        "Type E/L (Native ET)",
+        "Type G UK (Adapter Required)"
+      ],
+      "source_ids": [
+        "SRC-REG-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-007",
+      "canonical_key": "motor_type",
+      "label_ar": "نوع المحرك",
+      "label_am": "የሞተር ዓይነት",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Motor Type",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Brushless",
+        "Brushed"
+      ],
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-OEM-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-008",
+      "canonical_key": "no_load_speed_rpm",
+      "label_ar": "سرعة الدوران بدون حمل",
+      "label_am": "ያለ ጭነት ፍጥነት (RPM)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "No-Load Speed (RPM)",
+      "data_type": "range",
+      "unit": "rpm",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008"
+      ],
+      "example_values": [
+        "0–2,800 rpm",
+        "3,000–9,000 rpm",
+        "11,000 rpm",
+        "14,000 rpm"
+      ],
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-OEM-03",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-009",
+      "canonical_key": "max_torque_nm",
+      "label_ar": "أقصى عزم دوران (Nm)",
+      "label_am": "ከፍተኛ ቶርክ (Nm)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Max Torque (Nm)",
+      "data_type": "measurement",
+      "unit": "Nm",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005"
+      ],
+      "example_values": [
+        "45 Nm",
+        "55 Nm",
+        "65 Nm",
+        "300 Nm (Impact Wrench)"
+      ],
+      "source_ids": [
+        "SRC-OEM-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-010",
+      "canonical_key": "chuck_or_holder_type",
+      "label_ar": "نوع وحجم الظرف (Chuck)",
+      "label_am": "የቻክ ዓይነት እና መጠን",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Chuck / Bit Holder Type & Capacity",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000009"
+      ],
+      "example_values": [
+        "1.5–13 mm Keyless Chuck",
+        "13 mm Keyed Chuck",
+        "SDS-Plus",
+        "SDS-Max",
+        "1/4\" Hex"
+      ],
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-ET-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-011",
+      "canonical_key": "disc_or_blade_diameter_mm",
+      "label_ar": "قطر القرص أو الشفرة (مم)",
+      "label_am": "የዲስክ ወይም የምላጭ ዲያሜትር (ሚ.ሜ)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Disc / Blade Diameter",
+      "data_type": "measurement",
+      "unit": "mm",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000009"
+      ],
+      "example_values": [
+        "115 mm",
+        "125 mm",
+        "185 mm",
+        "230 mm",
+        "355 mm (Cut-Off)"
+      ],
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-OEM-03",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-012",
+      "canonical_key": "spindle_thread",
+      "label_ar": "سن المحور (Spindle Thread)",
+      "label_am": "የስፒንድል ክር (Spindle Thread)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Spindle Thread / Arbor",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000006",
+        "PT-13-000009"
+      ],
+      "example_values": [
+        "M14",
+        "M10",
+        "22.23 mm Bore"
+      ],
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-OEM-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-013",
+      "canonical_key": "battery_platform_and_inclusion",
+      "label_ar": "منصة البطارية وتضمينها في العبوة",
+      "label_am": "የባትሪ ፕላትፎርም እና በሳጥኑ ውስጥ መኖሩ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Battery Platform & Kit Inclusion",
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000008",
+        "PT-13-000009",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Bare Tool (Body Only - No Battery/Charger)",
+        "With 2x 2.0Ah Battery + 220V Charger",
+        "With 2x 4.0Ah Battery + 220V Charger",
+        "INGCO P20S 20V",
+        "TOTAL P20S 20V",
+        "Bosch 18V Professional"
+      ],
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-OEM-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-014",
+      "canonical_key": "battery_chemistry_disclosure",
+      "label_ar": "إفصاح نوع وسعة البطارية (Wh / Ah)",
+      "label_am": "የባትሪ ዓይነት እና አቅም መግለጫ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Battery Chemistry & Capacity Disclosure",
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000009",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Lithium-Ion 20V 2.0Ah (40Wh - Sealed OEM Pack)",
+        "Lithium-Ion 20V 4.0Ah (80Wh - Sealed OEM Pack)"
+      ],
+      "source_ids": [
+        "SRC-OEM-03",
+        "SRC-BASE-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-015",
+      "canonical_key": "max_drilling_capacity_mm",
+      "label_ar": "أقصى قطر ثقب (خشب/معدن/خرسانة)",
+      "label_am": "ከፍተኛ የመበሳት መጠን (እንጨት/ብረት/ኮንክሪት)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Max Drilling Diameter (Wood/Steel/Concrete)",
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005"
+      ],
+      "example_values": [
+        "Wood 25mm / Steel 10mm / Concrete 13mm"
+      ],
+      "source_ids": [
+        "SRC-OEM-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-016",
+      "canonical_key": "piece_count",
+      "label_ar": "عدد القطع في الطقم",
+      "label_am": "በሴቱ ውስጥ ያሉ ዕቃዎች ብዛት",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Piece Count",
+      "data_type": "integer",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000001",
+        "PT-13-000002",
+        "PT-13-000004",
+        "PT-13-000009",
+        "PT-13-000013"
+      ],
+      "example_values": [
+        "1 pc",
+        "8 pcs",
+        "25 pcs",
+        "100 pcs",
+        "142 pcs"
+      ],
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-017",
+      "canonical_key": "material_grade",
+      "label_ar": "الخامة وجودة المعدن",
+      "label_am": "የተሰራበት ቁስ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Material / Alloy Grade",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000001",
+        "PT-13-000002",
+        "PT-13-000003",
+        "PT-13-000009",
+        "PT-13-000012",
+        "PT-13-000013",
+        "PT-13-000014",
+        "PT-13-000017",
+        "PT-13-000018"
+      ],
+      "example_values": [
+        "Chrome Vanadium (Cr-V) Steel",
+        "High-Speed Steel (HSS)",
+        "Carbide-Tipped",
+        "Solid Brass",
+        "304 Stainless Steel",
+        "Aluminum Alloy",
+        "Fiberglass",
+        "Nitrile Coated",
+        "Split Cowhide Leather"
+      ],
+      "source_ids": [
+        "SRC-ET-03",
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-018",
+      "canonical_key": "tool_or_fastener_size",
+      "label_ar": "المقاس / القياس",
+      "label_am": "መጠን (ሚ.ሜ / ኢንች / ሜትር)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Tool / Fastener / PPE Size",
+      "data_type": "measurement",
+      "unit": "mm / inch / m / S-XXL",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000001",
+        "PT-13-000003",
+        "PT-13-000009",
+        "PT-13-000010",
+        "PT-13-000012",
+        "PT-13-000013",
+        "PT-13-000014",
+        "PT-13-000017"
+      ],
+      "example_values": [
+        "8–24 mm",
+        "14 mm Drill Bit",
+        "5 m Tape",
+        "50 mm Padlock",
+        "3.8 m Telescopic Ladder",
+        "Size L / XL Gloves"
+      ],
+      "source_ids": [
+        "SRC-ET-01",
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-019",
+      "canonical_key": "measurement_range_and_accuracy",
+      "label_ar": "مدى القياس والدقة",
+      "label_am": "የመለኪያ ርቀት እና ትክክለኛነት",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Measurement Range & Accuracy",
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000010",
+        "PT-13-000011"
+      ],
+      "example_values": [
+        "0.05–50 m (±1.5 mm)",
+        "600V AC/DC, 10A, True RMS"
+      ],
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-020",
+      "canonical_key": "electrical_safety_category",
+      "label_ar": "تصنيف السلامة الكهربائية (CAT Rating)",
+      "label_am": "የኤሌክትሪክ ደህንነት ደረጃ (CAT)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "IEC Electrical Safety Category",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000002",
+        "PT-13-000011",
+        "PT-13-000014",
+        "PT-13-000016"
+      ],
+      "example_values": [
+        "CAT II 600V",
+        "CAT III 600V",
+        "CAT IV 600V",
+        "VDE 1000V Insulated"
+      ],
+      "source_ids": [
+        "SRC-STD-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-021",
+      "canonical_key": "ladder_steps_and_height_m",
+      "label_ar": "عدد الدرجات وأقصى ارتفاع (متر)",
+      "label_am": "የደረጃ ብዛት እና ቁመት (ሜትር)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Ladder Step Count & Max Height",
+      "data_type": "structured_object",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000014"
+      ],
+      "example_values": [
+        "5 Steps / 1.8 m",
+        "12 Steps / 3.8 m Telescopic"
+      ],
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-022",
+      "canonical_key": "max_load_capacity_kg",
+      "label_ar": "الحمولة القصوى (كجم)",
+      "label_am": "ከፍተኛ የክብደት ችሎታ (ኪ.ግ)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Max Load Capacity (kg)",
+      "data_type": "measurement",
+      "unit": "kg",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000014",
+        "PT-13-000015"
+      ],
+      "example_values": [
+        "150 kg (EN 131 Ladder)",
+        "200 kg (Hand Truck)"
+      ],
+      "source_ids": [
+        "SRC-TAX-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-023",
+      "canonical_key": "ppe_safety_standard",
+      "label_ar": "معيار السلامة المعتمد (EN/ANSI)",
+      "label_am": "የደህንነት መስፈርት (EN/ANSI)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "PPE Certification Standard",
+      "data_type": "multi-reference",
+      "cardinality": "multiple",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000016",
+        "PT-13-000017"
+      ],
+      "example_values": [
+        "EN 397 (Hard Hat)",
+        "ANSI/ISEA Z89.1",
+        "ANSI/ISEA Z87.1+",
+        "EN 166",
+        "EN 388 (Mechanical Gloves)",
+        "EN ISO 20471 (Hi-Vis)"
+      ],
+      "source_ids": [
+        "SRC-STD-01",
+        "SRC-STD-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-024",
+      "canonical_key": "lock_security_mechanism",
+      "label_ar": "آلية القفل ومستوى الأمان",
+      "label_am": "የቁልፍ አሰራር",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Lock Mechanism & Shackle Type",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000012"
+      ],
+      "example_values": [
+        "Keyed Hardened Steel Shackle",
+        "4-Digit Combination",
+        "Euro Profile Cylinder",
+        "Deadbolt"
+      ],
+      "source_ids": [
+        "SRC-TAX-01"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-025",
+      "canonical_key": "tool_weight_kg",
+      "label_ar": "الوزن الصافي (كجم)",
+      "label_am": "ክብደት (ኪ.ግ)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Tool Net Weight",
+      "data_type": "measurement",
+      "unit": "kg",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000005",
+        "PT-13-000006",
+        "PT-13-000007",
+        "PT-13-000014",
+        "PT-13-000015"
+      ],
+      "example_values": [
+        "1.6 kg",
+        "1.98 kg",
+        "4.5 kg"
+      ],
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-OEM-02"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-026",
+      "canonical_key": "color",
+      "label_ar": "اللون",
+      "label_am": "ቀለም",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Color",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "PT-13-000004",
+        "PT-13-000016",
+        "PT-13-000017"
+      ],
+      "example_values": [
+        "Yellow (Safety Helmet)",
+        "White",
+        "Blue",
+        "Hi-Vis Neon Yellow",
+        "Orange"
+      ],
+      "source_ids": [
+        "SRC-STD-02",
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "attribute_id": "ATT-13-027",
+      "canonical_key": "duty_grade",
+      "label_ar": "فئة التحمل",
+      "label_am": "የስራ ደረጃ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Duty Grade",
+      "data_type": "enum/reference",
+      "cardinality": "single",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": [
+        "ALL_CAT_13"
+      ],
+      "example_values": [
+        "Home / DIY",
+        "Semi-Professional",
+        "Heavy-Duty Industrial"
+      ],
+      "source_ids": [
+        "SRC-ET-01",
+        "SRC-ET-03"
+      ]
+    }
+  ],
+  "variant_rules": {
+    "principles": [
+      "Corded 220V–240V/50Hz tools and 110V/60Hz tools carry different manufacturer part numbers (e.g., Bosch GSB 13 RE 0601217170 vs 0601217160) and MUST be separate Master Products, never variants.",
+      "Bare Tool (Body Only) vs Battery+Charger Kit of the exact same cordless model may be variants under `battery_platform_and_inclusion` if clearly labeled and carrying distinct MPN/GTIN.",
+      "Differences in wattage (750W vs 1100W vs 2400W) or motor architecture (Brushed vs Brushless) MUST be separate Master Products."
+    ],
+    "by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-13-000005",
+          "PT-13-000006",
+          "PT-13-000007"
+        ],
+        "allowed_variant_axes": [
+          "battery_platform_and_inclusion (Body Only vs 1x/2x Battery Kit)"
+        ],
+        "separate_master_triggers": [
+          "Different wattage/voltage",
+          "Different disc diameter (115mm vs 230mm)",
+          "Brushed vs Brushless"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000009",
+          "PT-13-000013"
+        ],
+        "allowed_variant_axes": [
+          "tool_or_fastener_size (diameter/length)",
+          "piece_count (pack size)"
+        ],
+        "separate_master_triggers": [
+          "Different material (HSS vs Masonry Carbide)",
+          "Different shank (SDS-Plus vs Straight Shank)"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000014"
+        ],
+        "allowed_variant_axes": [
+          "ladder_steps_and_height_m"
+        ],
+        "separate_master_triggers": [
+          "Aluminum vs Fiberglass insulated material"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-13-000016",
+          "PT-13-000017"
+        ],
+        "allowed_variant_axes": [
+          "tool_or_fastener_size (S, M, L, XL, XXL)",
+          "color (Helmet/Vest role color)"
+        ],
+        "separate_master_triggers": [
+          "Different PPE safety standard (Vented vs EN 50365 Electrical)"
+        ]
+      }
+    ]
+  },
+  "naming_rules": {
+    "global_rules": [
+      "Follow: [Brand] + [Model/MPN] + [Power/Voltage or Size] + [Key Differentiator] + [Product Type] + [Kit/Variant Suffix].",
+      "Preserve model numbers (GSB 13 RE, GBH 2-26 DFR, TAGLI211542, CAGLI211156, TSP14101) verbatim in Latin script across AR, AM, and EN.",
+      "Explicitly state 'Body Only (No Battery)' or 'With 2x 4.0Ah Batteries & 220V Charger' on cordless tools to prevent buyer disputes.",
+      "Exclude prices, merchant names, 'Original German', and condition tags from Master Product titles."
+    ],
+    "templates_and_examples": [
+      {
+        "product_type_id": "PT-13-000005",
+        "pattern_en": "{Brand} {Model} {Power} {Voltage} {Type} ({Chuck})",
+        "example_en": "Bosch GSB 13 RE 600W 220-240V Professional Impact Drill (13mm Chuck)",
+        "example_ar": "مثقاب طرق احترافي Bosch GSB 13 RE بقدرة 600 واط 220-240 فولت (ظرف 13 مم)",
+        "example_am": "Bosch GSB 13 RE 600W 220-240V ፕሮፌሽናል ኢምፓክት ድሪል (13ሚ.ሜ ቻክ)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-13-000006",
+        "pattern_en": "{Brand} {Model} {Power} {Motor} {Disc_Size} {Type} ({Kit_Inclusion})",
+        "example_en": "TOTAL TAGLI211542 20V Brushless 115mm Cordless Angle Grinder (With 2x 4.0Ah Batteries & 220V Charger)",
+        "example_ar": "صاروخ جلخ لاسلكي بدون فحمات TOTAL TAGLI211542 بقدرة 20 فولت مقاس 115 مم (مع بطاريتين 4.0Ah وشاحن 220V)",
+        "example_am": "TOTAL TAGLI211542 20V ብራሽለስ 115ሚ.ሜ ቻርጄብል ግራይንደር (ከ2x 4.0Ah ባትሪ እና 220V ቻርጀር ጋር)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-13-000017",
+        "pattern_en": "{Brand} {Model} {Material} {Type} - {Size}",
+        "example_en": "TOTAL TSP14101 10.5\" Heavy-Duty Leather Work Gloves - XL",
+        "example_ar": "قفازات عمل جلدية شديدة التحمل TOTAL TSP14101 مقاس 10.5 بوصة - XL",
+        "example_am": "TOTAL TSP14101 10.5 ኢንች የቆዳ የደህንነት ጓንት - XL",
+        "am_translation_status": "needs_native_review"
+      }
+    ]
+  },
+  "brands_observed": [
+    {
+      "brand_id": "BRD-13-001",
+      "name": "Bosch",
+      "observed_categories": [
+        "CAT-13-C0002",
+        "CAT-13-C0003"
+      ],
+      "observed_models": [
+        "GSB 13 RE",
+        "GSB 570",
+        "GBH 2-26 DFR",
+        "GWS 700",
+        "GWS 6-100",
+        "GDC 141",
+        "GHG 180"
+      ],
+      "source_ids": [
+        "SRC-OEM-01",
+        "SRC-ET-01"
+      ]
+    },
+    {
+      "brand_id": "BRD-13-002",
+      "name": "INGCO",
+      "observed_categories": [
+        "CAT-13-C0001",
+        "CAT-13-C0002",
+        "CAT-13-C0003",
+        "CAT-13-C0006"
+      ],
+      "observed_models": [
+        "CDLI205581",
+        "CAGLI211156",
+        "1100W 125mm Grinder",
+        "2200W Circular Saw",
+        "800W Jigsaw",
+        "320W Sander"
+      ],
+      "source_ids": [
+        "SRC-OEM-02",
+        "SRC-ET-02"
+      ]
+    },
+    {
+      "brand_id": "BRD-13-003",
+      "name": "TOTAL Tools",
+      "observed_categories": [
+        "CAT-13-C0001",
+        "CAT-13-C0002",
+        "CAT-13-C0006"
+      ],
+      "observed_models": [
+        "TAGLI1152",
+        "TAGLI211542",
+        "TFBLI2002",
+        "TSP14101 Leather Gloves",
+        "Latex Safety Gloves"
+      ],
+      "source_ids": [
+        "SRC-OEM-03",
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "brand_id": "BRD-13-004",
+      "name": "Makita",
+      "observed_categories": [
+        "CAT-13-C0002"
+      ],
+      "observed_models": [
+        "Angle Grinders & Spare Switches"
+      ],
+      "source_ids": [
+        "SRC-ET-01"
+      ]
+    },
+    {
+      "brand_id": "BRD-13-005",
+      "name": "Maxstrike",
+      "observed_categories": [
+        "CAT-13-C0006"
+      ],
+      "observed_models": [
+        "Leather Work Gloves"
+      ],
+      "source_ids": [
+        "SRC-ET-03"
+      ]
+    },
+    {
+      "brand_id": "BRD-13-006",
+      "name": "Vido",
+      "observed_categories": [
+        "CAT-13-C0006"
+      ],
+      "observed_models": [
+        "Nitrile Coated Work Gloves"
+      ],
+      "source_ids": [
+        "SRC-ET-03"
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-13-001",
+      "label_ar": "جاهز لكهرباء إثيوبيا 220V",
+      "label_am": "ለኢትዮጵያ 220V ዝግጁ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Ethiopia 220V/50Hz Ready",
+      "assignment_rule": "Assign when corded tool or charger supports 220-240V/50Hz with Type C/E/F/L plug."
+    },
+    {
+      "tag_id": "TAG-13-002",
+      "label_ar": "محرك بدون فحمات (Brushless)",
+      "label_am": "ብራሽለስ ሞተር",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Brushless Motor",
+      "assignment_rule": "Assign when ATT-13-007 = Brushless."
+    },
+    {
+      "tag_id": "TAG-13-003",
+      "label_ar": "جسم الأداة فقط (بدون بطارية)",
+      "label_am": "ባትሪ የሌለው (Body Only)",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Bare Tool (No Battery)",
+      "assignment_rule": "Mandatory transparency tag when cordless SKU excludes battery and charger."
+    },
+    {
+      "tag_id": "TAG-13-004",
+      "label_ar": "معتمد للسلامة المهنية (PPE)",
+      "label_am": "የተረጋገጠ የደህንነት መሳሪያ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Certified Safety PPE",
+      "assignment_rule": "Assign when ATT-13-023 lists EN 397, ANSI Z87.1, EN 166, or EN 388."
+    },
+    {
+      "tag_id": "TAG-13-005",
+      "label_ar": "للأعمال الشاقة والمقاولات",
+      "label_am": "ለከባድ ግንባታ ስራ",
+      "am_translation_status": "needs_native_review",
+      "label_en": "Heavy-Duty Construction",
+      "assignment_rule": "Assign when ATT-13-027 = Heavy-Duty Industrial."
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-13-001",
+      "type": "automatic",
+      "name_ar": "أدوات البناء والمقاولات (220V)",
+      "name_am": "የግንባታ እና ኮንስትራክሽን መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Construction & Contractor Essentials",
+      "inclusion_rule": "department_id == 'CAT-13' AND usage_application CONTAINS 'Construction & Industrial' AND tag_id IN ('TAG-13-001','TAG-13-005')",
+      "exclusion_rule": "Exclude 110V-only tools and excluded hazmat items."
+    },
+    {
+      "collection_id": "COL-13-002",
+      "type": "automatic",
+      "name_ar": "طقم الصيانة المنزلية الشامل",
+      "name_am": "የቤት ውስጥ ጥገና መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Home DIY & Maintenance Starter",
+      "inclusion_rule": "department_id == 'CAT-13' AND usage_application CONTAINS 'Home DIY'",
+      "exclusion_rule": "Exclude 2400W demolition hammers and industrial scaffolding."
+    },
+    {
+      "collection_id": "COL-13-003",
+      "type": "automatic",
+      "name_ar": "السلامة المهنية ومعدات الوقاية (PPE)",
+      "name_am": "የስራ ቦታ ደህንነት መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Jobsite Safety & PPE",
+      "inclusion_rule": "category_id == 'CAT-13-C0006'",
+      "exclusion_rule": "Exclude footwear (CAT-06) and medical PPE (EX-10)."
+    },
+    {
+      "collection_id": "COL-13-004",
+      "type": "automatic",
+      "name_ar": "منظومة أدوات 20V اللاسلكية",
+      "name_am": "የ20V ቻርጄብል መሳሪያዎች ስብስብ",
+      "am_translation_status": "needs_native_review",
+      "name_en": "20V Cordless Tool Ecosystem",
+      "inclusion_rule": "power_source == 'Cordless Li-Ion Battery' AND power_rating CONTAINS '20V'",
+      "exclusion_rule": "Exclude loose unprotected lithium cells."
+    }
+  ],
+  "keywords_and_synonyms": [
+    {
+      "synonym_group_id": "SYN-13-001",
+      "scope": "CAT-13-S0003",
+      "canonical_en": "Power Drill / Hammer Drill",
+      "ar_terms": [
+        "مثقاب",
+        "دريل",
+        "شنيور",
+        "هيلتي",
+        "دريل شحن"
+      ],
+      "am_terms": [
+        "ድሪል",
+        "ቻርጄብል ድሪል",
+        "ሃመር ድሪል",
+        "ቦሽ ድሪል"
+      ],
+      "am_translation_status": "needs_native_review",
+      "en_variants": [
+        "Cordless Drill",
+        "Chargeable Drill",
+        "Rotary Hammer",
+        "Impact Drill"
+      ]
+    },
+    {
+      "synonym_group_id": "SYN-13-002",
+      "scope": "CAT-13-S0004",
+      "canonical_en": "Angle Grinder",
+      "ar_terms": [
+        "صاروخ قص",
+        "صاروخ جلخ",
+        "جرايندر",
+        "جلخة"
+      ],
+      "am_terms": [
+        "ግራይንደር",
+        "አንግል ግራይንደር",
+        "መቁረጫ ማሽን"
+      ],
+      "am_translation_status": "needs_native_review",
+      "en_variants": [
+        "Grinder",
+        "Electrical Grinder",
+        "Cutting Grinder"
+      ]
+    },
+    {
+      "synonym_group_id": "SYN-13-003",
+      "scope": "CAT-13-S0004",
+      "canonical_en": "Power Saw / Jigsaw",
+      "ar_terms": [
+        "منشار دائري",
+        "منشار أركت",
+        "منشار كهربائي",
+        "منشار رخام"
+      ],
+      "am_terms": [
+        "ጂግሶዎ",
+        "የማርብል መቁረጫ ማሽን",
+        "ሰርኩላር ሶው"
+      ],
+      "am_translation_status": "needs_native_review",
+      "en_variants": [
+        "Circular Saw",
+        "Jigsaw",
+        "Miter Saw",
+        "Marble Cutter"
+      ]
+    },
+    {
+      "synonym_group_id": "SYN-13-004",
+      "scope": "CAT-13-S0013",
+      "canonical_en": "Work Safety Gloves",
+      "ar_terms": [
+        "قفازات عمل",
+        "جوانتي سلامة",
+        "قفازات جلد"
+      ],
+      "am_terms": [
+        "የደህንነት ጓንቶች",
+        "የእጅ ጓንት",
+        "የስራ ጓንት"
+      ],
+      "am_translation_status": "needs_native_review",
+      "en_variants": [
+        "Safety Gloves",
+        "Nitrile Gloves",
+        "Leather Work Gloves"
+      ]
+    },
+    {
+      "synonym_group_id": "SYN-13-005",
+      "scope": "CAT-13-S0007",
+      "canonical_en": "Digital Multimeter",
+      "ar_terms": [
+        "أفوميتر",
+        "ملتيميتر",
+        "جهاز قياس فولت",
+        "كلامب ميتر"
+      ],
+      "am_terms": [
+        "መልቲሜትር",
+        "የኤሌክትሪክ መለኪያ"
+      ],
+      "am_translation_status": "needs_native_review",
+      "en_variants": [
+        "Multimeter",
+        "AVO Meter",
+        "Clamp Meter",
+        "Voltage Tester"
+      ]
+    }
+  ],
+  "compatibility_rules": {
+    "cordless_battery_platforms": [
+      {
+        "rule_id": "CMP-13-BAT-01",
+        "platform": "INGCO P20S 20V",
+        "relation": "compatible",
+        "condition": "INGCO P20S 20V batteries and 220V chargers fit all INGCO P20S 20V bare tools; not cross-compatible with Bosch 18V or Makita 18V.",
+        "source_ids": [
+          "SRC-OEM-02"
+        ]
+      },
+      {
+        "rule_id": "CMP-13-BAT-02",
+        "platform": "TOTAL P20S 20V",
+        "relation": "compatible",
+        "condition": "TOTAL TFBLI2001/TFBLI2002 20V packs and TFCLI2001 220-240V charger fit TOTAL P20S 20V tools.",
+        "source_ids": [
+          "SRC-OEM-03"
+        ]
+      }
+    ],
+    "spindle_and_chuck_fitment": [
+      {
+        "rule_id": "CMP-13-SPN-01",
+        "interface": "Angle Grinder Disc & Spindle",
+        "requirement": "Disc diameter MUST NOT exceed grinder guard rating (115mm or 125mm or 230mm); disc bore (22.23mm) and nut thread (M14) must match spindle; disc max RPM >= grinder no-load RPM.",
+        "source_ids": [
+          "SRC-OEM-02",
+          "SRC-OEM-03"
+        ]
+      },
+      {
+        "rule_id": "CMP-13-CHK-01",
+        "interface": "Drill Bit Shank vs Chuck",
+        "requirement": "SDS-Plus masonry bits require an SDS-Plus rotary hammer (e.g., Bosch GBH 2-26 DFR); straight-shank bits fit 1.5–13mm keyed/keyless chucks (e.g., Bosch GSB 13 RE).",
+        "source_ids": [
+          "SRC-OEM-01",
+          "SRC-ET-01"
+        ]
+      }
+    ],
+    "electrical_mains": [
+      {
+        "rule_id": "CMP-13-PWR-01",
+        "interface": "Ethiopia 220V / 50Hz Mains",
+        "requirement": "All corded power tools and cordless battery chargers must be rated 220–240V / 50Hz with Type C/E/F/L plugs; flag 110V imports as incompatible without step-down transformer.",
+        "source_ids": [
+          "SRC-REG-01",
+          "SRC-OEM-01"
+        ]
+      }
+    ]
+  },
+  "regulatory_and_safety": {
+    "ethiopia_electrical_and_battery_compliance": {
+      "mains_standard": "220V AC / 50Hz (Type C, E, F, L plugs)",
+      "cordless_battery_rule": "Only sealed OEM tool battery packs shipped with or designed for closed-ecosystem cordless tools are allowed with mandatory Wh/Ah disclosure (ATT-13-014); loose unprotected 18650 lithium cells are strictly prohibited.",
+      "source_ids": [
+        "SRC-REG-01",
+        "SRC-OEM-03",
+        "SRC-BASE-01"
+      ]
+    },
+    "hard_exclusions_and_prohibitions": [
+      {
+        "excluded_item": "Industrial Oils, Cutting Fluids, Greases & Lubricants (EX-05)",
+        "reason": "Excluded Group 05 (Industrial Oils & Liquids).",
+        "source_ids": [
+          "SRC-BASE-01"
+        ]
+      },
+      {
+        "excluded_item": "Adhesives, Epoxies, Silicone Sealants, Paints, Thinners & Solvents (EX-09)",
+        "reason": "Excluded Group 09 (Adhesives & Paints); also exclude paint-filled spray kits.",
+        "source_ids": [
+          "SRC-BASE-01"
+        ]
+      },
+      {
+        "excluded_item": "Explosives, Pressurized Gas Torches/Butane Cylinders, Fuels & Pressurized Fire Extinguishers (EX-13)",
+        "reason": "Excluded Group 13 (Hazardous & Prohibited Materials); only electric heat guns (e.g., Bosch GHG 180) are permitted.",
+        "source_ids": [
+          "SRC-BASE-01",
+          "SRC-ET-01"
+        ]
+      },
+      {
+        "excluded_item": "Live Seeds, Plants, Soil & Chemical Fertilizers/Pesticides (EX-08 / EX-13)",
+        "reason": "Excluded Groups 08 & 13; garden category is strictly physical manual/electric tools.",
+        "source_ids": [
+          "SRC-BASE-01"
+        ]
+      },
+      {
+        "excluded_item": "Tool Repair, Maintenance, Welding or Site Installation Services (EX-12)",
+        "reason": "Excluded Group 12 (Services).",
+        "source_ids": [
+          "SRC-BASE-01"
+        ]
+      }
+    ]
+  },
+  "cross_department_overlaps": [
+    {
+      "neighbor_department": "CAT-06 (الأحذية | Footwear)",
+      "boundary_rule": "Steel-toe and safety work boots belong strictly to CAT-06 Footwear, NOT CAT-13 PPE.",
+      "example_assignments": {
+        "Steel-Toe Construction Safety Boots": "CAT-06",
+        "EN 397 Hard Hat & Nitrile Work Gloves": "CAT-13"
+      }
+    },
+    {
+      "neighbor_department": "CAT-14 (السيارات وملحقاتها | Automotive)",
+      "boundary_rule": "Vehicle-specific tools (OBD-II car scanners, hydraulic car floor jacks, lug wrenches) belong to CAT-14; general mechanical wrench/socket sets and workshop tools belong to CAT-13.",
+      "example_assignments": {
+        "OBD2 Car Diagnostic Scanner / Hydraulic Car Jack": "CAT-14",
+        "108-Piece Cr-V Socket & Ratchet Set": "CAT-13"
+      }
+    },
+    {
+      "neighbor_department": "CAT-03 (الإلكترونيات | Electronics)",
+      "boundary_rule": "Consumer AV surge protectors, home voltage stabilizers, and CCTV systems belong to CAT-03; electrical test meters (multimeters), insulated electrician hand tools, and hardware padlocks belong to CAT-13.",
+      "example_assignments": {
+        "5000VA Home TV Voltage Stabilizer": "CAT-03",
+        "Digital Clamp Multimeter CAT III": "CAT-13"
+      }
+    },
+    {
+      "neighbor_department": "CAT-04 (الأجهزة المنزلية | Home Appliances)",
+      "boundary_rule": "Household vacuum cleaners, pressure washers marketed purely as domestic appliances, and kitchen appliances belong to CAT-04; workshop air blowers, sanders, and power tools belong to CAT-13.",
+      "example_assignments": {
+        "Cordless Home Vacuum Cleaner": "CAT-04",
+        "INGCO 800W Workshop Air Blower": "CAT-13"
+      }
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-13-01",
+      "scenario": "Electric Paint Spray Gun (e.g., INGCO 550W Spray Gun) listed in CAT-13",
+      "resolution": "Allow empty physical spray gun hardware only under PT-13-000008/CAT-13-C0002; strictly reject any bundle containing paint, thinner, or chemical coatings (EX-09)."
+    },
+    {
+      "case_id": "EDGE-13-02",
+      "scenario": "Cordless Drill or Grinder sold as 'Body Only' without clarifying battery exclusion",
+      "resolution": "Require ATT-13-013 = Bare Tool and auto-apply TAG-13-003 ('Bare Tool - No Battery') plus explicit title suffix to prevent buyer mismatch."
+    },
+    {
+      "case_id": "EDGE-13-03",
+      "scenario": "Butane Blowtorch / Gas Soldering Torch vs Electric Heat Gun (Bosch GHG 180)",
+      "resolution": "Hard reject pressurized gas torches and butane canisters (EX-13); allow 220V electric heat guns and corded electric soldering irons."
+    },
+    {
+      "case_id": "EDGE-13-04",
+      "scenario": "Safety Equipment seller uploads CO2 Fire Extinguisher, First Aid Kit, or Safety Boots under CAT-13",
+      "resolution": "Reject pressurized CO2 fire extinguishers (EX-13) and medical first aid kits (EX-10); reroute safety boots to CAT-06."
+    },
+    {
+      "case_id": "EDGE-13-05",
+      "scenario": "Merchant lists '48V' or '36V' unbranded/counterfeit Bosch rechargeable drill (observed on Jiji Ethiopia)",
+      "resolution": "Flag brand authenticity & nominal voltage verification; prevent merging unverified '36V/48V' grey-market drills into genuine Bosch 18V Master Products."
+    }
+  ]
+}

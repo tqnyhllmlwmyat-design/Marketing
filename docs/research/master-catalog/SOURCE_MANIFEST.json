@@ -4,7 +4,7 @@
   "date": "2026-12-06",
   "base_develop": "8e15b699e26f5ecb3ff7a385ef26645e0ea07e9c",
   "stable_main": "86daa2e6192f9683beae770151e75e376547ae4e",
-  "verification": "DOC-0016 historical ZIP CRC and manifest verification; DOC-0017 archives Phase I exact original files and verifies Git blobs. Phases II and III originals not uploaded in DOC-0017.",
+  "verification": "DOC-0016 جرد الحزم؛ DOC-0017 حفظ المرحلة الأولى المعتمد؛ DOC-0018 حفظ المرحلة الثانية المقترح مع إعادة التحقق. المرحلة الثالثة لم ترفع في هذه الدفعة.",
   "packages": [
     {
       "name": "MUTAZ_MASTER_CATALOG.zip",
@@ -23,7 +23,10 @@
       "uncompressed_bytes": 8842743,
       "verified": 403,
       "sha256": "bddbe5596f0d5654b226dc80d8bb755a58a759293e5f32ccca9025af54986cb0",
-      "status": "PHASE2_REVIEW_CANDIDATE"
+      "status": "PHASE2_REVIEW_CANDIDATE",
+      "repository_path": "02-phase-two/outputs/",
+      "archive_doc": "DOC-0018",
+      "original_files_preserved": 404
     },
     {
       "name": "MUTAZ_MASTER_CATALOG_PHASE3_REVIEW_CANDIDATE.zip",
@@ -45,7 +48,8 @@
     {
       "path": "MUTAZ_PHASE2_KIT/PHASE2_MASTER_PROMPT_AR.md",
       "bytes": 52319,
-      "sha256": "0d88666cc00e21dedf02b00ce07d9f92cc6e5a6462199f34a631d9f2a7744452"
+      "sha256": "0d88666cc00e21dedf02b00ce07d9f92cc6e5a6462199f34a631d9f2a7744452",
+      "repository_path": "02-phase-two/inputs/MUTAZ_PHASE2_KIT/PHASE2_MASTER_PROMPT_AR.md"
     },
     {
       "phase": 3,
@@ -62,9 +66,17 @@
     },
     {
       "doc": "DOC-0017",
+      "status": "MERGED",
+      "scope": "Phase I original output and input kit, not Phase II/III",
+      "pr": 17,
+      "commit": "253b1f766fce1f6fe03224e7a9035dc8c22c2944"
+    },
+    {
+      "doc": "DOC-0018",
       "status": "PROPOSED_FOR_REVIEW",
-      "scope": "Phase I original output and input kit, not Phase II/III"
+      "scope": "Phase II original outputs and input/reference kit; Phase III excluded"
     }
   ],
-  "phase1_file_index": "01-phase-one/ORIGINAL_FILE_INDEX.json"
+  "phase1_file_index": "01-phase-one/ORIGINAL_FILE_INDEX.json",
+  "phase2_file_index": "02-phase-two/ORIGINAL_FILE_INDEX.json"
 }

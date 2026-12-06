@@ -1,0 +1,2425 @@
+{
+  "department_id": "CAT-01",
+  "sources": [
+    {
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "version_or_date": "2021-09-21",
+      "evidence_summary": "Authoritative numeric IDs and paths for Mobile Phones (267), Unlocked Mobile Phones (543514), Tablet Computers (4745), Mobile Phone Accessories (264), Mobile Phone Cases (2353), Mobile Phone Replacement Parts (7347), Power Adapters & Chargers (505295), Storage & Data Transfer Cables (500035), Tablet Computer Docks & Stands (499956), and Screen Protectors.",
+      "confidence": "high"
+    },
+    {
+      "title": "Google Product Category [google_product_category] Specification",
+      "publisher": "Google Merchant Center Help",
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "version_or_date": "2026",
+      "evidence_summary": "Confirms single primary category assignment by main product function and specific Google taxonomy IDs for Mobile Phones (267) and Tablet Computers (4745).",
+      "confidence": "high"
+    },
+    {
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "version_or_date": "2026-02",
+      "evidence_summary": "Hierarchical structure for Electronics > Communications > Telephony, Tablet Computers, Handheld Devices, Electronics Films & Shields, Cables, Power, and Mobile Phone & Tablet Tripods & Monopods.",
+      "confidence": "high"
+    },
+    {
+      "title": "Shopify Product Taxonomy Releases & Telephony Updates",
+      "publisher": "Shopify (GitHub)",
+      "url": "https://github.com/Shopify/product-taxonomy/releases",
+      "version_or_date": "2025-12-02",
+      "evidence_summary": "Documents granular Mobile & Smart Phone Accessories (Car Mounts, Cases, Battery Phone Cases, Grips & Holders, Camera Accessories/Gimbals & Stabilizers/Lens Protectors) and Mobile Phone Replacement Parts (Audio & Speaker Parts, Buttons & Flex Cables).",
+      "confidence": "high"
+    },
+    {
+      "title": "Beyond Classification: How AI Agents Are Evolving Shopify's Product Taxonomy at Scale",
+      "publisher": "Shopify Engineering",
+      "url": "https://shopify.engineering/product-taxonomy-at-scale",
+      "version_or_date": "2025-10-09",
+      "evidence_summary": "Validates 'MagSafe compatible' as a legitimate technical compatibility boolean attribute across mobile chargers, cases, and accessories.",
+      "confidence": "high"
+    },
+    {
+      "title": "GS1 GPC Bricks Mapping to GDSN Context (Release 3.1.7)",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "version_or_date": "2018-10",
+      "evidence_summary": "Defines GS1 GPC Class 66010300 (Mobile Communication Devices/Services) and Bricks 10001198 (Mobile Phones/Smartphones) and 10001196 (Mobile Phone SIM Cards/SIM Card Adapters).",
+      "confidence": "high"
+    },
+    {
+      "title": "GS1 GPC Code List",
+      "publisher": "GS1 Malaysia",
+      "url": "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+      "version_or_date": "n.d.",
+      "evidence_summary": "Confirms GS1 GPC Brick 10006276 (Personal Computers - Tablets/E-Book Readers), 10001198 (Mobile Phones/Smartphones), and separate Brick 10006743 (Smart Watches) supporting the CAT-01 vs CAT-08 ownership boundary.",
+      "confidence": "high"
+    },
+    {
+      "title": "Compare Samsung Galaxy A55 vs. Apple iPhone 16 Plus",
+      "publisher": "GSMArena",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=12824&idPhone2=13316",
+      "version_or_date": "2024-09",
+      "evidence_summary": "Documents regional SIM/eSIM variants (International Nano-SIM + eSIM, USA eSIM-only, China Dual Nano-SIM), regional model codes (SM-A556B/DS, SM-A556E/DS, A3290, A3291), RAM/Storage pairings, IP67/IP68 ratings, and 25W MagSafe/Qi2 (15W China) differences.",
+      "confidence": "high"
+    },
+    {
+      "title": "Compare Tecno Camon 30 vs. Infinix Note 40",
+      "publisher": "GSMArena",
+      "url": "https://www.gsmarena.com/compare.php3?idPhone1=12848&idPhone2=12877",
+      "version_or_date": "2024-03",
+      "evidence_summary": "Documents core specifications for high-volume Ethiopian market smartphones: Dual Nano-SIM, 4G LTE bands, AMOLED 120Hz displays, Android 14 (HiOS/XOS), 256GB/8GB & 12GB variants, 5000mAh batteries, 45W/70W wired charging, and 20W wireless MagCharge.",
+      "confidence": "high"
+    },
+    {
+      "title": "iPhone 16 Pro Max - Technical Specifications",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-eg/121032",
+      "version_or_date": "2024-09",
+      "evidence_summary": "Confirms eSIM-only US configurations vs regional model cellular band variations and Apple model number identification rules.",
+      "confidence": "high"
+    },
+    {
+      "title": "Samsung Galaxy A37 5G Features & Technical Specifications",
+      "publisher": "Samsung UK",
+      "url": "https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzageub/",
+      "version_or_date": "2026",
+      "evidence_summary": "Confirms multi-SIM configurations (SIM 1 + SIM 2 / SIM 1 + eSIM / Dual eSIM), 2G/3G/4G/5G Sub6 band listings, and RAM/storage variant naming.",
+      "confidence": "high"
+    },
+    {
+      "title": "TECNO Mobile Ethiopia Official Website",
+      "publisher": "TECNO Mobile (Transsion Holdings)",
+      "url": "https://www.tecno-mobile.com/et-en/",
+      "version_or_date": "2026",
+      "evidence_summary": "Verifies official Ethiopia market presence (English & Amharic), product families (PHANTOM, CAMON, POVA, SPARK, POP), and Carlcare warranty ecosystem.",
+      "confidence": "high"
+    },
+    {
+      "title": "TRANSSION Holdings News & Ethiopia Factory Reference",
+      "publisher": "Shenzhen Transsion Holdings Co., Ltd.",
+      "url": "https://transsion.com/en/news/old_svr_id_en_3b8c063f-3d0a-4dc4-a32e-a2868f70699c",
+      "version_or_date": "n.d.",
+      "evidence_summary": "Confirms Transsion Holdings as parent manufacturer of TECNO, itel, Infinix, and Oraimo with an established Transsion Ethiopia Factory.",
+      "confidence": "high"
+    },
+    {
+      "title": "oraimo Official Website",
+      "publisher": "ORAIMO TECHNOLOGY LIMITED",
+      "url": "https://www.oraimo.com/en",
+      "version_or_date": "2026",
+      "evidence_summary": "Documents mainstream African mobile accessory product lines: 65W GaN chargers, 20,000mAh–80,000mAh fast-charging power banks, and built-in cable power banks.",
+      "confidence": "high"
+    },
+    {
+      "title": "Mobile Phones in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/mobile-phones",
+      "version_or_date": "2026",
+      "evidence_summary": "Reflects 29,664+ active Ethiopian mobile phone listings; top observed brands (Apple, Samsung, Xiaomi, Tecno, Infinix, Google, Honor, Oppo) and key shopper facets (Dual SIM, 5G, eSIM, Flip/Foldable, Gaming, Brand New vs Used, Storage GB).",
+      "confidence": "high"
+    },
+    {
+      "title": "Tecno Mobile Phones in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/mobile-phones/tecno",
+      "version_or_date": "2026",
+      "evidence_summary": "Confirms high local volume for Tecno Spark, Camon, Pop, and Phantom V Flip series in Ethiopia across 32GB–256GB storage tiers.",
+      "confidence": "high"
+    },
+    {
+      "title": "Tablets in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/tablets",
+      "version_or_date": "2026",
+      "evidence_summary": "Shows 10,561+ Ethiopian tablet listings led by Samsung Galaxy Tab (Tab S9 FE, Tab A9+), Apple iPad, and Lenovo Tablets.",
+      "confidence": "high"
+    },
+    {
+      "title": "Cell Phone Accessories for Phones & Tablets in Ethiopia",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone",
+      "version_or_date": "2026",
+      "evidence_summary": "Documents active Ethiopian accessory taxonomy: Power Banks, Chargers & Power Adapters, Cases, Stands & Holders, Selfie Sticks, Cables, Phone Screens, Gimbals, and Car Phone Holders.",
+      "confidence": "high"
+    },
+    {
+      "title": "Power Banks in Ethiopia for Sale",
+      "publisher": "Jiji Ethiopia (jiji.com.et)",
+      "url": "https://jiji.com.et/11-power-bank",
+      "version_or_date": "2026",
+      "evidence_summary": "Shows 1,943+ Ethiopian power bank listings across Anker, UGREEN, Xiaomi, Itel, and Joyroom from 10,000mAh to 50,000mAh including wireless and GaN-paired models.",
+      "confidence": "high"
+    },
+    {
+      "title": "Communications Service Proclamation No. 1148/2019",
+      "publisher": "Ethiopian Communications Authority (ECA)",
+      "url": "https://www.eca.et/wp-content/uploads/2022/10/2022-06-23T12-21-40.305ZCommunications-service-proclamation-1148-2019.pdf",
+      "version_or_date": "2019-08-12",
+      "evidence_summary": "Establishes the Ethiopian Communications Authority (ECA) and defines Telecommunications Equipment subject to regulatory oversight in Ethiopia.",
+      "confidence": "high"
+    },
+    {
+      "title": "ECA Equipment Type Approval Certificate (Article 23, Proclamation No. 1148/2019)",
+      "publisher": "Ethiopian Communications Authority (ECA)",
+      "url": "https://pip-assets.raspberrypi.com/categories/563-approvals/documents/RP-000173-CF-1-Ethiopia.pdf",
+      "version_or_date": "2020-12-17",
+      "evidence_summary": "Confirms ECA statutory authority under Article 23 of Proclamation 1148/2019 requiring Equipment Type Approval (የቴክኒክ ብቃት ማረጋገጫ ምስክር ወረቀት) for devices connecting to Ethiopian telecom networks.",
+      "confidence": "high"
+    },
+    {
+      "title": "IATA Lithium Battery Guidance Document",
+      "publisher": "International Air Transport Association (IATA)",
+      "url": "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+      "version_or_date": "2026-01-01",
+      "evidence_summary": "Defines UN 3480 (standalone lithium-ion batteries/power banks, PI 965, forbidden on passenger aircraft cargo) vs UN 3481 (packed with or contained in equipment, PI 966/967).",
+      "confidence": "high"
+    }
+  ],
+  "categories": [
+    {
+      "id": "CAT-01-C0001",
+      "canonical_key": "smartphones",
+      "ar": "الهواتف الذكية",
+      "am": "ስማርት ስልኮች",
+      "en": "Smartphones",
+      "am_status": "needs_native_review",
+      "definition_ar": "أجهزة اتصال محمولة ذكية تعمل بنظام تشغيل متكامل (مثل Android أو iOS أو HarmonyOS) وتدعم التطبيقات والإنترنت والشاشات اللمسية، بما في ذلك الهواتف القابلة للطي.",
+      "inclusion_scope": "الهواتف الذكية القياسية، الهواتف الذكية القابلة للطي (Fold/Flip)، الهواتف الذكية المتينة (Rugged)، النسخ الإقليمية الموثقة (Global/CN/US/EU/MEA) المفتوحة الشبكة أو المعلنة بوضوح.",
+      "exclusion_scope": "الهواتف التقليدية غير الذكية (CAT-01-C0002)، الأجهزة اللوحية (CAT-01-C0003)، الساعات الذكية (CAT-08)، باقات الشرائح الرقمية واشتراكات eSIM (مستبعد رقم 11 و12)، وأجهزة التشويش (مستبعد رقم 13).",
+      "subcategories": []
+    },
+    {
+      "id": "CAT-01-C0002",
+      "canonical_key": "feature_phones",
+      "ar": "الهواتف التقليدية",
+      "am": "መሰረታዊ ተንቀሳቃሽ ስልኮች",
+      "en": "Feature & Basic Phones",
+      "am_status": "needs_native_review",
+      "definition_ar": "هواتف محمولة أساسية مزودة بلوحة مفاتيح فعلية ونظام تشغيل خفيف (مثل KaiOS أو أنظمة مغلقة) مخصصة للمكالمات والرسائل والبطارية طويلة الأمد.",
+      "inclusion_scope": "هواتف الأزرار القياسية (Bar/Flip) بشبكات 2G/3G/4G VoLTE، الهواتف الأساسية لكبار السن أو للاستخدام المتين.",
+      "exclusion_scope": "الهواتف الذكية (CAT-01-C0001)، الهواتف الأرضية السلكية واللاسلكية (CAT-03)، وأجهزة اللاسلكي ثنائية الاتجاه (Walkie-Talkies).",
+      "subcategories": []
+    },
+    {
+      "id": "CAT-01-C0003",
+      "canonical_key": "tablets_ereaders",
+      "ar": "الأجهزة اللوحية وأجهزة القراءة الإلكترونية",
+      "am": "ታብሌቶች እና ኢ-ሪደሮች",
+      "en": "Tablets & E-Readers",
+      "am_status": "needs_native_review",
+      "definition_ar": "حواسيب لوحية محمولة بشاشة لمسية تعمل بأنظمة تشغيل الأجهزة المحمولة (iPadOS/Android/HarmonyOS)، إضافة إلى أجهزة القراءة الإلكترونية بشاشات الحبر الإلكتروني.",
+      "inclusion_scope": "الأجهزة اللوحية (Wi-Fi فقط أو Wi-Fi + خلوي)، أجهزة القراءة الإلكترونية (E-Ink) المادية.",
+      "exclusion_scope": "الحواسيب المحمولة القابلة للتحويل بنظام Windows/macOS وألواح الرسم الجرافيكي المرتبطة بالحاسوب (CAT-02)، والكتب الإلكترونية الرقمية نفسها (مستبعد رقم 11).",
+      "subcategories": []
+    },
+    {
+      "id": "CAT-01-C0004",
+      "canonical_key": "chargers_cables_power_banks",
+      "ar": "الشواحن والكابلات وبنوك الطاقة",
+      "am": "ቻርጀሮች፣ ኬብሎች እና ፓወር ባንኮች",
+      "en": "Chargers, Cables & Power Banks",
+      "am_status": "needs_native_review",
+      "definition_ar": "ملحقات الطاقة والشحن ونقل البيانات المخصصة للهواتف الذكية والأجهزة اللوحية، وتشمل الشواحن الجدارية وشواحن السيارات والشواحن اللاسلكية وبنوك الطاقة المعتمدة والكابلات.",
+      "inclusion_scope": "شواحن الجدار (بما فيها GaN)، شواحن السيارة، قواعد الشحن اللاسلكي (Qi/Qi2/MagSafe)، بنوك الطاقة المعتمدة وفق قيود الشحن، كابلات USB-C وLightning وMicro-USB.",
+      "exclusion_scope": "محولات طاقة الحواسيب المكتبية وأجهزة UPS وموزعات الكهرباء المنزلية (CAT-02/CAT-03/CAT-04)، وخلايا الليثيوم المفككة غير المعزولة أو غير المعتمدة (مستبعد رقم 13).",
+      "subcategories": [
+        {
+          "id": "CAT-01-S0001",
+          "canonical_key": "chargers_power_adapters",
+          "ar": "الشواحن ومحولات الطاقة",
+          "am": "ቻርጀሮች እና የኃይል አስማሚዎች",
+          "en": "Chargers & Power Adapters",
+          "am_status": "needs_native_review",
+          "definition_ar": "شواحن الجدار وشواحن السيارات وقواعد الشحن اللاسلكي المصممة لشحن الهواتف والأجهزة اللوحية.",
+          "inclusion_scope": "الشواحن الجدارية السريعة (USB-PD/PPS/GaN)، شواحن السيارة بمنافذ USB، الشواحن اللاسلكية المغناطيسية والعادية.",
+          "exclusion_scope": "بنوك الطاقة المزودة ببطارية داخلية (CAT-01-S0002)، الكابلات المنفصلة (CAT-01-S0003)، وشواحن اللابتوب عالية القدرة الخاصة بمقابس غير USB-C (CAT-02)."
+        },
+        {
+          "id": "CAT-01-S0002",
+          "canonical_key": "power_banks",
+          "ar": "بنوك الطاقة",
+          "am": "ፓወር ባንኮች",
+          "en": "Power Banks",
+          "am_status": "needs_native_review",
+          "definition_ar": "بطاريات شحن محمولة مغلفة ومعتمدة مزودة بدوائر حماية لشحن الهواتف والأجهزة اللوحية أثناء التنقل.",
+          "inclusion_scope": "بنوك الطاقة السلكية واللاسلكية (MagSafe/Qi) ذات المواصفات الواضحة للسعة (mAh) والطاقة (Wh) والمطابقة لقواعد النقل UN 3480.",
+          "exclusion_scope": "بطاريات التشغيل السريع لبطاريات السيارات (CAT-14)، محطات الطاقة المنزلية الكبيرة (CAT-04/CAT-13)، وخلايا الليثيوم السائبة غير المغلفة (مستبعد رقم 13)."
+        },
+        {
+          "id": "CAT-01-S0003",
+          "canonical_key": "charging_data_cables",
+          "ar": "كابلات الشحن والبيانات",
+          "am": "የቻርጅ እና የዳታ ኬብሎች",
+          "en": "Charging & Data Cables",
+          "am_status": "needs_native_review",
+          "definition_ar": "كابلات الشحن ومزامنة البيانات المخصصة للهواتف والأجهزة اللوحية.",
+          "inclusion_scope": "كابلات USB-C إلى USB-C، USB-A إلى USB-C، USB-C/A إلى Lightning، وكابلات Micro-USB.",
+          "exclusion_scope": "كابلات الشبكات Ethernet وكابلات الشاشات HDMI/DisplayPort المستقلة (CAT-02/CAT-03)."
+        }
+      ]
+    },
+    {
+      "id": "CAT-01-C0005",
+      "canonical_key": "protection_cases_screen_guards",
+      "ar": "الحماية والأغطية وواقيات الشاشة",
+      "am": "የስልክ መከላከያዎች እና ሽፋኖች",
+      "en": "Protection, Cases & Screen Guards",
+      "am_status": "needs_native_review",
+      "definition_ar": "ملحقات الحماية الخارجية المادية المصممة لحماية هيكل وشاشة وعدسات الكاميرا في الهواتف والأجهزة اللوحية من الصدمات والخدوش.",
+      "inclusion_scope": "حافظات الهواتف، أغلفة وحافظات الأجهزة اللوحية (بما فيها المزودة بلوحة مفاتيح مدمجة للجهاز اللوحي)، واقيات الشاشة الزجاجية والهيدروجيل، واقيات عدسات الكاميرا.",
+      "exclusion_scope": "حقائب السفر وحقائب الظهر العامة (CAT-07)، حافظات الحواسيب المحمولة (CAT-02)، وقطع الغيار الهيكلية الدائمة (CAT-01-C0007).",
+      "subcategories": [
+        {
+          "id": "CAT-01-S0004",
+          "canonical_key": "cases_covers",
+          "ar": "الحافظات والأغطية",
+          "am": "ኬሶች እና ሽፋኖች",
+          "en": "Cases & Covers",
+          "am_status": "needs_native_review",
+          "definition_ar": "أغطية وحافظات حماية للهواتف الذكية والأجهزة اللوحية.",
+          "inclusion_scope": "حافظات السيليكون وTPU والحماية القصوى والحافظات المغناطيسية MagSafe وحافظات الأجهزة اللوحية.",
+          "exclusion_scope": "أغطية الظهر البديلة (قطع الغيار) التي تتطلب فك الجهاز وتركيبه (CAT-01-C0007)."
+        },
+        {
+          "id": "CAT-01-S0005",
+          "canonical_key": "screen_lens_protectors",
+          "ar": "واقيات الشاشة والعدسات",
+          "am": "የስክሪን እና የካሜራ ሌንስ መከላከያዎች",
+          "en": "Screen & Camera Lens Protectors",
+          "am_status": "needs_native_review",
+          "definition_ar": "طبقات حماية شفافة أو خصوصية تُركّب على شاشات أو عدسات كاميرات الهواتف والأجهزة اللوحية.",
+          "inclusion_scope": "واقيات الزجاج المقوى، واقيات الخصوصية، أفلام الهيدروجيل، حلقات وزجاج حماية عدسات الكاميرا.",
+          "exclusion_scope": "شاشات الاستبدال الكاملة (LCD/AMOLED Digitizer) التي تُعد قطع غيار (CAT-01-C0007)."
+        }
+      ]
+    },
+    {
+      "id": "CAT-01-C0006",
+      "canonical_key": "mobile_tablet_accessories",
+      "ar": "ملحقات وحوامل الهواتف والأجهزة اللوحية",
+      "am": "የስልክ እና የታብሌት ተጨማሪ ዕቃዎች",
+      "en": "Mobile & Tablet Accessories",
+      "am_status": "needs_native_review",
+      "definition_ar": "الملحقات الوظيفية المادية التي توسع استخدام الهواتف والأجهزة اللوحية في التثبيت والكتابة والتصوير وتوصيل المنافذ.",
+      "inclusion_scope": "حوامل المكتب والسيارة والدراجة للهواتف والأجهزة اللوحية، أقلام اللمس (Stylus)، عصي السيلفي ومثبتات التصوير (Gimbals) للهواتف، محولات OTG والمنافذ المخصصة للهواتف، دبابيس وأدراج الشرائح.",
+      "exclusion_scope": "سماعات الرأس ومكبرات الصوت المستقلة والميكروفونات الاحترافية (CAT-03)، بطاقات الذاكرة وأجهزة التوجيه واللوحات المفاتيح المستقلة للحواسيب (CAT-02)، وخدمات تفعيل الشرائح (مستبعد رقم 12).",
+      "subcategories": []
+    },
+    {
+      "id": "CAT-01-C0007",
+      "canonical_key": "mobile_tablet_spare_parts",
+      "ar": "قطع غيار الهواتف والأجهزة اللوحية",
+      "am": "የስልክ እና የታብሌት መለዋወጫ ክፍሎች",
+      "en": "Mobile & Tablet Spare Parts",
+      "am_status": "needs_native_review",
+      "definition_ar": "المكونات البديلة المادية المخصصة لصيانة واستبدال الأجزاء التالفة في الهواتف والأجهزة اللوحية من قبل الفنيين أو المستخدمين المؤهلين.",
+      "inclusion_scope": "مجموعات الشاشات البديلة (LCD/OLED مع اللمس)، بطاريات الاستبدال الداخلية المعتمدة والمعبأة بأمان وعزل نقل مطابق، كابلات الفلكس ومنافذ الشحن البديلة.",
+      "exclusion_scope": "خدمات الصيانة والإصلاح (مستبعد رقم 12)، المواد اللاصقة السائلة والغراء الصناعي المستقل (مستبعد رقم 09)، بطاريات الليثيوم السائبة غير المعتمدة أو غير المعزولة (مستبعد رقم 13)، وأدوات الصيانة اليدوية العامة (CAT-13).",
+      "subcategories": []
+    }
+  ],
+  "product_types": [
+    {
+      "id": "PT-01-000001",
+      "parent_node_id": "CAT-01-C0001",
+      "canonical_key": "smartphone",
+      "ar": "هاتف ذكي",
+      "am": "ስማርት ስልክ",
+      "en": "Smartphone",
+      "am_status": "needs_native_review",
+      "definition_ar": "هاتف محمول ذكي بهيكل قياسي غير قابل للطي يعمل بنظام تشغيل ذكي ويدعم الشبكات الخلوية وتثبيت التطبيقات.",
+      "positive_examples": [
+        "Samsung Galaxy A55 5G 256GB 8GB RAM (SM-A556E/DS)",
+        "Apple iPhone 16 Plus 256GB",
+        "Tecno Camon 30 256GB 8GB RAM",
+        "Infinix Note 40 256GB 8GB RAM",
+        "Xiaomi Redmi Note 11 Pro 5G 128GB"
+      ],
+      "negative_examples": [
+        "Tecno Phantom V Flip 256GB (belongs to PT-01-000002 Foldable Smartphone)",
+        "Nokia 105 basic keypad phone (belongs to PT-01-000003 Feature Phone)",
+        "Samsung Galaxy Tab A9+ (belongs to PT-01-000004 Tablet Computer)"
+      ],
+      "separation_rationale": "يمثل الكيان الأساسي والأعلى حجمًا في السوق الإثيوبي؛ يُفصل عن الهواتف القابلة للطي لاختلاف المفصلات وتوافق الحافظات وواقيات الشاشة، وعن الهواتف التقليدية لاختلاف نظام التشغيل والفلاتر المتخصصة.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "267 | Electronics > Communications > Telephony > Mobile Phones",
+          "match_type": "broader",
+          "rationale": "Google ID 267 covers all mobile phones including feature phones and foldables."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10001198 | Mobile Phones/Smartphones",
+          "match_type": "broader",
+          "rationale": "GS1 Brick 10001198 groups smartphones and feature phones together."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phones",
+          "match_type": "broader",
+          "rationale": "Shopify groups standard and foldable smartphones under Mobile & Smart Phones."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+        "https://jiji.com.et/mobile-phones",
+        "https://www.gsmarena.com/compare.php3?idPhone1=12824&idPhone2=13316",
+        "https://www.gsmarena.com/compare.php3?idPhone1=12848&idPhone2=12877"
+      ]
+    },
+    {
+      "id": "PT-01-000002",
+      "parent_node_id": "CAT-01-C0001",
+      "canonical_key": "foldable_smartphone",
+      "ar": "هاتف ذكي قابل للطي",
+      "am": "የሚታጠፍ ስማርት ስልክ",
+      "en": "Foldable Smartphone",
+      "am_status": "needs_native_review",
+      "definition_ar": "هاتف ذكي مزود بشاشة مرنة ومفصل ميكانيكي يتيح طي الجهاز (بنط Fold أو Flip) مع شاشة داخلية وخارجية.",
+      "positive_examples": [
+        "Tecno Phantom V Fold2 5G",
+        "Tecno Phantom V Flip 256GB",
+        "Samsung Galaxy Z Fold / Z Flip series"
+      ],
+      "negative_examples": [
+        "Traditional clamshell keypad feature phone without flexible display (PT-01-000003)",
+        "Standard slab smartphone (PT-01-000001)"
+      ],
+      "separation_rationale": "يتطلب سمات خاصة بنمط الطي (Book-style Fold مقابل Clamshell Flip) ومقاسين للشاشة، كما يفرض قواعد توافق صارمة لحافظات المفصل وواقيات الشاشة المرنة.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "267 | Electronics > Communications > Telephony > Mobile Phones",
+          "match_type": "broader",
+          "rationale": "Google Taxonomy does not separate foldables into a distinct ID."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10001198 | Mobile Phones/Smartphones",
+          "match_type": "broader",
+          "rationale": "Covered under general Mobile Phones/Smartphones brick."
+        }
+      ],
+      "source_urls": [
+        "https://www.tecno-mobile.com/et-en/",
+        "https://jiji.com.et/mobile-phones/tecno",
+        "https://jiji.com.et/mobile-phones"
+      ]
+    },
+    {
+      "id": "PT-01-000003",
+      "parent_node_id": "CAT-01-C0002",
+      "canonical_key": "feature_phone",
+      "ar": "هاتف تقليدي بأزرار",
+      "am": "ባለቁልፍ መሰረታዊ ስልክ",
+      "en": "Feature Phone",
+      "am_status": "needs_native_review",
+      "definition_ar": "هاتف محمول أساسي مزود بلوحة أزرار فعلية ووظائف اتصال ورسائل وراديو ومصباح، بسعات ذاكرة محدودة (عادة بالميجابايت).",
+      "positive_examples": [
+        "itel basic dual-SIM keypad phone",
+        "Nokia 105 / 106 4G feature phone",
+        "Tecno T-series keypad phone"
+      ],
+      "negative_examples": [
+        "Tecno Pop 8 Android Go smartphone (PT-01-000001)",
+        "Corded office desk phone (CAT-03)"
+      ],
+      "separation_rationale": "يختلف جذريًا عن الهواتف الذكية في وحدة قياس الذاكرة (MB مقابل GB) ونظام التشغيل والبطارية القابلة للإزالة وعدم الاعتماد على متاجر التطبيقات الذكية.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "543514 | Electronics > Communications > Telephony > Mobile Phones > Unlocked Mobile Phones",
+          "match_type": "broader",
+          "rationale": "Unlocked feature phones map under unlocked mobile phones in Google Taxonomy."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10001198 | Mobile Phones/Smartphones",
+          "match_type": "broader",
+          "rationale": "GS1 combines basic feature phones and smartphones in Brick 10001198."
+        }
+      ],
+      "source_urls": [
+        "https://transsion.com/en/news/old_svr_id_en_3b8c063f-3d0a-4dc4-a32e-a2868f70699c",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt"
+      ]
+    },
+    {
+      "id": "PT-01-000004",
+      "parent_node_id": "CAT-01-C0003",
+      "canonical_key": "tablet_computer",
+      "ar": "جهاز لوحي (تابلت)",
+      "am": "ታብሌት",
+      "en": "Tablet Computer",
+      "am_status": "needs_native_review",
+      "definition_ar": "جهاز حوسبة محمول بشاشة لمسية كبيرة نسبيًا يعمل بنظام تشغيل لوحي (Android أو iPadOS أو HarmonyOS) بإصدار Wi-Fi فقط أو مع دعم شريحة خلوية.",
+      "positive_examples": [
+        "Samsung Galaxy Tab S9 FE 128GB",
+        "Samsung Galaxy Tab A9+",
+        "Apple iPad 10th Gen / iPad Air",
+        "Lenovo Tab M11"
+      ],
+      "negative_examples": [
+        "Kindle Paperwhite E-Ink Reader (PT-01-000005)",
+        "Wacom USB Drawing Graphics Tablet for PC (CAT-02)",
+        "Windows 2-in-1 Laptop (CAT-02)"
+      ],
+      "separation_rationale": "يتميز بفئات مقاسات شاشة أكبر، وخيار متغير الاتصال (Wi-Fi Only مقابل Wi-Fi + Cellular)، وتوافق مستقل مع حافظات ولوحات مفاتيح وأقلام الأجهزة اللوحية.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "4745 | Electronics > Computers > Tablet Computers",
+          "match_type": "exact",
+          "rationale": "Exact match to Google Tablet Computers category ID 4745."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Computers > Tablet Computers",
+          "match_type": "exact",
+          "rationale": "Exact match in Shopify Standard Product Taxonomy 2026-02."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10006276 | Personal Computers - Tablets/E-Book Readers",
+          "match_type": "broader",
+          "rationale": "GS1 combines tablets and e-book readers into one brick."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://support.google.com/merchants/answer/6324436?hl=en",
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+        "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+        "https://jiji.com.et/tablets"
+      ]
+    },
+    {
+      "id": "PT-01-000005",
+      "parent_node_id": "CAT-01-C0003",
+      "canonical_key": "ebook_reader",
+      "ar": "جهاز قراءة إلكترونية",
+      "am": "የኤሌክትሮኒክስ መጽሐፍ አንባቢ",
+      "en": "E-Book Reader",
+      "am_status": "needs_native_review",
+      "definition_ar": "جهاز محمول مخصص لقراءة الكتب والمستندات الرقمية يعتمد على شاشة حبر إلكتروني (E-Ink) منخفضة الاستهلاك للطاقة ومريحة للعين.",
+      "positive_examples": [
+        "Amazon Kindle Paperwhite 16GB",
+        "Kobo Clara BW E-Reader"
+      ],
+      "negative_examples": [
+        "Apple iPad Mini (PT-01-000004)",
+        "Digital PDF/EPUB e-book files (Excluded Group 11)"
+      ],
+      "separation_rationale": "يختلف عن الأجهزة اللوحية العامة في تقنية العرض (E-Ink)، وعدم اعتماد المشتري على مواصفات RAM العالية أو الكاميرات، وطبيعة توافق أغلفته.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Computers > Handheld Devices > E-Book Readers",
+          "match_type": "exact",
+          "rationale": "Dedicated E-Book Readers leaf in Google Product Taxonomy."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10006276 | Personal Computers - Tablets/E-Book Readers",
+          "match_type": "broader",
+          "rationale": "GS1 groups e-book readers with tablets."
+        }
+      ],
+      "source_urls": [
+        "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+        "https://www.scribd.com/document/624528434/taxonomy-with-ids-en-US"
+      ]
+    },
+    {
+      "id": "PT-01-000006",
+      "parent_node_id": "CAT-01-S0001",
+      "canonical_key": "wall_charger_adapter",
+      "ar": "شاحن جداري ومحول طاقة للهاتف",
+      "am": "የግድግዳ ቻርጀር",
+      "en": "Wall Charger & Power Adapter",
+      "am_status": "needs_native_review",
+      "definition_ar": "محول كهربائي يُوصل بمقبس الجدار المنزلي (220V في إثيوبيا) لشحن الهواتف الذكية والأجهزة اللوحية عبر منفذ USB-C أو USB-A.",
+      "positive_examples": [
+        "Anker 140W GaN Fast Charger",
+        "oraimo HyperGaN 65W Charger",
+        "Samsung 25W / 45W USB-C Super Fast Wall Charger",
+        "Apple 20W USB-C Power Adapter"
+      ],
+      "negative_examples": [
+        "12V Car cigarette lighter charger (PT-01-000007)",
+        "Power bank with internal battery (PT-01-000009)",
+        "Extension power strip with AC outlets (CAT-04/CAT-13)"
+      ],
+      "separation_rationale": "يتطلب سمات نوع القابس الكهربائي (Type C/F/UK)، القدرة بالواط (W)، عدد المنافذ، وبروتوكولات الشحن السريع (USB-PD/PPS/GaN)، ويُفصل عن شواحن السيارة وبنوك الطاقة لاختلاف مصدر الطاقة وقواعد النقل.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "505295 | Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+          "match_type": "broader",
+          "rationale": "Google ID 505295 covers all power adapters and chargers."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Power",
+          "match_type": "broader",
+          "rationale": "Maps under Shopify Electronics Accessories > Power."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://www.oraimo.com/en",
+        "https://jiji.com.et/11-power-bank",
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone"
+      ]
+    },
+    {
+      "id": "PT-01-000007",
+      "parent_node_id": "CAT-01-S0001",
+      "canonical_key": "car_charger",
+      "ar": "شاحن سيارة للهواتف",
+      "am": "የመኪና ስልክ ቻርጀር",
+      "en": "Mobile Car Charger",
+      "am_status": "needs_native_review",
+      "definition_ar": "شاحن يعمل عبر منفذ ولاعة السيارة (12V/24V DC) مزود بمنافذ USB-A أو USB-C لشحن الهواتف والأجهزة اللوحية داخل المركبات.",
+      "positive_examples": [
+        "UGREEN 65W Dual-Port USB-C Car Charger",
+        "oraimo Fast Charging Car Adapter 12V/24V"
+      ],
+      "negative_examples": [
+        "AC Wall charger (PT-01-000006)",
+        "Car starter battery charger (CAT-14)"
+      ],
+      "separation_rationale": "يختلف في جهد الإدخال (12V/24V DC مقابل 220V AC) وتصميم المنفذ دون قابس جداري.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "505295 | Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+          "match_type": "broader",
+          "rationale": "Covered under Power Adapters & Chargers in Google Taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone"
+      ]
+    },
+    {
+      "id": "PT-01-000008",
+      "parent_node_id": "CAT-01-S0001",
+      "canonical_key": "wireless_charger",
+      "ar": "شاحن لاسلكي للهواتف",
+      "am": "ሽቦ አልባ ቻርጀር",
+      "en": "Wireless Charger",
+      "am_status": "needs_native_review",
+      "definition_ar": "لوح أو حامل شحن يعتمد على الحث المغناطيسي (Qi/Qi2/MagSafe) لشحن الهواتف الذكية والأجهزة المتوافقة دون توصيل كابل مباشر بالجهاز.",
+      "positive_examples": [
+        "Apple MagSafe Wireless Charger (1m)",
+        "15W Fast Wireless Charging Car Phone Holder",
+        "Qi2 Magnetic Wireless Charging Stand"
+      ],
+      "negative_examples": [
+        "Wired wall charger brick (PT-01-000006)",
+        "Wireless power bank with internal battery (PT-01-000009)"
+      ],
+      "separation_rationale": "يتطلب التحقق من معيار الشحن اللاسلكي (Qi/Qi2/MagSafe) والتوافق المغناطيسي مع الهاتف أو الحافظة.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "505295 | Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+          "match_type": "broader",
+          "rationale": "Maps under Power Adapters & Chargers."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Power",
+          "match_type": "broader",
+          "rationale": "Supported by Shopify MagSafe compatibility attribute workflow."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/11-charger-cases",
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone",
+        "https://shopify.engineering/product-taxonomy-at-scale"
+      ]
+    },
+    {
+      "id": "PT-01-000009",
+      "parent_node_id": "CAT-01-S0002",
+      "canonical_key": "power_bank",
+      "ar": "بنك طاقة محمول",
+      "am": "ፓወር ባንክ",
+      "en": "Power Bank",
+      "am_status": "needs_native_review",
+      "definition_ar": "جهاز تخزين طاقة محمول مغلف يحتوي على بطارية ليثيوم-أيون أو ليثيوم-بوليمر مع دوائر حماية ومنافذ إخراج لشحن الهواتف والأجهزة اللوحية.",
+      "positive_examples": [
+        "UGREEN Nexode 20000mAh 45W Fast Charging Power Bank",
+        "Xiaomi Mi Power Bank 3 30000mAh",
+        "Itel 10000mAh Power Bank",
+        "Anker Wireless Power Bank",
+        "oraimo PowerNova L22 20000mAh"
+      ],
+      "negative_examples": [
+        "Uncertified loose 18650 lithium cells (Excluded Group 13)",
+        "Wall charger without internal battery (PT-01-000006)",
+        "Car jump starter power pack (CAT-14)"
+      ],
+      "separation_rationale": "يخضع لضوابط شحن البطاريات الخطرة (IATA UN 3480 / PI 965) ويتطلب توثيق السعة (mAh) والطاقة (Wh) وقدرة الإخراج (W).",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "505295 | Electronics > Electronics Accessories > Power > Power Adapters & Chargers",
+          "match_type": "broader",
+          "rationale": "Google groups external portable chargers under Power Adapters & Chargers."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Power",
+          "match_type": "broader",
+          "rationale": "Categorized under Electronics Accessories > Power."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/11-power-bank",
+        "https://www.oraimo.com/en",
+        "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf"
+      ]
+    },
+    {
+      "id": "PT-01-000010",
+      "parent_node_id": "CAT-01-S0003",
+      "canonical_key": "charging_data_cable",
+      "ar": "كابل شحن ونقل بيانات",
+      "am": "የቻርጅ እና ዳታ ኬብል",
+      "en": "Mobile Charging & Data Cable",
+      "am_status": "needs_native_review",
+      "definition_ar": "كابل مادي موصل للشحن السريع ومزامنة البيانات بين الهواتف والأجهزة اللوحية والشواحن أو الحواسيب.",
+      "positive_examples": [
+        "USB-C to USB-C 100W PD Braided Cable 1.5m",
+        "USB-C to Lightning MFi Cable 1m",
+        "USB-A to Micro-USB Fast Charging Cable"
+      ],
+      "negative_examples": [
+        "CAT6 Ethernet network cable (CAT-02)",
+        "HDMI TV cable (CAT-03)",
+        "Internal phone flex cable spare part (PT-01-000021)"
+      ],
+      "separation_rationale": "يعتمد على سمات طرفي التوصيل (Connector A/B)، طول الكابل، وقدرة التحمل بالواط/الأمبير كمحاور متغيرة قابلة للشراء.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "500035 | Electronics > Electronics Accessories > Cables > Storage & Data Transfer Cables",
+          "match_type": "related",
+          "rationale": "Google splits charging/data cables across Storage & Data Transfer Cables (500035) and System & Power Cables (1763)."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Cables",
+          "match_type": "broader",
+          "rationale": "Maps under Shopify Electronics Accessories > Cables."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone"
+      ]
+    },
+    {
+      "id": "PT-01-000011",
+      "parent_node_id": "CAT-01-S0004",
+      "canonical_key": "mobile_phone_case",
+      "ar": "حافظة هاتف محمول",
+      "am": "የስልክ ኬስ",
+      "en": "Mobile Phone Case",
+      "am_status": "needs_native_review",
+      "definition_ar": "غطاء حماية خارجي مصمم بدقة لموديل هاتف محدد (أو مجموعة موديلات متطابقة الأبعاد) لحمايته من السقوط والخدوش.",
+      "positive_examples": [
+        "iPhone 16 Pro Max Frameless Metal Case",
+        "Samsung Galaxy S24 Ultra Silicone MagSafe Case",
+        "Tecno Camon 30 Shockproof TPU Back Cover"
+      ],
+      "negative_examples": [
+        "Tablet keyboard folio case (PT-01-000012)",
+        "Replacement glass back housing requiring adhesive installation (PT-01-000021)"
+      ],
+      "separation_rationale": "يرتبط بتوافق صارم بموديل الهاتف (model-specific fitment) وخامة الحافظة ودعم MagSafe، ويُفصل عن حافظات الأجهزة اللوحية لاختلاف الأبعاد ووظيفة الحامل/لوحة المفاتيح.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "2353 | Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Cases",
+          "match_type": "exact",
+          "rationale": "Exact match to Google ID 2353."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Cases",
+          "match_type": "exact",
+          "rationale": "Exact match in Shopify Telephony releases."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://github.com/Shopify/product-taxonomy/releases",
+        "https://jiji.com.et/11-charger-cases"
+      ]
+    },
+    {
+      "id": "PT-01-000012",
+      "parent_node_id": "CAT-01-S0004",
+      "canonical_key": "tablet_case_folio",
+      "ar": "حافظة أو غلاف جهاز لوحي",
+      "am": "የታብሌት ኬስ እና ሽፋን",
+      "en": "Tablet Case & Folio",
+      "am_status": "needs_native_review",
+      "definition_ar": "حافظة حماية مخصصة للأجهزة اللوحية، وتشمل الأغلفة القابلة للطي كحامل والأغلفة المزودة بحامل قلم أو لوحة مفاتيح مدمجة خاصة بموديل التابلت.",
+      "positive_examples": [
+        "Samsung Galaxy Tab S9 FE Book Cover Folio",
+        "Apple iPad Air 11-inch Tri-Fold Protective Case with Pencil Slot",
+        "Lenovo Tab M11 Rugged Kids Case"
+      ],
+      "negative_examples": [
+        "Phone back cover (PT-01-000011)",
+        "15.6-inch laptop sleeve bag (CAT-02 / CAT-07)"
+      ],
+      "separation_rationale": "يتطلب توافقًا دقيقًا مع جيل ومقاس الجهاز اللوحي وفتحات القلم والموصلات المغناطيسية.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Computer Accessories > Tablet Computer Cases",
+          "match_type": "exact",
+          "rationale": "Direct match to Google Tablet Computer Cases leaf."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/tablets"
+      ]
+    },
+    {
+      "id": "PT-01-000013",
+      "parent_node_id": "CAT-01-S0005",
+      "canonical_key": "screen_protector",
+      "ar": "واقي شاشة للهاتف أو الجهاز اللوحي",
+      "am": "የስክሪን መከላከያ",
+      "en": "Screen Protector",
+      "am_status": "needs_native_review",
+      "definition_ar": "طبقة واقية (زجاج مقوى أو هيدروجيل أو خصوصية أو مضادة للانعكاس) تُلصق على شاشة الهاتف أو الجهاز اللوحي لحمايتها من الخدوش والكسر.",
+      "positive_examples": [
+        "9H Tempered Glass Screen Protector for Samsung Galaxy A55",
+        "Privacy Anti-Spy Glass Protector for iPhone 16 Pro Max",
+        "Matte Paper-Feel Screen Film for iPad Air"
+      ],
+      "negative_examples": [
+        "Camera lens protector ring (PT-01-000014)",
+        "Replacement LCD/AMOLED screen assembly (PT-01-000019)"
+      ],
+      "separation_rationale": "يعتمد على خامة الحماية والصلابة وتوافق بصمة الإصبع تحت الشاشة وموديل الجهاز المستهدف.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Electronics Films & Shields > Screen Protectors",
+          "match_type": "exact",
+          "rationale": "Matches Google Screen Protectors category."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Electronics Films & Shields",
+          "match_type": "broader",
+          "rationale": "Parent node in Shopify Product Taxonomy 2026-02."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://shopify.github.io/product-taxonomy/releases/2026-02/"
+      ]
+    },
+    {
+      "id": "PT-01-000014",
+      "parent_node_id": "CAT-01-S0005",
+      "canonical_key": "camera_lens_protector",
+      "ar": "واقي عدسة كاميرا الهاتف",
+      "am": "የስልክ ካሜራ ሌንስ መከላከያ",
+      "en": "Phone Camera Lens Protector",
+      "am_status": "needs_native_review",
+      "definition_ar": "زجاج أو حلقات معدنية واقية مصممة لحماية وحدة عدسات الكاميرا الخلفية للهاتف الذكي دون التأثير على جودة التصوير.",
+      "positive_examples": [
+        "Tempered Glass Camera Lens Protector for iPhone 16 Plus",
+        "Individual Metal Ring Lens Guard for Samsung Galaxy S24 Ultra"
+      ],
+      "negative_examples": [
+        "DSLR camera UV lens filter (CAT-03)",
+        "Front display screen protector (PT-01-000013)"
+      ],
+      "separation_rationale": "يختلف في موضع التركيب وشكل وحدة الكاميرا وتوافق الحافظات ذات الحواف البارزة.",
+      "external_mappings": [
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Camera Accessories > Lens Protectors",
+          "match_type": "exact",
+          "rationale": "Exact leaf added in Shopify Product Taxonomy Telephony releases."
+        },
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "8111 | Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Camera Accessories",
+          "match_type": "broader",
+          "rationale": "Google groups phone lens protectors under Mobile Phone Camera Accessories (8111)."
+        }
+      ],
+      "source_urls": [
+        "https://github.com/Shopify/product-taxonomy/releases",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt"
+      ]
+    },
+    {
+      "id": "PT-01-000015",
+      "parent_node_id": "CAT-01-C0006",
+      "canonical_key": "phone_tablet_mount_stand",
+      "ar": "حامل وتثبيت للهواتف والأجهزة اللوحية",
+      "am": "የስልክ እና የታብሌት መያዣ",
+      "en": "Phone & Tablet Mount / Stand",
+      "am_status": "needs_native_review",
+      "definition_ar": "حوامل مادية لتثبيت الهاتف أو الجهاز اللوحي على المكتب أو لوحة السيارة أو مقود الدراجة لأغراض المشاهدة أو الملاحة.",
+      "positive_examples": [
+        "360° Rotatable Aluminum Desktop Phone Holder",
+        "Car Dashboard / Air Vent Phone Mount",
+        "Bicycle 360° Rotation Automatic Lock Phone Holder",
+        "Foldable Tablet Desk Stand"
+      ],
+      "negative_examples": [
+        "Motorized 3-axis camera gimbal (PT-01-000017)",
+        "TV wall mount bracket (CAT-03)",
+        "Monitor arm for PC (CAT-02)"
+      ],
+      "separation_rationale": "فئة ملحقات عالية الطلب في السوق الإثيوبي؛ تعتمد على موضع التثبيت (مكتب/سيارة/دراجة) ونطاق عرض الجهاز المدعوم.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "499956 | Electronics > Electronics Accessories > Computer Accessories > Tablet Computer Docks & Stands",
+          "match_type": "related",
+          "rationale": "Google splits tablet stands (499956) and mobile phone car mounts (5566)."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Car Mounts / Grips & Holders",
+          "match_type": "related",
+          "rationale": "Shopify distinguishes car mounts and grips/holders under Mobile Phone Accessories."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://github.com/Shopify/product-taxonomy/releases"
+      ]
+    },
+    {
+      "id": "PT-01-000016",
+      "parent_node_id": "CAT-01-C0006",
+      "canonical_key": "stylus_pen",
+      "ar": "قلم لمس ذكي (Stylus)",
+      "am": "ስታይለስ እስክሪብቶ",
+      "en": "Stylus Pen",
+      "am_status": "needs_native_review",
+      "definition_ar": "قلم إدخال لمسي (نشط أو سلبي) مصمم للكتابة والرسم والتنقل على شاشات الأجهزة اللوحية والهواتف الذكية المتوافقة.",
+      "positive_examples": [
+        "Apple Pencil (USB-C / Pro)",
+        "Samsung S Pen Replacement for Galaxy Tab S9 FE",
+        "Universal Active Capacitive Stylus for iPad/Android"
+      ],
+      "negative_examples": [
+        "Standard ink ballpoint pen (CAT-18)",
+        "Replacement pen for desktop Wacom drawing monitor (CAT-02)"
+      ],
+      "separation_rationale": "يتطلب التحقق الدقيق من بروتوكول القلم (Apple Pencil / S Pen / USI / Passive) ودعم رفض راحة اليد وحساسية الضغط.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Computer Accessories > Stylus Pens",
+          "match_type": "exact",
+          "rationale": "Direct match to Stylus Pens in Google Product Taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://jiji.com.et/tablets"
+      ]
+    },
+    {
+      "id": "PT-01-000017",
+      "parent_node_id": "CAT-01-C0006",
+      "canonical_key": "smartphone_gimbal_selfie_stick",
+      "ar": "مثبت تصوير (Gimbal) وعصا سيلفي للهاتف",
+      "am": "የስልክ ጂምባል እና ሴልፊ ስቲክ",
+      "en": "Smartphone Gimbal & Selfie Stick",
+      "am_status": "needs_native_review",
+      "definition_ar": "مثبتات تصوير محمولة ثلاثية المحاور أو عصي سيلفي وحوامل ثلاثية مخصصة لتثبيت الهواتف الذكية أثناء تصوير الفيديو والصور.",
+      "positive_examples": [
+        "Tokqi M02 3-Axis Handheld Gimbal Stabilizer for Smartphone",
+        "AI Face Tracking Tripod Selfie Stick 1.63m"
+      ],
+      "negative_examples": [
+        "Heavy-duty DSLR/Mirrorless camera gimbal (CAT-03)",
+        "Static desk phone holder (PT-01-000015)"
+      ],
+      "separation_rationale": "يتطلب سمات الحمولة القصوى للهاتف، عدد المحاور، والبطارية المدمجة (إن كان آليًا) بما يميزه عن الحوامل الثابتة وعن معدات الكاميرات الاحترافية.",
+      "external_mappings": [
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Camera Accessories > Gimbals & Stabilizers",
+          "match_type": "exact",
+          "rationale": "Directly grounded in Shopify Telephony Camera Accessories release."
+        },
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Mobile Phone & Tablet Tripods & Monopods",
+          "match_type": "related",
+          "rationale": "Covers smartphone tripods and selfie sticks in Google Taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone",
+        "https://github.com/Shopify/product-taxonomy/releases",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt"
+      ]
+    },
+    {
+      "id": "PT-01-000018",
+      "parent_node_id": "CAT-01-C0006",
+      "canonical_key": "mobile_otg_port_adapter",
+      "ar": "محول OTG ومنافذ للهاتف",
+      "am": "የስልክ OTG እና ፖርት አስማሚ",
+      "en": "Mobile OTG & Port Adapter",
+      "am_status": "needs_native_review",
+      "definition_ar": "محول صغير يتصل بمنفذ الهاتف أو التابلت (USB-C أو Lightning) لتمكين توصيل وحدات التخزين الخارجية أو السماعات السلكية 3.5mm أو الشحن المتزامن.",
+      "positive_examples": [
+        "USB-C to 3.5mm Headphone Jack Audio Adapter",
+        "USB-C to USB-A OTG Flash Drive Adapter",
+        "SIM Card Ejector Pin & Nano-to-Micro Adapter Kit"
+      ],
+      "negative_examples": [
+        "Multi-display Thunderbolt laptop docking station (CAT-02)",
+        "AC travel plug power converter (CAT-04/CAT-07)"
+      ],
+      "separation_rationale": "يختلف عن كابلات الشحن في كونه محول واجهة/إشارة، ويُفصل عن محطات إرساء الحواسيب في CAT-02.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "258 | Electronics > Electronics Accessories > Adapters",
+          "match_type": "broader",
+          "rationale": "Maps under Electronics Accessories > Adapters (258)."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_path_or_id": "10001196 | Mobile Phone SIM Cards/SIM Card Adapters",
+          "match_type": "related",
+          "rationale": "Covers physical SIM adapter kits (excluding active telecom SIM plans)."
+        }
+      ],
+      "source_urls": [
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx"
+      ]
+    },
+    {
+      "id": "PT-01-000019",
+      "parent_node_id": "CAT-01-C0007",
+      "canonical_key": "replacement_display_assembly",
+      "ar": "شاشة استبدال كاملة للهاتف أو الجهاز اللوحي",
+      "am": "የስልክ እና የታብሌት መለዋወጫ ስክሪን",
+      "en": "Replacement Display Assembly (LCD/OLED)",
+      "am_status": "needs_native_review",
+      "definition_ar": "وحدة شاشة بديلة (LCD أو OLED/AMOLED مع طبقة اللمس Digitizer، مع أو بدون إطار) مخصصة لاستبدال الشاشة المكسورة في موديل محدد.",
+      "positive_examples": [
+        "Original Service Pack AMOLED Display for Samsung Galaxy A55 (SM-A556)",
+        "Replacement LCD Screen Digitizer for Tecno Spark 10 Pro",
+        "Replacement OLED Display Assembly for iPhone 13"
+      ],
+      "negative_examples": [
+        "Tempered glass protective film (PT-01-000013)",
+        "Phone screen repair service labor (Excluded Group 12)",
+        "Desktop PC monitor panel (CAT-02)"
+      ],
+      "separation_rationale": "من أكثر قطع الغيار تداولًا في السوق الإثيوبي؛ تتطلب تصنيف درجة القطعة (OEM/Service Pack/Aftermarket) ومطابقة رقم الموديل بدقة لمنع التلف.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "7347 | Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Replacement Parts",
+          "match_type": "broader",
+          "rationale": "Google ID 7347 covers all mobile phone replacement parts."
+        },
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Replacement Parts",
+          "match_type": "broader",
+          "rationale": "Maps under Mobile Phone Replacement Parts."
+        }
+      ],
+      "source_urls": [
+        "https://jiji.com.et/cell-phones-tablets-accessories/cell-phone",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.es-ES.txt",
+        "https://github.com/Shopify/product-taxonomy/releases"
+      ]
+    },
+    {
+      "id": "PT-01-000020",
+      "parent_node_id": "CAT-01-C0007",
+      "canonical_key": "replacement_mobile_battery",
+      "ar": "بطارية استبدال معتمدة للهاتف أو الجهاز اللوحي",
+      "am": "የተረጋገጠ የስልክ መለዋወጫ ባትሪ",
+      "en": "Certified Replacement Mobile Battery",
+      "am_status": "needs_native_review",
+      "definition_ar": "بطارية بديلة داخلية أو قابلة للإزالة مصممة لموديل هاتف أو تابلت محدد، ومزودة بدائرة حماية وتغليف عازل ومعتمدة للنقل الآمن فقط.",
+      "positive_examples": [
+        "OEM Packaged Replacement Battery for Samsung Galaxy A55 (EB-BA556ABY)",
+        "Safety-Isolated Replacement Battery for Tecno Camon 30"
+      ],
+      "negative_examples": [
+        "Loose uncertified hazardous lithium-ion cells without isolation (Excluded Group 13)",
+        "External portable power bank (PT-01-000009)"
+      ],
+      "separation_rationale": "تخضع لشرط سلامة ونقل صارم (UN 3480 PI 965، عزل الأقطاب، منع الخلايا السائبة غير المعتمدة) وتوافق رقم قطعة البطارية مع الموديل.",
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "Electronics > Electronics Accessories > Power > Batteries > Mobile Phone Batteries",
+          "match_type": "exact",
+          "rationale": "Dedicated Mobile Phone Batteries leaf in Google Product Taxonomy."
+        }
+      ],
+      "source_urls": [
+        "https://www.scribd.com/document/624528434/taxonomy-with-ids-en-US",
+        "https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf",
+        "https://jiji.com.et/11-power-bank"
+      ]
+    },
+    {
+      "id": "PT-01-000021",
+      "parent_node_id": "CAT-01-C0007",
+      "canonical_key": "mobile_flex_port_module",
+      "ar": "كابل فلكس ووحدة منفذ شحن بديلة",
+      "am": "የስልክ ፍሌክስ ኬብል እና የቻርጅ ፖርት ክፍል",
+      "en": "Mobile Flex Cable & Charging Port Module",
+      "am_status": "needs_native_review",
+      "definition_ar": "مكونات صيانة إلكترونية داخلية غير حاوية على بطاريات (لوحة منفذ الشحن الفرعية، كابلات فلكس الأزرار أو الشاشة، وحدة الكاميرا البديلة، أو الغطاء الخلفي البديل).",
+      "positive_examples": [
+        "USB-C Charging Port Sub-Board for Redmi Note 11 Pro",
+        "Power/Volume Button Flex Cable for Tecno Spark 10 Pro",
+        "Replacement Back Glass Housing for iPhone 13"
+      ],
+      "negative_examples": [
+        "External USB charging cable (PT-01-000010)",
+        "Liquid B-7000 repair adhesive sold standalone (Excluded Group 09)",
+        "Repair technician installation service (Excluded Group 12)"
+      ],
+      "separation_rationale": "تُفصل عن الشاشات والبطاريات لاختلاف المخاطر اللوجستية (لا تحتوي على بطاريات ليثيوم) وطبيعة المطابقة بالرقم المصنعي للوحدة الفرعية.",
+      "external_mappings": [
+        {
+          "system": "Shopify Product Taxonomy",
+          "external_path_or_id": "Electronics > Communications > Telephony > Mobile & Smart Phone Accessories > Mobile Phone Replacement Parts > Mobile Phone Buttons & Flex Cables",
+          "match_type": "related",
+          "rationale": "Matches Shopify Mobile Phone Replacement Parts sub-leaves."
+        },
+        {
+          "system": "Google Product Taxonomy",
+          "external_path_or_id": "7347 | Electronics > Communications > Telephony > Mobile Phone Accessories > Mobile Phone Replacement Parts",
+          "match_type": "broader",
+          "rationale": "Google ID 7347 covers all mobile replacement parts."
+        }
+      ],
+      "source_urls": [
+        "https://github.com/Shopify/product-taxonomy/releases",
+        "https://www.google.com/basepages/producttype/taxonomy-with-ids.es-ES.txt"
+      ]
+    }
+  ],
+  "attributes": [
+    {
+      "canonical_key": "storage_capacity",
+      "group": "memory_storage",
+      "ar": "سعة التخزين الداخلي",
+      "am": "የውስጥ ማከማቻ አቅም",
+      "en": "Internal Storage Capacity",
+      "definition_ar": "السعة التخزينية الداخلية المدمجة في الجهاز (بالميجابايت للهواتف التقليدية أو الجيجابايت/التيرابايت للهواتف الذكية والأجهزة اللوحية).",
+      "data_type": "measurement",
+      "unit_key": "GB",
+      "allowed_unit_dimension": "digital_storage_decimal",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "applies_to_pt_keys includes smartphone, foldable_smartphone, tablet_computer, ebook_reader, feature_phone",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-STORAGE",
+      "example_values": ["32 GB", "64 GB", "128 GB", "256 GB", "512 GB", "1 TB"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT01-STORAGE",
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader"]
+    },
+    {
+      "canonical_key": "ram_capacity",
+      "group": "memory_storage",
+      "ar": "ذاكرة الوصول العشوائي (RAM)",
+      "am": "ራም (RAM)",
+      "en": "RAM Capacity",
+      "definition_ar": "سعة الذاكرة العشوائية الفعلية (Physical RAM) دون احتساب الذاكرة الافتراضية الموسعة (Virtual/Extended RAM).",
+      "data_type": "measurement",
+      "unit_key": "GB",
+      "allowed_unit_dimension": "digital_memory_ram",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for smartphone, foldable_smartphone, tablet_computer; optional for feature_phone and ebook_reader",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-STORAGE",
+      "example_values": ["4 GB", "6 GB", "8 GB", "12 GB", "16 GB"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT01-RAM",
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer", "feature_phone", "ebook_reader"]
+    },
+    {
+      "canonical_key": "operating_system",
+      "group": "software_platform",
+      "ar": "نظام التشغيل",
+      "am": "ኦፕሬቲንግ ሲስተም",
+      "en": "Operating System",
+      "definition_ar": "عائلة نظام التشغيل الأساسية المثبتة مصنعيًا على الجهاز (مع فصل الواجهة المخصصة مثل One UI/HiOS/XOS في سمة مستقلة أو ملاحظة).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "applies to all computing/mobile devices",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-OS",
+      "example_values": ["Android", "iOS", "iPadOS", "HarmonyOS", "KaiOS", "Proprietary RTOS"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT01-OS",
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader"]
+    },
+    {
+      "canonical_key": "color",
+      "group": "appearance_variant",
+      "ar": "اللون",
+      "am": "ቀለም",
+      "en": "Color",
+      "definition_ar": "اللون التجاري الموحد للمنتج القابل للاختيار عند الشراء، مع الاحتفاظ بالاسم التسويقي للمصنع في وصف المتغير.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for consumer-facing devices and accessories",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-GLOBAL-COLORS",
+      "example_values": ["Black", "Gray", "Silver", "Blue", "White", "Green", "Gold"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "wall_charger_adapter", "car_charger", "wireless_charger", "power_bank", "charging_data_cable", "mobile_phone_case", "tablet_case_folio", "phone_tablet_mount_stand", "stylus_pen", "smartphone_gimbal_selfie_stick"]
+    },
+    {
+      "canonical_key": "regional_version",
+      "group": "identity_regional",
+      "ar": "النسخة الإقليمية",
+      "am": "የክልል ስሪት",
+      "en": "Regional Version",
+      "definition_ar": "الإصدار الجغرافي المصنعي للجهاز الذي يحدد ترددات الشبكة وتهيئة الشرائح (SIM/eSIM) والضمان والخدمات المثبتة.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required when manufacturer ships distinct regional hardware SKUs (e.g. Apple/Samsung/Xiaomi)",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-REGIONAL-VERSION",
+      "example_values": ["Global / International", "Middle East & Africa (MEA)", "USA (LL/A - eSIM Only)", "China Mainland (CN)", "European Union (EU)", "India (IN)"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "sim_configuration",
+      "group": "connectivity_network",
+      "ar": "تهيئة شريحة الاتصال (SIM / eSIM)",
+      "am": "የሲም ካርድ ውቅር",
+      "en": "SIM Configuration",
+      "definition_ar": "عدد ونوع شرائح الاتصال المدعومة ماديًا أو إلكترونيًا في الجهاز.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for smartphones, foldables, feature phones, and cellular tablets",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-SIM-CONFIG",
+      "example_values": ["Dual Nano-SIM", "Nano-SIM + eSIM", "Dual Nano-SIM + eSIM (max 2 active)", "Dual eSIM Only (No Physical SIM)", "Single Nano-SIM", "Wi-Fi Only (No SIM)"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "model_number",
+      "group": "identity_regional",
+      "ar": "رقم الموديل المصنعي",
+      "am": "የአምራች ሞዴል ቁጥር",
+      "en": "Manufacturer Model Number (MPN)",
+      "definition_ar": "الرمز الفني الدقيق الصادر من الشركة المصنعة لتمييز الإصدار الإقليمي وتوافق قطع الغيار والملحقات.",
+      "data_type": "string",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for smartphones, tablets, and OEM spare parts when published by manufacturer",
+      "value_mode": "free_validated",
+      "dictionary_ref": null,
+      "example_values": ["SM-A556E/DS", "SM-A556B/DS", "A3290", "A3291", "SM-A376B"],
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "replacement_display_assembly", "replacement_mobile_battery", "mobile_flex_port_module"]
+    },
+    {
+      "canonical_key": "network_generation",
+      "group": "connectivity_network",
+      "ar": "أعلى جيل شبكة خلوية",
+      "am": "የኔትወርክ ትውልድ",
+      "en": "Highest Cellular Network Generation",
+      "definition_ar": "أعلى جيل اتصال خلوي يدعمه الجهاز على الشبكات المتاحة.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for all cellular-capable devices",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-NETWORK-GEN",
+      "example_values": ["5G", "4G LTE", "3G HSPA", "2G GSM", "Wi-Fi Only"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader"]
+    },
+    {
+      "canonical_key": "cellular_bands_support",
+      "group": "connectivity_network",
+      "ar": "نطاقات التردد الخلوية المدعومة",
+      "am": "የሚደገፉ የኔትወርክ ባንዶች",
+      "en": "Supported Cellular Frequency Bands",
+      "definition_ar": "قائمة نطاقات 2G/3G/4G/5G المدعومة للتحقق من العمل الكامل على شبكتي Ethio Telecom وSafaricom Ethiopia.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "optional",
+      "required_if": "recommended for imported regional variants (US/CN)",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-CAT01-RF-BANDS",
+      "example_values": ["LTE B1", "LTE B3", "LTE B7", "LTE B8", "LTE B20", "LTE B28", "5G n78"],
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "carrier_lock_status",
+      "group": "identity_regional",
+      "ar": "حالة قفل الشبكة",
+      "am": "የኔትወርክ መቆለፊያ ሁኔታ",
+      "en": "Carrier Lock Status",
+      "definition_ar": "يحدد ما إذا كان الجهاز مفتوحًا لجميع شبكات الاتصال (Factory Unlocked) أم مقيدًا بمشغل معين.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all cellular phones and cellular tablets",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-CARRIER-LOCK",
+      "example_values": ["Factory Unlocked", "Carrier Locked (Restricted)"],
+      "layer": "offer",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "eca_type_approval_code",
+      "group": "regulatory_compliance",
+      "ar": "رقم الاعتماد النوعي لهيئة الاتصالات الإثيوبية (ECA)",
+      "am": "የኢትዮጵያ ኮሙኒኬሽን ባለሥልጣን የቴክኒክ ብቃት ቁጥር",
+      "en": "ECA Type Approval Certificate Number",
+      "definition_ar": "رقم شهادة الموافقة النوعية الصادرة عن هيئة الاتصالات الإثيوبية بموجب المادة 23 من الإعلان رقم 1148/2019 للأجهزة اللاسلكية والخلوية.",
+      "data_type": "string",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for compliance verification on imported/sold RF & cellular devices in Ethiopia",
+      "value_mode": "free_validated",
+      "dictionary_ref": null,
+      "example_values": ["ECA/TA/NO.XXXX/YYYY"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "wireless_charger"]
+    },
+    {
+      "canonical_key": "screen_size",
+      "group": "display",
+      "ar": "مقاس الشاشة",
+      "am": "የስክሪን መጠን",
+      "en": "Display Size",
+      "definition_ar": "الطول القطري للشاشة الرئيسية بالبوصة (inch).",
+      "data_type": "measurement",
+      "unit_key": "in",
+      "allowed_unit_dimension": "length_diagonal",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all devices with a built-in display",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": ["6.6 in", "6.7 in", "6.78 in", "10.9 in", "11.0 in"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "replacement_display_assembly"]
+    },
+    {
+      "canonical_key": "display_panel_type",
+      "group": "display",
+      "ar": "نوع لوحة الشاشة",
+      "am": "የስክሪን ቴክኖሎጂ",
+      "en": "Display Panel Type",
+      "definition_ar": "تقنية تصنيع لوحة العرض المستخدمة في الجهاز أو شاشة الاستبدال.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": "required for replacement_display_assembly to prevent OLED/LCD mismatch",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-DISPLAY-TYPE",
+      "example_values": ["AMOLED", "Super AMOLED", "OLED", "IPS LCD", "TFT LCD", "E-Ink"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer", "ebook_reader", "replacement_display_assembly"]
+    },
+    {
+      "canonical_key": "refresh_rate",
+      "group": "display",
+      "ar": "معدل تحديث الشاشة",
+      "am": "የስክሪን ሪፍሬሽ ሬት",
+      "en": "Display Refresh Rate",
+      "definition_ar": "أقصى تردد لتحديث الصورة في الشاشة بالهرتز (Hz).",
+      "data_type": "measurement",
+      "unit_key": "Hz",
+      "allowed_unit_dimension": "frequency",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-FREQUENCY",
+      "example_values": ["60 Hz", "90 Hz", "120 Hz", "144 Hz"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "fold_form_factor",
+      "group": "design_durability",
+      "ar": "نمط الطي",
+      "am": "የመታጠፍ አይነት",
+      "en": "Fold Form Factor",
+      "definition_ar": "آلية الطي الميكانيكي للهاتف القابل للطي (طي كتابي أفقي أو طي صدفي رأسي).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for foldable_smartphone",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-FOLD-TYPE",
+      "example_values": ["Book-Style (Fold)", "Clamshell (Flip)", "Tri-Fold"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["foldable_smartphone"]
+    },
+    {
+      "canonical_key": "ip_rating",
+      "group": "design_durability",
+      "ar": "معيار مقاومة الماء والغبار",
+      "am": "የውሃ እና አቧራ መከላከያ ደረጃ",
+      "en": "Ingress Protection (IP) Rating",
+      "definition_ar": "تصنيف مقاومة الغبار والماء الموثق وفق معيار IEC 60529.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-GLOBAL-IP-RATING",
+      "example_values": ["IP54", "IP67", "IP68", "None / Unrated"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader"]
+    },
+    {
+      "canonical_key": "chipset_soc",
+      "group": "performance",
+      "ar": "المعالج (الشريحة)",
+      "am": "ፕሮሰሰር (ቺፕሴት)",
+      "en": "Chipset / SoC",
+      "definition_ar": "اسم شريحة المعالج المركزية المصنعية للجهاز.",
+      "data_type": "string",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": null,
+      "example_values": ["Apple A18", "Exynos 1480", "MediaTek Helio G99 Ultimate", "Snapdragon 8 Gen 3"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "rear_camera_mp",
+      "group": "camera",
+      "ar": "دقة الكاميرا الخلفية الرئيسية",
+      "am": "የኋላ ካሜራ ሜጋፒክስል",
+      "en": "Primary Rear Camera Resolution",
+      "definition_ar": "دقة مستشعر الكاميرا الخلفية الرئيسية بالميجابكسل (MP).",
+      "data_type": "measurement",
+      "unit_key": "MP",
+      "allowed_unit_dimension": "image_resolution_mp",
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-CAMERA",
+      "example_values": ["48 MP", "50 MP", "108 MP", "200 MP"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "expandable_storage_slot",
+      "group": "memory_storage",
+      "ar": "دعم بطاقة الذاكرة الخارجية (microSD)",
+      "am": "የሚሞሪ ካርድ (microSD) ድጋፍ",
+      "en": "Expandable Storage (microSD) Support",
+      "definition_ar": "يوضح ما إذا كان الجهاز يحتوي على منفذ مخصص أو مشترك لبطاقة microSD.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-SD-SLOT",
+      "example_values": ["Dedicated microSDXC Slot", "Shared SIM Slot", "No"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "battery_capacity_mah",
+      "group": "battery_power",
+      "ar": "سعة البطارية (mAh)",
+      "am": "የባትሪ አቅም (mAh)",
+      "en": "Battery Capacity (mAh)",
+      "definition_ar": "السعة الاسمية للبطارية بالملي أمبير/ساعة (mAh) للهواتف والأجهزة اللوحية وبنوك الطاقة وبطاريات الاستبدال.",
+      "data_type": "measurement",
+      "unit_key": "mAh",
+      "allowed_unit_dimension": "electric_charge",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for power_bank and replacement_mobile_battery; recommended for phones and tablets",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-ELECTRIC-CHARGE",
+      "example_values": ["4674 mAh", "5000 mAh", "10000 mAh", "20000 mAh", "30000 mAh"],
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "power_bank", "replacement_mobile_battery"]
+    },
+    {
+      "canonical_key": "battery_energy_wh",
+      "group": "regulatory_compliance",
+      "ar": "طاقة البطارية بالواط/ساعة (Wh)",
+      "am": "የባትሪ ኃይል (Wh)",
+      "en": "Battery Watt-Hour Rating (Wh)",
+      "definition_ar": "الطاقة المخزنة بالواط/ساعة (Wh) للتحقق من حدود النقل الجوي والبري للبطاريات (IATA UN 3480/3481؛ الحد القياسي 100Wh). لا تُخلط مع القدرة بالواط (W).",
+      "data_type": "measurement",
+      "unit_key": "Wh",
+      "allowed_unit_dimension": "energy_wh",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for power_bank and replacement_mobile_battery to enforce IATA/shipping threshold",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-ENERGY",
+      "example_values": ["37 Wh", "74 Wh", "99.9 Wh"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["power_bank", "replacement_mobile_battery", "smartphone", "tablet_computer"]
+    },
+    {
+      "canonical_key": "charging_power_w",
+      "group": "battery_power",
+      "ar": "قدرة الشحن القصوى (W)",
+      "am": "ከፍተኛ የቻርጅ ኃይል (W)",
+      "en": "Maximum Charging Output / Input Power (W)",
+      "definition_ar": "القدرة الكهربائية القصوى للشحن بالواط (W)؛ تُفصل تمامًا عن سعة الطاقة (Wh).",
+      "data_type": "measurement",
+      "unit_key": "W",
+      "allowed_unit_dimension": "electric_power",
+      "cardinality": "single",
+      "requiredness": "conditional",
+      "required_if": "required for wall_charger_adapter, car_charger, wireless_charger, power_bank, charging_data_cable",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-POWER",
+      "example_values": ["15 W", "20 W", "25 W", "45 W", "65 W", "70 W", "100 W", "140 W"],
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer", "wall_charger_adapter", "car_charger", "wireless_charger", "power_bank", "charging_data_cable"]
+    },
+    {
+      "canonical_key": "fast_charging_protocol",
+      "group": "battery_power",
+      "ar": "بروتوكول الشحن السريع",
+      "am": "ፈጣን ቻርጅ ፕሮቶኮል",
+      "en": "Fast Charging Protocol",
+      "definition_ar": "معايير الشحن السريع السلكي أو اللاسلكي المدعومة لضمان التوافق بين الشاحن والكابل والجهاز.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-CHARGING-PROTOCOLS",
+      "example_values": ["USB-PD 3.0", "PPS", "Quick Charge 3.0", "Qi2", "MagSafe", "GaN"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "tablet_computer", "wall_charger_adapter", "car_charger", "wireless_charger", "power_bank", "charging_data_cable"]
+    },
+    {
+      "canonical_key": "magsafe_compatible",
+      "group": "compatibility",
+      "ar": "متوافق مع MagSafe المغناطيسي",
+      "am": "ከ MagSafe ጋር ተኳሃኝ",
+      "en": "MagSafe / Magnetic Alignment Compatible",
+      "definition_ar": "مؤشر منطقي يحدد دعم التثبيت والشحن المغناطيسي وفق معيار MagSafe/Qi2.",
+      "data_type": "boolean",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [true, false],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "mobile_phone_case", "wireless_charger", "power_bank", "phone_tablet_mount_stand"]
+    },
+    {
+      "canonical_key": "connector_interface",
+      "group": "connectivity_network",
+      "ar": "نوع منفذ التوصيل",
+      "am": "የግንኙነት ፖርት አይነት",
+      "en": "Connector / Port Interface",
+      "definition_ar": "نوع المنفذ المادي المستخدم للشحن أو نقل البيانات في الجهاز أو الكابل أو المحول.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "required",
+      "required_if": "required for devices, chargers, power banks, cables, adapters, and charging port spare parts",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-CONNECTORS",
+      "example_values": ["USB Type-C", "Lightning", "Micro-USB", "USB Type-A", "3.5mm Audio"],
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "wall_charger_adapter", "car_charger", "power_bank", "charging_data_cable", "mobile_otg_port_adapter", "mobile_flex_port_module"]
+    },
+    {
+      "canonical_key": "cable_length",
+      "group": "dimensions_physical",
+      "ar": "طول الكابل",
+      "am": "የኬብል ርዝመት",
+      "en": "Cable Length",
+      "definition_ar": "الطول المادي لكابل الشحن أو البيانات بالمتر (m).",
+      "data_type": "measurement",
+      "unit_key": "m",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for charging_data_cable",
+      "value_mode": "dynamic_normalized",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": ["0.5 m", "1.0 m", "1.5 m", "2.0 m", "3.0 m"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["charging_data_cable", "wireless_charger"]
+    },
+    {
+      "canonical_key": "plug_type",
+      "group": "battery_power",
+      "ar": "نوع القابس الكهربائي",
+      "am": "የኤሌክትሪክ መሰኪያ አይነት",
+      "en": "AC Plug Type",
+      "definition_ar": "نوع القابس الجداري للتحقق من توافقه المباشر مع مقابس إثيوبيا القياسية (Type C/E/F بجهد 220V/50Hz) أو الحاجة لمحول.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for wall_charger_adapter",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-GLOBAL-PLUG-TYPES",
+      "example_values": ["Type C (EU 2-Pin)", "Type F (Schuko)", "Type G (UK 3-Pin)", "Type A (US 2-Pin)"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["wall_charger_adapter"]
+    },
+    {
+      "canonical_key": "compatible_device_models",
+      "group": "compatibility",
+      "ar": "الموديلات المتوافقة",
+      "am": "ተኳሃኝ የመሳሪያ ሞዴሎች",
+      "en": "Compatible Device Models",
+      "definition_ar": "مرجع علائقي موجه يربط الملحق أو قطعة الغيار بموديلات الهواتف أو الأجهزة اللوحية المتوافقة معها بدقة (لا يُستنتج من تشابه الأسماء).",
+      "data_type": "relation",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "required",
+      "required_if": "required for cases, screen/lens protectors, spare parts, and model-specific styluses",
+      "value_mode": "entity_reference",
+      "dictionary_ref": "DICT-CAT01-MODELS",
+      "example_values": ["Apple iPhone 16 Pro Max", "Samsung Galaxy A55 5G (SM-A556)", "Tecno Camon 30", "Samsung Galaxy Tab S9 FE"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["mobile_phone_case", "tablet_case_folio", "screen_protector", "camera_lens_protector", "stylus_pen", "replacement_display_assembly", "replacement_mobile_battery", "mobile_flex_port_module"]
+    },
+    {
+      "canonical_key": "case_material",
+      "group": "materials",
+      "ar": "خامة الحافظة",
+      "am": "የኬስ ቁሳቁስ",
+      "en": "Case Material",
+      "definition_ar": "المادة الأساسية المصنعة منها حافظة الهاتف أو الجهاز اللوحي.",
+      "data_type": "multi_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multiple",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-GLOBAL-MATERIALS",
+      "example_values": ["Silicone", "TPU", "Polycarbonate", "Aluminum Alloy", "Synthetic Leather", "Aramid Fiber"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["mobile_phone_case", "tablet_case_folio"]
+    },
+    {
+      "canonical_key": "protector_material",
+      "group": "materials",
+      "ar": "نوع وخامة الواقي",
+      "am": "የመከላከያ ቁሳቁስ",
+      "en": "Protector Material & Finish",
+      "definition_ar": "التركيبة المادية لطبقة حماية الشاشة أو العدسة وميزتها الوظيفية.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for screen_protector and camera_lens_protector",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-PROTECTOR-MATERIAL",
+      "example_values": ["Tempered Glass (Clear)", "Tempered Glass (Privacy)", "Hydrogel TPU Film", "Matte / Paper-Feel Film", "Sapphire-Coated Glass"],
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["screen_protector", "camera_lens_protector"]
+    },
+    {
+      "canonical_key": "spare_part_grade",
+      "group": "commercial_quality",
+      "ar": "درجة جودة قطعة الغيار",
+      "am": "የመለዋወጫ ጥራት ደረጃ",
+      "en": "Spare Part Quality Grade",
+      "definition_ar": "تصنيف شفاف لطبيعة قطعة الغيار لمنع تضليل المشتري والفني بين القطعة الأصلية والبديلة.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for all spare parts under CAT-01-C0007",
+      "value_mode": "controlled_dictionary",
+      "dictionary_ref": "DICT-CAT01-PART-GRADE",
+      "example_values": ["Original Service Pack (OEM)", "OEM Pulled / Tested", "Aftermarket High-Grade (Incell/OLED)", "Standard Aftermarket"],
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["replacement_display_assembly", "replacement_mobile_battery", "mobile_flex_port_module"]
+    },
+    {
+      "canonical_key": "stylus_protocol",
+      "group": "compatibility",
+      "ar": "بروتوكول القلم الذكي",
+      "am": "የስታይለስ ፕሮቶኮል",
+      "en": "Stylus Protocol",
+      "definition_ar": "التقنية التي يتواصل بها القلم مع الشاشة لضمان عمل الميزات المتقدمة مثل حساسية الضغط.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for stylus_pen",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-STYLUS-PROTOCOL",
+      "example_values": ["Apple Pencil Protocol", "Samsung S Pen (EMR)", "USI 2.0", "Active Capacitive", "Passive Capacitive"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["stylus_pen"]
+    },
+    {
+      "canonical_key": "mount_placement",
+      "group": "usage_fitment",
+      "ar": "موضع التثبيت",
+      "am": "የመጫኛ ቦታ",
+      "en": "Mount Placement",
+      "definition_ar": "السطح أو الموقع المصمم لتثبيت حامل الهاتف أو الجهاز اللوحي عليه.",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "required",
+      "required_if": "required for phone_tablet_mount_stand",
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-CAT01-MOUNT-PLACEMENT",
+      "example_values": ["Desktop / Table", "Car Dashboard / Windshield", "Car Air Vent", "Bicycle / Motorcycle Handlebar"],
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["phone_tablet_mount_stand"]
+    },
+    {
+      "canonical_key": "warranty_provider_type",
+      "group": "commercial_offer",
+      "ar": "نوع الضمان",
+      "am": "የዋስትና አይነት",
+      "en": "Warranty Type",
+      "definition_ar": "جهة الضمان المقدمة على مستوى العرض التجاري للتاجر (مثل ضمان Carlcare المحلي أو ضمان الوكيل أو التاجر).",
+      "data_type": "enum_reference",
+      "unit_key": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "requiredness": "optional",
+      "required_if": null,
+      "value_mode": "controlled_extensible",
+      "dictionary_ref": "DICT-GLOBAL-WARRANTY",
+      "example_values": ["Official Brand / Carlcare Warranty", "Authorized Distributor Warranty", "Merchant Warranty", "No Warranty"],
+      "layer": "offer",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applies_to_pt_keys": ["smartphone", "foldable_smartphone", "feature_phone", "tablet_computer", "ebook_reader", "power_bank", "wall_charger_adapter"]
+    }
+  ],
+  "variant_rules": {
+    "purchasable_axes": [
+      "storage_capacity (e.g. 128 GB vs 256 GB vs 512 GB)",
+      "ram_capacity (e.g. 6 GB vs 8 GB vs 12 GB when paired with storage on Android devices)",
+      "color (commercial color selectable at checkout)",
+      "regional_version / sim_configuration (when materially altering hardware: e.g. Wi-Fi Only vs Wi-Fi + Cellular on tablets, or US eSIM-only vs Global Nano-SIM+eSIM)",
+      "cable_length (for charging_data_cable)",
+      "plug_type (for wall_charger_adapter: EU Type C/F vs UK Type G)",
+      "compatible_device_models (when a case/screen protector line is sold as variants per device model)",
+      "spare_part_grade (Original Service Pack vs Aftermarket for identical model spare parts)"
+    ],
+    "non_variant_specs": [
+      "chipset_soc",
+      "display_panel_type",
+      "refresh_rate",
+      "rear_camera_mp",
+      "ip_rating",
+      "operating_system",
+      "eca_type_approval_code",
+      "merchant_price / stock_quantity / condition / warranty_provider_type (belong to Offer layer, NEVER Variant layer)"
+    ],
+    "model_vs_variant_rule": "Different generation, screen size, chipset family, or form factor MUST be separate Master Products (e.g., iPhone 16 vs iPhone 16 Plus vs iPhone 16 Pro Max; Tecno Spark 40 vs Spark 40C; Samsung Galaxy A55 4G vs 5G if chipset/chassis differs). Identical Master Product chassis with different RAM/Storage, Color, Wi-Fi vs Cellular, or Regional SIM hardware SKU are Variants under the same Master Product. Different merchant prices, new vs used condition, stock locations, and warranties are independent Offers linked to the exact matching Variant.",
+    "invalid_combination_prevention": "Never generate a blind Cartesian product of all RAM × Storage × Color × Regional Version values. Only instantiate manufacturer-verified or explicitly submitted combinations (e.g., if Tecno Camon 30 ships in 256GB/8GB and 256GB/12GB only, block 128GB/12GB). Faceted search MUST evaluate multi-attribute filters within the exact same Variant and Offer (e.g., a product with Red 64GB and Blue 128GB variants MUST NOT match a query for Red + 128GB)."
+  },
+  "naming_rules": [
+    {
+      "product_type_group": "Smartphones & Foldable Smartphones (PT-01-000001, PT-01-000002)",
+      "pattern": "[Brand] [Model Series & Name] [5G if applicable] - [Storage] / [RAM] - [SIM/Regional Variant if distinguishing] - [Color]",
+      "example_ar": "سامسونج Galaxy A55 5G - سعة 256 جيجابايت / 8 جيجابايت رام - شريحتين (النسخة العالمية) - أزرق ثلجي",
+      "example_en": "Samsung Galaxy A55 5G - 256GB / 8GB RAM - Dual SIM (Global) - Iceblue",
+      "rules": [
+        "Preserve exact manufacturer model tokens (Galaxy A55, Camon 30, iPhone 16 Plus) in Latin script even in Arabic/Amharic titles to ensure accurate search and MDM deduplication.",
+        "Exclude merchant name, price, promotional claims ('Best Price', 'Original 100%'), stock status, and New/Used condition from the central Master Product name.",
+        "Use decimal GB/TB notation consistently (do not mix GB and GiB); state physical RAM only (exclude Virtual/Extended RAM from the title)."
+      ]
+    },
+    {
+      "product_type_group": "Tablets & E-Readers (PT-01-000004, PT-01-000005)",
+      "pattern": "[Brand] [Model Name] [Screen Size] - [Storage] / [RAM if applicable] - [Wi-Fi / Cellular] - [Color]",
+      "example_ar": "سامسونج Galaxy Tab S9 FE مقاس 10.9 بوصة - 128 جيجابايت - واي فاي - رمادي",
+      "example_en": "Samsung Galaxy Tab S9 FE 10.9-inch - 128GB - Wi-Fi - Gray",
+      "rules": [
+        "Explicitly distinguish Wi-Fi Only vs Wi-Fi + Cellular in the variant title.",
+        "Include screen size or generation when the brand reuses model names across years (e.g. Apple iPad Air 11-inch)."
+      ]
+    },
+    {
+      "product_type_group": "Chargers, Cables & Power Banks (PT-01-000006..PT-01-000010)",
+      "pattern": "[Brand] [Model/Series] [Product Type] [Capacity mAh or Power W] [Key Interface/Protocol] [Length/Plug if applicable]",
+      "example_ar": "أورايمو HyperGaN شاحن جداري سريع 65 واط - منفذ USB-C - قابس أوروبي",
+      "example_en": "oraimo HyperGaN 65W Fast Wall Charger - USB-C - EU Plug",
+      "rules": [
+        "Never confuse W (output power) with Wh (battery energy) or mAh (battery capacity).",
+        "State both connector ends for cables (e.g., USB-C to USB-C) and exact length in meters."
+      ]
+    },
+    {
+      "product_type_group": "Cases, Screen Protectors & Spare Parts (PT-01-000011..PT-01-000014, PT-01-000019..PT-01-000021)",
+      "pattern": "[Brand or Unbranded] [Product Type] [Material/Grade] متوافق مع / for [Exact Target Device Model] - [Color if applicable]",
+      "example_ar": "شاشة استبدال كاملة AMOLED أصلية (Service Pack) متوافقة مع Samsung Galaxy A55 (SM-A556)",
+      "example_en": "Original Service Pack AMOLED Replacement Display Assembly for Samsung Galaxy A55 (SM-A556)",
+      "rules": [
+        "Never place the target phone brand at the start as if it were the manufacturer of a third-party accessory; use 'for [Target Model]' / 'متوافق مع [الموديل]'.",
+        "For spare parts, always disclose spare_part_grade and exact compatible model number."
+      ]
+    }
+  ],
+  "brands_observed": [
+    {
+      "brand": "Samsung",
+      "manufacturer_if_known": "Samsung Electronics Co., Ltd.",
+      "sub_brands_or_aliases": ["Galaxy", "Samsung Galaxy", "سامسونج", "ሳምሰንግ"],
+      "ethiopia_market_note": "Dominant Android brand on Jiji Ethiopia (10,232+ phone listings and 6,265+ tablet listings) across Galaxy A, S, Z, and Tab S/A series."
+    },
+    {
+      "brand": "Apple",
+      "manufacturer_if_known": "Apple Inc.",
+      "sub_brands_or_aliases": ["iPhone", "iPad", "MagSafe", "أبل", "آيفون", "አፕል"],
+      "ethiopia_market_note": "Highest listing volume in Ethiopian classifieds (16,474+ iPhone listings and 2,001+ iPad listings on Jiji.com.et); high prevalence of imported US eSIM-only vs Global physical-SIM units requiring explicit variant tagging."
+    },
+    {
+      "brand": "TECNO",
+      "manufacturer_if_known": "Shenzhen Transsion Holdings Co., Ltd.",
+      "sub_brands_or_aliases": ["Tecno Mobile", "Camon", "Spark", "Pop", "Pova", "Phantom", "تكنو", "ቴክኖ"],
+      "ethiopia_market_note": "Official localized Ethiopia site (English & Amharic), local Transsion Ethiopia factory presence, Carlcare warranty network, and massive entry/mid-range adoption."
+    },
+    {
+      "brand": "Infinix",
+      "manufacturer_if_known": "Shenzhen Transsion Holdings Co., Ltd.",
+      "sub_brands_or_aliases": ["Infinix Mobility", "Hot", "Note", "Zero", "Smart", "إنفينيكس", "ኢንፊኒክስ"],
+      "ethiopia_market_note": "Sister Transsion brand heavily traded in Ethiopia across Hot and Note series with fast-charging and dual-SIM focus."
+    },
+    {
+      "brand": "itel",
+      "manufacturer_if_known": "Shenzhen Transsion Holdings Co., Ltd.",
+      "sub_brands_or_aliases": ["Itel Mobile", "آيتل", "አይቴል"],
+      "ethiopia_market_note": "Leading budget smartphone, feature phone, and entry-level power bank brand in Ethiopia."
+    },
+    {
+      "brand": "Xiaomi",
+      "manufacturer_if_known": "Xiaomi Corporation",
+      "sub_brands_or_aliases": ["Redmi", "POCO", "Mi", "شاومي", "ريدمي", "ሻኦሚ"],
+      "ethiopia_market_note": "Strong demand in Ethiopia for Redmi Note smartphones and Mi Power Banks; frequently imported in both Global and CN ROM versions."
+    },
+    {
+      "brand": "oraimo",
+      "manufacturer_if_known": "ORAIMO TECHNOLOGY LIMITED (Transsion Holdings ecosystem)",
+      "sub_brands_or_aliases": ["Oraimo", "أورايمو", "ኦራይሞ"],
+      "ethiopia_market_note": "Premier mass-market mobile accessory brand across Africa/Ethiopia for GaN wall chargers, cables, and high-capacity power banks."
+    },
+    {
+      "brand": "Anker",
+      "manufacturer_if_known": "Anker Innovations Technology Co., Ltd.",
+      "sub_brands_or_aliases": ["Soundcore (audio in CAT-03)", "أنكر", "አንከር"],
+      "ethiopia_market_note": "Leading premium power bank and GaN charger brand observed on Jiji Ethiopia."
+    },
+    {
+      "brand": "UGREEN",
+      "manufacturer_if_known": "Ugreen Group Limited",
+      "sub_brands_or_aliases": ["Nexode", "يوجرين"],
+      "ethiopia_market_note": "Widely listed in Ethiopia for high-wattage Nexode power banks, GaN chargers, and USB-C cables/adapters."
+    },
+    {
+      "brand": "Google",
+      "manufacturer_if_known": "Google LLC",
+      "sub_brands_or_aliases": ["Pixel", "Google Pixel", "جوجل بيكسل"],
+      "ethiopia_market_note": "Active flagship import segment on Jiji Ethiopia (Pixel 7/8/9 series); requires clear carrier-unlock and 5G/VoLTE regional band disclosures."
+    },
+    {
+      "brand": "Honor",
+      "manufacturer_if_known": "Honor Device Co., Ltd.",
+      "sub_brands_or_aliases": ["هونر"],
+      "ethiopia_market_note": "Observed growing mid-range and flagship smartphone brand in Ethiopian listings."
+    },
+    {
+      "brand": "OPPO",
+      "manufacturer_if_known": "Guangdong OPPO Mobile Telecommunications Corp., Ltd.",
+      "sub_brands_or_aliases": ["Oppo", "أوبو"],
+      "ethiopia_market_note": "Observed brand on Jiji Ethiopia across Reno and A-series smartphones."
+    },
+    {
+      "brand": "Lenovo",
+      "manufacturer_if_known": "Lenovo Group Limited",
+      "sub_brands_or_aliases": ["لينوفو", "ሌኖቮ"],
+      "ethiopia_market_note": "Top-3 tablet brand in Ethiopia (607+ Jiji Ethiopia tablet listings) alongside Samsung and Apple."
+    }
+  ],
+  "tags": [
+    {
+      "canonical_key": "5g_ready",
+      "ar": "يدعم 5G",
+      "am": "5G የሚደግፍ",
+      "en": "5G Ready",
+      "assignment_rule": "Auto-assign when network_generation == '5G' across PT-01-000001, PT-01-000002, or PT-01-000004."
+    },
+    {
+      "canonical_key": "dual_sim",
+      "ar": "شريحتي اتصال",
+      "am": "ባለሁለት ሲም",
+      "en": "Dual SIM",
+      "assignment_rule": "Auto-assign when sim_configuration supports two active SIM profiles (Dual Nano-SIM, Nano-SIM + eSIM, or Dual eSIM)."
+    },
+    {
+      "canonical_key": "esim_supported",
+      "ar": "يدعم eSIM",
+      "am": "eSIM የሚደግፍ",
+      "en": "eSIM Supported",
+      "assignment_rule": "Auto-assign when sim_configuration includes eSIM hardware capability (physical device only; never digital SIM plans)."
+    },
+    {
+      "canonical_key": "esim_only_warning",
+      "ar": "eSIM فقط (بدون شريحة فعلية)",
+      "am": "eSIM ብቻ (ፊዚካል ሲም የለውም)",
+      "en": "eSIM Only (No Physical SIM)",
+      "assignment_rule": "Auto-assign when sim_configuration == 'Dual eSIM Only (No Physical SIM)' to alert Ethiopian buyers checking physical SIM compatibility."
+    },
+    {
+      "canonical_key": "fast_charging",
+      "ar": "شحن سريع",
+      "am": "ፈጣን ቻርጅ",
+      "en": "Fast Charging",
+      "assignment_rule": "Auto-assign when charging_power_w >= 18 W on phones, tablets, chargers, power banks, or cables."
+    },
+    {
+      "canonical_key": "magsafe_ready",
+      "ar": "متوافق مع MagSafe",
+      "am": "ከ MagSafe ጋር ተኳሃኝ",
+      "en": "MagSafe Ready",
+      "assignment_rule": "Auto-assign when magsafe_compatible == true."
+    },
+    {
+      "canonical_key": "gan_charger",
+      "ar": "تقنية GaN",
+      "am": "GaN ቴክኖሎጂ",
+      "en": "GaN Technology",
+      "assignment_rule": "Auto-assign when fast_charging_protocol includes 'GaN' on wall_charger_adapter."
+    },
+    {
+      "canonical_key": "ethiopia_plug_ready",
+      "ar": "قابس متوافق مع إثيوبيا",
+      "am": "ለኢትዮጵያ ሶኬት ተስማሚ",
+      "en": "Ethiopia Socket Ready (Type C/F)",
+      "assignment_rule": "Auto-assign when plug_type IN ('Type C (EU 2-Pin)', 'Type F (Schuko)')."
+    },
+    {
+      "canonical_key": "airline_safe_power_bank",
+      "ar": "مسموح في حقيبة اليد للطيران (≤100Wh)",
+      "am": "ለበረራ የተፈቀደ (≤100Wh)",
+      "en": "Flight-Safe Power Bank (<=100Wh)",
+      "assignment_rule": "Auto-assign on power_bank when battery_energy_wh <= 100 Wh."
+    }
+  ],
+  "collections": [
+    {
+      "canonical_key": "ethiopia_top_dual_sim_smartphones",
+      "ar": "أفضل الهواتف الذكية بشريحتين",
+      "am": "ምርጥ ባለሁለት ሲም ስማርት ስልኮች",
+      "en": "Top Dual-SIM Smartphones",
+      "mode": "automatic",
+      "rule_expression": "department_id == 'CAT-01' AND product_type IN ('PT-01-000001', 'PT-01-000002') AND tag == 'dual_sim' AND carrier_lock_status == 'Factory Unlocked'"
+    },
+    {
+      "canonical_key": "5g_smartphones_ethiopia",
+      "ar": "هواتف 5G الذكية",
+      "am": "5G ስማርት ስልኮች",
+      "en": "5G Smartphones",
+      "mode": "automatic",
+      "rule_expression": "department_id == 'CAT-01' AND product_type IN ('PT-01-000001', 'PT-01-000002') AND network_generation == '5G'"
+    },
+    {
+      "canonical_key": "study_and_work_tablets",
+      "ar": "أجهزة لوحية للدراسة والعمل",
+      "am": "ለትምህርት እና ለሥራ ታብሌቶች",
+      "en": "Tablets for Study & Work",
+      "mode": "automatic",
+      "rule_expression": "product_type == 'PT-01-000004' AND screen_size >= 10.0 AND ram_capacity >= 4"
+    },
+    {
+      "canonical_key": "fast_charging_essentials",
+      "ar": "أساسيات الشحن السريع",
+      "am": "ፈጣን ቻርጅ መሣሪያዎች",
+      "en": "Fast Charging Essentials",
+      "mode": "automatic",
+      "rule_expression": "category_id == 'CAT-01-C0004' AND charging_power_w >= 25"
+    },
+    {
+      "canonical_key": "flagship_protection_bundles",
+      "ar": "حماية الهواتف الرائدة",
+      "am": "የፍላግሺፕ ስልኮች መከላከያ",
+      "en": "Flagship Device Protection",
+      "mode": "manual",
+      "rule_expression": "Curated by catalog editors from CAT-01-C0005 for high-demand iPhone, Galaxy S, and Tecno Camon/Phantom models."
+    }
+  ],
+  "keywords_and_synonyms": {
+    "keywords": [
+      {
+        "term_ar": "موبايل",
+        "term_am": "ሞባይል",
+        "term_en": "mobile phone",
+        "scope_id": "CAT-01-C0001"
+      },
+      {
+        "term_ar": "جوال ذكي",
+        "term_am": "ስማርት ስልክ",
+        "term_en": "smartphone",
+        "scope_id": "PT-01-000001"
+      },
+      {
+        "term_ar": "هاتف قابل للطي",
+        "term_am": "የሚታጠፍ ስልክ",
+        "term_en": "foldable phone",
+        "scope_id": "PT-01-000002"
+      },
+      {
+        "term_ar": "جوال أزرار",
+        "term_am": "ባለቁልፍ ስልክ",
+        "term_en": "keypad phone",
+        "scope_id": "PT-01-000003"
+      },
+      {
+        "term_ar": "تابلت",
+        "term_am": "ታብሌት",
+        "term_en": "tablet",
+        "scope_id": "PT-01-000004"
+      },
+      {
+        "term_ar": "باور بانك",
+        "term_am": "ፓወር ባንክ",
+        "term_en": "power bank",
+        "scope_id": "PT-01-000009"
+      },
+      {
+        "term_ar": "شاحن سريع",
+        "term_am": "ፈጣን ቻርጀር",
+        "term_en": "fast charger",
+        "scope_id": "PT-01-000006"
+      },
+      {
+        "term_ar": "كفر جوال",
+        "term_am": "የስልክ ኬስ",
+        "term_en": "phone cover",
+        "scope_id": "PT-01-000011"
+      },
+      {
+        "term_ar": "لصقة حماية",
+        "term_am": "የስክሪን ፕሮቴክተር",
+        "term_en": "tempered glass",
+        "scope_id": "PT-01-000013"
+      },
+      {
+        "term_ar": "شاشة هاتف بديلة",
+        "term_am": "የስልክ ስክሪን መለዋወጫ",
+        "term_en": "phone screen replacement",
+        "scope_id": "PT-01-000019"
+      }
+    ],
+    "synonyms": [
+      {
+        "canonical_term": "smartphone",
+        "variants_ar": ["هاتف ذكي", "جوال", "موبايل", "تلفون", "تليفون ذكي"],
+        "variants_am": ["ስማርት ስልክ", "ሞባይል ስልክ", "ተንቀሳቃሽ ስልክ"],
+        "variants_en": ["smartphone", "cell phone", "mobile phone", "handset"],
+        "context_scope": "CAT-01"
+      },
+      {
+        "canonical_term": "feature_phone",
+        "variants_ar": ["هاتف تقليدي", "جوال أزرار", "تلفون كشاف", "جوال عادي"],
+        "variants_am": ["ባለቁልፍ ስልክ", "መሰረታዊ ስልክ", "ቀላል ስልክ"],
+        "variants_en": ["feature phone", "basic phone", "button phone", "keypad phone"],
+        "context_scope": "CAT-01-C0002"
+      },
+      {
+        "canonical_term": "tablet_computer",
+        "variants_ar": ["جهاز لوحي", "تابلت", "تاب"],
+        "variants_am": ["ታብሌት"],
+        "variants_en": ["tablet", "tablet pc", "pad"],
+        "context_scope": "CAT-01-C0003"
+      },
+      {
+        "canonical_term": "power_bank",
+        "variants_ar": ["بنك طاقة", "باور بانك", "شاحن متنقل", "بطارية متنقلة"],
+        "variants_am": ["ፓወር ባንክ", "ተንቀሳቃሽ ቻርጀር"],
+        "variants_en": ["power bank", "portable charger", "external battery pack"],
+        "context_scope": "CAT-01-S0002"
+      },
+      {
+        "canonical_term": "mobile_phone_case",
+        "variants_ar": ["حافظة هاتف", "كفر", "جراب", "غطاء خلفي"],
+        "variants_am": ["የስልክ ኬስ", "የስልክ ሽፋን", "ካቨር"],
+        "variants_en": ["phone case", "phone cover", "back cover", "bumper"],
+        "context_scope": "CAT-01-S0004"
+      },
+      {
+        "canonical_term": "screen_protector",
+        "variants_ar": ["واقي شاشة", "لصقة حماية", "استيكر شاشة", "زجاج حماية"],
+        "variants_am": ["የስክሪን መከላከያ", "ስክሪን ፕሮቴክተር", "ቴምፐርድ ግላስ"],
+        "variants_en": ["screen protector", "screen guard", "tempered glass", "screen film"],
+        "context_scope": "CAT-01-S0005"
+      },
+      {
+        "canonical_term": "wall_charger_adapter",
+        "variants_ar": ["شاحن جداري", "رأس شاحن", "محول شحن", "أدابتر"],
+        "variants_am": ["ቻርጀር", "የግድግዳ ቻርጀር", "አስማሚ"],
+        "variants_en": ["wall charger", "power adapter", "charging brick", "AC adapter"],
+        "context_scope": "CAT-01-S0001"
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "relation_type": "exact_device_fitment",
+      "source_pt": "PT-01-000011 (mobile_phone_case)",
+      "target_pt": "PT-01-000001 / PT-01-000002",
+      "matching_fields": ["target_brand", "target_model_id", "fold_form_factor"],
+      "unknown_handling": "Mark as 'unknown' and suppress 'Guaranteed Fit' badge; never infer compatibility from similar model names (e.g., iPhone 16 vs iPhone 16 Pro)."
+    },
+    {
+      "relation_type": "exact_device_fitment",
+      "source_pt": "PT-01-000013 / PT-01-000014 (screen_protector / camera_lens_protector)",
+      "target_pt": "PT-01-000001 / PT-01-000002 / PT-01-000004",
+      "matching_fields": ["target_model_id", "screen_size", "display_curvature"],
+      "unknown_handling": "Return 'unknown'; explicitly warn if protector interferes with ultrasonic under-display fingerprint sensors when unverified."
+    },
+    {
+      "relation_type": "exact_part_fitment",
+      "source_pt": "PT-01-000019 / PT-01-000020 / PT-01-000021 (spare_parts)",
+      "target_pt": "PT-01-000001 / PT-01-000002 / PT-01-000004",
+      "matching_fields": ["target_model_number (MPN)", "connector_interface", "display_panel_type"],
+      "unknown_handling": "Strictly require MPN match; if MPN is absent, classify compatibility as 'unknown' and flag for technician verification before purchase."
+    },
+    {
+      "relation_type": "power_interface_compatibility",
+      "source_pt": "PT-01-000006 / PT-01-000009 / PT-01-000010 (chargers / power_banks / cables)",
+      "target_pt": "PT-01-000001..PT-01-000005",
+      "matching_fields": ["connector_interface", "fast_charging_protocol", "charging_power_w", "magsafe_compatible"],
+      "unknown_handling": "Allow basic compatibility when connector_interface matches (e.g., USB-C), but display fast-charging speed as 'unknown' unless protocol is verified on both sides."
+    },
+    {
+      "relation_type": "stylus_protocol_compatibility",
+      "source_pt": "PT-01-000016 (stylus_pen)",
+      "target_pt": "PT-01-000004 / PT-01-000001",
+      "matching_fields": ["stylus_protocol", "target_model_id"],
+      "unknown_handling": "If stylus_protocol is Passive Capacitive, mark as 'universal_basic'; for Active/EMR/Apple Pencil protocols, require explicit target_model_id match or mark 'unknown'."
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "topic": "Telecommunications Equipment Type Approval in Ethiopia",
+      "regulation_or_authority": "Ethiopian Communications Authority (ECA) — Communications Service Proclamation No. 1148/2019, Article 23",
+      "affected_pts": ["PT-01-000001", "PT-01-000002", "PT-01-000003", "PT-01-000004", "PT-01-000005", "PT-01-000008"],
+      "handling_rule": "Flag all cellular and RF-transmitting devices as subject to ECA Equipment Type Approval (የቴክኒክ ብቃት ማረጋገጫ ምስክር ወረቀት). Store eca_type_approval_code at Master Product/Variant level and require merchant compliance declaration before publishing high-volume imports.",
+      "status": "mandatory_compliance_flag"
+    },
+    {
+      "topic": "Lithium-Ion Battery Transport & Packaging Restrictions",
+      "regulation_or_authority": "IATA Lithium Battery Guidance Document (UN 3480 PI 965 & UN 3481 PI 966/967)",
+      "affected_pts": ["PT-01-000009", "PT-01-000020", "PT-01-000001", "PT-01-000002", "PT-01-000004"],
+      "handling_rule": "Classify standalone power banks and replacement batteries as UN 3480 (forbidden on passenger aircraft cargo; require ground/cargo-aircraft-only routing and terminal short-circuit isolation). Require battery_energy_wh disclosure (flag >100Wh for restricted ground logistics). Strictly prohibit loose, uncertified, or damaged lithium cells under Excluded Group 13.",
+      "status": "mandatory_safety_gate"
+    },
+    {
+      "topic": "Exclusion of Digital Telecom Products, Subscriptions & Repair Services",
+      "regulation_or_authority": "Mutaz Marketplace Launch Scope — Excluded Groups 11 (Digital Products), 12 (Services & Subscriptions), 13 (Hazardous/Prohibited Goods), and 09 (Adhesives)",
+      "affected_pts": ["ALL_CAT-01"],
+      "handling_rule": "Block listings for eSIM data plans, prepaid airtime vouchers, IMEI unlocking services, screen/motherboard repair labor, liquid repair glues/solvents (e.g. B-7000 sold standalone), and RF signal jammers.",
+      "status": "strict_hard_block"
+    },
+    {
+      "topic": "Ethiopia Electrical Plug & Voltage Safety (220V / 50Hz)",
+      "regulation_or_authority": "Mutaz Marketplace Consumer Safety Policy (Ethiopia Market)",
+      "affected_pts": ["PT-01-000006", "PT-01-000008"],
+      "handling_rule": "Require explicit plug_type declaration on all AC wall chargers so buyers know whether a Type C/F Ethiopia-compatible plug is included or an adapter is required.",
+      "status": "mandatory_attribute_check"
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_dept": "CAT-02 (Computers & IT)",
+      "overlap_item": "2-in-1 Windows Laptops, PC Graphics Drawing Tablets, USB-C Laptop Docks, Standalone Routers/MiFi, External SSDs/microSD Memory Cards",
+      "owner_dept": "CAT-02",
+      "separation_rule": "Tablets running mobile OS (iPadOS/Android/HarmonyOS) belong to CAT-01; Windows/macOS/ChromeOS laptops, convertibles, desktop monitors, standalone network routers, and standalone memory cards belong to CAT-02."
+    },
+    {
+      "other_dept": "CAT-03 (Electronics)",
+      "overlap_item": "Bluetooth Earbuds/Headphones (TWS), Portable Speakers, Standalone Microphones, Action/DSLR Cameras, Corded Landline Phones, TVs",
+      "owner_dept": "CAT-03",
+      "separation_rule": "Assign by primary function: standalone audio devices (including phone-paired TWS earbuds and wireless mics), cameras, and landline phones are owned by CAT-03. Only phone-mounted gimbals/lens protectors/OTG adapters remain in CAT-01."
+    },
+    {
+      "other_dept": "CAT-08 (Watches & Jewelry)",
+      "overlap_item": "Smartwatches, Fitness Watch Bands, Watch Straps",
+      "owner_dept": "CAT-08",
+      "separation_rule": "Smartwatches and wearable timepieces are owned by CAT-08 (aligned with GS1 GPC Brick 10006743 separate from Mobile Phones). CAT-01 must NOT duplicate smartwatch listings; cross-discovery may occur only via non-duplicating links/tags if approved."
+    },
+    {
+      "other_dept": "CAT-13 (Tools & Equipment)",
+      "overlap_item": "Precision Screwdriver Kits, Heat Guns, Soldering Stations, Opening Pry Tool Sets",
+      "owner_dept": "CAT-13",
+      "separation_rule": "Repair tools and workshop equipment belong to CAT-13; CAT-01-C0007 holds only physical replacement device components (screens, certified batteries, flex/port modules)."
+    },
+    {
+      "other_dept": "CAT-14 (Automotive)",
+      "overlap_item": "Car Jump Starters, Dash Cams, In-Dash Car Stereos vs. Phone Car Mounts & USB Car Chargers",
+      "owner_dept": "CAT-01 (for phone mounts & USB phone chargers) / CAT-14 (for vehicle jump starters, dash cams, and car stereos)",
+      "separation_rule": "Accessories whose primary function is holding or USB-charging a mobile phone stay in CAT-01; vehicle-electrical or automotive-safety devices belong to CAT-14."
+    },
+    {
+      "other_dept": "Excluded Groups 09 / 11 / 12 / 13",
+      "overlap_item": "eSIM Data Plans, Prepaid Scratch Cards, Phone Repair Services, Standalone Repair Glues (B-7000), Loose Uncertified Lithium Cells, Signal Jammers",
+      "owner_dept": "EXCLUDED",
+      "separation_rule": "Hard-blocked at Product Type eligibility gate; cannot be bundled with a physical phone or case to bypass exclusion."
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-CAT01-01",
+      "scenario": "US-imported Apple iPhone 16 Pro Max (eSIM-only, no physical SIM tray) listed alongside Global Nano-SIM + eSIM unit",
+      "type_pos_neg": "positive",
+      "expected_behavior": "Group under the same Master Product (Apple iPhone 16 Pro Max) ONLY if separated into distinct Variants by regional_version and sim_configuration, and auto-apply tag 'esim_only_warning' so Ethiopian buyers on physical SIMs are clearly warned."
+    },
+    {
+      "case_id": "EC-CAT01-02",
+      "scenario": "Search filter combination: Buyer filters Color='Red' AND Storage='128 GB' on a smartphone that only has variants (Red + 64 GB) and (Blue + 128 GB)",
+      "type_pos_neg": "negative",
+      "expected_behavior": "MUST NOT return this product. Variant-level filters must match within the exact same Variant object."
+    },
+    {
+      "case_id": "EC-CAT01-03",
+      "scenario": "Offer-level filter combination: Merchant A sells at ETB 25,000 in Addis Ababa and Merchant B sells at ETB 35,000 in Dire Dawa; buyer filters Price <= ETB 28,000 AND City='Dire Dawa'",
+      "type_pos_neg": "negative",
+      "expected_behavior": "MUST NOT return this product. Price, condition, and stock location filters must match within the same Merchant Offer."
+    },
+    {
+      "case_id": "EC-CAT01-04",
+      "scenario": "Merchant attempts to list an 'Ethio Telecom / Safaricom eSIM Data Package' or 'iPhone Screen Repair Service' under CAT-01",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Reject listing at ingestion under Excluded Groups 11 (Digital Products) and 12 (Services & Subscriptions)."
+    },
+    {
+      "case_id": "EC-CAT01-05",
+      "scenario": "Merchant lists loose, unlabeled lithium-ion 18650 cells or swollen/uncertified bare phone battery cells without terminal insulation",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Hard-block under Excluded Group 13 (Hazardous/Prohibited Goods) and IATA UN 3480 safety policy."
+    },
+    {
+      "case_id": "EC-CAT01-06",
+      "scenario": "Merchant lists an Apple Watch or Oraimo Watch 6RN inside CAT-01 Mobile Accessories",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Block placement in CAT-01 and reroute to CAT-08 (Watches & Jewelry) per cross-department ownership rule."
+    },
+    {
+      "case_id": "EC-CAT01-07",
+      "scenario": "Merchant lists a 'Refurbished' or 'Renewed' Samsung Galaxy S23 when approved offer conditions are strictly New / Used",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Do not auto-create an unapproved condition enum; route listing to MDM/Catalog governance review queue until refurbished policy is formally approved."
+    },
+    {
+      "case_id": "EC-CAT01-08",
+      "scenario": "Merchant lists an unbranded tempered glass screen protector without GTIN/barcode",
+      "type_pos_neg": "positive",
+      "expected_behavior": "Allow under PT-01-000013 with brand='Unbranded / Generic' and gtin_exemption='no_gtin_accessory', requiring compatible_device_models and protector_material without fabricating a GTIN."
+    },
+    {
+      "case_id": "EC-CAT01-09",
+      "scenario": "Mixed bundle containing a smartphone + case + standalone B-7000 liquid glue tube or prepaid SIM voucher",
+      "type_pos_neg": "negative",
+      "expected_behavior": "Reject the bundle because every component of a mixed bundle must independently pass eligibility; excluded items (Group 09 glue / Group 11-12 SIM voucher) cannot enter via bundling."
+    },
+    {
+      "case_id": "EC-CAT01-10",
+      "scenario": "Smartphone marketed as '16GB RAM (8GB + 8GB Extended RAM)'",
+      "type_pos_neg": "positive",
+      "expected_behavior": "Normalize ram_capacity to physical RAM only ('8 GB') for FILTER-CAT01-RAM and Master Product title; retain '8GB Extended/Virtual RAM' only in descriptive notes to prevent search distortion."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+product_type_id,department_id,parent_node_id,canonical_key,label_ar,label_am,label_en,am_status,definition,separation_rationale,status
+PT-14-000001,CAT-14,CAT-14-S0001,brake_pads_shoes_rotors,فحمات وأقراص فرامل,የፍሬን ፓድ እና ዲስክ,"Brake Pads, Shoes & Rotors",needs_native_review,,,PROPOSED
+PT-14-000002,CAT-14,CAT-14-S0002,dry_automotive_filter_air_oil_cabin_fuel,فلتر سيارة جاف (هواء/زيت/مقصورة),ደረቅ የመኪና ፊልተር,Dry Automotive Filter (Air / Oil / Cabin / Fuel),needs_native_review,,,PROPOSED
+PT-14-000003,CAT-14,CAT-14-S0002,spark_plug_ignition_coil,شمعة إشعال أو كويل,ስፓርክ ፕላግ / ኢግኒሽን ኮይል,Spark Plug & Ignition Coil,needs_native_review,,,PROPOSED
+PT-14-000004,CAT-14,CAT-14-S0002,drive_belt_timing_belt,سير محرك أو سير تايمنج,የሞተር ቤልት (Serpentine/Timing),Drive Belt & Timing Belt,needs_native_review,,,PROPOSED
+PT-14-000005,CAT-14,CAT-14-S0003,headlight_tail_light_automotive_bulb,مصباح أو لمبة سيارة,የመኪና መብራት / አምፖል,"Headlight, Tail Light & Automotive Bulb",needs_native_review,,,PROPOSED
+PT-14-000006,CAT-14,CAT-14-S0003,windshield_wiper_blade,مساحات زجاج السيارة,የመስታወት መጥረጊያ (Wiper Blade),Windshield Wiper Blade,needs_native_review,,,PROPOSED
+PT-14-000007,CAT-14,CAT-14-S0004,side_mirror_exterior_body_part,مرآة جانبية أو قطعة هيكل سيارة,የመኪና ጎን መስታወት / የአካል ክፍል,Side Mirror & Exterior Body Part,needs_native_review,,,PROPOSED
+PT-14-000008,CAT-14,CAT-14-S0004,dry_engine_cooling_drivetrain_part,قطع ميكانيكية للمحرك والتبريد والكلتش,የሞተር፣ ራድአተር እና ክላች መለዋወጫ,"Dry Engine, Cooling & Drivetrain Part",needs_native_review,,,PROPOSED
+PT-14-000009,CAT-14,CAT-14-S0005,automotive_motorcycle_tire,إطار مركبة,የመኪና ጎማ,Automotive / Motorcycle Tire,needs_native_review,,,PROPOSED
+PT-14-000010,CAT-14,CAT-14-S0006,automotive_wheel_rim,جنط سيارة (ألمنيوم/حديد),የመኪና ሪም,Automotive Wheel Rim,needs_native_review,,,PROPOSED
+PT-14-000011,CAT-14,CAT-14-S0007,car_stereo_android_head_unit,مسجل أو شاشة وسائط للسيارة,የመኪና ስቴሪዮ / አንድሮይድ ስክሪን,Car Stereo & Android Head Unit,needs_native_review,,,PROPOSED
+PT-14-000012,CAT-14,CAT-14-S0008,car_dashcam_backup_camera,كاميرا سيارة (داش كام / رجوع للخلف),የመኪና ዳሽ ካም / የኋላ ካሜራ,Car Dashcam & Backup Camera,needs_native_review,,,PROPOSED
+PT-14-000013,CAT-14,CAT-14-S0009,obd_ii_diagnostic_scanner,جهاز فحص أعطال OBD-II,OBD-II የመኪና መመርመሪያ,OBD-II Diagnostic Scanner,needs_native_review,,,PROPOSED
+PT-14-000014,CAT-14,CAT-14-S0009,12v_portable_tire_inflator_compressor,منفاخ إطارات كهربائي 12 فولت,የመኪና ጎማ ንፋስ መሙያ,12V Portable Tire Inflator / Compressor,needs_native_review,,,PROPOSED
+PT-14-000015,CAT-14,CAT-14-S0010,car_seat_cover_floor_mat_set,تلبيسة مقاعد أو دواسات أرضية للسيارة,የመኪና ወንበር ልብስ እና የወለል ምንጣፍ,Car Seat Cover & Floor Mat Set,needs_native_review,,,PROPOSED
+PT-14-000016,CAT-14,CAT-14-S0011,car_body_cover_sunshade_roof_rack,غطاء سيارة أو مظلة شمس أو حامل سقف,የመኪና ሽፋን / የፀሐይ መከላከያ / የጣሪያ መሸከሚያ,"Car Body Cover, Sunshade & Roof Rack",needs_native_review,,,PROPOSED
+PT-14-000017,CAT-14,CAT-14-C0005,motorcycle_spare_part,قطعة غيار دراجة نارية,የሞተርሳይክል መለዋወጫ,Motorcycle Spare Part,needs_native_review,,,PROPOSED
+PT-14-000018,CAT-14,CAT-14-C0005,motorcycle_helmet,خوذة دراجة نارية,የሞተርሳይክል ሄልሜት,Motorcycle Helmet,needs_native_review,,,PROPOSED

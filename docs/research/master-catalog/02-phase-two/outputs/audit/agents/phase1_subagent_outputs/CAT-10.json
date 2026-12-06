@@ -1,0 +1,1620 @@
+{
+  "department_id": "CAT-10",
+  "sources": [
+    {
+      "source_id": "SRC-CAT10-001",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02 / GitHub Repository)",
+      "publisher": "Shopify",
+      "url": "https://github.com/Shopify/product-taxonomy",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Global furniture taxonomy tree (fr), attributes, and Google category mappings",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-002",
+      "title": "Shopify Standard Product Taxonomy Explorer (2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Interactive furniture taxonomy nodes (fr, fr-2, fr-2-6, fr-3, fr-4, fr-4-1)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-003",
+      "title": "Google Product Taxonomy with IDs (en-US)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "version": "2021-09-21",
+      "scope": "Canonical Google Product Category IDs under 436 - Furniture",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-004",
+      "title": "Google Merchant Center — Product Data Specification",
+      "publisher": "Google",
+      "url": "https://support.google.com/merchants/answer/7052112?hl=en",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Product attributes, variant grouping (item_group_id), GTIN/MPN, condition, dimensions",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-005",
+      "title": "Furniture Google Product Category ID 436 & Cabinets & Storage ID 6356 Reference",
+      "publisher": "WISEPIM",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/436-furniture",
+      "access_date": "2026-12-01",
+      "version": "2026",
+      "scope": "Crosswalk between Google Furniture IDs (436, 460, 457, 462, 463, 4063, 4195, 5886, 2045) and Shopify IDs (fr-*)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-006",
+      "title": "GS1 Global Product Classification (GPC) Browser & Segment 75000000 Mapping",
+      "publisher": "GS1",
+      "url": "https://gpc-browser.gs1.org/",
+      "access_date": "2026-12-01",
+      "version": "r3.1.35 (Nov 2025)",
+      "scope": "GS1 GPC Segment 75000000 (Household/Office Furniture/Furnishings) and Family 75010000",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-007",
+      "title": "GS1 GPC Bricks Mapping to GDSN r3.1.35",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDSN_r3.1.35_Context_i1November2025.xlsx",
+      "access_date": "2026-12-01",
+      "version": "r3.1.35",
+      "scope": "GS1 GPC Segment 75000000, Family 75010000, Class 75010100, and Baby Cots 10000789 boundary",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-008",
+      "title": "IKEA Product Weight Capacity & Assembly Documentation",
+      "publisher": "IKEA",
+      "url": "https://www.ikea.com/us/en/customer-service/knowledge/articles/29e2gf72-04c4-404c-8397-18084f4975ge.html",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Separation of tested maximum load capacity (per sleeping area/shelf/seat) from item/package weight and assembly requirements",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-009",
+      "title": "Wayfair Furniture Product Specification Conventions",
+      "publisher": "Wayfair",
+      "url": "https://www.wayfair.ca/furniture/pdp/latitude-run-865-chenille-modular-sectional-sofa-with-storage-pockets-5-seat-u-shaped-couch-set-with-pillowsfree-combinationmodern-cloud-sofa-with-2-movable-ottoman-for-living-roomapartment-c115182984.html?piid=117263066",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Attribute conventions: overall dimensions, seat height, piece count, upholstery material, adult assembly required, storage inclusion",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-010",
+      "title": "Jiji Ethiopia — Furniture Listings (Addis Ababa)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/furniture",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Observed Addis Ababa listings: sofas, 1.20m/1.50m/1.80m beds, 1.50m/1.60m TV stands, bunk beds, dining sets, office chairs, Amharic terms",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-011",
+      "title": "Jiji Ethiopia — Wooden Furniture Listings (Addis Ababa)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/furniture/wooden",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Local solid Wanza wood (ዋንዛ) & Oil-Wood beds, 2-door/3-door wardrobes (ቁምሳጥን), 4/6-seater dining sets, Arabian Majlis (አረቢያን መጅሊስ)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-012",
+      "title": "Jiji Ethiopia — Office Furniture & MDF Furniture Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/furniture/office",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Executive leather chairs, ergonomic mesh chairs, 120cm/150x60cm desks, team workstations, MDF study tables",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-013",
+      "title": "Jiji Ethiopia — Kitchen, Sofa Table & Restaurant/Outdoor Furniture Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/furniture/sofa-table",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Coffee/center tables (120cm), rattan dining sets, plastic chairs, condominium kitchen cabinets",
+      "confidence": "MEDIUM",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-014",
+      "title": "3F (Finfine Furniture Factory PLC) — Official Website",
+      "publisher": "Finfine Furniture Factory PLC",
+      "url": "https://3f.vercel.app/",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Major Ethiopian furniture manufacturer (est. 1959 E.C., Saris/Jacros/Piazza/Urael, Addis Ababa) — bedroom, dining, living furniture",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-015",
+      "title": "Wanza Furnishings Industry PLC (MIDROC Investment Group)",
+      "publisher": "Wanza Furnishings Industry PLC",
+      "url": "https://wanza.midrocinvestmentgroup.com/",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Ethiopian manufacturer of wooden & metallic home, office, and institutional furniture (Lideta, Addis Ababa)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-016",
+      "title": "Keste Damena / Rainbow Foam & Plastic Industry",
+      "publisher": "Rainbow Foam & Plastic Industry PLC",
+      "url": "https://www.kestedamena.com/",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Leading Ethiopian polyurethane foam mattress and furniture manufacturer (Addis Ababa); standard local mattress sizes (75/90/100/150 x 190 cm, 12-24 cm thick)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-017",
+      "title": "Ethiopian Standards Agency (ESA) Standards Catalogue & SGS Ethiopia Furniture Services",
+      "publisher": "ESA / SGS Ethiopia",
+      "url": "https://www.sgs.com/en-et/service-groups/furniture",
+      "access_date": "2026-12-01",
+      "version": "Live",
+      "scope": "Furniture compliance & testing in Ethiopia referencing EN, ASTM, ISO, and BIFMA standards",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-018",
+      "title": "ANSI/BIFMA Furniture Standards Descriptions & EN 12520:2024",
+      "publisher": "BIFMA / CEN (iTeh Standards)",
+      "url": "https://www.bifma.org/page/StandardsShortDesc",
+      "access_date": "2026-12-01",
+      "version": "X5.1-2017(R2022) / EN 12520:2024",
+      "scope": "Office chair load/stability (BIFMA X5.1), desks/tables (X5.5), storage (X5.9), domestic seating up to 110 kg (EN 12520:2024), tip-over (ASTM F2057)",
+      "confidence": "HIGH",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-CAT10-019",
+      "title": "Mutaz Approved Baseline — Product Classification (DOC-0007 / ADR-0002) & Search/Filter/Sort (DOC-0008 / ADR-0003)",
+      "publisher": "Mutaz Marketplace Project",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing/blob/86daa2e6192f9683beae770151e75e376547ae4e/docs/requirements/product-classification.md",
+      "access_date": "2026-12-01",
+      "version": "0.5.1 / 0.6.0",
+      "scope": "Authoritative baseline: CAT-10 scope, EX-09/EX-10/EX-12 exclusions, 2-level + optional L3 (no L4), approved specialized filters ONLY (الخامة، الأبعاد، اللون)",
+      "confidence": "HIGH",
+      "status": "APPROVED_BASELINE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-10",
+      "parent_id": null,
+      "level": 1,
+      "node_type": "Department",
+      "labels": {
+        "ar": "الأثاث",
+        "en": "Furniture",
+        "am": "የቤት ዕቃዎች (ፈርኒቸር)"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Physical, standalone, non-medical residential, office, and outdoor furniture items and mattresses that can be stored and shipped.",
+      "inclusions": [
+        "Living room, bedroom, dining, office, outdoor/patio, and entryway/storage furniture",
+        "Adult and youth bed frames and non-medical mattresses",
+        "Freestanding storage cabinets, wardrobes, bookshelves, and TV consoles"
+      ],
+      "exclusions": [
+        "Paints, varnishes, wood stains, wood glues, and adhesives (EX-09)",
+        "Medical hospital beds, orthopedic traction beds, and clinical exam tables (EX-10)",
+        "Carpentry, custom build-to-order labor, and on-site installation/assembly services (EX-12)",
+        "Bedding, linens, curtains, carpets, and rugs (CAT-11)",
+        "Small tabletop home decor, vases, frames, and countertop kitchen organizers (CAT-12)",
+        "Baby cribs, bassinets, changing tables, and infant high chairs (CAT-17)"
+      ],
+      "external_mappings": [
+        {
+          "system": "Google Product Taxonomy",
+          "external_id": "436",
+          "path": "Furniture",
+          "match_type": "broader",
+          "rationale": "Google 436 includes Baby & Toddler Furniture (554), which Mutaz routes to CAT-17."
+        },
+        {
+          "system": "Shopify Standard Product Taxonomy",
+          "external_id": "fr",
+          "path": "Furniture",
+          "match_type": "broader",
+          "rationale": "Shopify fr includes Baby & Toddler Furniture (fr-1), routed to CAT-17."
+        },
+        {
+          "system": "GS1 GPC",
+          "external_id": "75010000",
+          "path": "75000000 > 75010000 Household/Office Furniture",
+          "match_type": "exact",
+          "rationale": "Aligns with household and office furniture family excluding soft furnishings."
+        }
+      ],
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT10-001", "SRC-CAT10-003", "SRC-CAT10-006", "SRC-CAT10-019"]
+    },
+    {
+      "category_id": "CAT-10-C0001",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث غرفة المعيشة",
+        "en": "Living Room Furniture",
+        "am": "የሳሎን ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Seating, media consoles, center tables, and shelving designed for living rooms and family reception areas.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-011"]
+    },
+    {
+      "category_id": "CAT-10-S0001",
+      "parent_id": "CAT-10-C0001",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Separates upholstered seating (sofas, sectionals, armchairs, majlis) from rigid casegoods/tables to keep browsing clean without creating L4.",
+      "labels": {
+        "ar": "الكنب ومقاعد الجلوس",
+        "en": "Sofas & Living Room Seating",
+        "am": "ሶፋዎች እና የሳሎን ወንበሮች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-011"]
+    },
+    {
+      "category_id": "CAT-10-S0002",
+      "parent_id": "CAT-10-C0001",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Groups rigid living-room surfaces and shelving (coffee tables, TV stands, bookshelves) sharing dimension and load-capacity criteria.",
+      "labels": {
+        "ar": "طاولات ووحدات التلفاز والرفوف",
+        "en": "Living Room Tables, TV Stands & Shelving",
+        "am": "የሳሎን ጠረጴዛዎች፣ የቲቪ ማስቀመጫ እና መደርደሪያዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-013"]
+    },
+    {
+      "category_id": "CAT-10-C0002",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث غرفة النوم",
+        "en": "Bedroom Furniture",
+        "am": "የመኝታ ቤት ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Adult and youth sleeping furniture and bedroom clothing storage, excluding infant cribs (CAT-17) and bed linens (CAT-11).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011", "SRC-CAT10-014"]
+    },
+    {
+      "category_id": "CAT-10-S0003",
+      "parent_id": "CAT-10-C0002",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Isolates sleeping surfaces (bed frames and mattresses) that share strict L×W size compatibility rules.",
+      "labels": {
+        "ar": "الأسرّة والمراتب",
+        "en": "Beds & Mattresses",
+        "am": "አልጋዎች እና ፍራሾች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-002", "SRC-CAT10-003", "SRC-CAT10-016"]
+    },
+    {
+      "category_id": "CAT-10-S0004",
+      "parent_id": "CAT-10-C0002",
+      "level": 3,
+      "node_type": "Subcategory",
+      "optional_l3_justification": "Groups bedroom casegoods (wardrobes, nightstands, dressers/vanities) that require drawer/door specs and anti-tip safety flags.",
+      "labels": {
+        "ar": "خزائن وتخزين غرفة النوم",
+        "en": "Bedroom Storage & Vanities",
+        "am": "የመኝታ ቤት ቁምሳጥኖች እና ኮሞዲኖዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011"]
+    },
+    {
+      "category_id": "CAT-10-C0003",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث غرفة الطعام",
+        "en": "Dining Room Furniture",
+        "am": "የመመገቢያ ክፍል ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Dining tables, dining sets, dining chairs, and bar/counter stools for residential and hospitality dining spaces.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011", "SRC-CAT10-014"]
+    },
+    {
+      "category_id": "CAT-10-C0004",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث المكاتب",
+        "en": "Office Furniture",
+        "am": "የቢሮ ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Work desks, study tables, ergonomic and executive office seating, workstations, and lockable filing cabinets.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-012", "SRC-CAT10-015"]
+    },
+    {
+      "category_id": "CAT-10-C0005",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث الحدائق والشرفات",
+        "en": "Outdoor & Patio Furniture",
+        "am": "የውጪ እና የበረንዳ ዕቃዎች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Weather-resistant seating, tables, and patio sets designed for gardens, balconies, verandas, and outdoor cafes.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-013"]
+    },
+    {
+      "category_id": "CAT-10-C0006",
+      "parent_id": "CAT-10",
+      "level": 2,
+      "node_type": "Category",
+      "labels": {
+        "ar": "أثاث المداخل والتخزين العام",
+        "en": "Entryway & Storage Cabinets",
+        "am": "የመግቢያ እና የማከማቻ ካቢኔቶች"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "en": "verified_translation",
+        "am": "needs_native_review"
+      },
+      "definition": "Freestanding shoe cabinets, entryway benches, sideboards/buffets, and heavy-duty freestanding utility or condominium kitchen cabinets.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-013"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-10-000001",
+      "primary_category_id": "CAT-10-S0001",
+      "labels": { "ar": "كنبة وطقم كنب", "en": "Sofa & Sectional", "am": "ሶፋ እና የሶፋ ስብስብ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Multi-seat upholstered sofas, L-shaped/U-shaped sectionals, sofa beds, and framed Arabian Majlis seating sets sold as finished physical furniture units.",
+      "examples": ["L-Shape 6-Seater Sectional Sofa", "3+2+1 Living Room Sofa Set", "Framed Arabian Majlis Sofa Unit"],
+      "counter_examples": ["Sofa slipcover/throw (CAT-11)", "Custom per-sqm reupholstery labor (EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "460", "path": "Furniture > Sofas", "match_type": "exact" },
+        { "system": "Shopify Standard Product Taxonomy", "external_id": "fr", "path": "Furniture > Sofas", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-003", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-013", "ATTR-10-014", "ATTR-10-018"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-009", "SRC-CAT10-010", "SRC-CAT10-011"]
+    },
+    {
+      "product_type_id": "PT-10-000002",
+      "primary_category_id": "CAT-10-S0001",
+      "labels": { "ar": "كرسي صالة ومقعد فردي", "en": "Armchair & Accent Chair", "am": "የሳሎን ነጠላ ወንበር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Single-person living room seating including armchairs, recliners, lounge chairs, and rocking chairs.",
+      "examples": ["Upholstered Single Armchair", "Wooden Rocking Chair", "Manual Recliner Chair"],
+      "counter_examples": ["Swivel desk chair (PT-10-000014)", "Infant rocker/bouncer (CAT-17)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "6499", "path": "Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-003", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-018"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010"]
+    },
+    {
+      "product_type_id": "PT-10-000003",
+      "primary_category_id": "CAT-10-S0002",
+      "labels": { "ar": "طاولة قهوة وطاولة وسط", "en": "Coffee Table & Center Table", "am": "የቡና / የሳሎን ጠረጴዛ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Low tables placed in front of or beside living room seating, including nesting coffee tables and end tables.",
+      "examples": ["120cm Tempered Glass & MDF Coffee Table", "Solid Wanza Wood Center Table", "3-Piece Nesting Side Table Set"],
+      "counter_examples": ["Table runner/doily (CAT-11)", "Serving tray (CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "436", "path": "Furniture > Tables > Coffee Tables", "match_type": "narrower" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-013"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-013"]
+    },
+    {
+      "product_type_id": "PT-10-000004",
+      "primary_category_id": "CAT-10-S0002",
+      "labels": { "ar": "طاولة ووحدة تلفاز", "en": "TV Stand & Media Console", "am": "የቲቪ ማስቀመጫ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Floor-standing or modular furniture units engineered to support television screens and media equipment.",
+      "examples": ["160cm Modern MDF TV Stand with Drawers", "150cm Solid Wood Media Console"],
+      "counter_examples": ["Metal VESA wall-mount bracket only (CAT-03)", "Smart TV set (CAT-03)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "457", "path": "Furniture > Entertainment Centers & TV Stands", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-019", "ATTR-10-020"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-011"]
+    },
+    {
+      "product_type_id": "PT-10-000005",
+      "primary_category_id": "CAT-10-S0002",
+      "labels": { "ar": "مكتبة ورفوف كتب", "en": "Bookshelf & Bookcase", "am": "የመጽሐፍ መደርደሪያ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Freestanding multi-tier open or glass-door shelving units designed for books and display items.",
+      "examples": ["5-Tier Wooden Bookcase", "Steel & Wood Ladder Bookshelf"],
+      "counter_examples": ["Small decorative wall photo ledge/trinket shelf (CAT-12)", "Industrial warehouse pallet racking (CAT-13)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "464", "path": "Furniture > Shelving", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-008", "SRC-CAT10-012"]
+    },
+    {
+      "product_type_id": "PT-10-000006",
+      "primary_category_id": "CAT-10-S0003",
+      "labels": { "ar": "سرير وهيكل سرير", "en": "Bed Frame", "am": "አልጋ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Residential adult and youth bed frames including platform beds, upholstered storage beds, and bunk beds.",
+      "examples": ["150x190 cm Solid Wanza Wood Bed Frame", "180x200 cm Upholstered Storage Bed", "Double-Decker Metal Bunk Bed (ተደራራቢ አልጋ)"],
+      "counter_examples": ["Medical/electric hospital ICU bed (EX-10)", "Baby crib or bassinet (CAT-17)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "505764", "path": "Furniture > Beds & Accessories > Beds & Bed Frames", "match_type": "exact" },
+        { "system": "Shopify Standard Product Taxonomy", "external_id": "fr-2", "path": "Furniture > Beds & Accessories", "match_type": "broader" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-015", "ATTR-10-024"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-002", "SRC-CAT10-003", "SRC-CAT10-011", "SRC-CAT10-014"]
+    },
+    {
+      "product_type_id": "PT-10-000007",
+      "primary_category_id": "CAT-10-S0003",
+      "labels": { "ar": "مرتبة سرير", "en": "Mattress", "am": "ፍራሽ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Non-medical residential sleeping mattresses including high-density polyurethane foam, extra bonded foam, memory foam, and spring mattresses.",
+      "examples": ["Keste Damena Rainbow 150x190x20cm High-Density Foam Mattress", "Rodas Extra Bonded Foam Mattress 120x190cm", "180x200cm Pocket Spring Mattress"],
+      "counter_examples": ["Medical anti-decubitus air mattress (EX-10)", "Mattress protector/fitted sheet (CAT-11)", "Crib mattress for infants (CAT-17)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2696", "path": "Furniture > Beds & Accessories > Mattresses", "match_type": "exact" },
+        { "system": "Shopify Standard Product Taxonomy", "external_id": "fr-2-6", "path": "Furniture > Beds & Accessories > Mattresses", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-015", "ATTR-10-016", "ATTR-10-017"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-016"]
+    },
+    {
+      "product_type_id": "PT-10-000008",
+      "primary_category_id": "CAT-10-S0004",
+      "labels": { "ar": "خزانة ملابس (دولاب)", "en": "Wardrobe & Armoire", "am": "ቁምሳጥን" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Freestanding tall cabinets with hanging rods, shelves, and hinged or sliding doors for clothing storage.",
+      "examples": ["2-Door Minimalist MDF Wardrobe", "3-Door Solid Wood Wardrobe with Drawers (ባለ 3 በር ቁምሳጥን)"],
+      "counter_examples": ["Fabric zipper closet organizer bag (CAT-12)", "Built-in custom carpentry closet installation (EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "4063", "path": "Furniture > Cabinets & Storage > Armoires & Wardrobes", "match_type": "exact" },
+        { "system": "Shopify Standard Product Taxonomy", "external_id": "fr-4-1", "path": "Furniture > Cabinets & Storage > Armoires & Wardrobes", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011"]
+    },
+    {
+      "product_type_id": "PT-10-000009",
+      "primary_category_id": "CAT-10-S0004",
+      "labels": { "ar": "طاولة جانبية للسرير (كومودينو)", "en": "Nightstand & Bedside Table", "am": "ኮሞዲኖ / የአልጋ ጎን ጠረጴዛ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Compact low bedside tables with drawers or open shelves placed adjacent to a bed.",
+      "examples": ["2-Drawer Wooden Nightstand", "Minimalist Bedside Table with Shelf"],
+      "counter_examples": ["Bedside table lamp (CAT-03/CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "462", "path": "Furniture > Tables > Nightstands", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011"]
+    },
+    {
+      "product_type_id": "PT-10-000010",
+      "primary_category_id": "CAT-10-S0004",
+      "labels": { "ar": "تسريحة وخزانة أدراج", "en": "Dresser & Chest of Drawers", "am": "የመሳቢያ ሳጥን እና መዋቢያ ጠረጴዛ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Multi-drawer bedroom chests and bedroom dressing tables (vanities) with or without integrated mirrors.",
+      "examples": ["5-Drawer Wood Chest of Drawers", "Bedroom Vanity Dressing Table with Mirror"],
+      "counter_examples": ["Handheld cosmetic mirror (CAT-19)", "Baby changing table (CAT-17)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "4195", "path": "Furniture > Cabinets & Storage > Dressers", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-011"]
+    },
+    {
+      "product_type_id": "PT-10-000011",
+      "primary_category_id": "CAT-10-C0003",
+      "labels": { "ar": "طاولة طعام وطقم سفرة", "en": "Dining Table & Dining Set", "am": "የምግብ ጠረጴዛ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Standalone dining tables and multi-piece dining table-and-chair sets for home or cafe dining.",
+      "examples": ["180x80cm Solid Wanza 6-Seater Dining Set", "4-Seater Glass Top Dining Table"],
+      "counter_examples": ["Tablecloth/placemats (CAT-11)", "Dinnerware plates (CAT-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "6345", "path": "Furniture > Furniture Sets", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-013", "ATTR-10-014", "ATTR-10-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-011", "SRC-CAT10-014"]
+    },
+    {
+      "product_type_id": "PT-10-000012",
+      "primary_category_id": "CAT-10-C0003",
+      "labels": { "ar": "كرسي طعام ومقعد بار", "en": "Dining Chair & Bar Stool", "am": "የምግብ እና የባር ወንበር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Chairs and elevated stools designed for dining tables, kitchen counters, and cafes.",
+      "examples": ["Upholstered Solid Wood Dining Chair", "Metal-Leg Leather Cafe Chair", "Adjustable Bar Stool (የባር ወንበር)"],
+      "counter_examples": ["Infant high chair / booster seat (CAT-17)", "Ergonomic swivel desk chair (PT-10-000014)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5886", "path": "Furniture > Chairs > Kitchen & Dining Room Chairs", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-013", "ATTR-10-018"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-013"]
+    },
+    {
+      "product_type_id": "PT-10-000013",
+      "primary_category_id": "CAT-10-C0004",
+      "labels": { "ar": "مكتب وطاولة دراسة", "en": "Office & Study Desk", "am": "የቢሮ እና የጥናት ጠረጴዛ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Worksurfaces for home study, corporate offices, and team workstations, including writing desks, computer desks, and executive desks.",
+      "examples": ["120x60cm MDF Office Table", "150x60cm Study Desk with Shelf", "4-Person Modular Team Workstation"],
+      "counter_examples": ["Desktop monitor stand riser only (CAT-02)", "School stationery desk organizer tray (CAT-18)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "4191", "path": "Furniture > Office Furniture > Desks", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-025"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-012", "SRC-CAT10-015"]
+    },
+    {
+      "product_type_id": "PT-10-000014",
+      "primary_category_id": "CAT-10-C0004",
+      "labels": { "ar": "كرسي مكتب مريح (إرجونوميك)", "en": "Ergonomic & Office Chair", "am": "የቢሮ ወንበር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Task, secretarial, managerial, executive, and guest office seating with ergonomic support, casters, or cantilever bases.",
+      "examples": ["High-Back Ergonomic Mesh Office Chair", "Executive Leather Swivel Chair (የቢሮ ሌዘር ወንበር)", "Office Guest Cantilever Chair"],
+      "counter_examples": ["Gaming console racing cockpit with electronics (CAT-16)", "Wheelchair (EX-10)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "2045", "path": "Furniture > Office Furniture > Office Chairs", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-003", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-018", "ATTR-10-021"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-012", "SRC-CAT10-018"]
+    },
+    {
+      "product_type_id": "PT-10-000015",
+      "primary_category_id": "CAT-10-C0004",
+      "labels": { "ar": "خزانة ملفات مكتبية", "en": "Filing Cabinet & Office Storage", "am": "የቢሮ ፋይል ካቢኔት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Vertical, lateral, and mobile pedestal steel or wood cabinets for storing office documents and folders.",
+      "examples": ["4-Drawer Lockable Steel Filing Cabinet", "3-Drawer Mobile Under-Desk Pedestal"],
+      "counter_examples": ["Cardboard/plastic desktop document trays (CAT-18)", "Heavy fireproof cash safe (CAT-13)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "463", "path": "Furniture > Cabinets & Storage > File Cabinets", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-015", "SRC-CAT10-018"]
+    },
+    {
+      "product_type_id": "PT-10-000016",
+      "primary_category_id": "CAT-10-C0005",
+      "labels": { "ar": "طقم ومقاعد حدائق وشرفات", "en": "Outdoor Seating & Patio Set", "am": "የውጪ እና የበረንዳ ጠረጴዛ እና ወንበር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Weather- and UV-resistant outdoor chairs, patio tables, rattan lounge sets, and garden benches.",
+      "examples": ["4-Seater PE Rattan Outdoor Dining Set", "Stackable UV-Resistant Plastic Patio Chair", "Powder-Coated Steel Garden Bench"],
+      "counter_examples": ["Camping foldable sleeping cot/tent (CAT-15)", "Live potted garden plants (EX-08)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "4299", "path": "Furniture > Outdoor Furniture", "match_type": "exact" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-013", "ATTR-10-014", "ATTR-10-022"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-013"]
+    },
+    {
+      "product_type_id": "PT-10-000017",
+      "primary_category_id": "CAT-10-C0006",
+      "labels": { "ar": "خزانة أحذية ومقعد مدخل", "en": "Shoe Cabinet & Entryway Bench", "am": "የጫማ ካቢኔት እና የመግቢያ ወንበር" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Freestanding entryway storage cabinets, shoe racks with cabinet frames, console tables, and entryway storage benches.",
+      "examples": ["3-Tier Tip-Out Wooden Shoe Cabinet", "Entryway Storage Bench with Cushion"],
+      "counter_examples": ["Over-the-door hanging fabric shoe pocket organizer (CAT-12)", "Doormat (CAT-11)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "6851", "path": "Furniture > Benches > Storage & Entryway Benches", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-003", "SRC-CAT10-010"]
+    },
+    {
+      "product_type_id": "PT-10-000018",
+      "primary_category_id": "CAT-10-C0006",
+      "labels": { "ar": "خزانة تخزين وبوفيه", "en": "Storage Cabinet & Sideboard", "am": "የማከማቻ ካቢኔት እና ቡፌ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Freestanding multi-purpose storage cabinets, dining buffets/sideboards, and standalone condominium kitchen cabinets sold as ready physical units.",
+      "examples": ["120cm Freestanding Condominium Kitchen Cabinet", "4-Door Dining Sideboard Buffet", "4-Tier Heavy-Duty Metal Storage Shelf"],
+      "counter_examples": ["Small countertop spice/dish rack (CAT-12)", "Custom built-in kitchen remodeling service (EX-12)"],
+      "external_mappings": [
+        { "system": "Google Product Taxonomy", "external_id": "5938", "path": "Furniture > Cabinets & Storage > Storage Cabinets & Lockers", "match_type": "exact" },
+        { "system": "Google Product Taxonomy", "external_id": "447", "path": "Furniture > Cabinets & Storage > Buffets & Sideboards", "match_type": "related" }
+      ],
+      "required_attributes": ["ATTR-10-001", "ATTR-10-004", "ATTR-10-006", "ATTR-10-007", "ATTR-10-008", "ATTR-10-010", "ATTR-10-011", "ATTR-10-012", "ATTR-10-020", "ATTR-10-023"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-005", "SRC-CAT10-010", "SRC-CAT10-013"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-10-001",
+      "canonical_key": "primary_material",
+      "group": "materials_and_finish",
+      "labels": { "ar": "الخامة الأساسية", "en": "Primary Material", "am": "ዋና ቁሳቁስ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-MATERIAL",
+      "example_values": ["Solid Wood (Wanza)", "Solid Wood (Oak/Pine)", "MDF", "Particleboard / Melamine", "Steel / Metal", "Aluminum", "Polypropylene Plastic", "PE Rattan", "Tempered Glass", "Polyurethane Foam"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-011", "SRC-CAT10-012", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-002",
+      "canonical_key": "frame_material",
+      "group": "materials_and_finish",
+      "labels": { "ar": "خامة الهيكل", "en": "Frame Material", "am": "የፍሬም ቁሳቁስ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Kiln-Dried Solid Wanza", "Powder-Coated Steel", "Plywood", "Engineered Wood"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-011"]
+    },
+    {
+      "attribute_id": "ATTR-10-003",
+      "canonical_key": "upholstery_material",
+      "group": "materials_and_finish",
+      "labels": { "ar": "خامة التنجيد", "en": "Upholstery Material", "am": "የጨርቅ / ሌዘር ሽፋን" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-10-000001, PT-10-000002, PT-10-000014] or upholstered_bed == true",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Polyester Fabric", "Chenille", "Velvet", "Breathable Mesh", "PU Faux Leather", "Genuine Leather", "Linen Blend"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-012"]
+    },
+    {
+      "attribute_id": "ATTR-10-004",
+      "canonical_key": "color",
+      "group": "appearance",
+      "labels": { "ar": "اللون", "en": "Color", "am": "ቀለም" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-COLOR",
+      "example_values": ["Walnut Brown", "Natural Wanza", "White", "Cream", "Charcoal Gray", "Black", "Beige", "Navy Blue"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-012", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-005",
+      "canonical_key": "surface_finish",
+      "group": "materials_and_finish",
+      "labels": { "ar": "التشطيب السطحي", "en": "Surface Finish", "am": "የውጫዊ ገጽታ ሽፋን" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Matte Lacquer", "High-Gloss Melamine", "Powder-Coated", "Oil-Rubbed Wood", "Natural Varnish"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-011", "SRC-CAT10-012"]
+    },
+    {
+      "attribute_id": "ATTR-10-006",
+      "canonical_key": "overall_length_cm",
+      "group": "dimensions",
+      "labels": { "ar": "الطول (سم)", "en": "Overall Length (cm)", "am": "ርዝመት (ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": [120, 150, 160, 180, 200, 240],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-010", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-007",
+      "canonical_key": "overall_width_depth_cm",
+      "group": "dimensions",
+      "labels": { "ar": "العرض / العمق (سم)", "en": "Overall Width / Depth (cm)", "am": "ስፋት / ጥልቀት (ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": [45, 60, 80, 90, 120, 150, 180],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-011", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-008",
+      "canonical_key": "overall_height_cm",
+      "group": "dimensions",
+      "labels": { "ar": "الارتفاع (سم)", "en": "Overall Height (cm)", "am": "ቁመት (ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": [45, 75, 85, 110, 180, 200],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-012", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-009",
+      "canonical_key": "dimensions_lwh_cm",
+      "group": "dimensions",
+      "labels": { "ar": "الأبعاد الكلية (طول × عرض × ارتفاع سم)", "en": "Overall Dimensions (L×W×H cm)", "am": "ጠቅላላ መጠን (ርዝመት×ስፋት×ቁመት ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": ["200×150×105 cm", "150×60×75 cm", "120×60×45 cm"],
+      "status": "APPROVED_BASELINE_FILTER_MAPPED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-009", "SRC-CAT10-019"]
+    },
+    {
+      "attribute_id": "ATTR-10-010",
+      "canonical_key": "item_net_weight_kg",
+      "group": "weight_and_load",
+      "labels": { "ar": "وزن المنتج الصافي (كجم)", "en": "Product Net Weight (kg)", "am": "የዕቃው ክብደት (ኪ.ግ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Physical mass of the assembled furniture item itself for shipping/handling; MUST NEVER be conflated with ATTR-10-011 (Maximum Load Capacity).",
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "allowed_unit_dimension": "mass",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [12.5, 28, 45, 72],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-009"]
+    },
+    {
+      "attribute_id": "ATTR-10-011",
+      "canonical_key": "max_load_capacity_kg",
+      "group": "weight_and_load",
+      "labels": { "ar": "أقصى حمولة (كجم)", "en": "Maximum Load Capacity (kg)", "am": "ከፍተኛ የመሸከም አቅም (ኪ.ግ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "definition": "Maximum tested static weight the furniture item (seat, bed, tabletop, or shelf) safely supports; strictly separated from ATTR-10-010 (Product Net Weight).",
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "allowed_unit_dimension": "mass",
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [110, 136, 150, 250, 300],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-018"]
+    },
+    {
+      "attribute_id": "ATTR-10-012",
+      "canonical_key": "assembly_required",
+      "group": "assembly_and_delivery",
+      "labels": { "ar": "يتطلب تركيبًا", "en": "Assembly Required", "am": "መገጣጠም ይፈልጋል" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["No (Ready Assembled)", "Partial Assembly", "Full Assembly Required"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-009"]
+    },
+    {
+      "attribute_id": "ATTR-10-013",
+      "canonical_key": "piece_count",
+      "group": "packaging_and_set",
+      "labels": { "ar": "عدد القطع", "en": "Piece Count", "am": "የቁራጮች ብዛት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "integer",
+      "unit_id": "UNIT-PIECE",
+      "requiredness": "required",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [1, 3, 5, 7],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-011"]
+    },
+    {
+      "attribute_id": "ATTR-10-014",
+      "canonical_key": "seating_capacity",
+      "group": "capacity",
+      "labels": { "ar": "سعة الجلوس (أشخاص)", "en": "Seating Capacity", "am": "የመቀመጫ ብዛት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "integer",
+      "unit_id": "UNIT-PERSON",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-10-000001, PT-10-000011, PT-10-000016]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [2, 3, 4, 6, 8],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-011"]
+    },
+    {
+      "attribute_id": "ATTR-10-015",
+      "canonical_key": "bed_mattress_standard_size",
+      "group": "dimensions",
+      "labels": { "ar": "مقاس السرير / المرتبة القياسي", "en": "Standard Bed / Mattress Size", "am": "መደበኛ የአልጋ / ፍራሽ መጠን" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": "UNIT-CM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-10-000006, PT-10-000007]",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": ["90×190 cm (Single)", "120×190 cm (1.20m Ethiopia Standard)", "150×190 cm (1.50m Ethiopia Standard)", "150×200 cm (Queen)", "180×200 cm (King)"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-010", "SRC-CAT10-011", "SRC-CAT10-016"]
+    },
+    {
+      "attribute_id": "ATTR-10-016",
+      "canonical_key": "mattress_thickness_cm",
+      "group": "dimensions",
+      "labels": { "ar": "سُمك المرتبة (سم)", "en": "Mattress Thickness (cm)", "am": "የፍራሽ ውፍረት (ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-10-000007",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-CAT10-DIMENSIONS",
+      "example_values": [12, 15, 18, 20, 24],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-016"]
+    },
+    {
+      "attribute_id": "ATTR-10-017",
+      "canonical_key": "mattress_core_type",
+      "group": "comfort_and_construction",
+      "labels": { "ar": "نوع حشوة المرتبة", "en": "Mattress Core Type", "am": "የፍራሽ ዓይነት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-10-000007",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["High-Density Polyurethane Foam", "Extra Bonded Foam", "Memory Foam", "Pocket Spring", "Bonnell Spring", "Hybrid"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-010", "SRC-CAT10-016"]
+    },
+    {
+      "attribute_id": "ATTR-10-018",
+      "canonical_key": "seat_height_cm",
+      "group": "ergonomics",
+      "labels": { "ar": "ارتفاع المقعد عن الأرض (سم)", "en": "Seat Height (cm)", "am": "የመቀመጫ ከፍታ (ሴ.ሜ)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-10-000001, PT-10-000002, PT-10-000012, PT-10-000014]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [44, 46, 48, 65, 75],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-018"]
+    },
+    {
+      "attribute_id": "ATTR-10-019",
+      "canonical_key": "max_tv_screen_size_inch",
+      "group": "compatibility",
+      "labels": { "ar": "أقصى مقاس تلفاز مدعوم (بوصة)", "en": "Max Supported TV Screen Size (inch)", "am": "የሚደገፈው ከፍተኛ የቲቪ መጠን (ኢንች)" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-INCH",
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-10-000004",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [55, 65, 75, 85],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-010"]
+    },
+    {
+      "attribute_id": "ATTR-10-020",
+      "canonical_key": "storage_compartments",
+      "group": "storage_and_layout",
+      "labels": { "ar": "عدد الأدراج والأبواب والرفوف", "en": "Drawers, Doors & Shelves Count", "am": "የመሳቢያዎች፣ በሮች እና መደርደሪያዎች ብዛት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "structured_object",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-10-000004, PT-10-000005, PT-10-000008, PT-10-000009, PT-10-000010, PT-10-000013, PT-10-000015, PT-10-000017, PT-10-000018]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["{\"doors\": 3, \"drawers\": 2, \"shelves\": 4}"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-011", "SRC-CAT10-012"]
+    },
+    {
+      "attribute_id": "ATTR-10-021",
+      "canonical_key": "ergonomic_features",
+      "group": "ergonomics",
+      "labels": { "ar": "مزايا التعديل الإرجونومي", "en": "Ergonomic Adjustability Features", "am": "ምቹ የማስተካከያ ባህሪያት" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-10-000014",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Pneumatic Height Lift", "Adjustable Lumbar Support", "3D Armrests", "Synchro-Tilt Lock", "360 Swivel Casters", "Adjustable Headrest"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-012", "SRC-CAT10-018"]
+    },
+    {
+      "attribute_id": "ATTR-10-022",
+      "canonical_key": "weather_uv_resistant",
+      "group": "durability",
+      "labels": { "ar": "مقاومة العوامل الجوية والأشعة فوق البنفسجية", "en": "Weather & UV Resistant", "am": "የአየር ንብረት እና የፀሐይ መቋቋም" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == PT-10-000016",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-013"]
+    },
+    {
+      "attribute_id": "ATTR-10-023",
+      "canonical_key": "anti_tip_restraint_included",
+      "group": "safety",
+      "labels": { "ar": "يتضمن مثبت حائط ضد الانقلاب", "en": "Anti-Tip Wall Restraint Included", "am": "የመገልበጥ መከላከያ ግድግዳ ማያያዣ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "overall_height_cm >= 75 and product_type_id in [PT-10-000005, PT-10-000008, PT-10-000010, PT-10-000015, PT-10-000017, PT-10-000018]",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": [true, false],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-018"]
+    },
+    {
+      "attribute_id": "ATTR-10-024",
+      "canonical_key": "wood_species_or_panel_grade",
+      "group": "materials_and_finish",
+      "labels": { "ar": "نوع الخشب أو درجة اللوح", "en": "Wood Species / Panel Grade", "am": "የእንጨት ዓይነት / የቦርድ ደረጃ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Ethiopian Wanza (Cordia africana)", "Tid (Juniperus procera)", "E1 Grade 18mm MDF", "CARB P2 Plywood", "Solid Acacia"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-011", "SRC-CAT10-012", "SRC-CAT10-018"]
+    },
+    {
+      "attribute_id": "ATTR-10-025",
+      "canonical_key": "space_saving_mechanism",
+      "group": "functionality",
+      "labels": { "ar": "آلية الطي أو التمديد", "en": "Foldable / Stackable / Extendable Mechanism", "am": "የሚታጠፍ / የሚዘረጋ ዘዴ" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "enum_or_reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Fixed", "Foldable", "Stackable", "Extendable Leaf", "Lift-Top Storage", "Convertible Sofa Bed"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-009", "SRC-CAT10-013"]
+    },
+    {
+      "attribute_id": "ATTR-10-026",
+      "canonical_key": "shipping_package_details",
+      "group": "assembly_and_delivery",
+      "labels": { "ar": "عدد الطرود وأبعاد الشحن", "en": "Package Box Count & Shipping Dimensions", "am": "የጥቅል ሳጥኖች ብዛት እና የመላኪያ መጠን" },
+      "translation_status": { "ar": "verified_translation", "en": "verified_translation", "am": "needs_native_review" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "requiredness": "optional",
+      "layer": "offer",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["{\"box_count\": 2, \"gross_weight_kg\": 52, \"flat_pack\": true}"],
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008"]
+    }
+  ],
+  "variant_rules": {
+    "allowed_variant_axes": [
+      {
+        "axis": "ATTR-10-004 (Color)",
+        "applies_to": "All CAT-10 product types",
+        "rule": "Use for distinct finish or upholstery color options of the exact same structural model."
+      },
+      {
+        "axis": "ATTR-10-015 (Standard Bed / Mattress Size) & ATTR-10-016 (Mattress Thickness)",
+        "applies_to": ["PT-10-000006", "PT-10-000007"],
+        "rule": "Valid combinations only (e.g., 120×190 cm, 150×190 cm, 180×200 cm); prohibit invalid Cartesian products."
+      },
+      {
+        "axis": "ATTR-10-009 (Dimensions L×W×H) & ATTR-10-014 (Seating Capacity)",
+        "applies_to": ["PT-10-000001", "PT-10-000004", "PT-10-000011", "PT-10-000013", "PT-10-000016"],
+        "rule": "Use when the same design line is offered in multiple lengths or seat counts (e.g., 4-seater vs 6-seater dining table; 120cm vs 150cm desk)."
+      },
+      {
+        "axis": "ATTR-10-003 (Upholstery Material)",
+        "applies_to": ["PT-10-000001", "PT-10-000002", "PT-10-000012", "PT-10-000014"],
+        "rule": "Permitted only when frame geometry is identical (e.g., Mesh vs PU Leather of same chair model)."
+      }
+    ],
+    "split_to_new_master_product_triggers": [
+      "Different primary structural material class (e.g., Solid Wanza Wood bed vs Steel Bunk Bed).",
+      "Different core product type (e.g., Standalone Dining Table vs 7-Piece Dining Set with Chairs).",
+      "Different mattress core technology (e.g., Extra Bonded Foam vs Pocket Spring)."
+    ],
+    "offer_level_non_variants": [
+      "Condition (New vs Used — merchant offer attribute, not a master variant)",
+      "Merchant warranty duration, delivery fee, stock location (Addis Ababa sub-city/region), and assembly lead time"
+    ],
+    "exact_match_filter_rule": "Multi-attribute faceted search MUST evaluate AND across attributes within the SAME variant and SAME merchant offer (e.g., a 150cm Brown variant + 180cm White variant must NOT match a query for 150cm White)."
+  },
+  "naming_rules": {
+    "master_title_formula": "[Brand / 'Unbranded' omitted if artisan] + [Model/Series if verified] + [Key Differentiator: Size/Seating/Doors] + [Primary Material] + [Product Type] + [Color (variant level)]",
+    "examples": [
+      {
+        "en": "Wanza Furnishings 150×190 cm Solid Wanza Wood Bed Frame – Natural Walnut",
+        "ar": "وانزا للأثاث هيكل سرير خشب وانزا طبيعي 150×190 سم – جوزي طبيعي",
+        "am": "ዋንዛ ፈርኒቸር 150×190 ሴ.ሜ ጠንካራ የዋንዛ እንጨት አልጋ – ቡናማ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "Keste Damena Rainbow 150×190×20 cm High-Density Polyurethane Foam Mattress",
+        "ar": "كيستي دامينا رينبو مرتبة إسفنج عالي الكثافة 150×190×20 سم",
+        "am": "ቀስተ ዳመና ሬይንቦው 150×190×20 ሴ.ሜ ባለከፍተኛ ጥግግት ፎም ፍራሽ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "en": "3F Finfine 6-Seater Solid Wood Dining Table Set (180×80 cm, 7 Pieces)",
+        "ar": "3F فينفيني طقم طاولة طعام خشب طبيعي لـ 6 أشخاص (180×80 سم، 7 قطع)",
+        "am": "3F ፊንፊኔ ባለ 6 መቀመጫ የእንጨት የምግብ ጠረጴዛ ስብስብ (180×80 ሴ.ሜ፣ 7 ቁራጮች)",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "prohibited_in_master_title": [
+      "Prices in ETB/USD or discount percentages ('-10%', 'ETB 65,000')",
+      "Merchant names, phone numbers, or delivery promos ('Free Delivery Addis Ababa', 'Call 09...')",
+      "Promotional fluff ('Luxury', 'Order Instantly', 'Best Quality', 'መልካም በአል')",
+      "Per-square-meter custom workshop quotes ('Priced Per Square Meter' / 'በካሬ')"
+    ],
+    "unit_normalization": "Normalize Ethiopian Jiji meter shorthand ('1.20m', '1.50m', '1.80m') to centimeters ('120 cm', '150 cm', '180 cm') in structured attributes while keeping meter synonyms searchable."
+  },
+  "brands_observed": [
+    {
+      "brand_name": "3F (Finfine Furniture Factory PLC)",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (Saris Factory; Jacros, Piazza, Urael showrooms; est. 1959 E.C.)",
+      "observed_product_types": ["PT-10-000001", "PT-10-000006", "PT-10-000011", "PT-10-000013"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-014"]
+    },
+    {
+      "brand_name": "Wanza Furnishings Industry PLC",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (Lideta / MIDROC Investment Group; est. 2003)",
+      "observed_product_types": ["PT-10-000006", "PT-10-000008", "PT-10-000011", "PT-10-000013", "PT-10-000015"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-015"]
+    },
+    {
+      "brand_name": "Keste Damena (Rainbow Foam & Plastic Industry PLC)",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (Bole & Tanzania St; est. 1995/1996)",
+      "observed_product_types": ["PT-10-000001", "PT-10-000006", "PT-10-000007", "PT-10-000013", "PT-10-000018"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-016"]
+    },
+    {
+      "brand_name": "Rodas Foam",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (observed on Jiji Ethiopia listings for Extra Bonded Foam)",
+      "observed_product_types": ["PT-10-000007"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-010", "SRC-CAT10-016"]
+    },
+    {
+      "brand_name": "Cocotouch",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa (observed on Jiji Ethiopia sofa listings)",
+      "observed_product_types": ["PT-10-000001", "PT-10-000002"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-010"]
+    },
+    {
+      "brand_name": "Intex",
+      "origin_country": "United States / Global",
+      "local_presence": "Imported inflatable/air mattresses observed on Jiji Ethiopia",
+      "observed_product_types": ["PT-10-000007"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-010"]
+    },
+    {
+      "brand_name": "Local Artisan / Unbranded Workshop (Generic)",
+      "origin_country": "Ethiopia",
+      "local_presence": "Addis Ababa workshops (e.g., Merkato, Saris, Bole corridors) selling standard ready-made Wanza/MDF units",
+      "observed_product_types": ["PT-10-000001", "PT-10-000003", "PT-10-000004", "PT-10-000006", "PT-10-000008", "PT-10-000011", "PT-10-000018"],
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-010", "SRC-CAT10-011", "SRC-CAT10-012"]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-10-001",
+      "labels": { "ar": "توفير المساحة", "en": "Space-Saving", "am": "ቦታ ቆጣቢ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to foldable, stackable, bunk beds, nesting tables, and under-bed storage furniture suitable for Addis Ababa condominiums."
+    },
+    {
+      "tag_id": "TAG-10-002",
+      "labels": { "ar": "خشب وانزا محلي", "en": "Ethiopian Wanza Wood", "am": "የዋንዛ እንጨት" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies when ATTR-10-024 specifies verified Ethiopian Wanza (Cordia africana) solid timber."
+    },
+    {
+      "tag_id": "TAG-10-003",
+      "labels": { "ar": "العمل من المنزل", "en": "Home Office", "am": "የቤት ቢሮ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to compact desks (<=140cm) and ergonomic chairs suitable for residential study/work."
+    },
+    {
+      "tag_id": "TAG-10-004",
+      "labels": { "ar": "جاهز دون تركيب", "en": "No Assembly Required", "am": "መገጣጠም የማይፈልግ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies when ATTR-10-012 == 'No (Ready Assembled)'."
+    },
+    {
+      "tag_id": "TAG-10-005",
+      "labels": { "ar": "شحن مفكك (فلات باك)", "en": "Flat-Pack", "am": "በሳጥን የሚላክ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies when ATTR-10-026.flat_pack == true."
+    },
+    {
+      "tag_id": "TAG-10-006",
+      "labels": { "ar": "مناسب للمقاهي والمطاعم", "en": "Cafe & Hospitality Ready", "am": "ለካፌ እና ሬስቶራንት ተስማሚ" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to commercial-grade dining chairs, bar stools, and stackable patio sets."
+    },
+    {
+      "tag_id": "TAG-10-007",
+      "labels": { "ar": "تخزين مدمج", "en": "Built-In Storage", "am": "ተጨማሪ ማከማቻ ያለው" },
+      "am_status": "needs_native_review",
+      "assignment_rule": "Applies to beds with drawers/hydraulic lift, storage benches, and lift-top coffee tables."
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-10-001",
+      "type": "automatic",
+      "labels": { "ar": "تجهيز شقق الكوندومينيوم", "en": "Condominium & Compact Living", "am": "ለኮንዶሚኒየም እና አነስተኛ ቤቶች" },
+      "am_status": "needs_native_review",
+      "rule": "department_id == 'CAT-10' AND (TAG-10-001 in tags OR (product_type_id == 'PT-10-000018' AND overall_length_cm <= 120))",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-10-002",
+      "type": "automatic",
+      "labels": { "ar": "أثاث المكتب المنزلي المريح", "en": "Ergonomic Home Office Setup", "am": "ምቹ የቤት ቢሮ ዕቃዎች" },
+      "am_status": "needs_native_review",
+      "rule": "product_type_id in ['PT-10-000013', 'PT-10-000014', 'PT-10-000015'] AND TAG-10-003 in tags",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-10-003",
+      "type": "curated_manual",
+      "labels": { "ar": "صناعة إثيوبية من خشب الوانزا", "en": "Ethiopian Solid Wanza Craftsmanship", "am": "በኢትዮጵያ የተሰሩ የዋንዛ ዕቃዎች" },
+      "am_status": "needs_native_review",
+      "rule": "Curated review-approved items with TAG-10-002 from verified local manufacturers and workshops.",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-10-004",
+      "type": "automatic",
+      "labels": { "ar": "تجهيز غرف النوم الكاملة", "en": "Sleep & Bedroom Essentials", "am": "የመኝታ ቤት ዋና ዕቃዎች" },
+      "am_status": "needs_native_review",
+      "rule": "primary_category_id in ['CAT-10-S0003', 'CAT-10-S0004']",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "normalization_rules": [
+      "Map '1.20m' / '1.20 meter' / '1.2m' <-> '120 cm' within CAT-10 queries only.",
+      "Map '1.50m' / '1.5 meter' <-> '150 cm' within CAT-10 queries only.",
+      "Map '1.80m' / '1.8 meter' <-> '180 cm' within CAT-10 queries only.",
+      "Strip merchant spam prefixes ('Brand New', 'Free Delivery') during indexing."
+    ],
+    "synonym_groups": [
+      {
+        "canonical_concept": "Sofa",
+        "scope": "PT-10-000001",
+        "en": ["sofa", "couch", "sectional", "l-shape sofa", "majlis", "arabian majlis"],
+        "ar": ["كنبة", "أريكة", "طقم كنب", "كنب زاوية", "مجلس عربي"],
+        "am": ["ሶፋ", "አረቢያን መጅሊስ", "መጅሊስ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Bed Frame",
+        "scope": "PT-10-000006",
+        "en": ["bed", "bed frame", "bunk bed", "double bed", "king bed"],
+        "ar": ["سرير", "تخت", "سرير دورين", "هيكل سرير"],
+        "am": ["አልጋ", "ተደራራቢ አልጋ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Mattress",
+        "scope": "PT-10-000007",
+        "en": ["mattress", "foam mattress", "bonded foam", "extra bonded", "spring mattress"],
+        "ar": ["مرتبة", "فرشة سرير", "مرتبة طبية غير علاجية", "مرتبة إسفنج"],
+        "am": ["ፍራሽ", "ፎም ፍራሽ", "ኤክስትራ ቦንድድ ፎም"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Wardrobe",
+        "scope": "PT-10-000008",
+        "en": ["wardrobe", "armoire", "closet cabinet", "cupboard"],
+        "ar": ["خزانة ملابس", "دولاب", "كبت"],
+        "am": ["ቁምሳጥን", "የልብስ ቁምሳጥን"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "TV Stand",
+        "scope": "PT-10-000004",
+        "en": ["tv stand", "tv unit", "media console", "entertainment center"],
+        "ar": ["طاولة تلفاز", "وحدة تلفزيون", "ستاند تلفزيون"],
+        "am": ["የቲቪ ማስቀመጫ", "ቲቪ ስታንድ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Coffee Table",
+        "scope": "PT-10-000003",
+        "en": ["coffee table", "center table", "sofa table", "tea table"],
+        "ar": ["طاولة قهوة", "طاولة وسط", "طربيزة"],
+        "am": ["የቡና ጠረጴዛ", "የሶፋ ጠረጴዛ"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Office Chair",
+        "scope": "PT-10-000014",
+        "en": ["office chair", "ergonomic chair", "swivel chair", "mesh chair", "executive chair"],
+        "ar": ["كرسي مكتب", "كرسي دوار", "كرسي إرجونوميك", "كرسي مدير"],
+        "am": ["የቢሮ ወንበር", "የሚሽከረከር ወንበር", "ምቹ የቢሮ ወንበር"],
+        "am_status": "needs_native_review"
+      },
+      {
+        "canonical_concept": "Dining Table",
+        "scope": "PT-10-000011",
+        "en": ["dining table", "dining set", "kitchen table"],
+        "ar": ["طاولة طعام", "سفرة", "طقم سفرة"],
+        "am": ["የምግብ ጠረጴዛ", "ዳይኒንግ ቴብል"],
+        "am_status": "needs_native_review"
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-10-001",
+      "relation_type": "mattress_to_bed_frame_fit",
+      "source_product_type": "PT-10-000007",
+      "target_product_type": "PT-10-000006",
+      "matching_logic": "Exact match on ATTR-10-015 (bed_mattress_standard_size) OR (|mattress_length_cm - frame_inner_length_cm| <= 2 AND |mattress_width_cm - frame_inner_width_cm| <= 2). Critically distinguish Ethiopian 150×190 cm from international Queen 150×200 cm (10 cm overhang = INCOMPATIBLE).",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"],
+      "unknown_policy": "Never display UNKNOWN as COMPATIBLE."
+    },
+    {
+      "rule_id": "COMP-10-002",
+      "relation_type": "tv_stand_to_tv_screen_fit",
+      "source_product_type": "PT-10-000004",
+      "target_product_type": "CAT-03 Television",
+      "matching_logic": "TV screen diagonal <= ATTR-10-019 (max_tv_screen_size_inch) AND TV stand base width <= ATTR-10-006 (overall_length_cm) AND TV weight_kg <= ATTR-10-011 (max_load_capacity_kg).",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"]
+    },
+    {
+      "rule_id": "COMP-10-003",
+      "relation_type": "dining_chair_to_dining_table_clearance",
+      "source_product_type": "PT-10-000012",
+      "target_product_type": "PT-10-000011",
+      "matching_logic": "Table overall_height_cm (typically 74–76 cm) minus Chair seat_height_cm (typically 44–48 cm) must be between 25 cm and 32 cm for standard leg clearance; bar stools (65–75 cm seat) are INCOMPATIBLE with standard 75 cm dining tables.",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"]
+    },
+    {
+      "rule_id": "COMP-10-004",
+      "relation_type": "office_chair_to_desk_clearance",
+      "source_product_type": "PT-10-000014",
+      "target_product_type": "PT-10-000013",
+      "matching_logic": "Desk under-apron knee clearance height >= Chair armrest height at lowest setting (or chair is armless / has flip-up arms).",
+      "states": ["COMPATIBLE", "INCOMPATIBLE", "UNKNOWN"]
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "area": "Ethiopian National Standards & Conformity",
+      "authority": "Ethiopian Standards Agency (ESA) / Institute of Ethiopian Standards (IES) & SGS Ethiopia",
+      "requirements": "Furniture and mattresses sold in Ethiopia are subject to applicable Ethiopian Standards (ES) where mandated, and voluntary/commercial conformity testing via accredited labs (e.g., SGS Ethiopia referencing EN, ISO, ASTM, BIFMA).",
+      "status": "VERIFIED_EVIDENCE",
+      "source_ids": ["SRC-CAT10-017"]
+    },
+    {
+      "area": "Structural Load & Seating Safety",
+      "standards_referenced": ["EN 12520:2024 (Domestic seating, adult use up to 110 kg)", "ANSI/BIFMA X5.1 (Office chairs)", "ANSI/BIFMA X5.5 (Desks & tables)", "ANSI/BIFMA X5.9 (Storage units)"],
+      "catalog_enforcement": "Require ATTR-10-011 (max_load_capacity_kg) separately from ATTR-10-010 (item_net_weight_kg); disallow unverified medical/orthopedic therapeutic claims on mattresses or chairs.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-008", "SRC-CAT10-018"]
+    },
+    {
+      "area": "Tip-Over Stability for Tall Storage Units",
+      "standards_referenced": ["ASTM F2057 (Clothing Storage Units tip-over safety)", "EN 14749 (Domestic storage furniture)"],
+      "catalog_enforcement": "Trigger conditional requirement on ATTR-10-023 (anti_tip_restraint_included) for wardrobes, dressers, bookcases, and filing cabinets >= 75 cm tall.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-018"]
+    },
+    {
+      "area": "Composite Wood Formaldehyde & Foam Chemical Safety",
+      "standards_referenced": ["EPA TSCA Title VI / CARB P2 / EU E1 formaldehyde emission limits for MDF/particleboard/plywood"],
+      "catalog_enforcement": "Optional disclosure field ATTR-10-024 (wood_species_or_panel_grade); prohibit standalone paints, varnishes, thinners, and wood glues (EX-09).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-CAT10-016", "SRC-CAT10-018", "SRC-CAT10-019"]
+    },
+    {
+      "area": "Strict Launch Exclusions Enforcement",
+      "excluded_codes": ["EX-09 (Paints, Varnishes, Wood Glues & Adhesives)", "EX-10 (Medical Hospital Beds & Clinical Furniture)", "EX-12 (Carpentry, Made-to-Order Labor & Installation Services)"],
+      "catalog_enforcement": "Block at intake/moderation even when bundled with valid furniture items.",
+      "status": "APPROVED_BASELINE",
+      "source_ids": ["SRC-CAT10-019"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-11",
+      "other_department_name": "Home Textiles (المفروشات والمنسوجات المنزلية)",
+      "boundary_rule": "CAT-10 owns physical mattresses (PT-10-000007) and upholstered furniture frames; CAT-11 owns soft textiles including bed sheets, duvets, pillows, mattress protectors/toppers (soft), sofa slipcovers, curtains, and rugs.",
+      "disambiguation_examples": ["Foam Mattress -> CAT-10", "Waterproof Mattress Protector -> CAT-11", "Sofa Throw Blanket -> CAT-11"]
+    },
+    {
+      "other_department_id": "CAT-12",
+      "other_department_name": "Home & Kitchen (الأدوات المنزلية والمطبخ)",
+      "boundary_rule": "CAT-10 owns freestanding structural furniture (wardrobes, shoe cabinets, freestanding kitchen cabinets, bookshelves); CAT-12 owns small non-furniture organizers, countertop dish/spice racks, over-the-door fabric hangers, vases, wall frames, and decorative mirrors without vanity tables.",
+      "disambiguation_examples": ["120cm Freestanding Condominium Kitchen Cabinet -> CAT-10", "Countertop Spice Rack -> CAT-12", "Over-the-Door Fabric Shoe Pocket -> CAT-12"]
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "Mother & Baby (الأمومة والطفولة)",
+      "boundary_rule": "CAT-17 owns all infant and toddler safety-regulated furniture: baby cribs, cots, bassinets, crib mattresses, baby changing tables, and infant high chairs/booster seats; CAT-10 owns adult and youth/teen beds (>=90×190 cm) and standard household furniture.",
+      "disambiguation_examples": ["Baby Crib & Infant High Chair -> CAT-17", "90×190 cm Youth Bunk Bed -> CAT-10"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "Electronics (الإلكترونيات)",
+      "boundary_rule": "CAT-10 owns floor-standing TV stands and media consoles (PT-10-000004); CAT-03 owns metal VESA wall-mount brackets and television sets."
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "Tools & Equipment (الأدوات والمعدات)",
+      "boundary_rule": "CAT-10 owns household/office shelving and filing cabinets; CAT-13 owns industrial workbenches, heavy garage tool chests, ladders, and fireproof safes."
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness (الرياضة واللياقة البدنية)",
+      "boundary_rule": "CAT-10 owns patio/garden furniture; CAT-15 owns weight-lifting benches and portable camping cots/folding camp chairs."
+    }
+  ],
+  "edge_cases": [
+    {
+      "edge_case_id": "EC-10-001",
+      "scenario": "Merchant lists a 'Sofa + Free On-Site Assembly & Custom Measurement Service' or 'Arabian Majlis Priced Per Square Meter (በካሬ)'",
+      "resolution": "Reject per-sqm custom labor quotes under EX-12 (Services). Only finished, pre-dimensioned physical furniture SKUs with fixed L×W×H cm and fixed unit price are permitted; delivery/assembly coordination is handled outside catalog product identity."
+    },
+    {
+      "edge_case_id": "EC-10-002",
+      "scenario": "Merchant enters '45 kg' in a single 'Weight' field for a Dining Chair",
+      "resolution": "Hard schema validation: enforce two distinct fields — ATTR-10-010 (item_net_weight_kg, e.g., 6.5 kg) and ATTR-10-011 (max_load_capacity_kg, e.g., 120 kg) — with sanity check warning if chair net weight > 35 kg or load capacity < 50 kg."
+    },
+    {
+      "edge_case_id": "EC-10-003",
+      "scenario": "Merchant lists a 'Manual/Electric Hospital Bed with IV Pole' or 'Medical Orthopedic Anti-Bedsore Mattress'",
+      "resolution": "Block and reject under EX-10 (Medical Supplies/Equipment). Non-medical consumer mattresses claiming 'orthopedic comfort' must strip clinical/therapeutic claims before approval."
+    },
+    {
+      "edge_case_id": "EC-10-004",
+      "scenario": "Merchant bundles a DIY Wooden Bed Frame with a can of Wood Varnish and Wood Glue",
+      "resolution": "Reject the bundle under EX-09 (Paints, Varnishes & Adhesives). Bundles are evaluated per component; no excluded item may enter CAT-10 inside a bundle."
+    },
+    {
+      "edge_case_id": "EC-10-005",
+      "scenario": "Ethiopian 1.50m (150×190 cm) Bed Frame vs Imported Queen (150×200 cm) Mattress mismatch",
+      "resolution": "Require explicit L×W cm dimensions (ATTR-10-006, ATTR-10-007) alongside ATTR-10-015 so COMP-10-001 flags the 10 cm length discrepancy as INCOMPATIBLE."
+    },
+    {
+      "edge_case_id": "EC-10-006",
+      "scenario": "Storefront filter leak — attempting to expose 'Assembly Required', 'Seating Capacity', or 'Max Load Capacity' as specialized storefront filters",
+      "resolution": "Block at UI/filter governance layer. Per DOC-0008 / ADR-0003, CAT-10 approved specialized filters are STRICTLY limited to الخامة (Material), الأبعاد (Dimensions), and اللون (Color) alongside the 6 general filters. Other attributes remain searchable and visible in specifications only."
+    },
+    {
+      "edge_case_id": "EC-10-007",
+      "scenario": "Used vs Brand New furniture listings from multiple merchants in Addis Ababa (e.g., same 3F dining set)",
+      "resolution": "Map both offers to the single central Master Product ID; isolate 'New' vs 'Used' condition, price (ETB/USD), stock location, and merchant photos at the independent Merchant Offer layer without duplicating the master product."
+    }
+  ]
+}

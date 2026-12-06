@@ -1,0 +1,481 @@
+{
+  "track_id": "track_B4_I",
+  "scope": [
+    "CAT-04 (Home Appliances)",
+    "CAT-14 (Automotive)",
+    "TECH-0001 (SKU, Order Routing & Merchant Sync)"
+  ],
+  "generated_at": "2026-12-01T18:36:00+03:00",
+  "status": "PROPOSED_DESIGN_TEST",
+  "tech0001_analysis": {
+    "source_documents": [
+      "GitHub_snapshot/docs/architecture/technologies/TECH-0001-sku-order-routing.md (DOC-0004, status: under_review)",
+      "GitHub_snapshot/docs/reference/logistics.md (LOG-001 Hudhud Cargo, LOG-002 Al-Faras Cargo, status: initial_study_only)",
+      "common/offer_and_merchant_mapping.md",
+      "schemas/JSON_schemas/merchant_offer.schema.json",
+      "examples/merchant_mappings.json",
+      "examples/merchant_offers.json"
+    ],
+    "policy_disclaimer": "PROPOSED_DESIGN_TEST ONLY — NOT an approved operational routing policy. Single-source vs multi-source eligibility, online vs local POS stock isolation, warehouse priority, item splitting, and tie-breaker weights remain pending owner decision under MKT-01-A.",
+    "logistics_reference_status": {
+      "LOG-001": {
+        "name_ar": "هدهد للشحن",
+        "name_en": "Hudhud Cargo",
+        "verification_status": "UNVERIFIED_PARTNERSHIP_AND_API",
+        "notes": "Requires legal entity verification, intra-city/inter-city coverage matrix, vehicle sizing (bike/car/cargo truck for CAT-04 white goods & CAT-14 tires/body parts), COD/tracking, and damage/loss SLA before production routing."
+      },
+      "LOG-002": {
+        "name_ar": "الفرس للشحن",
+        "name_en": "Al-Faras Cargo",
+        "verification_status": "UNVERIFIED_PARTNERSHIP_AND_API",
+        "notes": "Requires legal entity verification, intra-city/inter-city coverage matrix, vehicle sizing, COD/tracking, and damage/loss SLA before production routing."
+      }
+    },
+    "inventory_bucket_model": {
+      "formula": "available_qty = max(0, physical_qty - reserved_qty - unsellable_qty)",
+      "buckets": [
+        {
+          "field": "physical_qty",
+          "definition": "Total physical units counted on shelf at the specific location (WMS for platform warehouse; merchant ERP/POS for merchant store)."
+        },
+        {
+          "field": "reserved_qty",
+          "definition": "Units soft- or hard-allocated to open/confirmed orders prior to physical dispatch. Reduces available_qty without immediately reducing physical_qty."
+        },
+        {
+          "field": "available_qty",
+          "definition": "Net sellable units eligible for new order reservation. Must never be double-counted across locations or across merchants."
+        },
+        {
+          "field": "in_transit_qty",
+          "definition": "Units moving between merchant and platform warehouse or inbound replenishment. Excluded from available_qty until received and verified."
+        },
+        {
+          "field": "unsellable_qty",
+          "definition": "Damaged, quarantined, recalled, expired, or inspection-hold units. Subtracted from physical_qty when computing available_qty."
+        }
+      ],
+      "integrity_guards": [
+        "Never merge stock across distinct merchants into one offer or reservation.",
+        "Never duplicate a Master Product or Product Detail Page (PDP) because of multiple fulfillment locations.",
+        "WMS is source of truth for platform warehouse stock; merchant system is source of truth for merchant-held stock. Read-only sync alone does not guarantee hard-reservation lock."
+      ]
+    },
+    "sku_and_location_models": {
+      "model_a_two_sku": {
+        "label": "Two-SKU Fulfillment Path Model (-M / -W)",
+        "status": "PROPOSED_DESIGN_TEST",
+        "description": "Assigns separate merchant_sku suffixes per fulfillment path (e.g., SKU-M for merchant location M01, SKU-W for platform warehouse W01) while mapping both to the exact same (master_product_id, variant_id).",
+        "pros": "Works cleanly with legacy external ERPs/POS systems that model one SKU per fulfillment channel.",
+        "cons": "Requires strict canonical mapping validation so the two SKUs never create duplicate PDPs."
+      },
+      "model_b_fixed_sku_plus_location_id": {
+        "label": "Fixed-SKU + Location ID Composite-Key Model",
+        "status": "PROPOSED_DESIGN_TEST",
+        "description": "Keeps one canonical merchant_sku per (merchant_id, variant_id) and keys inventory records by composite key (merchant_id, merchant_sku, location_id).",
+        "pros": "Eliminates SKU proliferation across multi-branch Ethiopian merchants (e.g., Bole + Adama + Hawassa).",
+        "cons": "Requires location-aware sync payloads (location_id mandatory on every inventory delta)."
+      }
+    },
+    "sync_and_concurrency_controls": {
+      "idempotency": "Every inventory mutation or order-routing reservation event must carry a unique idempotency_key; duplicate deliveries with the same key return the prior result without double-decrementing stock.",
+      "stale_timestamp_rejection": "Compare incoming payload source_updated_at (ISO-8601 UTC) against stored last_sync_updated_at per (merchant_id, merchant_sku, location_id). Reject payloads where source_updated_at < last_sync_updated_at with status 409_STALE_TIMESTAMP_REJECTED.",
+      "order_routing_criteria": [
+        "Hard eligibility gates: reservable available_qty >= requested_qty AND delivery coverage to destination.",
+        "Soft ranking factors (weights unapproved): geographic proximity, delivery cost, fulfillment speed, order consolidation (fewer splits), stock reliability, and operational warehouse priority."
+      ]
+    },
+    "proposed_enhancements_to_offer_and_merchant_mapping_md": [
+      "Add Section 3: Five-Bucket Inventory Accounting (physical, reserved, available, in_transit, unsellable) and strict anti-double-counting rule.",
+      "Add Section 4: Dual Representation Support (PROPOSED_DESIGN_TEST) documenting Model A (-M/-W two-SKU) and Model B (fixed merchant_sku + location_id composite key) mapped to a single (master_product_id, variant_id).",
+      "Add Section 5: Sync Integrity & Order Routing Hooks — idempotency_key deduplication, source_updated_at stale-timestamp rejection, reservation-vs-dispatch lifecycle, and unverified logistics carrier references (LOG-001 Hudhud Cargo, LOG-002 Al-Faras Cargo)."
+    ]
+  },
+  "sync_test_fixtures": {
+    "policy_tag": "PROPOSED_DESIGN_TEST",
+    "is_synthetic_example": true,
+    "merchant_mappings_fixtures": [
+      {
+        "mapping_id": "MAP-SYN-T01-M",
+        "merchant_id": "MRC-SYN-04",
+        "external_system": "ERP_Sync_v2",
+        "external_sku": "MITAD-IND-50-M",
+        "external_name": "Induction Electric Injera Mitad 50cm 1500W (Merchant Store)",
+        "mapped_master_id": "MP-SYN-040001",
+        "mapped_variant_id": "VAR-SYN-040001",
+        "fulfillment_model": "two_sku_suffix",
+        "location_id": "LOC-MRC04-M01",
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "mapping_id": "MAP-SYN-T01-W",
+        "merchant_id": "MRC-SYN-04",
+        "external_system": "WMS_Platform_v1",
+        "external_sku": "MITAD-IND-50-W",
+        "external_name": "Induction Electric Injera Mitad 50cm 1500W (Platform Warehouse)",
+        "mapped_master_id": "MP-SYN-040001",
+        "mapped_variant_id": "VAR-SYN-040001",
+        "fulfillment_model": "two_sku_suffix",
+        "location_id": "LOC-PLT-W01",
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "mapping_id": "MAP-SYN-T02-FIXED",
+        "merchant_id": "MRC-SYN-14",
+        "external_system": "AutoParts_POS_v1",
+        "external_sku": "TOY-PAD-04465-02220",
+        "external_name": "Front Brake Pad Set Toyota Corolla 2014-2019 (04465-02220)",
+        "mapped_master_id": "MP-SYN-140001",
+        "mapped_variant_id": "VAR-SYN-140001",
+        "fulfillment_model": "fixed_sku_plus_location_id",
+        "location_ids": ["LOC-MRC14-BOLE", "LOC-MRC14-ADAMA"],
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      }
+    ],
+    "merchant_offers_fixtures": [
+      {
+        "fixture_id": "FIX-TWO-SKU-01",
+        "scenario": "Model A: 2-SKU (-M / -W) split for same Master Variant without PDP duplication",
+        "offer_id": "OFR-SYN-T01",
+        "merchant_id": "MRC-SYN-04",
+        "store_id": "STR-SYN-04",
+        "master_product_id": "MP-SYN-040001",
+        "variant_id": "VAR-SYN-040001",
+        "merchant_sku": "MITAD-IND-50-M",
+        "linked_warehouse_sku": "MITAD-IND-50-W",
+        "condition_id": "CND-01",
+        "price": 14500,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC04-M01",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 8,
+            "reserved_qty": 2,
+            "unsellable_qty": 1,
+            "in_transit_qty": 0,
+            "available_qty": 5,
+            "source_updated_at": "2026-12-01T15:00:00Z"
+          },
+          {
+            "location_id": "LOC-PLT-W01",
+            "location_type": "platform_warehouse",
+            "region": "Addis Ababa",
+            "city": "Kaliti",
+            "physical_qty": 10,
+            "reserved_qty": 1,
+            "unsellable_qty": 0,
+            "in_transit_qty": 4,
+            "available_qty": 9,
+            "source_updated_at": "2026-12-01T15:05:00Z"
+          }
+        ],
+        "eligible_carrier_candidates_unverified": ["LOG-001", "LOG-002"],
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-MULTI-LOC-02",
+        "scenario": "Model B: Fixed-SKU + LocationID multi-location stock (Bole + Adama)",
+        "offer_id": "OFR-SYN-T02",
+        "merchant_id": "MRC-SYN-14",
+        "store_id": "STR-SYN-14",
+        "master_product_id": "MP-SYN-140001",
+        "variant_id": "VAR-SYN-140001",
+        "merchant_sku": "TOY-PAD-04465-02220",
+        "condition_id": "CND-01",
+        "price": 4200,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC14-BOLE",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 6,
+            "reserved_qty": 1,
+            "unsellable_qty": 0,
+            "in_transit_qty": 2,
+            "available_qty": 5,
+            "source_updated_at": "2026-12-01T14:30:00Z"
+          },
+          {
+            "location_id": "LOC-MRC14-ADAMA",
+            "location_type": "merchant_branch",
+            "region": "Oromia",
+            "city": "Adama",
+            "physical_qty": 4,
+            "reserved_qty": 0,
+            "unsellable_qty": 1,
+            "in_transit_qty": 0,
+            "available_qty": 3,
+            "source_updated_at": "2026-12-01T14:35:00Z"
+          }
+        ],
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-IDEMPOTENCY-03",
+        "scenario": "Idempotency: duplicate reservation/sync event with identical idempotency_key must not double-deduct",
+        "event_type": "INVENTORY_RESERVE",
+        "idempotency_key": "IDEMP-SYN-20261201-0001",
+        "merchant_id": "MRC-SYN-14",
+        "merchant_sku": "TOY-PAD-04465-02220",
+        "location_id": "LOC-MRC14-BOLE",
+        "requested_qty": 1,
+        "attempt_1_result": {"status": "APPLIED", "reserved_qty_after": 2, "available_qty_after": 4},
+        "attempt_2_result": {"status": "NO_OP_IDEMPOTENT_REPLAY", "reserved_qty_after": 2, "available_qty_after": 4},
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-STALE-TS-04",
+        "scenario": "Stale-timestamp rejection: out-of-order sync payload older than current state is rejected",
+        "event_type": "INVENTORY_SYNC",
+        "idempotency_key": "IDEMP-SYN-20261201-0002",
+        "merchant_id": "MRC-SYN-04",
+        "merchant_sku": "MITAD-IND-50-M",
+        "location_id": "LOC-MRC04-M01",
+        "stored_last_updated_at": "2026-12-01T15:00:00Z",
+        "incoming_source_updated_at": "2026-12-01T14:40:00Z",
+        "incoming_physical_qty": 20,
+        "expected_outcome": {
+          "http_status": 409,
+          "error_code": "STALE_TIMESTAMP_REJECTED",
+          "physical_qty_unchanged": 8
+        },
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-OOS-05",
+        "scenario": "Out-of-stock: physical stock fully reserved/unsellable -> offer unavailable for this merchant only",
+        "offer_id": "OFR-SYN-T05",
+        "merchant_id": "MRC-SYN-04",
+        "store_id": "STR-SYN-04",
+        "master_product_id": "MP-SYN-040002",
+        "variant_id": "VAR-SYN-040002",
+        "merchant_sku": "HISENSE-297L-FREEZER",
+        "condition_id": "CND-01",
+        "price": 52000,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC04-M01",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 2,
+            "reserved_qty": 2,
+            "unsellable_qty": 0,
+            "in_transit_qty": 3,
+            "available_qty": 0,
+            "source_updated_at": "2026-12-01T15:10:00Z"
+          }
+        ],
+        "expected_routing_action": "MARK_OFFER_OUT_OF_STOCK_INDEPENDENT_OF_OTHER_MERCHANTS",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      }
+    ]
+  },
+  "keywords": {
+    "CAT-04": [
+      {"department_id": "CAT-04", "scope_id": "PT-04-000001", "term_ar": "ثلاجة منزلية", "term_am": "የቤት ፍሪጅ", "term_en": "refrigerator", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000002", "term_ar": "فريزر أفقي", "term_am": "ዲፕ ፍሪዘር", "term_en": "chest freezer", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000003", "term_ar": "غسالة ملابس أوتوماتيك", "term_am": "አውቶማቲክ የልብስ ማጠቢያ ማሽን", "term_en": "automatic washing machine", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000005", "term_ar": "فرن كهربائي منزلي", "term_am": "የኤሌክትሪክ ምድጃ እና ኦቨን", "term_en": "electric cooker oven", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000007", "term_ar": "غسالة صحون", "term_am": "የዕቃ ማጠቢያ ማሽን", "term_en": "dishwasher", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000008", "term_ar": "ميتاد إينجيرا كهربائي", "term_am": "የኤሌክትሪክ እንጀራ ምጣድ", "term_en": "electric injera mitad", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000010", "term_ar": "فرن ميكروويف", "term_am": "ማይክሮዌቭ ኦቨን", "term_en": "microwave oven", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000011", "term_ar": "قلاية هوائية", "term_am": "ኤር ፍራየር", "term_en": "air fryer", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000012", "term_ar": "خلاط ومطحنة بهارات", "term_am": "ብሌንደር እና የቅመም መፍጫ", "term_en": "blender and spice grinder", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000013", "term_ar": "غلاية مياه كهربائية", "term_am": "የኤሌክትሪክ ውሃ ማፍያ", "term_en": "electric kettle", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000015", "term_ar": "مكيف هواء سبليت", "term_am": "ስፕሊት ኤር ኮንዲሽነር", "term_en": "split air conditioner", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000019", "term_ar": "مكنسة كهربائية", "term_am": "ቫክዩም ክሊነር", "term_en": "vacuum cleaner", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000020", "term_ar": "مكواة بخار", "term_am": "የእንፋሎት ካውያ", "term_en": "steam iron", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-04", "scope_id": "PT-04-000021", "term_ar": "موزع مياه كهربائي", "term_am": "የውሃ ማከፋፈያ", "term_en": "water dispenser", "am_status": "needs_native_review", "status": "PROPOSED"}
+    ],
+    "CAT-14": [
+      {"department_id": "CAT-14", "scope_id": "PT-14-000001", "term_ar": "فحمات فرامل سيارة", "term_am": "የመኪና ፍሬን ፓድ", "term_en": "car brake pads", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000002", "term_ar": "فلتر هواء ومكيف جاف", "term_am": "የመኪና አየር ፊልተር", "term_en": "car air filter", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000003", "term_ar": "بواجي إشعال سيارة", "term_am": "ስፓርክ ፕላግ", "term_en": "spark plug", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000005", "term_ar": "مصباح أمامي سيارة", "term_am": "የመኪና የፊት መብራት", "term_en": "car headlight", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000006", "term_ar": "مساحات زجاج أمامي", "term_am": "የመስታወት መጥረጊያ", "term_en": "wiper blade", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000007", "term_ar": "مرآة جانبية وصدام", "term_am": "የጎን መስታወት እና ፓራወልት", "term_en": "side mirror and bumper", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000009", "term_ar": "إطارات سيارات", "term_am": "የመኪና ጎማ", "term_en": "car tire", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000010", "term_ar": "جنوط ألمنيوم", "term_am": "የመኪና ሪም", "term_en": "alloy wheel rim", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000011", "term_ar": "شاشة أندرويد للسيارة", "term_am": "የመኪና አንድሮይድ ስክሪን", "term_en": "android car stereo", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000012", "term_ar": "كاميرا داش كام للسيارة", "term_am": "የመኪና ዳሽ ካም", "term_en": "car dashcam", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000013", "term_ar": "جهاز فحص أعطال OBD2", "term_am": "OBD2 የመኪና መመርመሪያ", "term_en": "obd2 diagnostic scanner", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000014", "term_ar": "منفاخ إطارات 12 فولت", "term_am": "12V የጎማ ንፋስ መሙያ", "term_en": "12v tire inflator", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000015", "term_ar": "تلبيسة مقاعد ودواسات", "term_am": "የመኪና ወንበር ልብስ", "term_en": "car seat cover", "am_status": "needs_native_review", "status": "PROPOSED"},
+      {"department_id": "CAT-14", "scope_id": "PT-14-000018", "term_ar": "خوذة دراجة نارية", "term_am": "የሞተርሳይክል ሄልሜት", "term_en": "motorcycle helmet", "am_status": "needs_native_review", "status": "PROPOSED"}
+    ]
+  },
+  "synonyms": {
+    "CAT-04": [
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "electric_injera_mitad",
+        "variants_ar": "ميتاد كهربائي | صاج إينجيرا كهربائي | مخبز إينجيرا كهربائي",
+        "variants_am": "የኤሌክትሪክ ምጣድ | የእንጀራ ምጣድ | ኢንዳክሽን ምጣድ",
+        "variants_en": "electric mitad | injera mitad | injera stove | induction mitad | electric injera maker",
+        "context_scope": "CAT-04-S0007",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "refrigerator",
+        "variants_ar": "ثلاجة | براد | ثلاجة نو فروست | ثلاجة بابين",
+        "variants_am": "ፍሪጅ | ማቀዝቀዣ | ባለ ሁለት በር ፍሪጅ",
+        "variants_en": "refrigerator | fridge | fridge freezer | double door fridge | ferig",
+        "context_scope": "CAT-04-S0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "chest_freezer",
+        "variants_ar": "ديب فريزر | فريزر أفقي | مجمد",
+        "variants_am": "ዲፕ ፍሪዘር | ፍሪዘር",
+        "variants_en": "deep freezer | chest freezer | dip fridge | upright freezer",
+        "context_scope": "CAT-04-S0002",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "washing_machine",
+        "variants_ar": "غسالة ملابس | غسالة أوتوماتيك | غسالة حوضين | غسالة فتحة أمامية",
+        "variants_am": "የልብስ ማጠቢያ ማሽን | አውቶማቲክ ማጠቢያ | ቱዊን ታብ ማጠቢያ",
+        "variants_en": "washing machine | washer | front loader | top loader | twin tub | washer dryer",
+        "context_scope": "CAT-04-S0003",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "blender_spice_grinder",
+        "variants_ar": "خلاط كهربائي | مطحنة بهارات | مطحنة قهوة | عصارة",
+        "variants_am": "ብሌንደር | የቅመም መፍጫ | የቡና መፍጫ | የጁስ መፍጫ",
+        "variants_en": "blender | spice grinder | coffee grinder | juicer | food processor",
+        "context_scope": "CAT-04-S0008",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-04",
+        "canonical_term": "garment_iron_steamer",
+        "variants_ar": "مكواة بخار | مكواة ملابس | كاوية بخار عمودية",
+        "variants_am": "ካውያ | የእንፋሎት ካውያ | የልብስ መተኮሻ",
+        "variants_en": "steam iron | dry iron | garment steamer | clothes steamer",
+        "context_scope": "CAT-04-S0015",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ],
+    "CAT-14": [
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "brake_pads_shoes",
+        "variants_ar": "فحمات فرامل | تيل فرامل | قماش فرامل | بريك باد",
+        "variants_am": "የፍሬን ፓድ | የፍሬን ሸራ | ፍሬን",
+        "variants_en": "brake pads | brake shoes | brake rotors | brake discs",
+        "context_scope": "CAT-14-S0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "toyota_vitz_yaris_corolla_parts",
+        "variants_ar": "قطع غيار تويوتا فيتز | يارس | كورولا | هايلكس",
+        "variants_am": "የቶዮታ ቪትዝ መለዋወጫ | ያሪስ | ኮሮላ | ሃይሉክስ | ሬቮ",
+        "variants_en": "toyota vitz parts | toyota yaris parts | toyota corolla parts | toyota hilux revo parts",
+        "context_scope": "CAT-14-C0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "suzuki_dzire_swift_hyundai_parts",
+        "variants_ar": "قطع غيار سوزوكي ديزاير | سويفت | هيونداي i10 | توسان",
+        "variants_am": "የሱዙኪ ዲዛየር መለዋወጫ | ስዊፍት | ሃዩንዳይ i10 | ቱክሰን",
+        "variants_en": "suzuki dzire parts | suzuki swift parts | hyundai i10 parts | hyundai tucson parts",
+        "context_scope": "CAT-14-C0001",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "car_body_panels_mirrors",
+        "variants_ar": "صدام أمامي | رفرف | كبوت | مراية جانبية",
+        "variants_am": "የፊት ፓራወልት | ፈረፋንጎ | የፊት ኮፈን | የጎን መስታወት",
+        "variants_en": "front bumper | fender | engine hood | bonnet | side mirror",
+        "context_scope": "CAT-14-S0004",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "headlight_tail_lamp",
+        "variants_ar": "شمعة أمامية | اسطب خلفي | كشاف سيارة | لمبة H4 H7",
+        "variants_am": "የፊት መብራት | የዋላ ማብራት | የመኪና አምፖል",
+        "variants_en": "headlight | headlamp | tail light | tail lamp | H4 bulb | H7 LED",
+        "context_scope": "CAT-14-S0003",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "car_dashcam_dvr",
+        "variants_ar": "داش كام | كاميرا مراقبة السيارة | كاميرا أمامية وخلفية",
+        "variants_am": "ዳሽ ካም | የመኪና ካሜራ | ብላክቦክስ DVR",
+        "variants_en": "dashcam | dash cam | car DVR | blackbox camera | dual car camera",
+        "context_scope": "CAT-14-S0008",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      },
+      {
+        "department_scope": "CAT-14",
+        "canonical_term": "obd2_diagnostic_scanner",
+        "variants_ar": "جهاز فحص أعطال السيارات | فحص كمبيوتر سيارة | قارئ أكواد OBD2",
+        "variants_am": "OBD2 መመርመሪያ | የመኪና ኮድ አንባቢ | ኤልም 327",
+        "variants_en": "OBD2 scanner | OBD-II code reader | ELM327 | car diagnostic tool",
+        "context_scope": "CAT-14-S0009",
+        "am_status": "needs_native_review",
+        "status": "PROPOSED"
+      }
+    ]
+  },
+  "cat04_cat14_findings": {
+    "working_copy_audit": [
+      {
+        "target": "common/keywords.csv",
+        "issue": "Existing CAT-04 (KW-000011..000018) and CAT-14 (KW-000027+) rows currently store Python list literals in term_ar/term_am/term_en instead of normalized single trilingual terms per row like CAT-01.",
+        "recommended_fix": "Replace serialized list rows with the normalized trilingual keyword rows provided in this patch."
+      },
+      {
+        "target": "common/synonyms.csv",
+        "issue": "Zero synonym rows exist for CAT-04 and CAT-14.",
+        "recommended_fix": "Ingest the 6 CAT-04 and 7 CAT-14 contextual synonym groups from this patch, preserving am_status=needs_native_review."
+      }
+    ],
+    "logistics_and_safety_alignment": [
+      "CAT-04 white goods (refrigerators, chest freezers, washers, cookers) and CAT-14 bulky parts (tires, rims, bumpers) require vehicle/cargo-truck delivery tiers under LOG-001/LOG-002; small appliances and dry filters/plugs fit bike/car tiers.",
+      "CAT-04 strictly enforces 220-240V/50Hz Ethiopia grid compatibility, W vs Wh/kWh separation, and L vs kg vs BTU/h separation; excludes chemical detergents (EX-06), gas canisters (EX-13), installation services (EX-12), and expiry filter cartridges.",
+      "CAT-14 strictly enforces Make/Model/Year fitment + OEM part number disambiguation, ISO 4000-1 tire specs, and excludes oils/fluids (EX-05), car wash chemicals/waxes (EX-06), paints/adhesives (EX-09), repair/installation services (EX-12), and loose acid batteries/airbags (EX-13)."
+    ],
+    "amharic_review_flag": "All Amharic translations in keywords, synonyms, and fixtures are marked needs_native_review."
+  }
+}

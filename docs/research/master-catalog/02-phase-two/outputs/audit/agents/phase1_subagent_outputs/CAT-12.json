@@ -1,0 +1,2816 @@
+{
+  "department_id": "CAT-12",
+  "sources": [
+    {
+      "source_id": "SRC-12-01",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "2026-02",
+      "section_or_page": "Home & Garden > Kitchen & Dining; Household Supplies; Decor",
+      "license": "MIT / Open Source (Shopify/product-taxonomy)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Defines standardized Home & Garden branches separating Kitchen & Dining, Household Supplies, and Decor from Household Appliances (CAT-04) and Plants (EXCLUDED).",
+      "scope": "Global e-commerce taxonomy",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0001",
+        "CAT-12-C0004",
+        "CAT-12-C0006",
+        "CAT-12-C0007"
+      ]
+    },
+    {
+      "source_id": "SRC-12-02",
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Current live feed",
+      "section_or_page": "Home & Garden > Kitchen & Dining (Cookware & Bakeware, Tableware, Food Storage, Barware)",
+      "license": "Public Google Merchant Center specification",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Provides canonical Kitchen & Dining hierarchy including Cookware Sets, Skillets & Frying Pans, Pressure Cookers, Stock Pots, Tableware, and Food Storage.",
+      "scope": "Standard taxonomy alignment",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0001",
+        "CAT-12-C0003",
+        "CAT-12-C0004",
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003"
+      ]
+    },
+    {
+      "source_id": "SRC-12-03",
+      "title": "GS1 Global Product Classification (GPC) Browser",
+      "publisher": "GS1",
+      "url": "https://gpc-browser.gs1.org/",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "v20261130 (November 2026)",
+      "section_or_page": "Segment 73000000 Kitchenware and Tableware; Segment 75000000 Furnishings; Segment 47000000 Cleaning Products",
+      "license": "GS1 Standard",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes Segment 73000000 (Kitchenware and Tableware) as distinct from Home Appliances (72000000) and Chemical Cleaning Products (47000000).",
+      "scope": "Global classification & exclusion boundary",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0001",
+        "CAT-12-C0004",
+        "cross_department_overlaps"
+      ]
+    },
+    {
+      "source_id": "SRC-12-04",
+      "title": "GS1 GPC Bricks Mapping to GDSN Context",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "r3.1.7",
+      "section_or_page": "73000000 Kitchenware and Tableware > 73050000 Tableware",
+      "license": "GS1 Standard",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Maps Tableware classes under Segment 73000000 and distinguishes baby feeding tableware (CAT-17 boundary).",
+      "scope": "Tableware & CAT-17 overlap boundary",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0004",
+        "cross_department_overlaps"
+      ]
+    },
+    {
+      "source_id": "SRC-12-05",
+      "title": "Jiji Ethiopia — Kitchenware & Cookware Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kitchen-and-dining",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Live marketplace snapshot (2026-12-01)",
+      "section_or_page": "Home, Furniture & Appliances > Kitchenware & Cookware (9,127 results)",
+      "license": "Public web listing observation (facts only)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes 9,127 Ethiopian listings across Pots & Pans (1,020), Coffee & Tea Cups (737), Water Bottles (412), Food Dispensers & Lunch Boxes (349), Glassware (312), Mugs (311), Storage Jars (294), Trays (278), Knives (270), Dish Racks (125), Spice Racks, Vacuum Flasks, and ceramic frying pans ('ባለ 3 የሴራሚክ መጥበሻ'); flags electrical miscategorizations like rechargeable water dispensers.",
+      "scope": "Ethiopian local market demand, materials, and Amharic terms",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0001",
+        "CAT-12-C0002",
+        "CAT-12-C0003",
+        "CAT-12-C0004",
+        "CAT-12-C0005",
+        "brands_observed",
+        "edge_cases"
+      ]
+    },
+    {
+      "source_id": "SRC-12-06",
+      "title": "Jiji Ethiopia — Stainless Steel Kitchenware & Cookware Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/kitchen-and-dining/stainless-steel",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Live marketplace snapshot (2026-12-01)",
+      "section_or_page": "Kitchenware & Cookware > Stainless Steel",
+      "license": "Public web listing observation (facts only)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes stainless steel cookware, loaf pans, lunch boxes, French presses, stovetop espresso makers, oil dispenser bottles (650ml), insulated mugs (710ml), knife sets, and dish racks; highlights brands (Zepter, Smeg, Feenik, Tedmei) and electrical miscategorizations (Magic Bullet Blender -> CAT-04).",
+      "scope": "Material attributes, capacities, and CAT-04 boundary",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "PT-12-000001",
+        "PT-12-000004",
+        "PT-12-000007",
+        "PT-12-000010",
+        "PT-12-000011",
+        "brands_observed"
+      ]
+    },
+    {
+      "source_id": "SRC-12-07",
+      "title": "Jiji Ethiopia — Rekebot Traditional (Coffee Ceremony) Listing",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/gullele/kitchen-and-dining/rekebot-traditional-coffee-ceremony-rAbzv9LodPNZHDewwo4nprLQ.html",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Live marketplace snapshot (2026-12-01)",
+      "section_or_page": "Kitchenware & Cookware > Coffee & Tea Cups",
+      "license": "Public web listing observation (facts only)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents traditional Ethiopian Rekebot coffee ceremony stand (bronze/metal, 30cm x 30cm, holds 7-8 cini cups) and reveals how generic platforms misclassify it under 'Bar & Cocktail Tools / Cobbler Shakers', proving why Mutaz needs a dedicated Ethiopian Coffee Ceremony product type.",
+      "scope": "Ethiopian cultural tableware taxonomy",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-S0003",
+        "PT-12-000014",
+        "edge_cases"
+      ]
+    },
+    {
+      "source_id": "SRC-12-08",
+      "title": "Jiji Ethiopia — Brooms & Dustpans Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/53-brooms",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Live marketplace snapshot (2026-12-01)",
+      "section_or_page": "Home Accessories > Cleaning Tools > Brooms",
+      "license": "Public web listing observation (facts only)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes manual brooms, 180-degree rotating broom & dustpan sets, squeegees, and wall-mounted broom/mop holders ('መጥረጊያ ማስቀመጫ', 'የመጥረጊያ እና መወልወያ መስቀያ').",
+      "scope": "Non-electric cleaning tools & Amharic terminology",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0006",
+        "PT-12-000016",
+        "keywords_and_synonyms"
+      ]
+    },
+    {
+      "source_id": "SRC-12-09",
+      "title": "Jiji Ethiopia — Mops Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/53-mops",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "Live marketplace snapshot (2026-12-01)",
+      "section_or_page": "Home Accessories > Cleaning Tools > Mops (250 results)",
+      "license": "Public web listing observation (facts only)",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Observes 360-degree spin mops with stainless steel spin buckets, self-wringing twist mops ('መወልወያ'), and PVA sponge mops (brands King, Torbellino).",
+      "scope": "Non-electric mops/buckets & local terminology",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "CAT-12-C0006",
+        "PT-12-000017",
+        "brands_observed",
+        "keywords_and_synonyms"
+      ]
+    },
+    {
+      "source_id": "SRC-12-10",
+      "title": "U.S. FDA Guidance: Safety of Imported Traditional Pottery Intended for Use with Food & Lead-Free Labeling",
+      "publisher": "U.S. Food and Drug Administration (FDA)",
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-safety-imported-traditional-pottery-intended-use-food-and-use-term-lead-free",
+      "access_date": "2026-12-01",
+      "published_date_or_version": "FDA CPG Sec. 545.450 guidance",
+      "section_or_page": "Traditional Pottery & Ceramic Foodware Lead/Cadmium Safety",
+      "license": "Public U.S. government regulatory guidance",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes food-contact safety requirements for traditional clay/ceramic cookware and tableware (lead-free glaze verification and clear separation of ornamental decorative ceramicware from food-contact ware).",
+      "scope": "Food-contact safety for clay Jebena, Mitad, Dist, and ceramic tableware",
+      "confidence": "high",
+      "mapped_record_ids": [
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000012",
+        "regulatory_and_safety"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-12-C0001",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "أواني الطهي والخبز غير الكهربائية",
+      "name_am": "ኤሌክትሪክ ያልሆኑ የማብሰያ እና የመጋገሪያ ዕቃዎች",
+      "name_en": "Non-Electric Cookware & Bakeware",
+      "amharic_status": "needs_native_review",
+      "definition": "Manual, non-electric pots, frying pans, stovetop pressure cookers, baking trays, and traditional Ethiopian clay/metal cookware (Jebena, manual Mitad, Dist).",
+      "inclusion_scope": [
+        "Pots & cookware sets",
+        "Frying pans & woks",
+        "Manual stovetop pressure cookers",
+        "Baking trays & loaf pans",
+        "Clay Jebena",
+        "Manual clay/cast-iron Mitad & Dist"
+      ],
+      "exclusion_scope": [
+        "Electric Mitad, electric pressure cookers, rice cookers, air fryers (CAT-04)",
+        "Cooking oils & spices (EX-01)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify",
+          "version": "2026-02",
+          "external_path": "Home & Garden > Kitchen & Dining > Cookware & Bakeware",
+          "match_type": "exact",
+          "rationale": "Direct match scoped to non-electric cookware."
+        },
+        {
+          "external_system": "GS1 GPC",
+          "version": "v20261130",
+          "external_path": "Segment 73000000 Kitchenware and Tableware",
+          "match_type": "broader",
+          "rationale": "Falls under GS1 Segment 73000000."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-02",
+        "SRC-12-03",
+        "SRC-12-05"
+      ]
+    },
+    {
+      "category_id": "CAT-12-S0001",
+      "parent_id": "CAT-12-C0001",
+      "level": 3,
+      "name_ar": "أواني الطهي الإثيوبية التقليدية (جبنة ومطاد ودست)",
+      "name_am": "ባህላዊ የኢትዮጵያ የማብሰያ ዕቃዎች (ጀበና፣ ምጣድ እና ድስት)",
+      "name_en": "Traditional Ethiopian Cookware (Jebena, Manual Mitad & Dist)",
+      "amharic_status": "needs_native_review",
+      "definition": "Optional L3 subcategory dedicated to traditional Ethiopian non-electric clay and metal brewing/cooking vessels including clay Jebena, manual Injera Mitad, and clay/metal stew pots (Dist/Shekla).",
+      "inclusion_scope": [
+        "Black/red clay Jebena",
+        "Manual clay or cast-iron Mitad (non-electric)",
+        "Clay Shekla Dist & metal stew Dist",
+        "Clay/metal coffee roasting pan (Menkeshkesh)"
+      ],
+      "exclusion_scope": [
+        "Electric Injera Mitad (CAT-04)",
+        "Raw coffee beans or berbere/spices (EX-01)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "en-US",
+          "external_path": "Home & Garden > Kitchen & Dining > Cookware & Bakeware",
+          "match_type": "narrower",
+          "rationale": "Localized Ethiopian cookware node absent from Western taxonomies."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-10"
+      ]
+    },
+    {
+      "category_id": "CAT-12-S0002",
+      "parent_id": "CAT-12-C0001",
+      "level": 3,
+      "name_ar": "القدور والمقالي وقدور الضغط وصواني الخبز",
+      "name_am": "ድስቶች፣ መጥበሻዎች፣ ፕሬዠር ኩከር እና የመጋገሪያ ትሪዎች",
+      "name_en": "Pots, Pans, Stovetop Pressure Cookers & Bakeware",
+      "amharic_status": "needs_native_review",
+      "definition": "Optional L3 subcategory for modern non-electric pots, saucepans, ceramic/granite/stainless skillets, manual pressure cookers, and oven bakeware.",
+      "inclusion_scope": [
+        "Cookware sets (stainless/granite/ceramic)",
+        "Frying pans & skillets",
+        "Manual stovetop pressure cookers",
+        "Baking sheets, loaf pans, cake molds"
+      ],
+      "exclusion_scope": [
+        "Electric pressure cookers & multicookers (CAT-04)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "en-US",
+          "external_path": "Home & Garden > Kitchen & Dining > Cookware & Bakeware > Cookware",
+          "match_type": "exact",
+          "rationale": "Maps to Google Cookware & Bakeware sub-branches."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0002",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "أدوات المطبخ والسكاكين والتحضير",
+      "name_am": "የኩሽና መገልገያዎች እና ቢላዎች",
+      "name_en": "Kitchen Utensils, Knives & Prep Tools",
+      "amharic_status": "needs_native_review",
+      "definition": "Manual food preparation tools including chef/steak knives, cutting boards, ladles, spatulas, whisks, graters, manual slicers, rolling pins, and mortar/pestle sets.",
+      "inclusion_scope": [
+        "Kitchen knives & knife sets",
+        "Manual slicers & graters",
+        "Spatulas, ladles, tongs, whisks",
+        "Cutting boards, rolling pins, burger presses"
+      ],
+      "exclusion_scope": [
+        "Electric blenders, food processors, electric mixers (CAT-04)",
+        "Industrial power tools (CAT-13)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify",
+          "version": "2026-02",
+          "external_path": "Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils",
+          "match_type": "exact",
+          "rationale": "Maps to non-electric kitchen prep tools."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0003",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "حافظات الطعام والترمس وقوارير المياه",
+      "name_am": "የምግብ ማስቀመጫ ዕቃዎች፣ ቴርሞስ እና የውሃ ጠርሙሶች",
+      "name_en": "Food Storage Containers, Lunch Boxes & Thermoses",
+      "amharic_status": "needs_native_review",
+      "definition": "Reusable food-grade storage containers, airtight jars, grain/rice dispensers, empty spice jars, oil dispenser bottles, lunch boxes, vacuum flasks, and insulated water bottles.",
+      "inclusion_scope": [
+        "Airtight food containers",
+        "Empty spice racks & jars",
+        "Rice/grain dispensers",
+        "Oil spray/pour bottles",
+        "Vacuum flasks & thermoses",
+        "Lunch boxes & reusable water bottles"
+      ],
+      "exclusion_scope": [
+        "Pre-filled food, spices, or oil (EX-01)",
+        "Electric lunch boxes or electric water dispensers (CAT-04)",
+        "Baby feeding bottles (CAT-17)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "en-US",
+          "external_path": "Home & Garden > Kitchen & Dining > Food Storage",
+          "match_type": "exact",
+          "rationale": "Covers containers, jars, flasks, and lunch boxes."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0004",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "أدوات المائدة والتقديم وأطقم القهوة",
+      "name_am": "የመመገቢያ ዕቃዎች እና የቡና ሥነ-ሥርዓት ዕቃዎች",
+      "name_en": "Tableware, Dinnerware & Coffee Ceremony Sets",
+      "amharic_status": "needs_native_review",
+      "definition": "Dining plates, bowls, serving platters, drinking glasses, mugs, cutlery, non-electric teapots/French presses, and traditional Ethiopian Rekebot & Cini coffee ceremony sets.",
+      "inclusion_scope": [
+        "Plates, bowls & dinnerware sets",
+        "Glassware, mugs & tumblers",
+        "Serving trays & cutlery",
+        "Ethiopian Rekebot & Cini cup sets",
+        "Manual French presses & stovetop kettles"
+      ],
+      "exclusion_scope": [
+        "Electric coffee makers & electric kettles (CAT-04)",
+        "Coffee ceremony catering services (EX-12)",
+        "Coffee beans or food (EX-01)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "GS1 GPC",
+          "version": "v20261130",
+          "external_path": "73000000 Kitchenware and Tableware > 73050000 Tableware",
+          "match_type": "exact",
+          "rationale": "Direct alignment with GS1 Tableware."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-03",
+        "SRC-12-04",
+        "SRC-12-05",
+        "SRC-12-07"
+      ]
+    },
+    {
+      "category_id": "CAT-12-S0003",
+      "parent_id": "CAT-12-C0004",
+      "level": 3,
+      "name_ar": "أطقم مراسم القهوة الإثيوبية (ريكيبوت وسيني)",
+      "name_am": "የኢትዮጵያ የቡና ሥነ-ሥርዓት ዕቃዎች (ረከቦት እና ሲኒ)",
+      "name_en": "Ethiopian Coffee Ceremony Sets (Rekebot & Cini)",
+      "amharic_status": "needs_native_review",
+      "definition": "Optional L3 subcategory for traditional Ethiopian Rekebot serving stands (wood/metal/bronze), handleless porcelain/ceramic Cini cups, and matching sugar/incense dish sets (hardware only, no incense/coffee).",
+      "inclusion_scope": [
+        "Traditional Rekebot stands",
+        "Cini coffee cup sets (6/12 pcs)",
+        "Serving trays for coffee ceremony"
+      ],
+      "exclusion_scope": [
+        "Frankincense/incense consumables or coffee beans (EX-01/EX-04)",
+        "Coffee ceremony catering services (EX-12)",
+        "Digital artwork downloads (EX-11)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "en-US",
+          "external_path": "Home & Garden > Kitchen & Dining > Tableware > Drinkware",
+          "match_type": "narrower",
+          "rationale": "Fixes Jiji misclassification of Rekebot under Bar & Cocktail Tools."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    },
+    {
+      "category_id": "CAT-12-S0004",
+      "parent_id": "CAT-12-C0004",
+      "level": 3,
+      "name_ar": "الأطباق والزبديات والأكواب وأدوات المائدة",
+      "name_am": "ሳህኖች፣ ጎድጓዳ ሳህኖች፣ ብርጭቆዎች እና ማንኪያ ሹካ",
+      "name_en": "Plates, Bowls, Glassware & Cutlery",
+      "amharic_status": "needs_native_review",
+      "definition": "Optional L3 subcategory for everyday and formal dinnerware plates, bowls, drinking glasses, mugs, serving trays, and flatware/cutlery.",
+      "inclusion_scope": [
+        "Porcelain/ceramic/glass dinnerware sets",
+        "Bowls & platters",
+        "Mugs & glassware",
+        "Spoons, forks, table knives"
+      ],
+      "exclusion_scope": [
+        "Baby feeding sets (CAT-17)",
+        "Tablecloths & fabric napkins (CAT-11)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "GS1 GPC",
+          "version": "v20261130",
+          "external_path": "73050000 Tableware",
+          "match_type": "exact",
+          "rationale": "Direct match to GS1 Tableware family."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-04",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0005",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "تنظيم المطبخ والمنزل",
+      "name_am": "የኩሽና እና የቤት ማደራጃዎች",
+      "name_en": "Kitchen & Home Organization",
+      "amharic_status": "needs_native_review",
+      "definition": "Countertop and closet organization hardware including dish drainer racks, spice rack stands, pantry bins, laundry baskets, hangers, and wall hooks.",
+      "inclusion_scope": [
+        "Dish drainer racks (2-tier/3-tier)",
+        "Empty spice rack organizers",
+        "Storage bins & laundry baskets",
+        "Clothes hangers & wall hooks",
+        "Broom/mop wall holders"
+      ],
+      "exclusion_scope": [
+        "Freestanding heavy furniture cabinets & wardrobes (CAT-10)",
+        "Adhesive chemical glues sold standalone (EX-09)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify",
+          "version": "2026-02",
+          "external_path": "Home & Garden > Household Supplies",
+          "match_type": "narrower",
+          "rationale": "Dedicated node for high-demand kitchen and closet organizers."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-05",
+        "SRC-12-08"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0006",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "أدوات التنظيف اليدوية غير الكهربائية",
+      "name_am": "ኤሌክትሪክ ያልሆኑ የጽዳት መሳሪያዎች",
+      "name_en": "Non-Electric Cleaning Tools",
+      "amharic_status": "needs_native_review",
+      "definition": "Manual household cleaning tools including brooms, dustpans, 360-degree spin mops, twist mops, squeegees, buckets, scrub brushes, and silicone dishwashing gloves.",
+      "inclusion_scope": [
+        "Brooms & dustpans",
+        "Spin mops & buckets",
+        "Twist & PVA sponge mops",
+        "Window/floor squeegees",
+        "Brushes & reusable dishwashing gloves"
+      ],
+      "exclusion_scope": [
+        "Detergents, bleach, soaps, liquid surface cleaners, air fresheners (EX-06)",
+        "Electric vacuum cleaners & steam mops (CAT-04)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify",
+          "version": "2026-02",
+          "external_path": "Home & Garden > Household Supplies",
+          "match_type": "narrower",
+          "rationale": "Strictly mechanical cleaning tools; excludes all chemical supplies."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-05",
+        "SRC-12-08",
+        "SRC-12-09"
+      ]
+    },
+    {
+      "category_id": "CAT-12-C0007",
+      "parent_id": "CAT-12",
+      "level": 2,
+      "name_ar": "ديكور المنزل والساعات والإطارات والمرايا",
+      "name_am": "የቤት ማስጌጫዎች፣ ሰዓቶች፣ ፍሬሞች እና መስተዋቶች",
+      "name_en": "Home Decor, Vases, Clocks, Frames & Mirrors",
+      "amharic_status": "needs_native_review",
+      "definition": "Non-perishable decorative home accents including vases (empty), wall/table clocks, picture frames, decorative wall mirrors, and non-flammable candle holders.",
+      "inclusion_scope": [
+        "Decorative vases & ornamental bowls",
+        "Wall & desk clocks",
+        "Picture & photo frames",
+        "Decorative mirrors",
+        "Candle holders (empty, no scented liquid diffusers)"
+      ],
+      "exclusion_scope": [
+        "Live plants, seeds, soil (EX-08)",
+        "Liquid air fresheners & reed diffuser oils (EX-06/EX-04)",
+        "Wall paints & wallpaper adhesives (EX-09)",
+        "Digital wall art downloads (EX-11)",
+        "Curtains, rugs & cushions (CAT-11)"
+      ],
+      "status": "PROPOSED",
+      "external_mappings": [
+        {
+          "external_system": "Shopify",
+          "version": "2026-02",
+          "external_path": "Home & Garden > Decor",
+          "match_type": "exact",
+          "rationale": "Maps to Shopify Decor with strict exclusions for live plants and liquids."
+        }
+      ],
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-08"
+      ]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-12-000001",
+      "primary_category_id": "CAT-12-S0002",
+      "name_ar": "قدر طهي أو طقم قدور",
+      "name_am": "ድስት ወይም የድስት ሴት",
+      "name_en": "Cooking Pot, Saucepan & Cookware Set",
+      "amharic_status": "needs_native_review",
+      "definition": "Non-electric stock pots, saucepans, casseroles, and multi-piece cookware sets.",
+      "split_rationale": "Requires capacity (L), piece count, lid material, and stovetop compatibility (gas/induction).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000002",
+      "primary_category_id": "CAT-12-S0002",
+      "name_ar": "مقلاة أو ووك غير كهربائي",
+      "name_am": "መጥበሻ (Frying Pan / Wok)",
+      "name_en": "Frying Pan, Skillet & Wok",
+      "amharic_status": "needs_native_review",
+      "definition": "Flat or sloped-side stovetop frying pans, ceramic/granite non-stick skillets, grill pans, and woks.",
+      "split_rationale": "Primarily sized by diameter (cm) and coating type (ceramic/granite/stainless/cast iron).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000003",
+      "primary_category_id": "CAT-12-S0002",
+      "name_ar": "قدر ضغط يدوي (على الموقد)",
+      "name_am": "ማኑዋል ፕሬዠር ኩከር",
+      "name_en": "Manual Stovetop Pressure Cooker",
+      "amharic_status": "needs_native_review",
+      "definition": "Non-electric stovetop pressure cooker with mechanical safety release valve and silicone gasket.",
+      "split_rationale": "Requires pressure safety valve and capacity (L) specs; strictly distinct from electric pressure cookers (CAT-04).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-02"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000004",
+      "primary_category_id": "CAT-12-S0002",
+      "name_ar": "صينية خبز أو قالب فرن",
+      "name_am": "የመጋገሪያ ትሪ ወይም ፎርም",
+      "name_en": "Baking Tray, Loaf Pan & Bakeware",
+      "amharic_status": "needs_native_review",
+      "definition": "Oven-safe baking sheets, loaf pans, muffin tins, and roasting dishes.",
+      "split_rationale": "Requires max oven temperature rating and internal dimensions.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000005",
+      "primary_category_id": "CAT-12-S0001",
+      "name_ar": "جبنة قهوة إثيوبية فخارية",
+      "name_am": "የሸክላ ጀበና",
+      "name_en": "Traditional Ethiopian Clay Jebena",
+      "amharic_status": "needs_native_review",
+      "definition": "Traditional Ethiopian handcrafted clay coffee brewing pot with spherical base, narrow neck, and spout/handle.",
+      "split_rationale": "Requires cup-serving capacity, firing/clay finish, lead-free food-contact safety, and fragile packaging metadata.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-10"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000006",
+      "primary_category_id": "CAT-12-S0001",
+      "name_ar": "مطاد يدوي أو دست تقليدي إثيوبي",
+      "name_am": "ማኑዋል ምጣድ ወይም የሸክላ ድስት",
+      "name_en": "Manual Mitad & Traditional Dist Pot",
+      "amharic_status": "needs_native_review",
+      "definition": "Non-electric clay or cast-iron Injera griddle (Mitad), woven/clay lid (Akambalo), and traditional clay stew pot (Shekla Dist).",
+      "split_rationale": "Requires diameter (cm) and direct-flame/charcoal compatibility; strictly excludes electric Mitads (CAT-04).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-10"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000007",
+      "primary_category_id": "CAT-12-C0002",
+      "name_ar": "سكين مطبخ أو طقم سكاكين",
+      "name_am": "የኩሽና ቢላ ወይም የቢላ ሴት",
+      "name_en": "Kitchen Knife & Knife Set",
+      "amharic_status": "needs_native_review",
+      "definition": "Chef knives, paring knives, cleavers, steak knives, and kitchen knife block sets.",
+      "split_rationale": "Requires blade material (stainless/high-carbon), blade length (cm), and sharp-item shipping safety.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000008",
+      "primary_category_id": "CAT-12-C0002",
+      "name_ar": "أدوات تحضير وملاعق ومبشرات يدوية",
+      "name_am": "የምግብ ማዘጋጃ ዕቃዎች (መፈቅፈቂያ፣ ጭልፋ፣ መምቻ)",
+      "name_en": "Manual Kitchen Utensils & Prep Tools",
+      "amharic_status": "needs_native_review",
+      "definition": "Manual cooking utensils (spatulas, ladles, whisks, tongs), vegetable slicers, cutting boards, and rolling pins.",
+      "split_rationale": "Requires heat resistance (silicone/wood/steel) and food-grade material verification.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000009",
+      "primary_category_id": "CAT-12-C0003",
+      "name_ar": "حافظة طعام أو علبة بهارات أو موزع حبوب",
+      "name_am": "የምግብ ማስቀመጫ፣ የቅመም ዕቃ ወይም የእህል ማከማቻ",
+      "name_en": "Food Storage Container, Spice Jar & Grain Dispenser",
+      "amharic_status": "needs_native_review",
+      "definition": "Empty airtight food storage boxes, rotating rice/grain barrels, spice jar sets, and oil dispenser bottles.",
+      "split_rationale": "Requires capacity (ml/L), airtight seal type, BPA-free status, and empty-only food exclusion check.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000010",
+      "primary_category_id": "CAT-12-C0003",
+      "name_ar": "ترمس حافظ للحرارة أو قارورة مياه معزولة",
+      "name_am": "ቴርሞስ (Flask) ወይም የውሃ ጠርሙስ",
+      "name_en": "Vacuum Flask, Thermos & Insulated Bottle",
+      "amharic_status": "needs_native_review",
+      "definition": "Double-wall vacuum-insulated flasks, coffee thermoses, insulated travel mugs/tumblers, and reusable water bottles.",
+      "split_rationale": "Requires volume capacity (ml/L), thermal retention hours, and stainless steel grade (304/316).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000011",
+      "primary_category_id": "CAT-12-C0003",
+      "name_ar": "صندوق غداء أو حافظة وجبات",
+      "name_am": "የምሳ ዕቃ (Lunch Box)",
+      "name_en": "Lunch Box & Meal Carrier",
+      "amharic_status": "needs_native_review",
+      "definition": "Non-electric compartmentalized lunch boxes, bento boxes, and multi-tier stainless steel tiffin carriers.",
+      "split_rationale": "Requires compartment count, leakproof rating, microwave-safe status, and capacity (ml).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000012",
+      "primary_category_id": "CAT-12-S0004",
+      "name_ar": "طقم سفرة أو أطباق وزبديات",
+      "name_am": "የመመገቢያ ሳህኖች እና ጎድጓዳ ሳህኖች",
+      "name_en": "Dinnerware Set, Plates & Bowls",
+      "amharic_status": "needs_native_review",
+      "definition": "Porcelain, ceramic, stoneware, glass, or stainless steel dining plates, soup bowls, and complete dinnerware sets.",
+      "split_rationale": "Requires piece count, material food-contact safety (lead-free glaze, melamine heat warning), and dishwasher/microwave safety.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-04",
+        "SRC-12-05",
+        "SRC-12-10"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000013",
+      "primary_category_id": "CAT-12-S0004",
+      "name_ar": "أكواب وكاسات وصواني تقديم وأدوات مائدة",
+      "name_am": "ብርጭቆዎች፣ ኩባያዎች፣ ትሪዎች እና ማንኪያ ሹካ",
+      "name_en": "Cups, Mugs, Glassware, Trays & Cutlery",
+      "amharic_status": "needs_native_review",
+      "definition": "Drinking glasses, heat-resistant glass/ceramic mugs, serving trays, flatware cutlery sets, and manual French presses/kettles.",
+      "split_rationale": "Requires liquid capacity (ml), piece count, and heat-resistance rating.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000014",
+      "primary_category_id": "CAT-12-S0003",
+      "name_ar": "طقم ريكيبوت وفناجين سيني للقهوة الإثيوبية",
+      "name_am": "ረከቦት እና የቡና ሲኒ ሴት",
+      "name_en": "Ethiopian Coffee Ceremony Rekebot & Cini Set",
+      "amharic_status": "needs_native_review",
+      "definition": "Traditional Ethiopian Rekebot serving stand and matching handleless Cini coffee cup sets (physical tableware only).",
+      "split_rationale": "Requires cup-holder capacity (e.g., 6-8 or 12 cups), Rekebot dimensions (cm), and stand material (wood/bronze/metal).",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000015",
+      "primary_category_id": "CAT-12-C0005",
+      "name_ar": "رف تجفيف أطباق أو منظم مطبخ ومنزل",
+      "name_am": "የሳህን ማድረቂያ ራክ ወይም የኩሽና ማደራጃ",
+      "name_en": "Dish Drainer Rack, Spice Stand & Home Organizer",
+      "amharic_status": "needs_native_review",
+      "definition": "Multi-tier dish drying racks, countertop spice stands, under-sink organizers, laundry baskets, and wall hooks.",
+      "split_rationale": "Requires tier count, dimensions, mounting style (countertop/wall-mount), and load capacity.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000016",
+      "primary_category_id": "CAT-12-C0006",
+      "name_ar": "مكنسة يدوية وجاروف وحامل مكانس",
+      "name_am": "መጥረጊያ፣ አቧራ ማንሻ እና ማስቀመጫ",
+      "name_en": "Manual Broom, Dustpan & Wall Holder",
+      "amharic_status": "needs_native_review",
+      "definition": "Manual floor brooms, rotating broom-and-dustpan combos, and wall-mounted broom/mop holders.",
+      "split_rationale": "Requires handle length, bristle material, and mechanical-only verification.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-08"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000017",
+      "primary_category_id": "CAT-12-C0006",
+      "name_ar": "ممسحة أرضيات يدوية ودلو عصر وممسحة زجاج",
+      "name_am": "መወልወያ (Spin/Twist Mop) እና ባልዲ",
+      "name_en": "Spin Mop, Twist Mop, Squeegee & Cleaning Bucket",
+      "amharic_status": "needs_native_review",
+      "definition": "360-degree spin mops with wringer buckets, self-wringing microfiber twist mops, PVA sponge mops, and squeegees.",
+      "split_rationale": "Requires wringing mechanism, bucket capacity (L), and microfiber pad refill compatibility.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-08",
+        "SRC-12-09"
+      ]
+    },
+    {
+      "product_type_id": "PT-12-000018",
+      "primary_category_id": "CAT-12-C0007",
+      "name_ar": "تحفة ديكور أو مزهرية أو ساعة حائط أو إطار أو مرآة",
+      "name_am": "የአበባ ማስቀመጫ፣ የግድግዳ ሰዓት፣ ፍሬም ወይም መስተዋት",
+      "name_en": "Home Decor Vase, Clock, Picture Frame & Mirror",
+      "amharic_status": "needs_native_review",
+      "definition": "Empty decorative vases, analog/digital wall or desk clocks, photo frames, and decorative mirrors.",
+      "split_rationale": "Non-food-contact decorative items requiring dimensions, mounting type, and fragile-glass shipping flags.",
+      "status": "PROPOSED",
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-08"
+      ]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-12-001",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003",
+        "PT-12-000004",
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000007",
+        "PT-12-000008",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014",
+        "PT-12-000015",
+        "PT-12-000016",
+        "PT-12-000017",
+        "PT-12-000018"
+      ],
+      "group": "Classification & Identity",
+      "label_ar": "النوع",
+      "label_am": "ዓይነት",
+      "label_en": "Item Type / Subtype",
+      "amharic_status": "needs_native_review",
+      "definition": "Specific functional subtype of the home or kitchen item (e.g., Pressure Cooker, Clay Jebena, Spin Mop, Vacuum Flask, Wall Clock).",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": null,
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-CAT12-TYPES",
+      "example_values": [
+        "Cookware Set",
+        "Frying Pan",
+        "Clay Jebena",
+        "Rekebot Set",
+        "Vacuum Flask",
+        "360 Spin Mop",
+        "Wall Mirror"
+      ],
+      "validation_rule_id": "VAL-12-TYPE",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-12-TYPE",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-07",
+        "SRC-12-09"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-002",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003",
+        "PT-12-000004",
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000007",
+        "PT-12-000008",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014",
+        "PT-12-000015",
+        "PT-12-000016",
+        "PT-12-000017",
+        "PT-12-000018"
+      ],
+      "group": "Material & Construction",
+      "label_ar": "الخامة",
+      "label_am": "ቁሳቁስ (Material)",
+      "label_en": "Primary Material",
+      "amharic_status": "needs_native_review",
+      "definition": "Primary structural or food-contact material mapped to the central Mutaz materials dictionary.",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": null,
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-MATERIALS-CENTRAL",
+      "example_values": [
+        "Stainless Steel (304)",
+        "Ceramic",
+        "Traditional Fired Clay",
+        "Borosilicate Glass",
+        "Cast Iron",
+        "Granite-Coated Aluminum",
+        "Food-Grade PP Plastic",
+        "Bamboo",
+        "Bronze"
+      ],
+      "validation_rule_id": "VAL-12-MATERIAL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-12-MATERIAL",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06",
+        "SRC-12-07",
+        "SRC-12-10"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-003",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000003",
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000013",
+        "PT-12-000017"
+      ],
+      "group": "Capacity & Sizing",
+      "label_ar": "السعة",
+      "label_am": "አቅም (Capacity)",
+      "label_en": "Capacity (Volume)",
+      "amharic_status": "needs_native_review",
+      "definition": "Usable internal liquid or dry volume capacity normalized in liters (L) or milliliters (ml).",
+      "data_type": "measurement",
+      "unit_id": "UNIT-L",
+      "allowed_unit_dimension": "volume",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-12-000001, PT-12-000003, PT-12-000005, PT-12-000009, PT-12-000010, PT-12-000011, PT-12-000017]",
+      "applicability_if": "has_container_or_vessel_volume == true",
+      "min_max_precision_if_supported": {
+        "min": 0.05,
+        "max": 100.0,
+        "precision": 2
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-UNITS-VOLUME",
+      "example_values": [
+        "650 ml",
+        "710 ml",
+        "1.5 L",
+        "5 L",
+        "8 L",
+        "12 L"
+      ],
+      "validation_rule_id": "VAL-12-CAPACITY",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-12-CAPACITY",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-004",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003",
+        "PT-12-000004",
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000008",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014"
+      ],
+      "group": "Food-Contact Safety",
+      "label_ar": "مطابقة ملامسة الغذاء",
+      "label_am": "ለምግብ ንክኪ ደህንነቱ የተረጋገጠ",
+      "label_en": "Food-Contact Safe Certification",
+      "amharic_status": "needs_native_review",
+      "definition": "Indicates whether the product surface is safe for direct food/beverage contact (e.g., BPA-Free, Lead-Free Glaze, 304 Food-Grade Steel) vs ornamental-only.",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": "intended_for_food_contact == true",
+      "applicability_if": "product_type_id in [PT-12-000001..PT-12-000014]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "controlled_enum",
+      "dictionary_ref": "DICT-FOOD-CONTACT-SAFETY",
+      "example_values": [
+        "FOOD_SAFE_VERIFIED",
+        "LEAD_FREE_CERAMIC_CLAIMED",
+        "BPA_FREE_PLASTIC",
+        "ORNAMENTAL_NOT_FOR_FOOD"
+      ],
+      "validation_rule_id": "VAL-12-FOOD-SAFE",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-10"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-005",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003",
+        "PT-12-000005",
+        "PT-12-000006"
+      ],
+      "group": "Heat & Compatibility",
+      "label_ar": "التوافق مع مصادر الحرارة",
+      "label_am": "ከምድጃ ዓይነቶች ጋር ተኳሃኝነት",
+      "label_en": "Stovetop & Heat Source Compatibility",
+      "amharic_status": "needs_native_review",
+      "definition": "Supported non-electric heat sources (Gas, Electric Coil, Ceramic Glass, Induction, Charcoal/Open Flame, Oven).",
+      "data_type": "multi_reference",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "multi",
+      "repeatable": true,
+      "requiredness": "required",
+      "required_if": "product_type_id in [PT-12-000001, PT-12-000002, PT-12-000003, PT-12-000005, PT-12-000006]",
+      "applicability_if": "product_type_id in [PT-12-000001..PT-12-000006]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-HEAT-SOURCES",
+      "example_values": [
+        "Gas",
+        "Electric Coil",
+        "Induction",
+        "Charcoal / Open Flame",
+        "Oven Safe"
+      ],
+      "validation_rule_id": "VAL-12-HEAT-SRC",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-006",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000004"
+      ],
+      "group": "Material & Construction",
+      "label_ar": "الطلاء الداخلي (مانع للالتصاق)",
+      "label_am": "የውስጥ ሽፋን (Non-Stick Coating)",
+      "label_en": "Interior Coating Type",
+      "amharic_status": "needs_native_review",
+      "definition": "Cookware surface coating (Uncoated Stainless, PFOA-Free Ceramic, Granite/Marble Non-Stick, Seasoned Cast Iron).",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": "product_type_id == PT-12-000002",
+      "applicability_if": "product_type_id in [PT-12-000001, PT-12-000002, PT-12-000004]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-COOKWARE-COATINGS",
+      "example_values": [
+        "Uncoated Stainless Steel",
+        "Ceramic Non-Stick (PFAS-Free)",
+        "Granite Non-Stick",
+        "Seasoned Cast Iron"
+      ],
+      "validation_rule_id": "VAL-12-COATING",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-007",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000006",
+        "PT-12-000012"
+      ],
+      "group": "Dimensions & Sizing",
+      "label_ar": "القطر (سم)",
+      "label_am": "ዲያሜትር (ሴ.ሜ)",
+      "label_en": "Diameter (cm)",
+      "amharic_status": "needs_native_review",
+      "definition": "Circular rim diameter in centimeters (cm) for pans, pots, Mitads, and plates.",
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in [PT-12-000002, PT-12-000006]",
+      "applicability_if": "shape == circular",
+      "min_max_precision_if_supported": {
+        "min": 8.0,
+        "max": 75.0,
+        "precision": 1
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": [
+        "24 cm",
+        "28 cm",
+        "50 cm (Manual Mitad)",
+        "60 cm (Manual Mitad)"
+      ],
+      "validation_rule_id": "VAL-12-DIAMETER",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-008",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000007",
+        "PT-12-000009",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014"
+      ],
+      "group": "Packaging & Sets",
+      "label_ar": "عدد القطع في الطقم",
+      "label_am": "የቁርጥራጮች ብዛት (Piece Count)",
+      "label_en": "Piece Count",
+      "amharic_status": "needs_native_review",
+      "definition": "Total number of individual pieces included in a cookware, knife, storage, dinnerware, or Cini set.",
+      "data_type": "integer",
+      "unit_id": "UNIT-PCS",
+      "allowed_unit_dimension": "count",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": null,
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": {
+        "min": 1,
+        "max": 120,
+        "precision": 0
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-SELLING-UNITS",
+      "example_values": [
+        "1 pc",
+        "3 pcs",
+        "6 pcs",
+        "7 pcs",
+        "12 pcs",
+        "18 pcs"
+      ],
+      "validation_rule_id": "VAL-12-PCS",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-009",
+      "product_type_id": [
+        "PT-12-000005",
+        "PT-12-000014"
+      ],
+      "group": "Capacity & Sizing",
+      "label_ar": "سعة التقديم (عدد فناجين القهوة)",
+      "label_am": "የሲኒ አቅም (ብዛት)",
+      "label_en": "Coffee Cup Serving Capacity (Cini Count)",
+      "amharic_status": "needs_native_review",
+      "definition": "Number of traditional Ethiopian Cini cups brewed by a Jebena or held on a Rekebot stand.",
+      "data_type": "integer",
+      "unit_id": "UNIT-CUPS",
+      "allowed_unit_dimension": "count",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": "product_type_id in [PT-12-000005, PT-12-000014]",
+      "applicability_if": "product_type_id in [PT-12-000005, PT-12-000014]",
+      "min_max_precision_if_supported": {
+        "min": 2,
+        "max": 24,
+        "precision": 0
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-COUNT-UNITS",
+      "example_values": [
+        "4 cups",
+        "6 cups",
+        "8 cups",
+        "12 cups"
+      ],
+      "validation_rule_id": "VAL-12-CINI-CAP",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-010",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000003",
+        "PT-12-000006",
+        "PT-12-000009"
+      ],
+      "group": "Features & Accessories",
+      "label_ar": "يشمل غطاء",
+      "label_am": "ክዳን አለው",
+      "label_en": "Lid Included",
+      "amharic_status": "needs_native_review",
+      "definition": "Whether a matching lid (tempered glass, stainless, Akambalo, or airtight plastic) is included.",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000001, PT-12-000003, PT-12-000006, PT-12-000009]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-COMMON-BOOL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-011",
+      "product_type_id": [
+        "PT-12-000009",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013"
+      ],
+      "group": "Care & Usage",
+      "label_ar": "آمن للميكروويف",
+      "label_am": "ለማይክሮዌቭ ተስማሚ",
+      "label_en": "Microwave Safe",
+      "amharic_status": "needs_native_review",
+      "definition": "Indicates whether the vessel can safely be heated in a microwave (strictly false for metal and melamine).",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000009, PT-12-000011, PT-12-000012, PT-12-000013]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-12-MICROWAVE",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-10"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-012",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000007",
+        "PT-12-000008",
+        "PT-12-000009",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013"
+      ],
+      "group": "Care & Usage",
+      "label_ar": "آمن لغسالة الصحون",
+      "label_am": "በእቃ ማጠቢያ ማሽን የሚታጠብ",
+      "label_en": "Dishwasher Safe",
+      "amharic_status": "needs_native_review",
+      "definition": "Indicates whether the item is safe for automatic dishwashers (false for unglazed clay Jebena/Mitad and wood).",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000001..PT-12-000013]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-COMMON-BOOL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-013",
+      "product_type_id": [
+        "PT-12-000010"
+      ],
+      "group": "Thermal Performance",
+      "label_ar": "مدة حفظ الحرارة / البرودة (ساعة)",
+      "label_am": "ሙቀት / ቅዝቃዜ የመያዝ ጊዜ (ሰዓት)",
+      "label_en": "Thermal Retention Duration (Hours)",
+      "amharic_status": "needs_native_review",
+      "definition": "Manufacturer-rated duration in hours for keeping liquids hot or cold in vacuum flasks and tumblers.",
+      "data_type": "measurement",
+      "unit_id": "UNIT-HR",
+      "allowed_unit_dimension": "time",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id == PT-12-000010",
+      "min_max_precision_if_supported": {
+        "min": 2,
+        "max": 48,
+        "precision": 0
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-UNITS-TIME",
+      "example_values": [
+        "6 hr",
+        "12 hr",
+        "24 hr"
+      ],
+      "validation_rule_id": "VAL-12-THERMAL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-014",
+      "product_type_id": [
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011"
+      ],
+      "group": "Food-Contact Safety",
+      "label_ar": "خالي من مادة BPA",
+      "label_am": "ከBPA ነፃ",
+      "label_en": "BPA-Free",
+      "amharic_status": "needs_native_review",
+      "definition": "Confirms plastic lids, seals, or containers are free from Bisphenol A (BPA).",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "conditional",
+      "required_if": "contains_plastic_food_contact == true",
+      "applicability_if": "product_type_id in [PT-12-000009, PT-12-000010, PT-12-000011]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true
+      ],
+      "validation_rule_id": "VAL-12-BPA",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-015",
+      "product_type_id": [
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011"
+      ],
+      "group": "Features & Accessories",
+      "label_ar": "محكم الإغلاق ومقاوم للتسرب",
+      "label_am": "የማያፈስ (Airtight / Leakproof)",
+      "label_en": "Airtight & Leakproof Seal",
+      "amharic_status": "needs_native_review",
+      "definition": "Indicates presence of silicone gasket or locking clips preventing liquid leaks or moisture ingress.",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000009, PT-12-000010, PT-12-000011]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-COMMON-BOOL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-016",
+      "product_type_id": [
+        "PT-12-000007"
+      ],
+      "group": "Dimensions & Sizing",
+      "label_ar": "طول النصل (سم)",
+      "label_am": "የቢላ ስለት ርዝመት (ሴ.ሜ)",
+      "label_en": "Blade Length (cm)",
+      "amharic_status": "needs_native_review",
+      "definition": "Length of the cutting blade in centimeters for kitchen knives.",
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id == PT-12-000007",
+      "min_max_precision_if_supported": {
+        "min": 6.0,
+        "max": 35.0,
+        "precision": 1
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": [
+        "12 cm",
+        "18 cm",
+        "20 cm"
+      ],
+      "validation_rule_id": "VAL-12-BLADE-LEN",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-017",
+      "product_type_id": [
+        "PT-12-000015"
+      ],
+      "group": "Organization & Structure",
+      "label_ar": "عدد الطبقات / الرفوف",
+      "label_am": "የደረጃዎች ብዛት (Tiers)",
+      "label_en": "Number of Tiers / Shelves",
+      "amharic_status": "needs_native_review",
+      "definition": "Number of vertical storage tiers on dish drainer racks or spice organizers.",
+      "data_type": "integer",
+      "unit_id": "UNIT-TIERS",
+      "allowed_unit_dimension": "count",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id == PT-12-000015",
+      "min_max_precision_if_supported": {
+        "min": 1,
+        "max": 6,
+        "precision": 0
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-COUNT-UNITS",
+      "example_values": [
+        "2 tiers",
+        "3 tiers"
+      ],
+      "validation_rule_id": "VAL-12-TIERS",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-018",
+      "product_type_id": [
+        "PT-12-000016",
+        "PT-12-000017"
+      ],
+      "group": "Cleaning Mechanics",
+      "label_ar": "آلية التنظيف والعصر",
+      "label_am": "የማጽዳት እና የመጭመቅ ዘዴ",
+      "label_en": "Manual Cleaning / Wringing Mechanism",
+      "amharic_status": "needs_native_review",
+      "definition": "Mechanical wringing or sweeping mechanism (360° Pedal Spin, Self-Twist, PVA Roller, 180° Rotating Dustpan).",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": "product_type_id == PT-12-000017",
+      "applicability_if": "product_type_id in [PT-12-000016, PT-12-000017]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-CLEAN-MECH",
+      "example_values": [
+        "360° Pedal Spin Bucket",
+        "Self-Wringing Twist",
+        "PVA Sponge Roller",
+        "180° Rotating Broom & Dustpan"
+      ],
+      "validation_rule_id": "VAL-12-CLEAN-MECH",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-08",
+        "SRC-12-09"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-019",
+      "product_type_id": [
+        "PT-12-000015",
+        "PT-12-000016",
+        "PT-12-000018"
+      ],
+      "group": "Installation & Mounting",
+      "label_ar": "طريقة التثبيت",
+      "label_am": "የመግጠሚያ ዘዴ (Mounting Type)",
+      "label_en": "Mounting Type",
+      "amharic_status": "needs_native_review",
+      "definition": "Placement or wall-mounting method (Freestanding, Wall-Mount Screw, Over-the-Sink, Tabletop).",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000015, PT-12-000016, PT-12-000018]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "open_reference_list",
+      "dictionary_ref": "DICT-MOUNTING-TYPES",
+      "example_values": [
+        "Countertop / Freestanding",
+        "Wall-Mounted (Screw)",
+        "Tabletop"
+      ],
+      "validation_rule_id": "VAL-12-MOUNT",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-08"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-020",
+      "product_type_id": [
+        "PT-12-000004",
+        "PT-12-000014",
+        "PT-12-000015",
+        "PT-12-000018"
+      ],
+      "group": "Dimensions & Sizing",
+      "label_ar": "الأبعاد (طول × عرض × ارتفاع سم)",
+      "label_am": "መጠን (ርዝመት × ስፋት × ቁመት ሴ.ሜ)",
+      "label_en": "Dimensions (L x W x H cm)",
+      "amharic_status": "needs_native_review",
+      "definition": "Outer physical dimensions in centimeters (e.g., 30 x 30 cm for Rekebot, frame/mirror dimensions).",
+      "data_type": "structured_object",
+      "unit_id": "UNIT-CM",
+      "allowed_unit_dimension": "length",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": "product_type_id in [PT-12-000014, PT-12-000018]",
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": {
+        "min": 1.0,
+        "max": 250.0,
+        "precision": 1
+      },
+      "value_mode": "structured_spec",
+      "dictionary_ref": "DICT-UNITS-LENGTH",
+      "example_values": [
+        "30 x 30 cm",
+        "45 x 32 x 40 cm"
+      ],
+      "validation_rule_id": "VAL-COMMON-DIMS",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-021",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000005",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014",
+        "PT-12-000015",
+        "PT-12-000017",
+        "PT-12-000018"
+      ],
+      "group": "Appearance",
+      "label_ar": "اللون",
+      "label_am": "ቀለም",
+      "label_en": "Color",
+      "amharic_status": "needs_native_review",
+      "definition": "Primary exterior color mapped to the central Mutaz color dictionary.",
+      "data_type": "enum",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": null,
+      "value_mode": "dictionary_controlled",
+      "dictionary_ref": "DICT-COLORS-CENTRAL",
+      "example_values": [
+        "Silver",
+        "Black",
+        "White",
+        "Terracotta Clay",
+        "Bronze",
+        "Clear Glass"
+      ],
+      "validation_rule_id": "VAL-COMMON-COLOR",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-022",
+      "product_type_id": [
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000014",
+        "PT-12-000018"
+      ],
+      "group": "Logistics & Handling",
+      "label_ar": "قابل للكسر (تغليف خاص)",
+      "label_am": "በቀላሉ የሚሰበር (Fragile)",
+      "label_en": "Fragile Handling Required",
+      "amharic_status": "needs_native_review",
+      "definition": "Flags clay, ceramic, porcelain, and glass items requiring protective cushioning during Ethiopian last-mile delivery.",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "required",
+      "required_if": "material in [Clay, Ceramic, Porcelain, Glass, Mirror]",
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-COMMON-FRAGILE",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-10"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-023",
+      "product_type_id": [
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000014"
+      ],
+      "group": "Origin & Craftsmanship",
+      "label_ar": "صناعة يدوية تقليدية",
+      "label_am": "በእጅ የተሰራ ባህላዊ",
+      "label_en": "Handcrafted / Artisanal",
+      "amharic_status": "needs_native_review",
+      "definition": "Indicates traditional Ethiopian artisan-made clay or woodwork (exempt from mandatory GTIN/MPN).",
+      "data_type": "boolean",
+      "unit_id": null,
+      "allowed_unit_dimension": null,
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "product_type_id in [PT-12-000005, PT-12-000006, PT-12-000014, PT-12-000018]",
+      "min_max_precision_if_supported": null,
+      "value_mode": "boolean",
+      "dictionary_ref": null,
+      "example_values": [
+        true,
+        false
+      ],
+      "validation_rule_id": "VAL-COMMON-BOOL",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-07"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-12-024",
+      "product_type_id": [
+        "PT-12-000001",
+        "PT-12-000003",
+        "PT-12-000006",
+        "PT-12-000012",
+        "PT-12-000017",
+        "PT-12-000018"
+      ],
+      "group": "Physical & Logistics",
+      "label_ar": "الوزن الصافي (كجم)",
+      "label_am": "ክብደት (ኪ.ግ)",
+      "label_en": "Net Weight (kg)",
+      "amharic_status": "needs_native_review",
+      "definition": "Physical unit weight in kilograms (kg) for courier freight calculation (critical for clay Mitad, cast iron, and dinnerware sets).",
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "allowed_unit_dimension": "mass",
+      "cardinality": "single",
+      "repeatable": false,
+      "requiredness": "optional",
+      "required_if": null,
+      "applicability_if": "all_cat12_products",
+      "min_max_precision_if_supported": {
+        "min": 0.05,
+        "max": 40.0,
+        "precision": 2
+      },
+      "value_mode": "dynamic_numeric_with_unit",
+      "dictionary_ref": "DICT-UNITS-MASS",
+      "example_values": [
+        "0.85 kg",
+        "2.40 kg",
+        "8.50 kg"
+      ],
+      "validation_rule_id": "VAL-COMMON-WEIGHT",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "principles": [
+      "Buyable variant axes within a single master product are limited to Capacity (L/ml or Cini cup count), Diameter (cm), Piece Count, Tier Count, and Color.",
+      "Never auto-generate Cartesian products across incompatible sizes and colors; instantiate only merchant/OEM-verified SKUs.",
+      "Single-variant exact matching applies: filtering Capacity=1.5L AND Color=Black must match a single variant carrying both values."
+    ],
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Cookware & Bakeware (PT-12-000001..000006)",
+        "axes": [
+          "ATTR-12-003 (Capacity)",
+          "ATTR-12-007 (Diameter)",
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-009 (Cini Cup Capacity)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Food Storage & Thermoses (PT-12-000009..000011)",
+        "axes": [
+          "ATTR-12-003 (Capacity)",
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Tableware & Coffee Ceremony (PT-12-000012..000014)",
+        "axes": [
+          "ATTR-12-008 (Piece Count)",
+          "ATTR-12-009 (Cini Cup Capacity)",
+          "ATTR-12-021 (Color)"
+        ]
+      },
+      {
+        "family": "Organizers, Cleaning & Decor (PT-12-000015..000018)",
+        "axes": [
+          "ATTR-12-017 (Tiers)",
+          "ATTR-12-021 (Color)"
+        ]
+      }
+    ],
+    "separate_master_product_triggers": [
+      "Different primary material (e.g., Stainless Steel Pot vs Ceramic Pot vs Clay Dist).",
+      "Manual/stovetop vs electric version (electric version routes to CAT-04).",
+      "Different cleaning mechanism (360° Spin Mop vs Twist Mop)."
+    ]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Canonical master title format: [Brand or Traditional/Artisan] [Material] [Product Type] [Key Spec: Capacity/Diameter/Piece Count] — strictly NO price, NO 'Top Quality/High Quality' hype, NO merchant contact, NO delivery claims.",
+      "Preserve Ethiopian cultural terms verbatim alongside transliterations (Jebena / ጀበና, Rekebot / ረከቦት, Cini / ሲኒ, Mitad / ምጣድ, Dist / ድስት)."
+    ],
+    "templates_by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-12-000001",
+          "PT-12-000002"
+        ],
+        "pattern_en": "{Brand} {Material} {Item_Type} - {Capacity_or_Diameter}, {Piece_Count}",
+        "pattern_ar": "{Item_Type_AR} {Brand} {Material_AR} - {Capacity_or_Diameter}، {Piece_Count}",
+        "pattern_am": "{Brand} {Material_AM} {Item_Type_AM} - {Capacity_or_Diameter}፣ {Piece_Count}",
+        "amharic_status": "needs_native_review",
+        "example_en": "Momcoc Ceramic Non-Stick Frying Pan Set - 3 pcs",
+        "source_ids": [
+          "SRC-12-05"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-12-000005",
+          "PT-12-000014"
+        ],
+        "pattern_en": "Traditional Ethiopian {Material} {Item_Type} - {Cup_Capacity}, {Dimensions}",
+        "pattern_ar": "{Item_Type_AR} إثيوبي تقليدي {Material_AR} - سعة {Cup_Capacity}",
+        "pattern_am": "ባህላዊ የኢትዮጵያ {Material_AM} {Item_Type_AM} - {Cup_Capacity}",
+        "amharic_status": "needs_native_review",
+        "example_en": "Traditional Ethiopian Bronze Rekebot Coffee Ceremony Stand - 8 Cups, 30x30 cm",
+        "source_ids": [
+          "SRC-12-07"
+        ]
+      },
+      {
+        "product_type_ids": [
+          "PT-12-000017"
+        ],
+        "pattern_en": "{Brand} {Mechanism} {Item_Type} with {Bucket_Material} Bucket",
+        "pattern_ar": "{Item_Type_AR} {Brand} {Mechanism_AR}",
+        "pattern_am": "{Brand} {Mechanism_AM} {Item_Type_AM}",
+        "amharic_status": "needs_native_review",
+        "example_en": "King 360° Pedal Spin Microfiber Mop with Stainless Steel Spin Bucket",
+        "source_ids": [
+          "SRC-12-09"
+        ]
+      }
+    ]
+  },
+  "brands_observed": [
+    {
+      "brand_id": "BRD-12-001",
+      "canonical_key": "zepter",
+      "name_ar": "زيبتر",
+      "name_am": "ዜፕተር (Zepter)",
+      "name_en": "Zepter",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Stainless Steel Pans"
+      ],
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-002",
+      "canonical_key": "stanley",
+      "name_ar": "ستانلي",
+      "name_am": "ስታንሊ (Stanley)",
+      "name_en": "Stanley",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Insulated Travel Mugs / Tumblers"
+      ],
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-003",
+      "canonical_key": "smeg",
+      "name_ar": "سميج",
+      "name_am": "ስሜግ (Smeg)",
+      "name_en": "Smeg",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Stainless Steel Coffee Mugs"
+      ],
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-004",
+      "canonical_key": "momcoc",
+      "name_ar": "مومكوك",
+      "name_am": "ሞምኮክ (Momcoc)",
+      "name_en": "Momcoc",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Ceramic Frying Pan Sets"
+      ],
+      "source_ids": [
+        "SRC-12-05"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-005",
+      "canonical_key": "feenik",
+      "name_ar": "فينيك",
+      "name_am": "ፊኒክ (Feenik)",
+      "name_en": "Feenik",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Double-Layer Stainless Jugs"
+      ],
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-006",
+      "canonical_key": "tedmei",
+      "name_ar": "تيدمي",
+      "name_am": "ቴድሜይ (Tedmei)",
+      "name_en": "Tedmei",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "Stainless Steel Lunch Boxes"
+      ],
+      "source_ids": [
+        "SRC-12-06"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-007",
+      "canonical_key": "king",
+      "name_ar": "كينج",
+      "name_am": "ኪንግ (King)",
+      "name_en": "King",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "360° Pedal Spin Mops"
+      ],
+      "source_ids": [
+        "SRC-12-09"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "brand_id": "BRD-12-008",
+      "canonical_key": "torbellino",
+      "name_ar": "توربيلينو",
+      "name_am": "ቶርቤሊኖ (Torbellino)",
+      "name_en": "Torbellino",
+      "amharic_status": "needs_native_review",
+      "observed_in": [
+        "360° Spin Mops"
+      ],
+      "source_ids": [
+        "SRC-12-09"
+      ],
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-12-001",
+      "canonical_key": "ethiopian_coffee_ceremony",
+      "label_ar": "مراسم القهوة الإثيوبية",
+      "label_am": "የኢትዮጵያ የቡና ሥነ-ሥርዓት",
+      "label_en": "Ethiopian Coffee Ceremony",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "Clay Jebena, Rekebot stand, or Cini cup sets.",
+      "scope": [
+        "PT-12-000005",
+        "PT-12-000014"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-12-002",
+      "canonical_key": "induction_compatible",
+      "label_ar": "متوافق مع الحث الحراري",
+      "label_am": "ለኢንዳክሽን ምድጃ ተስማሚ",
+      "label_en": "Induction Compatible",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "ATTR-12-005 includes Induction.",
+      "scope": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-12-003",
+      "canonical_key": "food_grade_verified",
+      "label_ar": "آمن لملامسة الطعام",
+      "label_am": "ለምግብ ደህንነቱ የተረጋገጠ",
+      "label_en": "Food-Grade Verified",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "ATTR-12-004 in [FOOD_SAFE_VERIFIED, BPA_FREE_PLASTIC].",
+      "scope": [
+        "PT-12-000001",
+        "PT-12-000009",
+        "PT-12-000010",
+        "PT-12-000011",
+        "PT-12-000012"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-12-004",
+      "canonical_key": "handcrafted_ethiopian",
+      "label_ar": "حرفي إثيوبي يدوي",
+      "label_am": "በእጅ የተሰራ የኢትዮጵያ ዕደ-ጥበብ",
+      "label_en": "Handcrafted Ethiopian Artisan",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "ATTR-12-023 == true.",
+      "scope": [
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000014"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-12-005",
+      "canonical_key": "space_saving_kitchen",
+      "label_ar": "موفر لمساحة المطبخ",
+      "label_am": "ቦታ ቆጣቢ የኩሽና ማደራጃ",
+      "label_en": "Space-Saving Kitchen",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "Stackable containers, rotating rice barrels, or multi-tier dish racks.",
+      "scope": [
+        "PT-12-000009",
+        "PT-12-000015"
+      ],
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-12-006",
+      "canonical_key": "fragile_glass_clay",
+      "label_ar": "قابل للكسر — شحن محمي",
+      "label_am": "በቀላሉ የሚሰበር",
+      "label_en": "Fragile — Protected Packaging",
+      "amharic_status": "needs_native_review",
+      "assignment_condition": "ATTR-12-022 == true.",
+      "scope": [
+        "PT-12-000005",
+        "PT-12-000006",
+        "PT-12-000012",
+        "PT-12-000013",
+        "PT-12-000018"
+      ],
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-12-001",
+      "type": "automated",
+      "name_ar": "أدوات القهوة الإثيوبية التقليدية",
+      "name_am": "ባህላዊ የኢትዮጵያ ቡና ዕቃዎች",
+      "name_en": "Ethiopian Coffee Ceremony Essentials",
+      "amharic_status": "needs_native_review",
+      "rule_criteria": "department_id == CAT-12 AND TAG-12-001 present",
+      "exclusions": [
+        "Coffee beans (EX-01)",
+        "Frankincense/incense (EX-04)",
+        "Digital art (EX-11)",
+        "Catering services (EX-12)"
+      ],
+      "governance": "Central admin review required",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-12-002",
+      "type": "automated",
+      "name_ar": "أساسيات المطبخ الستانلس ستيل",
+      "name_am": "የስቴንለስ ስቲል የኩሽና ዕቃዎች",
+      "name_en": "Stainless Steel Kitchen Essentials",
+      "amharic_status": "needs_native_review",
+      "rule_criteria": "department_id == CAT-12 AND ATTR-12-002 contains Stainless Steel",
+      "exclusions": [
+        "Electric appliances (CAT-04)"
+      ],
+      "governance": "Central admin review required",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-12-003",
+      "type": "manual",
+      "name_ar": "تجهيز المنزل الجديد وتنظيم المطبخ",
+      "name_am": "ለአዲስ ቤት የሚሆኑ የኩሽና እና የጽዳት ዕቃዎች",
+      "name_en": "New Home Kitchen & Manual Cleaning Starter",
+      "amharic_status": "needs_native_review",
+      "rule_criteria": "Curated cookware sets, food storage containers, dish racks, spin mops, and brooms.",
+      "exclusions": [
+        "Cleaning chemicals/soaps (EX-06)",
+        "Furniture (CAT-10)"
+      ],
+      "governance": "Manual curation with admin sign-off",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "policy_note": "Strictly lexical multilingual keywords and automatic synonyms (AR/AM/EN). No deferred semantic search.",
+    "keywords_by_scope": [
+      {
+        "scope_id": "CAT-12-C0001",
+        "ar": [
+          "قدر",
+          "مقلاة",
+          "قدر ضغط",
+          "جبنة إثيوبية",
+          "مطاد يدوي",
+          "صينية فرن"
+        ],
+        "am": [
+          "ድስት",
+          "መጥበሻ",
+          "ፕሬዠር ኩከር",
+          "ጀበና",
+          "ምጣድ"
+        ],
+        "en": [
+          "cooking pot",
+          "frying pan",
+          "pressure cooker",
+          "clay jebena",
+          "manual mitad",
+          "baking tray"
+        ],
+        "amharic_status": "needs_native_review"
+      },
+      {
+        "scope_id": "CAT-12-C0003",
+        "ar": [
+          "حافظة طعام",
+          "ترمس",
+          "زمزمية",
+          "صندوق غداء",
+          "علب بهارات"
+        ],
+        "am": [
+          "የምግብ ማስቀመጫ",
+          "ቴርሞስ",
+          "የውሃ ጠርሙስ",
+          "የምሳ ዕቃ"
+        ],
+        "en": [
+          "food storage container",
+          "vacuum flask",
+          "thermos",
+          "lunch box",
+          "spice rack",
+          "rice barrel"
+        ],
+        "amharic_status": "needs_native_review"
+      },
+      {
+        "scope_id": "CAT-12-C0004",
+        "ar": [
+          "أطباق",
+          "أكواب",
+          "ريكيبوت",
+          "فناجين سيني",
+          "طقم سفرة"
+        ],
+        "am": [
+          "ሳህን",
+          "ብርጭቆ",
+          "ረከቦት",
+          "ሲኒ",
+          "የቡና ዕቃ"
+        ],
+        "en": [
+          "dinnerware",
+          "plates",
+          "bowls",
+          "rekebot",
+          "cini cups",
+          "coffee ceremony set"
+        ],
+        "amharic_status": "needs_native_review"
+      },
+      {
+        "scope_id": "CAT-12-C0006",
+        "ar": [
+          "مكنسة يدوية",
+          "ممسحة أرضيات",
+          "دلو عصر",
+          "جاروف"
+        ],
+        "am": [
+          "መጥረጊያ",
+          "መወልወያ",
+          "ባልዲ",
+          "መጥረጊያ ማስቀመጫ"
+        ],
+        "en": [
+          "broom",
+          "dustpan",
+          "spin mop",
+          "twist mop",
+          "squeegee",
+          "mop bucket"
+        ],
+        "amharic_status": "needs_native_review"
+      },
+      {
+        "scope_id": "CAT-12-C0007",
+        "ar": [
+          "مزهرية",
+          "ساعة حائط",
+          "إطار صور",
+          "مرآة ديكور"
+        ],
+        "am": [
+          "የአበባ ማስቀመጫ",
+          "የግድግዳ ሰዓት",
+          "ፍሬም",
+          "መስተዋት"
+        ],
+        "en": [
+          "vase",
+          "wall clock",
+          "picture frame",
+          "decorative mirror"
+        ],
+        "amharic_status": "needs_native_review"
+      }
+    ],
+    "automatic_synonyms": [
+      {
+        "canonical_term": "frying_pan",
+        "synonyms": [
+          "مقلاة",
+          "طاسة",
+          "skillet",
+          "መጥበሻ"
+        ],
+        "scope_restriction": "CAT-12-C0001"
+      },
+      {
+        "canonical_term": "thermos",
+        "synonyms": [
+          "ترمس",
+          "حافظة مشروبات",
+          "vacuum flask",
+          "insulated bottle",
+          "ቴርሞስ"
+        ],
+        "scope_restriction": "CAT-12-C0003"
+      },
+      {
+        "canonical_term": "mop",
+        "synonyms": [
+          "ممسحة",
+          "ممسحة دوارة",
+          "spin mop",
+          "twist mop",
+          "መወልወያ"
+        ],
+        "scope_restriction": "CAT-12-C0006"
+      },
+      {
+        "canonical_term": "broom",
+        "synonyms": [
+          "مكنسة يدوية",
+          "مقشة",
+          "broom",
+          "መጥረጊያ"
+        ],
+        "scope_restriction": "CAT-12-C0006 (must NOT expand to electric vacuum cleaners in CAT-04)"
+      },
+      {
+        "canonical_term": "jebena",
+        "synonyms": [
+          "جبنة",
+          "جبنة قهوة",
+          "إبريق قهوة فخاري",
+          "clay coffee pot",
+          "ጀበና"
+        ],
+        "scope_restriction": "CAT-12-S0001"
+      },
+      {
+        "canonical_term": "rekebot",
+        "synonyms": [
+          "ريكيبوت",
+          "طاولة قهوة إثيوبية",
+          "coffee ceremony stand",
+          "ረከቦት"
+        ],
+        "scope_restriction": "CAT-12-S0003"
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-12-001",
+      "relation_type": "COOKWARE_TO_STOVETOP",
+      "source_pt": [
+        "PT-12-000001",
+        "PT-12-000002",
+        "PT-12-000003",
+        "PT-12-000005",
+        "PT-12-000006"
+      ],
+      "target_pt": "STOVETOP_HEAT_SOURCE",
+      "matching_fields": [
+        "ATTR-12-005 (Heat Source Compatibility)",
+        "ferromagnetic_base_for_induction"
+      ],
+      "states": [
+        "compatible",
+        "incompatible",
+        "unknown"
+      ],
+      "example": "Traditional clay Jebena and pure aluminum pots are INCOMPATIBLE with induction stovetops without a ferromagnetic diffuser plate.",
+      "source_ids": [
+        "SRC-12-02",
+        "SRC-12-05"
+      ]
+    },
+    {
+      "rule_id": "COMP-12-002",
+      "relation_type": "VESSEL_TO_MICROWAVE_OVEN",
+      "source_pt": [
+        "PT-12-000009",
+        "PT-12-000011",
+        "PT-12-000012",
+        "PT-12-000013"
+      ],
+      "target_pt": "MICROWAVE_HEATING",
+      "matching_fields": [
+        "ATTR-12-011 (Microwave Safe)",
+        "ATTR-12-002 (Material)"
+      ],
+      "states": [
+        "compatible",
+        "incompatible",
+        "unknown"
+      ],
+      "example": "Stainless steel lunch boxes and melamine bowls are strictly INCOMPATIBLE with microwave heating.",
+      "source_ids": [
+        "SRC-12-06",
+        "SRC-12-10"
+      ]
+    },
+    {
+      "rule_id": "COMP-12-003",
+      "relation_type": "PRESSURE_COOKER_GASKET_REPLACEMENT",
+      "source_pt": "PT-12-000003",
+      "target_pt": "PT-12-000003",
+      "matching_fields": [
+        "ATTR-12-007 (Lid Diameter cm)",
+        "brand_and_model_series"
+      ],
+      "states": [
+        "compatible",
+        "incompatible",
+        "unknown"
+      ],
+      "example": "Silicone sealing gaskets and pressure valves must match exact pressure cooker diameter and model series.",
+      "source_ids": [
+        "SRC-12-02"
+      ]
+    },
+    {
+      "rule_id": "COMP-12-004",
+      "relation_type": "MOP_REFILL_HEAD_TO_HANDLE",
+      "source_pt": "PT-12-000017",
+      "target_pt": "PT-12-000017",
+      "matching_fields": [
+        "ATTR-12-018 (Wringing Mechanism)",
+        "head_plate_diameter_cm"
+      ],
+      "states": [
+        "compatible",
+        "incompatible",
+        "unknown"
+      ],
+      "example": "360° circular spin mop microfiber heads are incompatible with flat PVA sponge roller handles.",
+      "source_ids": [
+        "SRC-12-09"
+      ]
+    },
+    {
+      "rule_id": "COMP-12-005",
+      "relation_type": "CINI_CUPS_TO_REKEBOT",
+      "source_pt": "PT-12-000014",
+      "target_pt": "PT-12-000014",
+      "matching_fields": [
+        "ATTR-12-009 (Cup Capacity)",
+        "ATTR-12-020 (Rekebot Tray Dimensions)"
+      ],
+      "states": [
+        "compatible",
+        "incompatible",
+        "unknown"
+      ],
+      "example": "Standard 30x30 cm Rekebot holds 7-8 traditional Cini cups; larger 12-cup sets require oversized Rekebot trays.",
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    }
+  ],
+  "regulatory_and_safety": {
+    "food_contact_safety": {
+      "scope": "All cookware, bakeware, clay Jebena/Mitad/Dist, utensils, storage containers, thermoses, and tableware (PT-12-000001..000014)",
+      "requirements": [
+        "Traditional glazed clay/ceramic ware must disclose lead-free / cadmium-free food-contact safety; ornamental ceramic pieces NOT safe for food must be explicitly tagged ORNAMENTAL_NOT_FOR_FOOD and routed to Decor (CAT-12-C0007).",
+        "Plastic food containers and water bottles must declare BPA-Free food-grade resin (e.g., PP #5, Tritan).",
+        "Stovetop pressure cookers must include mechanical over-pressure safety release valves."
+      ],
+      "source_ids": [
+        "SRC-12-10"
+      ]
+    },
+    "strict_exclusions": [
+      {
+        "item": "Food, spices, coffee beans, cooking oil, tea, salt, sugar (even bundled with spice racks or coffee sets)",
+        "baseline_group": "EX-01 (Food & Beverages)",
+        "action": "HARD_BLOCK"
+      },
+      {
+        "item": "Detergents, dish soaps, bleach, liquid surface cleaners, glass spray, air fresheners/diffuser liquids",
+        "baseline_group": "EX-06 (Chemical Cleaners)",
+        "action": "HARD_BLOCK"
+      },
+      {
+        "item": "Live houseplants, flowers, seeds, potting soil (even bundled with vases/planters)",
+        "baseline_group": "EX-08 (Seeds & Live Plants)",
+        "action": "HARD_BLOCK"
+      },
+      {
+        "item": "Wall paints, glues, silicone sealants, standalone wallpaper adhesives",
+        "baseline_group": "EX-09 (Adhesives & Paints)",
+        "action": "HARD_BLOCK"
+      },
+      {
+        "item": "Digital wall art / printable coffee ceremony downloads",
+        "baseline_group": "EX-11 (Digital Products)",
+        "action": "HARD_BLOCK"
+      },
+      {
+        "item": "Coffee ceremony catering or home cleaning services",
+        "baseline_group": "EX-12 (Services & Subscriptions)",
+        "action": "HARD_BLOCK"
+      }
+    ],
+    "conditional_review_flags": [
+      {
+        "item": "Handcrafted traditional clay pottery (Jebena, clay Mitad, Shekla Dist)",
+        "status": "CONDITIONAL_FOOD_SAFETY_AND_FRAGILE",
+        "rationale": "Allowed as physical Ethiopian cookware, but requires fragile packaging flag and clear unglazed/lead-free food-contact disclosure.",
+        "source_ids": [
+          "SRC-12-10"
+        ]
+      },
+      {
+        "item": "Sharp kitchen knives & cleavers (PT-12-000007)",
+        "status": "CONDITIONAL_PACKAGING_SAFETY",
+        "rationale": "Allowed as culinary tools; requires sheath/puncture-proof shipping packaging.",
+        "source_ids": [
+          "SRC-12-06"
+        ]
+      }
+    ]
+  },
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-04",
+      "other_department_name": "Home Appliances (الأجهزة المنزلية)",
+      "overlap_items": [
+        "Electric Mitad",
+        "Electric pressure cookers",
+        "Electric kettles",
+        "Blenders (e.g. Magic Bullet)",
+        "Rechargeable water dispensers",
+        "Vacuum cleaners"
+      ],
+      "ownership_rule": "ANY corded, battery-powered, or electric kitchen/cleaning appliance belongs strictly to CAT-04. CAT-12 covers strictly non-electric manual cookware, tableware, and cleaning tools.",
+      "source_ids": [
+        "SRC-12-03",
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "other_department_id": "CAT-10",
+      "other_department_name": "Furniture (الأثاث)",
+      "overlap_items": [
+        "Dining tables & chairs",
+        "Kitchen cabinets",
+        "Full-length standing mirror cabinets",
+        "Shelving bookcases"
+      ],
+      "ownership_rule": "Structural furniture pieces belong to CAT-10; countertop dish/spice organizers, wall hooks, and decorative wall mirrors belong to CAT-12.",
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-03"
+      ]
+    },
+    {
+      "other_department_id": "CAT-11",
+      "other_department_name": "Home Textiles (المفروشات والمنسوجات المنزلية)",
+      "overlap_items": [
+        "Tablecloths",
+        "Kitchen dish towels",
+        "Oven mitts (fabric)",
+        "Bath mats",
+        "Curtains & cushion covers"
+      ],
+      "ownership_rule": "Woven household fabrics and linens belong to CAT-11; non-textile tableware, decor hardware, and silicone gloves/tools belong to CAT-12.",
+      "source_ids": [
+        "SRC-12-01",
+        "SRC-12-08"
+      ]
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "Mother & Baby (الأمومة والطفولة)",
+      "overlap_items": [
+        "Baby feeding bottles",
+        "Sippy cups",
+        "Silicone baby weaning plates"
+      ],
+      "ownership_rule": "Infant feeding bottles and baby-specific tableware belong to CAT-17 (aligning with GS1 Baby Tableware separation).",
+      "source_ids": [
+        "SRC-12-04"
+      ]
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "Gifts & Occasions (الهدايا والمناسبات)",
+      "overlap_items": [
+        "Gift-boxed coffee ceremony sets",
+        "Decorative gift mugs"
+      ],
+      "ownership_rule": "Primary classification stays in CAT-12 by functional product type; gift discovery is handled via tags/collections without duplicating master products.",
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    }
+  ],
+  "edge_cases": [
+    {
+      "edge_case_id": "EC-12-001",
+      "title": "Electric Appliances Miscategorized Under Kitchenware on Jiji Ethiopia",
+      "description": "Jiji Ethiopia Kitchenware listings frequently mix in 'Original Magic Bullet Blender' and 'Rechargeable Water Dispenser'.",
+      "handling_rule": "Block/reroute any item with power_source in [AC_MAINS, RECHARGEABLE_BATTERY] from CAT-12 to CAT-04 (Home Appliances).",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-06"
+      ]
+    },
+    {
+      "edge_case_id": "EC-12-002",
+      "title": "Traditional Rekebot Misclassified Under Bar/Cocktail Tools",
+      "description": "Observed Jiji listing placed 'Rekebot Traditional (Coffee Ceremony)' under 'Bar & Cocktail Tools > Cobbler Shakers'.",
+      "handling_rule": "Map all Rekebot and Cini items directly to dedicated internal Product Type PT-12-000014 under CAT-12-S0003.",
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    },
+    {
+      "edge_case_id": "EC-12-003",
+      "title": "Mixed Bundles Containing Excluded Food, Spices, or Cleaning Chemicals",
+      "description": "Merchants may bundle a spice rack pre-filled with spices, a coffee ceremony set with roasted coffee beans/incense, or a spin mop with liquid floor detergent.",
+      "handling_rule": "Reject any bundle containing EX-01 (food/spices/coffee), EX-04 (incense/perfumed diffusers), or EX-06 (liquid cleaners); only empty/dry physical hardware is eligible.",
+      "source_ids": [
+        "SRC-12-05",
+        "SRC-12-08"
+      ]
+    },
+    {
+      "edge_case_id": "EC-12-004",
+      "title": "Digital Coffee Ceremony Artwork & Catering Services Pollution",
+      "description": "Jiji Ethiopia searches for 'Coffee Ceremony' return digital 300 DPI wall-art downloads (EX-11) and event catering services (EX-12).",
+      "handling_rule": "Enforce physical-hardware gate at product-type ingestion; reject digital downloads and event services.",
+      "source_ids": [
+        "SRC-12-07"
+      ]
+    },
+    {
+      "edge_case_id": "EC-12-005",
+      "title": "Artisanal / Handcrafted Clay Pottery Without GTIN or Brand",
+      "description": "Locally produced Ethiopian clay Jebenas, manual Mitads, and hand-carved wooden Rekebots lack manufacturer barcodes (GTIN/MPN).",
+      "handling_rule": "Permit GTIN-exempt onboarding with Brand='Artisan / Unbranded' and ATTR-12-023=true, requiring explicit capacity/diameter, material, food-contact safety, and fragile flags.",
+      "source_ids": [
+        "SRC-12-07",
+        "SRC-12-10"
+      ]
+    },
+    {
+      "edge_case_id": "EC-12-006",
+      "title": "Ornamental Ceramicware vs Food-Contact Tableware",
+      "description": "Decorative glazed vases or painted plates may contain lead/cadmium glazes unsuitable for hot or acidic Ethiopian stews (Wot).",
+      "handling_rule": "Require explicit ATTR-12-004 food-contact declaration; items not safe for food must be routed strictly to CAT-12-C0007 (Home Decor) with ornamental-only warning.",
+      "source_ids": [
+        "SRC-12-10"
+      ]
+    }
+  ]
+}

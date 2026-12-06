@@ -1,0 +1,108 @@
+{
+  "department_id": "CAT-06",
+  "variant_rules": {
+    "master_product_identity_boundary": "A Master Product represents a single Brand + Model/Style + Upper Material + Construction + Gender/Age Line (e.g., Nike Air Force 1 '07 Low Leather Men's). Different models, mid vs. low collar heights, or leather vs. Gore-Tex waterproof editions are separate Master Products.",
+    "allowed_variant_axes": [
+      {
+        "axis": "primary_color",
+        "attribute_id": "ATTR-06-007",
+        "required": true,
+        "notes": "Represents purchasable colorway (distinct colorway codes / secondary accents belong to the color variant)."
+      },
+      {
+        "axis": "size_value",
+        "attribute_id": "ATTR-06-003",
+        "required": true,
+        "co_required_fields": [
+          "ATTR-06-004 (size_system)",
+          "ATTR-06-001 (gender)",
+          "ATTR-06-005 (foot_length_cm when known)"
+        ],
+        "notes": "No universal EU-to-US auto-conversion is permitted; each variant stores its native size_system, gender, and brand-verified foot_length_cm."
+      },
+      {
+        "axis": "shoe_width",
+        "attribute_id": "ATTR-06-006",
+        "required": false,
+        "condition": "Enabled only when the brand/model explicitly manufactures multiple width fittings (e.g., Clarks D/E/EE or F/G/H; Nike Wide/Extra Wide)."
+      }
+    ],
+    "offer_layer_separation": [
+      "Merchant selling price (ETB default or USD)",
+      "Available stock quantity per variant",
+      "Condition (New or Used — approved baseline conditions only)",
+      "Merchant stock location (Ethiopian Region & City)",
+      "Merchant external SKU, warranty, and handling time"
+    ],
+    "anti_cartesian_product_rule": "Never auto-generate full Color x Size x Width matrices. Only instantiate variants that actually exist for the model and have valid manufacturer/merchant specifications.",
+    "strict_variant_filter_matching": "Multi-facet queries (e.g., Color = Black AND Size = EU 42) must match on the SAME purchasable variant with active in-stock offer. A Master Product having Black EU 44 and White EU 42 must NOT match Black + EU 42.",
+    "unisex_dual_sizing_rule": "For unisex models (e.g., Nike Air Force 1, Converse Chuck Taylor), store canonical size_system + dual display label (e.g., 'US M 9 / W 10.5 | EU 42.5 | 26.2 cm') linked to exact foot_length_cm so both Men and Women shoppers filter accurately.",
+    "approved_specialized_filters_only": [
+      {
+        "filter_id": "FILTER-SPEC-06-GENDER",
+        "label_ar": "الجنس",
+        "label_en": "Gender",
+        "mapped_attribute": "ATTR-06-001"
+      },
+      {
+        "filter_id": "FILTER-SPEC-06-SIZE",
+        "label_ar": "المقاس",
+        "label_en": "Size",
+        "mapped_attribute": "ATTR-06-003"
+      },
+      {
+        "filter_id": "FILTER-SPEC-06-COLOR",
+        "label_ar": "اللون",
+        "label_en": "Color",
+        "mapped_attribute": "ATTR-06-007"
+      }
+    ],
+    "source_ids": [
+      "SRC-06-08",
+      "SRC-06-09",
+      "SRC-06-11",
+      "SRC-06-13",
+      "SRC-06-14"
+    ]
+  },
+  "naming_rules": {
+    "master_product_pattern": "[Brand] [Model / Collection Name] [Product Type] - [Gender / Age Group] - [Key Distinguishing Feature (Material / Height / Safety Rating)]",
+    "variant_display_pattern": "[Master Product Title] ([Primary Color], [Size System] [Size Value] / [Foot Length cm])",
+    "rules": [
+      "Preserve official model codes, alphanumeric series, and safety ratings verbatim in Latin script across AR/AM/EN titles (e.g., 'Air Force 1 Low', 'P-6000', 'Vomero 5', 'EN ISO 20345 S3').",
+      "Translate only generic product type, gender, material, and color terms across AR/AM/EN.",
+      "Strictly prohibit merchant store names, prices (ETB/USD), stock notes ('Available on Hand'), delivery promises, or replica euphemisms ('Master Quality', 'High Copy', 'AAA') in Master Product names.",
+      "For unbranded or artisanal Ethiopian leather shoes, omit Brand prefix and lead with '[Product Type] [Upper Material] - [Gender] - [Key Feature]' with brand_status = UNBRANDED_OR_ARTISANAL.",
+      "Maintain RTL/LTR bidi isolation around Latin model numbers and measurement units in Arabic and Amharic titles."
+    ],
+    "examples": [
+      {
+        "type": "Branded Sneaker (Synthetic test example based on observed Jiji model)",
+        "en": "Nike Zoom Vomero 5 Running Shoes - Unisex - Breathable Mesh",
+        "ar": "حذاء جري نايك Zoom Vomero 5 - للجنسين - شبك مسامي",
+        "am": "ናይኪ Zoom Vomero 5 የሩጫ ጫማ - ለሁለቱም ጾታ - ሜሽ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Ethiopian Leather Safety Shoe (Based on observed Anbessa listing)",
+        "en": "Anbessa Safety Low-Cut Shoes - Men's - Full-Grain Leather Protective Toe",
+        "ar": "حذاء سلامة مهنية أنبيسا - رجالي - جلد طبيعي بمقدمة واقية",
+        "am": "አንበሳ የደህንነት ጫማ - የወንዶች - የተፈጥሮ ቆዳ",
+        "am_status": "needs_native_review"
+      },
+      {
+        "type": "Unbranded Local Leather Oxford",
+        "en": "Formal Oxford Dress Shoes - Men's - Handmade Full-Grain Leather",
+        "ar": "حذاء رسمي أوكسفورد - رجالي - جلد طبيعي صناعة يدوية",
+        "am": "መደበኛ ኦክስፎርድ የቆዳ ጫማ - የወንዶች - በእጅ የተሰራ",
+        "am_status": "needs_native_review"
+      }
+    ],
+    "source_ids": [
+      "SRC-06-15",
+      "SRC-06-16",
+      "SRC-06-19",
+      "SRC-06-20"
+    ]
+  }
+}

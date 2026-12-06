@@ -1,0 +1,963 @@
+{
+  "department_id": "CAT-03",
+  "sources": [
+    {
+      "source_id": "SRC-BASE-01",
+      "title": "01 | التصنيفات الأساسية للسوق الإلكتروني — نطاق الإطلاق المعتمد (product-classification.md)",
+      "publisher": "Mutaz Marketplace Baseline (ADR-0002, DOC-0005/0007)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing/pull/5",
+      "access_date": "2026-12-01",
+      "scope": "Approved launch scope, 20 departments, 13 excluded categories, hybrid taxonomy (L1->L2->optional L3, no L4, internal Product Types)",
+      "evidence_summary": "Defines CAT-03 (الإلكترونيات | Electronics) as physical, non-perishable goods only; excludes digital products, services/subscriptions, and hazardous/prohibited goods.",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "source_id": "SRC-BASE-02",
+      "title": "02 | التصنيف والتصفية والفرز والبحث في السوق الإلكتروني (search-filter-sort.md)",
+      "publisher": "Mutaz Marketplace Baseline (ADR-0003, DOC-0008)",
+      "url": "https://github.com/tqnyhllmlwmyat-design/Marketing",
+      "access_date": "2026-12-01",
+      "scope": "Approved general filters and CAT-03 specialized filters",
+      "evidence_summary": "Locks CAT-03 specialized storefront filters strictly to: النوع (Type), الدقة (Resolution), الحجم (Size), الاتصال (Connectivity).",
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "source_id": "SRC-TAX-01",
+      "title": "Shopify Standard Product Taxonomy (Releases 2025-12 / 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "scope": "Electronics, Audio, Video, Televisions, Cameras & Optics, Cables & Electronics Accessories",
+      "evidence_summary": "Standardized global category tree and base attributes for Electronics > Audio, Electronics > Video > Televisions, Cameras & Optics, and Audio & Video Splitters/Cables.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-TAX-02",
+      "title": "Google Product Taxonomy with IDs (en-US) & Merchant Center Guidance",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "access_date": "2026-12-01",
+      "scope": "Electronics (222), Audio, Video, Cameras & Optics (141), Electronics Accessories",
+      "evidence_summary": "Reference mapping for Electronics > Audio, Electronics > Video, Cameras & Optics (ID 141), and separation of Video Game Consoles (ID 1294) to CAT-16.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-TAX-03",
+      "title": "GS1 Global Product Classification (GPC) — Audio Visual/Photography Segment",
+      "publisher": "GS1",
+      "url": "https://www.gs1.org/standards/gpc-audio-visual-photography/jun-2018",
+      "access_date": "2026-12-01",
+      "scope": "GPC Audio Visual/Photography segment & GPC Browser",
+      "evidence_summary": "Provides standardized segment/family/class/brick grouping for televisions, audio equipment, cameras, lenses, and AV accessories.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-REG-01",
+      "title": "Ethiopian Communications Authority (ECA) Official Portal",
+      "publisher": "Ethiopian Communications Authority (ECA)",
+      "url": "https://www.eca.et/",
+      "access_date": "2026-12-01",
+      "scope": "Telecommunications and RF/wireless equipment regulation in Ethiopia",
+      "evidence_summary": "Official regulator overseeing telecommunications and radio/wireless equipment authorization in Ethiopia.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-REG-02",
+      "title": "Ethiopia Type Approval: ECA Certification for Wireless Products",
+      "publisher": "IB-Lenhardt AG",
+      "url": "https://ib-lenhardt.com/type-approval/ethiopia",
+      "access_date": "2026-12-01",
+      "scope": "ECA Type Approval for RF, Bluetooth, Wi-Fi, and cellular wireless hardware",
+      "evidence_summary": "Confirms mandatory ECA Type Approval in Addis Ababa for radio/wireless products marketed in Ethiopia.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-REG-03",
+      "title": "Ethiopia Power Plugs & Sockets — Voltage and Frequency Standard",
+      "publisher": "Power Plugs & Sockets",
+      "url": "https://www.power-plugs-sockets.com/ethiopia/",
+      "access_date": "2026-12-01",
+      "scope": "Ethiopian mains electricity standards",
+      "evidence_summary": "Confirms Ethiopia operates at 220V / 50Hz mains with socket types C, E, F, and L.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-STD-01",
+      "title": "HDMI 2.1 / 2.2 Specification & Ultra High Speed HDMI Cable Overview",
+      "publisher": "HDMI Licensing Administrator, Inc.",
+      "url": "https://www.hdmi.org/announce/detail/172",
+      "access_date": "2026-12-01",
+      "scope": "HDMI 2.1 bandwidth (48Gbps), 4K120/8K60, eARC, VRR, ALLM, Dynamic HDR",
+      "evidence_summary": "Defines HDMI 2.1 capabilities including 48Gbps Ultra High Speed cables, eARC for uncompressed object-based audio, VRR, and QMS.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-STD-02",
+      "title": "VESA Flat Display Mounting Interface (FDMI) Standard",
+      "publisher": "Video Electronics Standards Association (VESA)",
+      "url": "https://vesa.org/mounting-standard/",
+      "access_date": "2026-12-01",
+      "scope": "TV and flat-panel wall mount hole patterns (75x75 to 600x400+ mm)",
+      "evidence_summary": "Authoritative mounting hole-pattern standard for matching TVs with wall mounts and stands.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-01",
+      "title": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones Specifications",
+      "publisher": "Sony",
+      "url": "https://www.sony.com/electronics/support/wireless-headphones-bluetooth-headphones/wh-1000xm5/specifications",
+      "access_date": "2026-12-01",
+      "scope": "Headphone technical attributes (driver unit 30mm, impedance, Bluetooth LDAC, 3.5mm jack, weight 250g)",
+      "evidence_summary": "Primary OEM reference for over-ear ANC headphone schema attributes.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-02",
+      "title": "JBL Flip 6 Portable Waterproof Speaker Specifications",
+      "publisher": "JBL / Harman",
+      "url": "https://www.jbl.com/FLIP-6-.html",
+      "access_date": "2026-12-01",
+      "scope": "Portable Bluetooth speaker attributes (IP67, Bluetooth 5.1, 12h playtime, USB-C, PartyBoost)",
+      "evidence_summary": "Primary OEM reference for portable Bluetooth speaker attributes and RF frequency (2400-2483.5 MHz).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-03",
+      "title": "LG 55 Inch OLED evo C4 4K Smart TV Specifications (East Africa)",
+      "publisher": "LG Electronics East Africa",
+      "url": "https://www.lg.com/eastafrica/tvs/lg-oled55c46la",
+      "access_date": "2026-12-01",
+      "scope": "4K UHD (3840x2160) OLED TV, 120Hz/144Hz VRR, HDMI 2.1 eARC, Optical SPDIF, Bluetooth 5.1, webOS",
+      "evidence_summary": "Regional East Africa OEM reference for modern Smart OLED TV attributes.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-04",
+      "title": "Samsung QLED 4K Smart TV & eARC Support Specifications (Africa)",
+      "publisher": "Samsung Electronics Africa",
+      "url": "https://www.samsung.com/africa_en/support/tv-audio-video/what-is-earc-and-how-to-set-on-samsung-smart-tv/",
+      "access_date": "2026-12-01",
+      "scope": "Samsung QLED/UHD TV HDMI ARC/eARC, VESA wall mount support, HEAC/HEC cable compatibility",
+      "evidence_summary": "Regional OEM reference for TV-to-soundbar HDMI eARC and VESA compatibility rules.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-05",
+      "title": "Canon EOS R50 Camera Specifications (Middle East / Africa)",
+      "publisher": "Canon",
+      "url": "https://en.canon-me.com/cameras/eos-r50/specifications/",
+      "access_date": "2026-12-01",
+      "scope": "Mirrorless camera RF/RF-S native mount, EF/EF-S compatibility via EF-EOS R adapter, 1.6x APS-C crop",
+      "evidence_summary": "Primary OEM reference for camera sensor format and lens mount compatibility rules.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-06",
+      "title": "Hikvision DS-2CD2143G2-I(S) 4 MP AcuSense Fixed Dome Network Camera",
+      "publisher": "Hikvision",
+      "url": "https://www.hikvision.com/en/products/IP-Products/Network-Cameras/Pro-Series-EasyIP-/ds-2cd2143g2-i-s-/",
+      "access_date": "2026-12-01",
+      "scope": "IP CCTV camera specs (4MP resolution, PoE, H.265+, IP67/IK10, AcuSense human/vehicle detection)",
+      "evidence_summary": "Primary OEM reference for physical IP CCTV camera hardware attributes.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-OEM-07",
+      "title": "Epson & BenQ Projector Specifications",
+      "publisher": "Epson Europe / BenQ",
+      "url": "https://www.benq.com/en-us/business/projector/lu9245/specifications.html",
+      "access_date": "2026-12-01",
+      "scope": "Projector technical attributes (ANSI lumens, native resolution, throw ratio, DLP/3LCD, AC 100-240V 50/60Hz)",
+      "evidence_summary": "Primary OEM reference for business/home projector attributes and dual-voltage AC power specs.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-01",
+      "title": "Jiji Ethiopia — Electronics & Audio Listings (Arada)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/arada/electronics",
+      "access_date": "2026-12-01",
+      "scope": "Local Ethiopian market demand for Bluetooth speakers, TWS earbuds, wireless mics, ring lights",
+      "evidence_summary": "Observed JBL, Sony, Apple AirPods, Samsung Buds, Lenovo, Calus, Jmary MW-19 wireless mic, and mixed Amharic/English listing patterns.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-02",
+      "title": "Jiji Ethiopia — Hisense & Smart TV Listings (Addis Ketema / Bole)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/addis-ketema/tv-dvd-equipment/hisense",
+      "access_date": "2026-12-01",
+      "scope": "Local Ethiopian TV sizes (32 to 100 inch), Smart OS (Android TV, Google TV, VIDAA), QLED/ULED/Laser TVs, remotes",
+      "evidence_summary": "Observed high prevalence of 32\", 43\", 50\", 55\", 65\", 75\", 100\" TVs and Amharic terms such as ሀይሰንስ ሪሞት.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-03",
+      "title": "Jiji Ethiopia — Sound Bars & Microphones Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/51-sound-bars",
+      "access_date": "2026-12-01",
+      "scope": "Soundbars (Syinix, LG, Mewe 2.1ch/4.1ch/5.1ch) and microphones (Hollyland LARK M2, Jmary, DJI, Ahuja, Bosch)",
+      "evidence_summary": "Observed active Ethiopian demand for 2.1ch/5.1ch soundbars with subwoofers and 2.4GHz wireless lavalier mics (also via https://jiji.com.et/51-lavalier-microphones).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-04",
+      "title": "Jiji Ethiopia — Canon & Sony Cameras and Lenses Listings",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/388-lenses/canon",
+      "access_date": "2026-12-01",
+      "scope": "DSLRs, Mirrorless cameras, RF/EF/E-mount lenses (Canon EOS R/R6 II/80D/90D/2000D, Sony A7 III/IV/ZV-E10, Sigma)",
+      "evidence_summary": "Observed strong kit-lens bundling (body + 18-55mm / 24-105mm / 28-70mm) and standalone lens sales in Bole and Addis Ketema (also https://jiji.com.et/388-lenses/sony).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-05",
+      "title": "Jiji Ethiopia — Hikvision CCTV Cameras & Surveillance Kits",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/arada/387-cctv-cameras/hikvision",
+      "access_date": "2026-12-01",
+      "scope": "IP PoE, Turbo HD Analog, ColorVu, Smart Hybrid Light, Solar 4G PTZ cameras, 4/8/32-channel NVRs and kits",
+      "evidence_summary": "Observed Hikvision, Dahua, Imou, Ezviz hardware and Amharic terms የደህንነት ካሜራ (security camera) and የተሟላ የ CCTV ካሜራ ሲስተም.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-06",
+      "title": "Jiji Ethiopia — Electronics Accessories, TV Mounts, AVRs & Cables (Lideta)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/lideta/accessories-and-supplies-for-electronics",
+      "access_date": "2026-12-01",
+      "scope": "TV wall mounts (ቲቪ መስቀያ), coaxial cables (የዲሽ ገመድ), Android TV boxes, Pozzer 5000VA voltage regulators, power strips, HDMI/VGA adapters",
+      "evidence_summary": "Confirms local demand for voltage stabilizers (AVR), surge-protected power dividers, TV wall mounts, and coaxial/AV cables.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-ET-07",
+      "title": "Jiji Ethiopia — Projectors (BenQ & Epson)",
+      "publisher": "Jiji Ethiopia",
+      "url": "https://jiji.com.et/17-projectors/benq",
+      "access_date": "2026-12-01",
+      "scope": "Business and classroom projectors (BenQ, Epson) in Ethiopia",
+      "evidence_summary": "Confirms local market presence of BenQ and Epson projectors (also https://jiji.com.et/17-projectors/epson).",
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-03-C0001",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "أجهزة التلفاز وشاشات الفيديو المنزلية",
+      "name_am": "ቴሌቪዥኖች እና የቤት ቪዲዮ ማሳያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "TVs & Home Video Displays",
+      "definition": "Consumer televisions, streaming media boxes, FTA satellite decoders, and dedicated TV mounting/remote hardware.",
+      "included_examples": [
+        "Smart OLED/QLED/LED TVs (32\"–100\")",
+        "Android/Google TV Boxes",
+        "FTA Satellite Receivers",
+        "VESA TV Wall Mounts",
+        "TV Remotes"
+      ],
+      "excluded_examples": [
+        "PC Computer Monitors (CAT-02)",
+        "Paid IPTV/Streaming Subscriptions (Excluded Digital/Service)",
+        "TV Wall-Mounting Labor Service (Excluded Service)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Video > Televisions", "match_type": "broader"},
+        {"system": "Google", "path": "Electronics > Video > Televisions", "match_type": "broader"},
+        {"system": "GS1_GPC", "path": "Audio Visual/Photography > Televisions", "match_type": "exact"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-TAX-02", "SRC-OEM-03", "SRC-ET-02"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0001",
+          "parent_id": "CAT-03-C0001",
+          "level": 3,
+          "name_ar": "أجهزة التلفاز الذكية وLED وQLED وOLED",
+          "name_am": "ስማርት፣ LED፣ QLED እና OLED ቴሌቪዥኖች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Smart, LED, QLED & OLED TVs",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0002",
+          "parent_id": "CAT-03-C0001",
+          "level": 3,
+          "name_ar": "أجهزة البث التلفزيوني والريسيفرات الرقمية",
+          "name_am": "የቴሌቪዥን ስትሪሚንግ ቦክሶች እና ዲኮደሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Streaming Media Players & Satellite Decoders",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0003",
+          "parent_id": "CAT-03-C0001",
+          "level": 3,
+          "name_ar": "حوامل التلفاز وأجهزة التحكم عن بُعد",
+          "name_am": "የቴሌቪዥን መስቀያዎች እና ሪሞት ኮንትሮሎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "TV Wall Mounts, Stands & Remotes",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0002",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "أجهزة العرض الضوئي ومستلزماتها",
+      "name_am": "ፕሮጀክተሮች እና የፕሮጀክሽን መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Projectors & Projection Equipment",
+      "definition": "Home cinema, business/classroom, short-throw, and portable video projectors along with physical projection screens and mounts.",
+      "included_examples": [
+        "3LCD/DLP Business Projectors",
+        "4K Laser Home Theater Projectors",
+        "Portable Mini Projectors",
+        "Manual/Motorized Projection Screens"
+      ],
+      "excluded_examples": [
+        "Interactive Digital Whiteboards with Embedded PC (CAT-02)",
+        "Ceiling Installation Labor (Excluded Service)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Video > Projectors", "match_type": "exact"},
+        {"system": "Google", "path": "Electronics > Video > Projectors", "match_type": "exact"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-OEM-07", "SRC-ET-07"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0004",
+          "parent_id": "CAT-03-C0002",
+          "level": 3,
+          "name_ar": "أجهزة العرض الضوئي للمنزل والأعمال",
+          "name_am": "የቤት እና የቢሮ ፕሮጀክተሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Home, Business & Portable Projectors",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0005",
+          "parent_id": "CAT-03-C0002",
+          "level": 3,
+          "name_ar": "شاشات العرض وحوامل البروجكتر",
+          "name_am": "የፕሮጀክተር ስክሪኖች እና መስቀያዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Projection Screens & Mounts",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0003",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "سماعات الرأس والأذن والصوت الشخصي",
+      "name_am": "የጆሮ ማዳመጫዎች እና የግል ድምጽ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Headphones & Personal Audio",
+      "definition": "Personal listening devices including over-ear, on-ear, true wireless earbuds, neckband, and wired earphones.",
+      "included_examples": [
+        "Over-Ear ANC Headphones",
+        "True Wireless Stereo (TWS) Earbuds",
+        "Bluetooth Neckband Earphones",
+        "Studio Monitor Headphones"
+      ],
+      "excluded_examples": [
+        "Medical Hearing Aids (Excluded Medical Devices)",
+        "PC-Specific USB Call-Center Headsets bundled as IT peripherals if enterprise-only (Review CAT-02)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Audio > Audio Components > Headphones & Headsets", "match_type": "exact"},
+        {"system": "Google", "path": "Electronics > Audio > Audio Components > Headphones & Headsets", "match_type": "exact"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-OEM-01", "SRC-ET-01"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0006",
+          "parent_id": "CAT-03-C0003",
+          "level": 3,
+          "name_ar": "سماعات الرأس (فوق الأذن وعلى الأذن)",
+          "name_am": "በጆሮ ላይ የሚደረጉ ሄድፎኖች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Over-Ear & On-Ear Headphones",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0007",
+          "parent_id": "CAT-03-C0003",
+          "level": 3,
+          "name_ar": "سماعات الأذن اللاسلكية والسلكية",
+          "name_am": "ገመድ አልባ እና ባለገመድ ኢርባድስ",
+          "am_translation_status": "needs_native_review",
+          "name_en": "True Wireless Earbuds & Wired Earphones",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0004",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "مكبرات الصوت وأنظمة الصوت المنزلية",
+      "name_am": "ስፒከሮች፣ ሳውንድባሮች እና የቤት ድምጽ ሲስተሞች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Speakers, Soundbars & Home Audio",
+      "definition": "Portable Bluetooth speakers, party speakers, TV soundbars, subwoofers, home theater systems, and PA/Hi-Fi amplifiers.",
+      "included_examples": [
+        "Portable Waterproof Bluetooth Speakers",
+        "2.1/5.1 Soundbars with Subwoofer",
+        "Home Theater Systems",
+        "PA Ceiling/Tower Speakers & Amplifiers"
+      ],
+      "excluded_examples": [
+        "Car Door Speakers & Car Subwoofers (CAT-14 Automotive)",
+        "Music Streaming Subscriptions (Excluded Digital/Service)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Audio > Audio Components > Speakers", "match_type": "broader"},
+        {"system": "Google", "path": "Electronics > Audio > Audio Components > Speakers", "match_type": "broader"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-OEM-02", "SRC-ET-01", "SRC-ET-03"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0008",
+          "parent_id": "CAT-03-C0004",
+          "level": 3,
+          "name_ar": "مكبرات الصوت المحمولة والبلوتوث",
+          "name_am": "ተንቀሳቃሽ ብሉቱዝ ስፒከሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Portable Bluetooth & Party Speakers",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0009",
+          "parent_id": "CAT-03-C0004",
+          "level": 3,
+          "name_ar": "أجهزة الساوند بار والمسرح المنزلي",
+          "name_am": "ሳውንድባሮች እና የቤት ቲያትር ሲስተሞች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Soundbars, Subwoofers & Home Theater Systems",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0010",
+          "parent_id": "CAT-03-C0004",
+          "level": 3,
+          "name_ar": "مضخمات الصوت وأنظمة النداء العام (PA)",
+          "name_am": "አምፕሊፋየሮች እና የPA ድምጽ ሲስተሞች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Amplifiers & PA Audio Systems",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0005",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "الميكروفونات ومعدات تسجيل الصوت",
+      "name_am": "ማይክሮፎኖች እና የድምጽ መቅረጫ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Microphones & Studio/Creator Audio",
+      "definition": "Wireless lavalier microphones, studio condenser/dynamic microphones, conference mics, digital voice recorders, and USB/XLR audio interfaces.",
+      "included_examples": [
+        "2.4GHz Wireless Lavalier Mics",
+        "USB Podcast Condenser Mics",
+        "XLR Studio & Stage Dynamic Mics",
+        "Audio Interfaces & Voice Recorders"
+      ],
+      "excluded_examples": [
+        "Covert Spy Listening Bugs (Excluded Prohibited Devices)",
+        "DAW Software Licenses (Excluded Digital Products)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Audio > Audio Components > Microphones", "match_type": "broader"},
+        {"system": "Google", "path": "Electronics > Audio > Audio Components > Microphones", "match_type": "broader"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-ET-03"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0011",
+          "parent_id": "CAT-03-C0005",
+          "level": 3,
+          "name_ar": "ميكروفونات لاسلكية وللصناع (لافاليير)",
+          "name_am": "ገመድ አልባ እና የቪሎግ ማይክሮፎኖች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Wireless Lavalier & Vlogging Microphones",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0012",
+          "parent_id": "CAT-03-C0005",
+          "level": 3,
+          "name_ar": "ميكروفونات الاستوديو والمؤتمرات وواجهات الصوت",
+          "name_am": "የስቱዲዮ ማይክሮፎኖች እና የድምጽ መቅረጫዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Studio, Conference Microphones & Audio Interfaces",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0006",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "الكاميرات والعدسات ومعدات التصوير",
+      "name_am": "ካሜራዎች፣ ሌንሶች እና የፎቶግራፍ መሳሪያዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Cameras, Lenses & Photography Gear",
+      "definition": "Interchangeable-lens mirrorless and DSLR cameras, compact and action cameras, camera lenses, mount adapters, flashes, studio LED lights, tripods, and gimbals.",
+      "included_examples": [
+        "Mirrorless & DSLR Cameras",
+        "Prime & Zoom Camera Lenses",
+        "Lens Mount Adapters",
+        "Speedlite Flashes & Studio LED Lights",
+        "Tripods & 3-Axis Gimbals"
+      ],
+      "excluded_examples": [
+        "Smartphone-Only Clip Lenses/Cases (CAT-01)",
+        "PC USB Webcams (CAT-02)",
+        "Camera Drones Requiring Aviation Permits (Hold/Regulatory Review)",
+        "Loose Unprotected Lithium Battery Cells (Excluded Hazmat)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Cameras & Optics > Cameras", "match_type": "broader"},
+        {"system": "Google", "path": "Cameras & Optics (141)", "match_type": "broader"},
+        {"system": "GS1_GPC", "path": "Audio Visual/Photography > Photographic Equipment", "match_type": "exact"}
+      ],
+      "source_ids": ["SRC-TAX-02", "SRC-TAX-03", "SRC-OEM-05", "SRC-ET-04"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0013",
+          "parent_id": "CAT-03-C0006",
+          "level": 3,
+          "name_ar": "الكاميرات الرقمية والاحترافية وكاميرات الأكشن",
+          "name_am": "ዲጂታል፣ ሚረርለስ እና DSLR ካሜራዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Mirrorless, DSLR, Compact & Action Cameras",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0014",
+          "parent_id": "CAT-03-C0006",
+          "level": 3,
+          "name_ar": "عدسات الكاميرات ومحولات العدسات",
+          "name_am": "የካሜራ ሌንሶች እና አዳፕተሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Camera Lenses & Mount Adapters",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0015",
+          "parent_id": "CAT-03-C0006",
+          "level": 3,
+          "name_ar": "إضاءة التصوير والفلاشات والحوامل والجيمبال",
+          "name_am": "የስቱዲዮ መብራቶች፣ ፍላሾች፣ ትራይፖዶች እና ጂምባሎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Studio Lighting, Flashes, Tripods & Gimbals",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0007",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "كاميرات المراقبة وأنظمة الحماية المادية",
+      "name_am": "የደህንነት እና የሲሲቲቪ ካሜራዎች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Security & CCTV Hardware",
+      "definition": "Physical, overt CCTV surveillance cameras (IP, Analog Turbo HD, Wi-Fi, Solar 4G), NVR/DVR recorders, complete surveillance kits, and video intercom hardware.",
+      "included_examples": [
+        "PoE IP Dome/Bullet Cameras",
+        "Turbo HD Analog Cameras",
+        "Solar 4G Outdoor PTZ Cameras",
+        "4/8/16-Channel NVR/DVR Recorders",
+        "Complete CCTV Hardware Kits"
+      ],
+      "excluded_examples": [
+        "Hidden/Covert Spy Cameras (Prohibited)",
+        "RF/Signal Jammers (Prohibited)",
+        "On-Site CCTV Installation & Cloud Monitoring Subscriptions (Excluded Services)",
+        "Standalone Surveillance Hard Drives (CAT-02 IT Storage)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Cameras & Optics > Cameras > Surveillance Cameras", "match_type": "broader"},
+        {"system": "Google", "path": "Cameras & Optics > Cameras > Surveillance Cameras", "match_type": "broader"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-OEM-06", "SRC-ET-05"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0016",
+          "parent_id": "CAT-03-C0007",
+          "level": 3,
+          "name_ar": "كاميرات المراقبة (IP وتناظرية وواي فاي وشمسية)",
+          "name_am": "የIP፣ አናሎግ፣ ዋይፋይ እና ሶላር ሲሲቲቪ ካሜራዎች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "IP, Analog, Wi-Fi & Solar CCTV Cameras",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0017",
+          "parent_id": "CAT-03-C0007",
+          "level": 3,
+          "name_ar": "أجهزة التسجيل NVR/DVR وأطقم المراقبة الكاملة",
+          "name_am": "የNVR/DVR መቅረጫዎች እና ሙሉ የሲሲቲቪ ኪቶች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "NVR/DVR Recorders & Complete CCTV Kits",
+          "status": "PROPOSED"
+        }
+      ]
+    },
+    {
+      "category_id": "CAT-03-C0008",
+      "parent_id": "CAT-03",
+      "level": 2,
+      "name_ar": "ملحقات الطاقة والحماية وكابلات الصوت والصورة",
+      "name_am": "የኃይል መከላከያዎች እና የድምጽ/ቪዲዮ ገመዶች",
+      "am_translation_status": "needs_native_review",
+      "name_en": "Power Protection, Surge Accessories & AV Cables",
+      "definition": "Surge protectors, automatic voltage regulators (AVRs/stabilizers) for electronics, power strips, travel/plug adapters (Ethiopia Type C/E/F/L), and AV signal cables/splitters.",
+      "included_examples": [
+        "Surge-Protected Power Strips",
+        "Automatic Voltage Stabilizers (AVR 1000VA–5000VA)",
+        "HDMI 2.1 / Optical / RCA / 3.5mm AUX / BNC Coaxial Cables",
+        "HDMI Splitters & Signal Converters"
+      ],
+      "excluded_examples": [
+        "Loose Hazardous Lithium/Lead-Acid Batteries (Excluded Hazmat)",
+        "Phone-Specific Fast Chargers & Power Banks (CAT-01)",
+        "Cat6/Cat6A Ethernet Patch Cables & IT Rack UPS (CAT-02)",
+        "Industrial Building Electrical Wiring (CAT-13)"
+      ],
+      "external_mappings": [
+        {"system": "Shopify", "path": "Electronics > Electronics Accessories > Cables", "match_type": "broader"},
+        {"system": "Google", "path": "Electronics > Electronics Accessories > Power > Surge Protectors", "match_type": "broader"}
+      ],
+      "source_ids": ["SRC-TAX-01", "SRC-STD-01", "SRC-REG-03", "SRC-ET-06"],
+      "status": "PROPOSED",
+      "subcategories": [
+        {
+          "category_id": "CAT-03-S0018",
+          "parent_id": "CAT-03-C0008",
+          "level": 3,
+          "name_ar": "مشتركات الحماية ومنظمات الجهد الكهربائي (AVR)",
+          "name_am": "የቮልቴጅ መቆጣጠሪያዎች (ስታብላይዘር) እና ዲቫይደሮች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "Surge Protectors, Voltage Stabilizers & Power Strips",
+          "status": "PROPOSED"
+        },
+        {
+          "category_id": "CAT-03-S0019",
+          "parent_id": "CAT-03-C0008",
+          "level": 3,
+          "name_ar": "كابلات ومحولات الصوت والصورة (HDMI/Optical/BNC)",
+          "name_am": "HDMI፣ ኦፕቲካል እና የድምጽ/ቪዲዮ ገመዶች",
+          "am_translation_status": "needs_native_review",
+          "name_en": "AV Cables, Splitters & Signal Adapters",
+          "status": "PROPOSED"
+        }
+      ]
+    }
+  ],
+  "product_types": [
+    {"product_type_id": "PT-03-000001", "primary_category_id": "CAT-03-S0001", "name_ar": "جهاز تلفاز", "name_am": "ቴሌቪዥን", "am_translation_status": "needs_native_review", "name_en": "Television", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-03", "SRC-OEM-04", "SRC-ET-02"]},
+    {"product_type_id": "PT-03-000002", "primary_category_id": "CAT-03-S0002", "name_ar": "جهاز بث تلفزيوني (TV Box / Stick)", "name_am": "አንድሮይድ ቲቪ ቦክስ / ስትሪሚንግ መሳሪያ", "am_translation_status": "needs_native_review", "name_en": "Streaming Media Player", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-TAX-01", "SRC-ET-06"]},
+    {"product_type_id": "PT-03-000003", "primary_category_id": "CAT-03-S0002", "name_ar": "رسيفر فضائي رقمي (أجهزة فقط)", "name_am": "ዲጂታል ሳተላይት ሪሲቨር / ዲኮደር", "am_translation_status": "needs_native_review", "name_en": "Digital Satellite Receiver / Decoder", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-ET-06", "SRC-ET-07"]},
+    {"product_type_id": "PT-03-000004", "primary_category_id": "CAT-03-S0003", "name_ar": "حامل جداري أو أرضي للتلفاز", "name_am": "የቴሌቪዥን ግድግዳ መስቀያ (VESA)", "am_translation_status": "needs_native_review", "name_en": "TV Wall Mount / Stand", "requires_eca_if_rf": false, "requires_ethiopia_power_check": false, "source_ids": ["SRC-STD-02", "SRC-ET-06"]},
+    {"product_type_id": "PT-03-000005", "primary_category_id": "CAT-03-S0003", "name_ar": "جهاز تحكم عن بُعد (ريموت)", "name_am": "የቴሌቪዥን ሪሞት ኮንትሮል", "am_translation_status": "needs_native_review", "name_en": "Remote Control", "requires_eca_if_rf": true, "requires_ethiopia_power_check": false, "source_ids": ["SRC-ET-02"]},
+    {"product_type_id": "PT-03-000006", "primary_category_id": "CAT-03-S0004", "name_ar": "جهاز عرض ضوئي (بروجكتر)", "name_am": "ፕሮጀክተር", "am_translation_status": "needs_native_review", "name_en": "Video Projector", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-07", "SRC-ET-07"]},
+    {"product_type_id": "PT-03-000007", "primary_category_id": "CAT-03-S0005", "name_ar": "شاشة عرض ضوئي", "name_am": "የፕሮጀክተር ስክሪን", "am_translation_status": "needs_native_review", "name_en": "Projection Screen", "requires_eca_if_rf": false, "requires_ethiopia_power_check": false, "source_ids": ["SRC-TAX-01", "SRC-OEM-07"]},
+    {"product_type_id": "PT-03-000008", "primary_category_id": "CAT-03-S0006", "name_ar": "سماعة رأس (فوق/على الأذن)", "name_am": "ሄድፎን", "am_translation_status": "needs_native_review", "name_en": "Over-Ear / On-Ear Headphones", "requires_eca_if_rf": true, "requires_ethiopia_power_check": false, "source_ids": ["SRC-OEM-01", "SRC-ET-01"]},
+    {"product_type_id": "PT-03-000009", "primary_category_id": "CAT-03-S0007", "name_ar": "سماعة أذن داخلية (TWS/سلكية)", "name_am": "ኢርባድስ / የጆሮ ማዳመጫ", "am_translation_status": "needs_native_review", "name_en": "Earbuds & In-Ear Earphones", "requires_eca_if_rf": true, "requires_ethiopia_power_check": false, "source_ids": ["SRC-TAX-01", "SRC-ET-01"]},
+    {"product_type_id": "PT-03-000010", "primary_category_id": "CAT-03-S0008", "name_ar": "مكبر صوت بلوتوث محمول", "name_am": "ተንቀሳቃሽ ብሉቱዝ ስፒከር", "am_translation_status": "needs_native_review", "name_en": "Portable Bluetooth Speaker", "requires_eca_if_rf": true, "requires_ethiopia_power_check": false, "source_ids": ["SRC-OEM-02", "SRC-ET-01"]},
+    {"product_type_id": "PT-03-000011", "primary_category_id": "CAT-03-S0009", "name_ar": "ساوند بار / نظام مسرح منزلي", "name_am": "ሳውንድባር / የቤት ቲያትር ሲስተም", "am_translation_status": "needs_native_review", "name_en": "Soundbar & Home Theater System", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-04", "SRC-ET-03"]},
+    {"product_type_id": "PT-03-000012", "primary_category_id": "CAT-03-S0010", "name_ar": "مضخم صوت / مكبر نداء عام (PA)", "name_am": "አምፕሊፋየር / የPA ስፒከር", "am_translation_status": "needs_native_review", "name_en": "Audio Amplifier & PA Speaker", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-ET-01", "SRC-ET-03"]},
+    {"product_type_id": "PT-03-000013", "primary_category_id": "CAT-03-S0011", "name_ar": "ميكروفون (لاسلكي/استوديو/USB)", "name_am": "ማይክሮፎን", "am_translation_status": "needs_native_review", "name_en": "Microphone", "requires_eca_if_rf": true, "requires_ethiopia_power_check": false, "source_ids": ["SRC-ET-03"]},
+    {"product_type_id": "PT-03-000014", "primary_category_id": "CAT-03-S0012", "name_ar": "واجهة صوت / مسجل صوت رقمي", "name_am": "የድምጽ ኢንተርፌስ / ድምጽ መቅረጫ", "am_translation_status": "needs_native_review", "name_en": "Audio Interface & Digital Voice Recorder", "requires_eca_if_rf": false, "requires_ethiopia_power_check": false, "source_ids": ["SRC-TAX-01", "SRC-ET-03"]},
+    {"product_type_id": "PT-03-000015", "primary_category_id": "CAT-03-S0013", "name_ar": "كاميرا رقمية (Mirrorless/DSLR/أكشن)", "name_am": "ዲጂታል ካሜራ (ሚረርለስ/DSLR/አክሽን)", "am_translation_status": "needs_native_review", "name_en": "Digital Camera", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-05", "SRC-ET-04"]},
+    {"product_type_id": "PT-03-000016", "primary_category_id": "CAT-03-S0014", "name_ar": "عدسة كاميرا / محول عدسة", "name_am": "የካሜራ ሌንስ / የሌንስ አዳፕተር", "am_translation_status": "needs_native_review", "name_en": "Camera Lens & Mount Adapter", "requires_eca_if_rf": false, "requires_ethiopia_power_check": false, "source_ids": ["SRC-OEM-05", "SRC-ET-04"]},
+    {"product_type_id": "PT-03-000017", "primary_category_id": "CAT-03-S0015", "name_ar": "إضاءة تصوير / فلاش / حامل / جيمبال", "name_am": "የፎቶ መብራት / ፍላሽ / ትራይፖድ / ጂምባል", "am_translation_status": "needs_native_review", "name_en": "Photography Lighting, Flash, Tripod & Gimbal", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-ET-01", "SRC-ET-06"]},
+    {"product_type_id": "PT-03-000018", "primary_category_id": "CAT-03-S0016", "name_ar": "كاميرا مراقبة CCTV", "name_am": "የደህንነት ሲሲቲቪ ካሜራ", "am_translation_status": "needs_native_review", "name_en": "CCTV Security Camera", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-06", "SRC-ET-05"]},
+    {"product_type_id": "PT-03-000019", "primary_category_id": "CAT-03-S0017", "name_ar": "جهاز تسجيل NVR/DVR أو طقم مراقبة كامل", "name_am": "NVR/DVR መቅረጫ ወይም ሙሉ የሲሲቲቪ ኪት", "am_translation_status": "needs_native_review", "name_en": "NVR/DVR Recorder & CCTV Surveillance Kit", "requires_eca_if_rf": true, "requires_ethiopia_power_check": true, "source_ids": ["SRC-OEM-06", "SRC-ET-05"]},
+    {"product_type_id": "PT-03-000020", "primary_category_id": "CAT-03-S0018", "name_ar": "مشترك حماية / منظم جهد كهربائي (AVR)", "name_am": "የቮልቴጅ ስታብላይዘር (AVR) / የኃይል ዲቫይደር", "am_translation_status": "needs_native_review", "name_en": "Surge Protector, AVR Stabilizer & Power Strip", "requires_eca_if_rf": false, "requires_ethiopia_power_check": true, "source_ids": ["SRC-REG-03", "SRC-ET-06"]},
+    {"product_type_id": "PT-03-000021", "primary_category_id": "CAT-03-S0019", "name_ar": "كابل أو محول أو موزع صوت وصورة", "name_am": "የድምጽ እና ቪዲዮ ገመድ / አዳፕተር", "am_translation_status": "needs_native_review", "name_en": "AV Cable, Splitter & Signal Adapter", "requires_eca_if_rf": false, "requires_ethiopia_power_check": false, "source_ids": ["SRC-STD-01", "SRC-ET-06"]}
+  ],
+  "attributes": [
+    {"attribute_id": "ATT-03-001", "canonical_key": "device_type", "label_ar": "النوع", "label_am": "ዓይነት", "am_translation_status": "needs_native_review", "label_en": "Type", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": "النوع (Type)", "applicable_product_types": ["ALL_CAT_03"], "example_values": ["OLED TV", "QLED TV", "Over-Ear ANC", "TWS Earbuds", "2.1 Soundbar", "Mirrorless Camera", "Bullet IP CCTV", "AVR Stabilizer"], "source_ids": ["SRC-BASE-02", "SRC-TAX-01"]},
+    {"attribute_id": "ATT-03-002", "canonical_key": "resolution", "label_ar": "الدقة", "label_am": "ጥራት (ሪዞሉሽን)", "am_translation_status": "needs_native_review", "label_en": "Resolution", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": "الدقة (Resolution)", "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000006", "PT-03-000015", "PT-03-000018", "PT-03-000019"], "example_values": ["HD 720p", "Full HD 1080p", "4K UHD (3840x2160)", "8K UHD", "2MP", "4MP", "8MP (4K CCTV)", "24.2MP"], "source_ids": ["SRC-BASE-02", "SRC-OEM-03", "SRC-OEM-06"]},
+    {"attribute_id": "ATT-03-003", "canonical_key": "screen_or_physical_size", "label_ar": "الحجم", "label_am": "መጠን", "am_translation_status": "needs_native_review", "label_en": "Size", "data_type": "measurement", "unit": "inch / mm / m", "cardinality": "single", "layer": "variant", "is_variant_candidate": true, "is_searchable": true, "approved_filter_ref": "الحجم (Size)", "applicable_product_types": ["PT-03-000001", "PT-03-000004", "PT-03-000007", "PT-03-000011", "PT-03-000017", "PT-03-000021"], "example_values": ["32 inch", "43 inch", "55 inch", "65 inch", "75 inch", "100 inch", "18 inch Ring Light", "2m Cable"], "source_ids": ["SRC-BASE-02", "SRC-ET-02", "SRC-ET-06"]},
+    {"attribute_id": "ATT-03-004", "canonical_key": "connectivity", "label_ar": "الاتصال", "label_am": "ግንኙነት", "am_translation_status": "needs_native_review", "label_en": "Connectivity", "data_type": "multi-reference", "cardinality": "multiple", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": "الاتصال (Connectivity)", "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000006", "PT-03-000008", "PT-03-000009", "PT-03-000010", "PT-03-000011", "PT-03-000012", "PT-03-000013", "PT-03-000014", "PT-03-000015", "PT-03-000018", "PT-03-000019", "PT-03-000021"], "example_values": ["Bluetooth 5.1", "Wi-Fi", "HDMI 2.1", "HDMI eARC", "Optical (TOSLINK)", "USB-C", "3.5mm AUX", "XLR", "PoE (RJ45)", "4G LTE", "BNC Coaxial", "2.4GHz Wireless"], "source_ids": ["SRC-BASE-02", "SRC-STD-01", "SRC-OEM-01", "SRC-OEM-03", "SRC-OEM-06"]},
+    {"attribute_id": "ATT-03-005", "canonical_key": "display_panel_technology", "label_ar": "تقنية الشاشة / العرض", "label_am": "የማሳያ ቴክኖሎጂ", "am_translation_status": "needs_native_review", "label_en": "Display / Projection Technology", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000006"], "example_values": ["LED", "QLED", "Mini-LED", "OLED", "ULED", "3LCD", "DLP", "Laser"], "source_ids": ["SRC-OEM-03", "SRC-OEM-04", "SRC-OEM-07"]},
+    {"attribute_id": "ATT-03-006", "canonical_key": "refresh_rate_hz", "label_ar": "معدل التحديث", "label_am": "የሪፍሬሽ መጠን (Hz)", "am_translation_status": "needs_native_review", "label_en": "Native Refresh Rate", "data_type": "measurement", "unit": "Hz", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000006"], "example_values": ["60Hz", "120Hz", "144Hz (VRR)"], "source_ids": ["SRC-OEM-03", "SRC-STD-01"]},
+    {"attribute_id": "ATT-03-007", "canonical_key": "smart_tv_os", "label_ar": "نظام التشغيل الذكي", "label_am": "ስማርት ቲቪ ሲስተም", "am_translation_status": "needs_native_review", "label_en": "Smart Platform / OS", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000006"], "example_values": ["webOS", "Tizen", "Google TV", "Android TV", "VIDAA", "Non-Smart"], "source_ids": ["SRC-OEM-03", "SRC-ET-02"]},
+    {"attribute_id": "ATT-03-008", "canonical_key": "hdr_formats", "label_ar": "دعم النطاق الديناميكي العالي (HDR)", "label_am": "የHDR ድጋፍ", "am_translation_status": "needs_native_review", "label_en": "HDR Formats Supported", "data_type": "multi-reference", "cardinality": "multiple", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000006"], "example_values": ["HDR10", "HDR10+", "Dolby Vision", "HLG"], "source_ids": ["SRC-OEM-03", "SRC-STD-01"]},
+    {"attribute_id": "ATT-03-009", "canonical_key": "hdmi_version_and_count", "label_ar": "إصدار وعدد منافذ HDMI", "label_am": "የHDMI ፖርት ብዛት እና ቨርዥን", "am_translation_status": "needs_native_review", "label_en": "HDMI Version & Port Count", "data_type": "structured_object", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000006", "PT-03-000011", "PT-03-000021"], "example_values": ["4x HDMI 2.1 (48Gbps)", "3x HDMI 2.0", "1x HDMI eARC"], "source_ids": ["SRC-STD-01", "SRC-OEM-03", "SRC-OEM-04"]},
+    {"attribute_id": "ATT-03-010", "canonical_key": "audio_return_channel", "label_ar": "دعم قناة عودة الصوت (ARC/eARC)", "label_am": "HDMI ARC/eARC ድጋፍ", "am_translation_status": "needs_native_review", "label_en": "HDMI ARC / eARC Support", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000011", "PT-03-000021"], "example_values": ["eARC", "ARC", "None"], "source_ids": ["SRC-STD-01", "SRC-OEM-04"]},
+    {"attribute_id": "ATT-03-011", "canonical_key": "vesa_mount_pattern", "label_ar": "معيار التثبيت الجداري (VESA)", "label_am": "የVESA ግድግዳ መስቀያ መለኪያ", "am_translation_status": "needs_native_review", "label_en": "VESA Mounting Pattern", "data_type": "enum/reference", "cardinality": "multiple", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000004"], "example_values": ["100x100 mm", "200x200 mm", "300x200 mm", "400x400 mm", "600x400 mm"], "source_ids": ["SRC-STD-02", "SRC-OEM-04"]},
+    {"attribute_id": "ATT-03-012", "canonical_key": "max_load_capacity_kg", "label_ar": "الحمولة القصوى", "label_am": "ከፍተኛ የክብደት ችሎታ (ኪ.ግ)", "am_translation_status": "needs_native_review", "label_en": "Max Load Capacity", "data_type": "measurement", "unit": "kg", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": false, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000004", "PT-03-000017"], "example_values": ["35 kg", "50 kg", "3 kg (Gimbal/Tripod)"], "source_ids": ["SRC-STD-02", "SRC-ET-06"]},
+    {"attribute_id": "ATT-03-013", "canonical_key": "brightness_ansi_lumens", "label_ar": "شدة السطوع (ANSI Lumens)", "label_am": "የብርሃን ጥንካሬ (ANSI Lumens)", "am_translation_status": "needs_native_review", "label_en": "Brightness (ANSI Lumens)", "data_type": "measurement", "unit": "ANSI lm", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000006"], "example_values": ["800 ANSI lm", "3200 ANSI lm", "4100 ANSI lm", "7000 ANSI lm"], "source_ids": ["SRC-OEM-07"]},
+    {"attribute_id": "ATT-03-014", "canonical_key": "throw_ratio", "label_ar": "نسبة الإسقاط (Throw Ratio)", "label_am": "የፕሮጀክሽን ርቀት ሬሾ (Throw Ratio)", "am_translation_status": "needs_native_review", "label_en": "Throw Ratio", "data_type": "range", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": false, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000006"], "example_values": ["0.25:1 (Ultra Short Throw)", "0.77–1.1:1 (Short Throw)", "1.54–1.93:1 (Standard)"], "source_ids": ["SRC-OEM-07"]},
+    {"attribute_id": "ATT-03-015", "canonical_key": "audio_channels", "label_ar": "قنوات الصوت", "label_am": "የድምጽ ቻናሎች", "am_translation_status": "needs_native_review", "label_en": "Audio Channels", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000011", "PT-03-000012"], "example_values": ["2.0ch", "2.1ch", "3.1.2ch", "4.1ch", "5.1ch", "7.1.4ch"], "source_ids": ["SRC-ET-03"]},
+    {"attribute_id": "ATT-03-016", "canonical_key": "audio_output_power_rms_w", "label_ar": "قدرة الصوت الفعلية (RMS)", "label_am": "የድምጽ ኃይል (ዋት RMS)", "am_translation_status": "needs_native_review", "label_en": "Audio Output Power (RMS)", "data_type": "measurement", "unit": "W", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000010", "PT-03-000011", "PT-03-000012"], "example_values": ["20W", "30W", "170W", "330W", "600W"], "source_ids": ["SRC-OEM-02", "SRC-ET-03"]},
+    {"attribute_id": "ATT-03-017", "canonical_key": "noise_cancellation_type", "label_ar": "عزل الضوضاء", "label_am": "የድምጽ ማፈኛ (ANC/ENC)", "am_translation_status": "needs_native_review", "label_en": "Noise Cancellation", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000008", "PT-03-000009", "PT-03-000013"], "example_values": ["Active Noise Cancellation (ANC)", "Environmental Noise Cancellation (ENC)", "Passive Isolation", "None"], "source_ids": ["SRC-OEM-01", "SRC-ET-03"]},
+    {"attribute_id": "ATT-03-018", "canonical_key": "driver_unit_mm", "label_ar": "حجم السماعة الداخلية (Driver)", "label_am": "የድራይቨር መጠን (ሚ.ሜ)", "am_translation_status": "needs_native_review", "label_en": "Driver Unit Size", "data_type": "measurement", "unit": "mm", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": false, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000008", "PT-03-000009"], "example_values": ["10mm", "30mm", "40mm", "50mm"], "source_ids": ["SRC-OEM-01"]},
+    {"attribute_id": "ATT-03-019", "canonical_key": "ip_ingress_rating", "label_ar": "معيار مقاومة الماء والغبار (IP)", "label_am": "የውሃ እና አቧራ መቋቋም ደረጃ (IP)", "am_translation_status": "needs_native_review", "label_en": "Ingress Protection (IP Rating)", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000009", "PT-03-000010", "PT-03-000015", "PT-03-000018"], "example_values": ["IPX4", "IP65", "IP66", "IP67", "IP67 / IK10"], "source_ids": ["SRC-OEM-02", "SRC-OEM-06"]},
+    {"attribute_id": "ATT-03-020", "canonical_key": "camera_sensor_format", "label_ar": "حجم المستشعر (Sensor)", "label_am": "የካሜራ ሴንሰር መጠን", "am_translation_status": "needs_native_review", "label_en": "Image Sensor Format", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000015", "PT-03-000018"], "example_values": ["Full-Frame (35mm)", "APS-C", "Micro Four Thirds", "1-inch CMOS", "1/2.8\" Progressive Scan CMOS"], "source_ids": ["SRC-OEM-05", "SRC-OEM-06", "SRC-ET-04"]},
+    {"attribute_id": "ATT-03-021", "canonical_key": "lens_mount", "label_ar": "نظام تركيب العدسة (Lens Mount)", "label_am": "የሌንስ ማውንት ዓይነት", "am_translation_status": "needs_native_review", "label_en": "Lens Mount", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000015", "PT-03-000016"], "example_values": ["Canon RF", "Canon RF-S", "Canon EF", "Canon EF-S", "Sony E / FE", "Nikon Z", "Nikon F", "Micro Four Thirds"], "source_ids": ["SRC-OEM-05", "SRC-ET-04"]},
+    {"attribute_id": "ATT-03-022", "canonical_key": "focal_length_and_aperture", "label_ar": "البعد البؤري وفتحة العدسة", "label_am": "ፎካል ሌንግዝ እና አፐርቸር", "am_translation_status": "needs_native_review", "label_en": "Focal Length & Max Aperture", "data_type": "structured_object", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000016"], "example_values": ["50mm f/1.8", "24-70mm f/2.8", "24-105mm f/4", "18-55mm f/3.5-5.6"], "source_ids": ["SRC-ET-04"]},
+    {"attribute_id": "ATT-03-023", "canonical_key": "camera_kit_configuration", "label_ar": "تكوين العبوة (جسم فقط / مع عدسة)", "label_am": "የካሜራ ኪት አማራጭ", "am_translation_status": "needs_native_review", "label_en": "Camera Kit Configuration", "data_type": "enum/reference", "cardinality": "single", "layer": "variant", "is_variant_candidate": true, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000015"], "example_values": ["Body Only", "With 18-45mm Kit Lens", "With 28-70mm Kit Lens", "With 24-105mm Lens"], "source_ids": ["SRC-OEM-05", "SRC-ET-04"]},
+    {"attribute_id": "ATT-03-024", "canonical_key": "cctv_night_vision_type", "label_ar": "الرؤية الليلية ومداها", "label_am": "የሌሊት ዕይታ ዓይነት እና ርቀት", "am_translation_status": "needs_native_review", "label_en": "Night Vision Type & IR Range", "data_type": "structured_object", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000018", "PT-03-000019"], "example_values": ["IR 30m", "ColorVu 24/7 Full Color", "Smart Hybrid Light 40m", "IR 80m"], "source_ids": ["SRC-OEM-06", "SRC-ET-05"]},
+    {"attribute_id": "ATT-03-025", "canonical_key": "cctv_channel_count", "label_ar": "عدد القنوات (Channels)", "label_am": "የቻናል ብዛት", "am_translation_status": "needs_native_review", "label_en": "NVR/DVR Channel Count", "data_type": "integer", "cardinality": "single", "layer": "variant", "is_variant_candidate": true, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000019"], "example_values": ["4-Channel", "8-Channel", "16-Channel", "32-Channel"], "source_ids": ["SRC-ET-05"]},
+    {"attribute_id": "ATT-03-026", "canonical_key": "power_input_voltage_hz", "label_ar": "جهد وتردد التشغيل", "label_am": "የኤሌክትሪክ ቮልቴጅ እና ፍሪኩዌንሲ", "am_translation_status": "needs_native_review", "label_en": "Input Voltage & Frequency", "data_type": "enum/reference", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000003", "PT-03-000006", "PT-03-000011", "PT-03-000012", "PT-03-000015", "PT-03-000017", "PT-03-000018", "PT-03-000019", "PT-03-000020"], "example_values": ["AC 100–240V 50/60Hz (Ethiopia Compatible)", "AC 220–240V 50Hz (Ethiopia Compatible)", "DC 12V / PoE (802.3af)", "Solar + Built-in Sealed Battery", "AC 110–120V 60Hz (Requires Step-Down Transformer)"], "source_ids": ["SRC-REG-03", "SRC-OEM-07"]},
+    {"attribute_id": "ATT-03-027", "canonical_key": "power_plug_type", "label_ar": "نوع قابس الكهرباء", "label_am": "የኤሌክትሪክ ሶኬት ዓይነት", "am_translation_status": "needs_native_review", "label_en": "Power Plug Type (Ethiopia Compatibility)", "data_type": "enum/reference", "cardinality": "single", "layer": "variant", "is_variant_candidate": false, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000001", "PT-03-000002", "PT-03-000003", "PT-03-000006", "PT-03-000011", "PT-03-000012", "PT-03-000015", "PT-03-000019", "PT-03-000020"], "example_values": ["Type C (Europlug - Native ET)", "Type F (Schuko - Native ET)", "Type E (Native ET)", "Type L (Native ET)", "Type G (UK - Adapter Required)", "Type A/B (US - Adapter/Voltage Check Required)"], "source_ids": ["SRC-REG-03"]},
+    {"attribute_id": "ATT-03-028", "canonical_key": "eca_rf_type_approval_required", "label_ar": "يتطلب اعتماد هيئة الاتصالات الإثيوبية (ECA)", "label_am": "የኢትዮጵያ ኮሙኒኬሽን ባለስልጣን (ECA) ፈቃድ ያስፈልገዋል", "am_translation_status": "needs_native_review", "label_en": "ECA RF Type Approval Required", "data_type": "boolean", "cardinality": "single", "layer": "master", "is_variant_candidate": false, "is_searchable": false, "approved_filter_ref": null, "applicable_product_types": ["ALL_CAT_03"], "example_values": ["true (Bluetooth/Wi-Fi/2.4GHz/4G LTE devices)", "false (Passive cables, mounts, wired-only)"], "source_ids": ["SRC-REG-01", "SRC-REG-02"]},
+    {"attribute_id": "ATT-03-029", "canonical_key": "avr_capacity_va_and_outlets", "label_ar": "سعة منظم الجهد (VA) وعدد المخارج", "label_am": "የስታብላይዘር አቅም (VA) እና የሶኬት ብዛት", "am_translation_status": "needs_native_review", "label_en": "AVR Capacity (VA) & Outlet Count", "data_type": "structured_object", "cardinality": "single", "layer": "variant", "is_variant_candidate": true, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000020"], "example_values": ["1000VA / 4 Outlets", "2000VA / 4 Outlets", "5000VA / Terminal", "4-Way Surge Strip (1050J)"], "source_ids": ["SRC-ET-06"]},
+    {"attribute_id": "ATT-03-030", "canonical_key": "color", "label_ar": "اللون", "label_am": "ቀለም", "am_translation_status": "needs_native_review", "label_en": "Color", "data_type": "enum/reference", "cardinality": "single", "layer": "variant", "is_variant_candidate": true, "is_searchable": true, "approved_filter_ref": null, "applicable_product_types": ["PT-03-000008", "PT-03-000009", "PT-03-000010", "PT-03-000013", "PT-03-000015", "PT-03-000017", "PT-03-000021"], "example_values": ["Black", "Silver", "White", "Blue", "Teal", "Red"], "source_ids": ["SRC-OEM-01", "SRC-OEM-02"]}
+  ],
+  "variant_rules": {
+    "principles": [
+      "Only purchasable buyer-selectable options of the SAME master product model form variants; differences in chipset, sensor, panel technology, resolution tier, lens mount, or mains voltage architecture (110V-only vs 220V) MUST be separate Master Products.",
+      "Never generate invalid Cartesian products of color x size; only verified manufacturer SKU combinations are allowed.",
+      "Merchant-specific condition (New vs Used), price (ETB/USD), warranty, and stock live strictly on the Offer layer, never as Master Product variants."
+    ],
+    "by_product_type": [
+      {"product_type_ids": ["PT-03-000001"], "allowed_variant_axes": ["screen_or_physical_size (32\", 43\", 50\", 55\", 65\", 75\", 85\", 100\")"], "separate_master_triggers": ["Different panel tech (LED vs QLED vs OLED)", "Different resolution (FHD vs 4K vs 8K)", "Different model year/series (e.g., LG C3 vs C4)"]},
+      {"product_type_ids": ["PT-03-000008", "PT-03-000009", "PT-03-000010"], "allowed_variant_axes": ["color"], "separate_master_triggers": ["Wired vs Wireless edition", "ANC vs Non-ANC model"]},
+      {"product_type_ids": ["PT-03-000015"], "allowed_variant_axes": ["camera_kit_configuration (Body Only vs Kit Lens)", "color"], "separate_master_triggers": ["Different lens mount", "Different mark/generation (e.g., Sony A7 III vs A7 IV)"]},
+      {"product_type_ids": ["PT-03-000016"], "allowed_variant_axes": ["lens_mount (only when identical third-party lens model such as Sigma 24-70mm f/2.8 is manufactured in distinct mounts — must carry distinct MPN/GTIN per variant)"], "separate_master_triggers": ["Different focal length or aperture"]},
+      {"product_type_ids": ["PT-03-000019"], "allowed_variant_axes": ["cctv_channel_count (4ch, 8ch, 16ch)", "included_camera_count"], "separate_master_triggers": ["Analog Turbo HD vs IP PoE architecture", "Different resolution tier (2MP vs 4MP vs 8MP)"]},
+      {"product_type_ids": ["PT-03-000020"], "allowed_variant_axes": ["avr_capacity_va_and_outlets", "cord_length"], "separate_master_triggers": ["Passive power strip vs Active AVR Stabilizer"]},
+      {"product_type_ids": ["PT-03-000021"], "allowed_variant_axes": ["screen_or_physical_size (cable length: 1m, 2m, 3m, 5m, 10m, 20m)", "color"], "separate_master_triggers": ["Different HDMI version (HDMI 2.0 vs HDMI 2.1 48Gbps)", "Different connector pair"]}
+    ]
+  },
+  "naming_rules": {
+    "global_rules": [
+      "Master Product titles MUST follow: [Brand] + [Model/Series] + [Key Differentiator/Spec] + [Product Type] + [Variant Axis if variant title].",
+      "Preserve manufacturer model numbers, MPNs, and technical codes verbatim in Latin characters across AR, AM, and EN (e.g., OLED55C46LA, WH-1000XM5, DS-2CD2143G2-I, EOS R50).",
+      "Prohibit prices (ETB/USD), merchant names, phone numbers, condition ('Used'/'Brand New'), and promotional fluff ('Original!', 'Urgent', 'Best Price') in Master Product names.",
+      "Handle RTL/LTR bidirectional isolation cleanly around model numbers, units (4K, 55\", 220V, 2.1ch), and ratios."
+    ],
+    "templates_and_examples": [
+      {
+        "product_type_id": "PT-03-000001",
+        "pattern_en": "{Brand} {Size}\" {Resolution} {Panel_Tech} {Smart_OS} Smart TV ({Model})",
+        "example_en": "LG 55\" 4K UHD OLED evo webOS Smart TV (OLED55C46LA)",
+        "example_ar": "تلفاز ذكي LG مقاس 55 بوصة بدقة 4K UHD بتقنية OLED evo نظام webOS (OLED55C46LA)",
+        "example_am": "LG 55 ኢንች 4K UHD OLED evo webOS ስማርት ቴሌቪዥን (OLED55C46LA)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000008",
+        "pattern_en": "{Brand} {Model} {Connectivity} {Noise_Cancellation} {Type} - {Color}",
+        "example_en": "Sony WH-1000XM5 Wireless Active Noise Cancelling Over-Ear Headphones - Black",
+        "example_ar": "سماعة رأس لاسلكية Sony WH-1000XM5 بعزل ضوضاء نشط ANC - أسود",
+        "example_am": "Sony WH-1000XM5 ገመድ አልባ ANC የጆሮ ማዳመጫ - ጥቁር",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000015",
+        "pattern_en": "{Brand} {Model} {Resolution} {Sensor} {Type} ({Kit_Configuration})",
+        "example_en": "Canon EOS R50 24.2MP APS-C Mirrorless Camera (With RF-S 18-45mm Lens)",
+        "example_ar": "كاميرا بدون مرآة Canon EOS R50 بدقة 24.2 ميجابكسل مستشعر APS-C (مع عدسة RF-S 18-45mm)",
+        "example_am": "Canon EOS R50 24.2MP APS-C ሚረርለስ ካሜራ (ከRF-S 18-45mm ሌንስ ጋር)",
+        "am_translation_status": "needs_native_review"
+      },
+      {
+        "product_type_id": "PT-03-000018",
+        "pattern_en": "{Brand} {Model} {Resolution} {Connectivity} {Night_Vision} {Type}",
+        "example_en": "Hikvision DS-2CD2143G2-I 4MP PoE IP AcuSense Fixed Dome CCTV Camera",
+        "example_ar": "كاميرا مراقبة شبكية قبة ثابتة Hikvision DS-2CD2143G2-I بدقة 4 ميجابكسل PoE بتقنية AcuSense",
+        "example_am": "Hikvision DS-2CD2143G2-I 4MP PoE IP AcuSense የደህንነት ካሜራ",
+        "am_translation_status": "needs_native_review"
+      }
+    ]
+  },
+  "brands_observed": [
+    {"brand_id": "BRD-03-001", "name": "Sony", "observed_categories": ["CAT-03-C0001", "CAT-03-C0003", "CAT-03-C0004", "CAT-03-C0006"], "observed_models": ["WH-1000XM5", "HT-S400", "Alpha A7 III/IV", "A7R III", "ZV-E10", "FE 50mm f/1.8"], "source_ids": ["SRC-OEM-01", "SRC-ET-04"]},
+    {"brand_id": "BRD-03-002", "name": "LG", "observed_categories": ["CAT-03-C0001", "CAT-03-C0004"], "observed_models": ["OLED55C46LA", "OLED65C46LA", "LG 5.1ch 600W Soundbar"], "source_ids": ["SRC-OEM-03", "SRC-ET-03"]},
+    {"brand_id": "BRD-03-003", "name": "Samsung", "observed_categories": ["CAT-03-C0001", "CAT-03-C0003", "CAT-03-C0004"], "observed_models": ["Q60C QLED 4K", "Crystal UHD", "Galaxy Buds"], "source_ids": ["SRC-OEM-04", "SRC-ET-01"]},
+    {"brand_id": "BRD-03-004", "name": "Hisense", "observed_categories": ["CAT-03-C0001"], "observed_models": ["A6 Series 43\"/55\"/65\"/75\"", "Q6 QLED", "U7K ULED 100\"", "Laser TV 100\""], "source_ids": ["SRC-ET-02"]},
+    {"brand_id": "BRD-03-005", "name": "Syinix", "observed_categories": ["CAT-03-C0001", "CAT-03-C0004"], "observed_models": ["Syinix 43\" TV", "SYN-Q170 2.1ch 170W Soundbar"], "source_ids": ["SRC-ET-03"]},
+    {"brand_id": "BRD-03-006", "name": "JBL", "observed_categories": ["CAT-03-C0003", "CAT-03-C0004"], "observed_models": ["Flip 6", "Charge 5", "Live Beam 3", "M3 Mini"], "source_ids": ["SRC-OEM-02", "SRC-ET-01"]},
+    {"brand_id": "BRD-03-007", "name": "Canon", "observed_categories": ["CAT-03-C0006"], "observed_models": ["EOS R50", "EOS R6 Mark II", "EOS R", "EOS RP", "EOS 90D", "EOS 2000D", "RF 24-105mm"], "source_ids": ["SRC-OEM-05", "SRC-ET-04"]},
+    {"brand_id": "BRD-03-008", "name": "Sigma", "observed_categories": ["CAT-03-C0006"], "observed_models": ["24-70mm f/2.8 DG DN II", "35mm f/1.4 for Sony E"], "source_ids": ["SRC-ET-04"]},
+    {"brand_id": "BRD-03-009", "name": "Hikvision", "observed_categories": ["CAT-03-C0007"], "observed_models": ["DS-2CD2143G2-I(S)", "ColorVu 4MP", "Turbo HD 2MP", "DS-7104NI-Q1/4P/M NVR", "DS-2CFSP4/4G Solar PT"], "source_ids": ["SRC-OEM-06", "SRC-ET-05"]},
+    {"brand_id": "BRD-03-010", "name": "Dahua", "observed_categories": ["CAT-03-C0007"], "observed_models": ["4MP IP & Smart Hybrid CCTV Kits"], "source_ids": ["SRC-ET-05"]},
+    {"brand_id": "BRD-03-011", "name": "Imou", "observed_categories": ["CAT-03-C0007"], "observed_models": ["AOV Dual 10MP 4G Solar Camera", "Cruiser SC 5MP Wireless"], "source_ids": ["SRC-ET-05"]},
+    {"brand_id": "BRD-03-012", "name": "EZVIZ", "observed_categories": ["CAT-03-C0007"], "observed_models": ["Smart Wi-Fi Security Cameras"], "source_ids": ["SRC-ET-05"]},
+    {"brand_id": "BRD-03-013", "name": "Epson", "observed_categories": ["CAT-03-C0002"], "observed_models": ["EB-770F", "EB-982W", "3LCD Business Projectors"], "source_ids": ["SRC-OEM-07", "SRC-ET-07"]},
+    {"brand_id": "BRD-03-014", "name": "BenQ", "observed_categories": ["CAT-03-C0002"], "observed_models": ["MS513", "TK700", "LU9245"], "source_ids": ["SRC-OEM-07", "SRC-ET-07"]},
+    {"brand_id": "BRD-03-015", "name": "Hollyland", "observed_categories": ["CAT-03-C0005"], "observed_models": ["LARK M2", "LARK M2S Wireless Lavalier"], "source_ids": ["SRC-ET-03"]},
+    {"brand_id": "BRD-03-016", "name": "Jmary", "observed_categories": ["CAT-03-C0005"], "observed_models": ["MW-16", "MW-19 Dual Wireless Mic", "MC-PW12 USB Mic"], "source_ids": ["SRC-ET-01", "SRC-ET-03"]},
+    {"brand_id": "BRD-03-017", "name": "Godox", "observed_categories": ["CAT-03-C0006"], "observed_models": ["V860II Flash", "Outdoor Studio Lighting"], "source_ids": ["SRC-ET-01"]},
+    {"brand_id": "BRD-03-018", "name": "DJI", "observed_categories": ["CAT-03-C0005", "CAT-03-C0006"], "observed_models": ["Osmo Mobile 7P/8 Gimbal", "DJI Wireless Mic Transmitter"], "source_ids": ["SRC-ET-01", "SRC-ET-03"]},
+    {"brand_id": "BRD-03-019", "name": "Soundcore (Anker)", "observed_categories": ["CAT-03-C0003", "CAT-03-C0004"], "observed_models": ["Soundcore R60 NC"], "source_ids": ["SRC-ET-01"]},
+    {"brand_id": "BRD-03-020", "name": "Pozzer", "observed_categories": ["CAT-03-C0008"], "observed_models": ["Pozzer 5000VA Automatic Voltage Regulator (Stabilizer)"], "source_ids": ["SRC-ET-06"]},
+    {"brand_id": "BRD-03-021", "name": "Bosch", "observed_categories": ["CAT-03-C0004", "CAT-03-C0005"], "observed_models": ["Plena PLE-2MA240-EU PA Amplifier"], "source_ids": ["SRC-ET-03"]},
+    {"brand_id": "BRD-03-022", "name": "Ahuja", "observed_categories": ["CAT-03-C0004", "CAT-03-C0005"], "observed_models": ["Headband & PA Microphones"], "source_ids": ["SRC-ET-03"]},
+    {"brand_id": "BRD-03-023", "name": "Mewe", "observed_categories": ["CAT-03-C0004"], "observed_models": ["Mewe 2.1 Soundbar System"], "source_ids": ["SRC-ET-03"]}
+  ],
+  "tags": [
+    {"tag_id": "TAG-03-001", "label_ar": "جاهز لكهرباء إثيوبيا 220V", "label_am": "ለኢትዮጵያ 220V ዝግጁ", "am_translation_status": "needs_native_review", "label_en": "Ethiopia 220V/50Hz Ready", "assignment_rule": "Auto-assign when ATT-03-026 supports 220V/50Hz and ATT-03-027 is Type C/E/F/L."},
+    {"tag_id": "TAG-03-002", "label_ar": "معتمد لاسلكيًا (ECA)", "label_am": "በECA የተረጋገጠ ገመድ አልባ", "am_translation_status": "needs_native_review", "label_en": "ECA RF Verified", "assignment_rule": "Assign only after compliance verification of ECA Type Approval for RF/wireless SKUs."},
+    {"tag_id": "TAG-03-003", "label_ar": "معدات صناع المحتوى", "label_am": "ለኮንቴንት ክሬተሮች", "am_translation_status": "needs_native_review", "label_en": "Creator & Vlogging Gear", "assignment_rule": "Assign to wireless lavalier mics, mirrorless vlog cameras, gimbals, and LED ring/video lights."},
+    {"tag_id": "TAG-03-004", "label_ar": "مسرح منزلي وسينما", "label_am": "የቤት ሲኒማ", "am_translation_status": "needs_native_review", "label_en": "Home Cinema", "assignment_rule": "Assign to 55\"+ 4K TVs, Dolby Atmos/eARC soundbars, and 1080p/4K home projectors."},
+    {"tag_id": "TAG-03-005", "label_ar": "مراقبة بالطاقة الشمسية", "label_am": "በሶላር የሚሰራ ሲሲቲቪ", "am_translation_status": "needs_native_review", "label_en": "Solar Surveillance", "assignment_rule": "Assign to outdoor CCTV cameras powered by integrated solar panels (popular for off-grid Ethiopian sites)."},
+    {"tag_id": "TAG-03-006", "label_ar": "مقاوم للماء والغبار (خارجي)", "label_am": "ውሃ እና አቧራ የሚቋቋም", "am_translation_status": "needs_native_review", "label_en": "Outdoor Weatherproof", "assignment_rule": "Assign when ATT-03-019 is IP65, IP66, or IP67."},
+    {"tag_id": "TAG-03-007", "label_ar": "عزل ضوضاء نشط", "label_am": "ንቁ የድምጽ ማፈኛ (ANC)", "am_translation_status": "needs_native_review", "label_en": "Active Noise Cancelling", "assignment_rule": "Assign when ATT-03-017 = Active Noise Cancellation (ANC)."},
+    {"tag_id": "TAG-03-008", "label_ar": "حماية من تذبذب الكهرباء", "label_am": "የኤሌክትሪክ መዋዠቅ መከላከያ", "am_translation_status": "needs_native_review", "label_en": "Voltage & Surge Protection", "assignment_rule": "Assign to AVRs, voltage stabilizers, and surge-protected power strips."}
+  ],
+  "collections": [
+    {"collection_id": "COL-03-001", "type": "automatic", "name_ar": "تجهيز السينما المنزلية", "name_am": "የቤት ሲኒማ ስብስብ", "am_translation_status": "needs_native_review", "name_en": "Home Cinema Setup", "inclusion_rule": "department_id == 'CAT-03' AND tag_id IN ('TAG-03-004') AND product_type_id IN ('PT-03-000001','PT-03-000004','PT-03-000006','PT-03-000007','PT-03-000011','PT-03-000021')", "exclusion_rule": "Exclude non-HD/used-only items without active offers."},
+    {"collection_id": "COL-03-002", "type": "automatic", "name_ar": "استوديو صناع المحتوى والبودكاست", "name_am": "የኮንቴንት ክሬተር እና ፖድካስት ስቱዲዮ", "am_translation_status": "needs_native_review", "name_en": "Content Creator & Podcast Studio", "inclusion_rule": "department_id == 'CAT-03' AND tag_id == 'TAG-03-003'", "exclusion_rule": "Exclude CCTV surveillance hardware."},
+    {"collection_id": "COL-03-003", "type": "automatic", "name_ar": "أمن وحماية المنازل والشركات (CCTV)", "name_am": "የቤት እና ንግድ የሲሲቲቪ ደህንነት", "am_translation_status": "needs_native_review", "name_en": "Home & Business CCTV Security", "inclusion_rule": "category_id == 'CAT-03-C0007' OR (product_type_id == 'PT-03-000021' AND connectivity CONTAINS 'BNC Coaxial')", "exclusion_rule": "Exclude any flagged covert/spy equipment or installation services."},
+    {"collection_id": "COL-03-004", "type": "automatic", "name_ar": "الحماية الكهربائية للأجهزة في إثيوبيا", "name_am": "ለኢትዮጵያ ኤሌክትሮኒክስ የኃይል መከላከያ", "am_translation_status": "needs_native_review", "name_en": "Power Protection for Ethiopian Homes", "inclusion_rule": "product_type_id == 'PT-03-000020' AND tag_id == 'TAG-03-001'", "exclusion_rule": "Exclude 110V-only power accessories."},
+    {"collection_id": "COL-03-005", "type": "manual_reviewed", "name_ar": "أفضل الصوتيات اللاسلكية والسفر", "name_am": "ምርጥ ገመድ አልባ ድምጽ እና ጉዞ", "am_translation_status": "needs_native_review", "name_en": "Wireless Audio & Travel Essentials", "inclusion_rule": "Curated selection from PT-03-000008, PT-03-000009, PT-03-000010 with Bluetooth 5.0+ and verified ECA compliance.", "exclusion_rule": "Exclude wired-only studio monitors and heavy PA cabinets."}
+  ],
+  "keywords_and_synonyms": [
+    {"synonym_group_id": "SYN-03-001", "scope": "CAT-03-C0001", "canonical_en": "Television", "ar_terms": ["تلفاز", "تلفزيون", "شاشة تلفزيون", "شاشة سمارت", "تي في"], "am_terms": ["ቴሌቪዥን", "ቲቪ", "ስማርት ቲቪ"], "am_translation_status": "needs_native_review", "en_variants": ["TV", "Smart TV", "Televishion", "Flat Screen TV"]},
+    {"synonym_group_id": "SYN-03-002", "scope": "CAT-03-S0003", "canonical_en": "TV Wall Mount", "ar_terms": ["حامل تلفاز", "قاعدة شاشة", "ستاند تلفزيون", "علاقة شاشة"], "am_terms": ["ቲቪ መስቀያ", "የቴሌቪዥን መስቀያ"], "am_translation_status": "needs_native_review", "en_variants": ["TV Bracket", "VESA Mount", "Flexible TV Mount"]},
+    {"synonym_group_id": "SYN-03-003", "scope": "CAT-03-C0003", "canonical_en": "Wireless Earbuds & Headphones", "ar_terms": ["سماعة بلوتوث", "سماعات أذن", "إيربودز", "هيدفون", "سماعة رأس"], "am_terms": ["ብሉቱዝ ኤልፎን", "የጆሮ ማዳመጫ", "ኢርባድስ", "ሄድፎን"], "am_translation_status": "needs_native_review", "en_variants": ["TWS", "Earbuds", "Bluetooth Headset", "ANC Headphones"]},
+    {"synonym_group_id": "SYN-03-004", "scope": "CAT-03-S0009", "canonical_en": "Soundbar", "ar_terms": ["ساوند بار", "مكبر صوت للتلفاز", "مسرح منزلي", "صب ووفر"], "am_terms": ["ሳውንድባር", "ሳውንድ ባር", "ሆም ቲያትር"], "am_translation_status": "needs_native_review", "en_variants": ["Sound Bar", "TV Speaker Bar", "Home Theater", "Subwoofer System"]},
+    {"synonym_group_id": "SYN-03-005", "scope": "CAT-03-C0005", "canonical_en": "Lavalier Microphone", "ar_terms": ["ميكروفون لاسلكي", "مايك ياقة", "مايك بودكاست", "مايك فلوق"], "am_terms": ["ማይክሮፎን", "የኮንቴንት ክሬተር ማይክ", "ገመድ አልባ ማይክ"], "am_translation_status": "needs_native_review", "en_variants": ["Lapel Mic", "Collar Clip Mic", "Vlogging Mic", "Wireless Mic"]},
+    {"synonym_group_id": "SYN-03-006", "scope": "CAT-03-C0007", "canonical_en": "CCTV Security Camera", "ar_terms": ["كاميرا مراقبة", "سي سي تي في", "كاميرا أمنية", "نظام مراقبة"], "am_terms": ["የደህንነት ካሜራ", "የሲሲቲቪ ካሜራ", "የተሟላ የ CCTV ካሜራ ሲስተም"], "am_translation_status": "needs_native_review", "en_variants": ["Surveillance Camera", "IP Camera", "ColorVu", "Turbo HD", "NVR Kit"]},
+    {"synonym_group_id": "SYN-03-007", "scope": "CAT-03-S0018", "canonical_en": "Voltage Stabilizer / Power Strip", "ar_terms": ["منظم جهد", "ستابلايزر", "مشترك كهرباء", "حامي تيار"], "am_terms": ["ስታብላይዘር", "የቮልቴጅ መቆጣጠሪያ", "ዲቫይደር"], "am_translation_status": "needs_native_review", "en_variants": ["AVR", "Automatic Voltage Regulator", "Surge Protector", "Power Divider"]},
+    {"synonym_group_id": "SYN-03-008", "scope": "CAT-03-S0019", "canonical_en": "Coaxial & AV Cables", "ar_terms": ["كابل دش", "سلك كواكسيال", "كيبل HDMI", "سلك أوبتيكال"], "am_terms": ["የዲሽ ገመድ", "የHDMI ገመድ"], "am_translation_status": "needs_native_review", "en_variants": ["RG6 Coax", "BNC Cable", "Ultra High Speed HDMI", "TOSLINK Optical"]}
+  ],
+  "compatibility_rules": {
+    "lens_mounts": [
+      {"rule_id": "CMP-03-LENS-01", "source_mount": "Canon RF / RF-S Lens", "target_body": "Canon EOS R-Series (RF Mount)", "relation": "compatible", "condition": "Native fit; RF-S lenses trigger ~1.6x APS-C crop mode on full-frame EOS R bodies.", "source_ids": ["SRC-OEM-05"]},
+      {"rule_id": "CMP-03-LENS-02", "source_mount": "Canon EF / EF-S Lens", "target_body": "Canon EOS R-Series (RF Mount)", "relation": "compatible_with_adapter", "condition": "Requires Canon Mount Adapter EF-EOS R; EF-S applies ~1.6x crop on full-frame bodies.", "source_ids": ["SRC-OEM-05"]},
+      {"rule_id": "CMP-03-LENS-03", "source_mount": "Canon EF-M Lens", "target_body": "Canon EOS R-Series (RF Mount)", "relation": "incompatible", "condition": "Flange distance prevents physical or adapter mounting; do not cross-recommend.", "source_ids": ["SRC-OEM-05"]},
+      {"rule_id": "CMP-03-LENS-04", "source_mount": "Sony FE / E-Mount Lens", "target_body": "Sony Alpha Mirrorless (E-Mount)", "relation": "compatible", "condition": "Native fit; E (APS-C) lenses crop on Full-Frame Alpha bodies (A7/A7R series).", "source_ids": ["SRC-ET-04"]},
+      {"rule_id": "CMP-03-LENS-05", "source_mount": "Nikon F-Mount Lens", "target_body": "Nikon Z-Mount Mirrorless", "relation": "compatible_with_adapter", "condition": "Requires Nikon FTZ / FTZ II adapter; AF supported on AF-S/AF-P/AF-I only; AF-D/G manual focus only; non-AI incompatible.", "source_ids": ["SRC-TAX-01"]}
+    ],
+    "vesa_mounts": [
+      {"rule_id": "CMP-03-VESA-01", "rule": "Mount VESA hole pattern (mm x mm) MUST include the TV's exact VESA pattern (e.g., 200x200, 300x200, 400x400, 600x400 mm).", "constraint": "TV weight (without stand) MUST be <= Mount max_load_capacity_kg AND TV diagonal size within mount min/max inch range.", "source_ids": ["SRC-STD-02", "SRC-OEM-04"]}
+    ],
+    "hdmi_and_audio_interfaces": [
+      {"rule_id": "CMP-03-AV-01", "interface": "HDMI 2.1 (4K@120Hz / 8K@60Hz / VRR / ALLM)", "requirement": "Requires HDMI 2.1 source + HDMI 2.1 display port + certified Ultra High Speed HDMI Cable (48Gbps). Standard/High Speed HDMI 1.4/2.0 cables bottleneck at 10.2–18Gbps.", "source_ids": ["SRC-STD-01", "SRC-OEM-03"]},
+      {"rule_id": "CMP-03-AV-02", "interface": "HDMI eARC (Lossless Dolby Atmos / DTS:X)", "requirement": "Both TV and Soundbar/AVR must have HDMI eARC ports connected via an HDMI cable with Ethernet (HEAC/HEC) or Ultra High Speed HDMI cable; HDMI-CEC enabled.", "source_ids": ["SRC-STD-01", "SRC-OEM-04"]},
+      {"rule_id": "CMP-03-AV-03", "interface": "Optical TOSLINK (SPDIF)", "requirement": "Supports PCM stereo and compressed 5.1 (Dolby Digital/DTS); does NOT support uncompressed Dolby TrueHD/Atmos.", "source_ids": ["SRC-OEM-03"]},
+      {"rule_id": "CMP-03-AV-04", "interface": "CCTV Signal Architecture (IP PoE vs Analog Turbo HD)", "requirement": "IP cameras (RJ45 PoE/ONVIF) require an NVR; Analog Turbo HD/CVI/TVI cameras (BNC Coaxial) require a compatible DVR/XVR. Never pair IP-only camera with Analog-only DVR.", "source_ids": ["SRC-OEM-06", "SRC-ET-05"]}
+    ]
+  },
+  "regulatory_and_safety": {
+    "ethiopia_eca_type_approval": {
+      "authority": "Ethiopian Communications Authority (ECA)",
+      "mandatory_scope": "All CAT-03 devices containing RF transceivers (Bluetooth headphones/speakers, Wi-Fi Smart TVs/projectors/cameras, 2.4GHz/UHF wireless microphones, 4G/LTE solar CCTV cameras, RF remotes).",
+      "catalog_enforcement": "Flag ATT-03-028 = true; require merchant attestation or ECA Type Approval certificate reference during onboarding/compliance audit before activating TAG-03-002.",
+      "source_ids": ["SRC-REG-01", "SRC-REG-02"]
+    },
+    "ethiopia_electrical_compatibility": {
+      "mains_standard": "220V AC / 50Hz",
+      "native_plug_types": ["Type C", "Type E", "Type F", "Type L"],
+      "catalog_enforcement": "Mandatory display of input voltage (ATT-03-026) and plug type (ATT-03-027) on all AC-powered SKUs. Auto-warn buyers if SKU is 110–120V/60Hz only or ships with Type G (UK) / Type A-B (US) plugs requiring an adapter or transformer.",
+      "source_ids": ["SRC-REG-03"]
+    },
+    "hard_exclusions_and_prohibitions": [
+      {"excluded_item": "Digital Media, IPTV & Streaming Subscriptions", "reason": "Excluded Group 11 & 12 (Digital Products & Services/Subscriptions); physical hardware players only.", "source_ids": ["SRC-BASE-01"]},
+      {"excluded_item": "Installation, Cabling & Calibration Services", "reason": "Excluded Group 12 (Services); merchants cannot bundle paid TV wall-mounting or CCTV installation labor as a CAT-03 SKU.", "source_ids": ["SRC-BASE-01", "SRC-ET-06"]},
+      {"excluded_item": "Covert Spy Cameras, Hidden Audio Bugs & RF/GPS Jammers", "reason": "Excluded Group 13 (Prohibited/Hazardous) and ECA telecom/security law violations.", "source_ids": ["SRC-BASE-01", "SRC-REG-01"]},
+      {"excluded_item": "Loose Hazardous Batteries (Unprotected Li-ion 18650 cells, SLA/Lead-Acid UPS/Solar Batteries)", "reason": "Excluded Group 13 (Hazardous Materials / special transport & storage restrictions); sealed integrated batteries inside finished consumer electronics (e.g., headphones, cameras) are allowed subject to carrier lithium rules.", "source_ids": ["SRC-BASE-01"]}
+    ]
+  },
+  "cross_department_overlaps": [
+    {
+      "neighbor_department": "CAT-01 (الهواتف والأجهزة اللوحية | Mobiles & Tablets)",
+      "boundary_rule": "CAT-01 owns smartphones, tablets, phone-specific cases, screen protectors, phone fast chargers, and power banks. CAT-03 owns general-purpose audio (TWS earbuds, headphones, Bluetooth speakers), universal vlogging mics, and standalone cameras/gimbals.",
+      "example_assignments": {
+        "Power Bank 20,000mAh": "CAT-01",
+        "Universal Bluetooth TWS Earbuds (e.g., JBL Live Beam 3 / AirPods)": "CAT-03",
+        "Smartphone Tripod/Gimbal (DJI Osmo Mobile)": "CAT-03"
+      }
+    },
+    {
+      "neighbor_department": "CAT-02 (الحواسيب وتقنية المعلومات | Computers & IT)",
+      "boundary_rule": "CAT-02 owns PC monitors (DisplayPort/VESA desktop displays without TV tuners), USB webcams, Wi-Fi routers/switches/access points, Cat6/Cat6A Ethernet cables, internal/external HDDs/SSDs (including WD Purple surveillance drives), and IT desktop/rack UPS units. CAT-03 owns TVs, projectors, CCTV cameras/NVRs, AV cables (HDMI/Optical/BNC), and home voltage stabilizers/surge strips.",
+      "example_assignments": {
+        "Dell 27\" UltraSharp Monitor": "CAT-02",
+        "LG 42\" OLED Smart TV": "CAT-03",
+        "Logitech C270 USB Webcam": "CAT-02",
+        "Hikvision 4MP PoE IP Camera": "CAT-03",
+        "WD Purple 1TB Surveillance HDD": "CAT-02",
+        "Cat6A Ethernet Cable": "CAT-02",
+        "HDMI 2.1 Cable / BNC Coax": "CAT-03"
+      }
+    },
+    {
+      "neighbor_department": "CAT-04 (الأجهزة المنزلية | Home Appliances)",
+      "boundary_rule": "CAT-04 owns white goods, kitchen appliances, climate control (air coolers, fans, heaters, AC), vacuum cleaners, and electric stoves. CAT-03 owns entertainment, AV, photography, security electronics, and consumer AV power protection.",
+      "example_assignments": {
+        "Air Fryer / Electric Stove / Vacuum Cleaner": "CAT-04",
+        "Smart TV / Soundbar / Projector": "CAT-03",
+        "5000VA Whole-Home/AV Voltage Regulator": "CAT-03 (cross-discoverable via collection if marketed for appliances, single primary node in CAT-03)"
+      }
+    },
+    {
+      "neighbor_department": "CAT-16 (الألعاب والترفيه | Toys & Entertainment)",
+      "boundary_rule": "CAT-16 owns video game consoles (PlayStation, Xbox, Nintendo), physical game discs/cartridges, gamepads/joysticks, and gaming VR headsets. CAT-03 owns TVs, soundbars, and general headphones used with consoles.",
+      "example_assignments": {
+        "PlayStation 4/5 Console & Joysticks": "CAT-16",
+        "Meta Quest / Oculus VR Headset": "CAT-16",
+        "4K 120Hz HDMI 2.1 Smart TV": "CAT-03"
+      }
+    },
+    {
+      "neighbor_department": "CAT-14 (السيارات وملحقاتها | Automotive)",
+      "boundary_rule": "CAT-14 owns vehicle-fitted electronics (car door speakers, car stereos, dashcams, reverse cameras). CAT-03 owns home, portable, and building AV/CCTV electronics.",
+      "example_assignments": {
+        "Sony 260W Car Door Speaker": "CAT-14",
+        "JBL Portable Bluetooth Speaker": "CAT-03"
+      }
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EDGE-03-01",
+      "scenario": "Smart TV or Android TV Box advertised with 'Free 1-Year IPTV / Netflix Subscription'",
+      "resolution": "Reject or strip the digital subscription/pirated IPTV claim. Only the physical hardware unit is eligible under CAT-03 (Excluded Groups 11 & 12)."
+    },
+    {
+      "case_id": "EDGE-03-02",
+      "scenario": "CCTV Camera Kit or TV Wall Mount listing includes 'Free/Paid On-Site Installation' in title/price",
+      "resolution": "Block service bundling in Master Product and Offer price. Separate physical hardware only; installation services are excluded at launch."
+    },
+    {
+      "case_id": "EDGE-03-03",
+      "scenario": "US-import 110V/60Hz TV, AVR, or Soundbar listed by an Ethiopian merchant",
+      "resolution": "Do not merge with 220V/50Hz regional SKU. Create distinct regional Master Product with mandatory incompatibility warning for Ethiopia 220V/50Hz mains."
+    },
+    {
+      "case_id": "EDGE-03-04",
+      "scenario": "Camera or CCTV Kit bundled with loose spare Li-ion batteries or an unsealed 1TB surveillance HDD",
+      "resolution": "Audit every component in mixed bundles: reject loose unprotected hazardous cells; allow manufacturer-sealed camera batteries inside OEM camera box; require explicit HDD inclusion flag on CCTV kits without duplicating standalone HDDs from CAT-02."
+    },
+    {
+      "case_id": "EDGE-03-05",
+      "scenario": "Mini 'Pen Camera', 'Smoke Detector Hidden Camera', or 'Signal Blocker / Jammer'",
+      "resolution": "Hard reject at catalog intake under prohibited surveillance/jamming policy and ECA compliance."
+    },
+    {
+      "case_id": "EDGE-03-06",
+      "scenario": "Large-format 42\"–48\" OLED TV used as a PC monitor vs 43\" Smart Computer Monitor",
+      "resolution": "Classify by primary engineering function: devices with broadcast TV tuners and TV remote/OS go to CAT-03 (PT-03-000001); DisplayPort/USB-C desktop monitors without broadcast tuners go to CAT-02."
+    },
+    {
+      "case_id": "EDGE-03-07",
+      "scenario": "Merchant lists 'Refurbished' or 'Expat Used' projector/camera without GTIN",
+      "resolution": "Map 'Expat Used' to approved Offer condition 'Used'; hold 'Refurbished' for moderation review (not an auto-approved condition); allow GTIN-exempt intake via Brand + MPN + verified specs."
+    }
+  ]
+}

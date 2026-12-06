@@ -1,0 +1,1439 @@
+{
+  "department_id": "CAT-19",
+  "sources": [
+    {
+      "source_id": "SRC-19-001",
+      "title": "Shopify Standard Product Taxonomy (Release 2026-02)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Standard hierarchy for Health & Beauty > Personal Care covering styling appliances, shaving/grooming hardware, nail tools, oral care hardware, and bath accessories."
+    },
+    {
+      "source_id": "SRC-19-002",
+      "title": "Personal Care Google Product Category ID 2915",
+      "publisher": "WISEPIM / Google Product Taxonomy",
+      "url": "https://wisepim.com/guides/product-taxonomy/gpc/2915-personal-care",
+      "access_date": "2026-12-01",
+      "version": "2026-10-11",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Maps Google Product Taxonomy ID 2915 (Health & Beauty > Personal Care) including Bath Brushes (2876), Bath Sponges & Loofahs (2875), Face Mirrors (476), Nail Clippers (2828), Manicure Tool Sets (6300), and Nail Drills (7490)."
+    },
+    {
+      "source_id": "SRC-19-003",
+      "title": "Beauty & Personal Care Product Categories + Google IDs",
+      "publisher": "WISEPIM",
+      "url": "https://wisepim.com/guides/product-categorization/beauty-personal-care",
+      "access_date": "2026-12-01",
+      "version": "2026-03-03",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Google Product Category IDs: Hair Care (486), Hair Dryers (490), Oral Care (526), and Shaving & Grooming (528), separated from Cosmetics (473)."
+    },
+    {
+      "source_id": "SRC-19-004",
+      "title": "Hair Care — Google Product Category 486",
+      "publisher": "Quantum / Google Product Taxonomy",
+      "url": "https://www.myquantum.app/free-tools/gpc-finder/health-beauty/personal-care/hair-care",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Google Product Category IDs for Combs & Brushes (487) and Hair Styling Tools (6019) under Health & Beauty > Personal Care > Hair Care."
+    },
+    {
+      "source_id": "SRC-19-005",
+      "title": "Google Product Taxonomy (en-US)",
+      "publisher": "Google",
+      "url": "https://www.google.com/basepages/producttype/taxonomy.en-US.txt",
+      "access_date": "2026-12-01",
+      "version": "live-en-US",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Official Google Merchant Center taxonomy tree for Health & Beauty > Personal Care."
+    },
+    {
+      "source_id": "SRC-19-006",
+      "title": "GS1 Global Product Classification (GPC) Code List — Shaving & Hair Care Hardware",
+      "publisher": "GS1 Malaysia / GS1",
+      "url": "https://www.gs1my.com/member/r1/form/GPC_Listing.pdf",
+      "access_date": "2026-12-01",
+      "version": "published-pdf",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents GS1 GPC bricks: 10000369 (Shaving - Blades), 10000370 (Disposable Razors), 10000730 (Non-Disposable Non-Powered Razors), 10000831 (Powered Razors), 10000679 (Mirrors - Personal Care), 10000829 (Hair Curlers/Rollers)."
+    },
+    {
+      "source_id": "SRC-19-007",
+      "title": "220 Volt Hair Clippers and Trimmers Specifications (Wahl & Braun)",
+      "publisher": "220-Electronics",
+      "url": "https://www.220-electronics.com/collections/220-volt-hair-clippers-trimmers",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Wahl Professional Magic Clip (110-240V 50/60Hz, 100+ min Li-ion runtime, 8 guide combs, taper lever) and Braun BT3300/BT5342 (220-240V Euro plug, 20-39 length settings 0.5-20 mm, washable heads)."
+    },
+    {
+      "source_id": "SRC-19-008",
+      "title": "Philips Hair Clippers Technical Specifications",
+      "publisher": "Philips UK",
+      "url": "https://www.philips.co.uk/c-m-pe/hair-clippers",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Philips clipper features including up to 180-minute cordless runtime, 1-hour charge, 5-minute quick charge, corded/cordless dual operation, and PowerAdapt density sensor."
+    },
+    {
+      "source_id": "SRC-19-009",
+      "title": "Braun Beard Trimmer, Wahl Hair Clippers & Philips Buying Specs",
+      "publisher": "Joybuy",
+      "url": "https://m.joybuy.co.uk/blog/mens-hair-beard-trimmers-buying-tips/OD49N7Tj",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Details cutting-length ranges (0.5-25 mm), guide comb increments, wet/dry washability vs charging-port safety, and blade maintenance."
+    },
+    {
+      "source_id": "SRC-19-010",
+      "title": "Philips Sonicare Sonic Electric Toothbrush Specifications (HX6211/04)",
+      "publisher": "Philips",
+      "url": "https://www.philips.com/c-p/HX6211_04/sonic-electric-toothbrush",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents 110-220V dual-voltage charging, 31,000 brush movements/min sonic action, 2-week battery life, 2-minute SmarTimer, and click-on replacement brush heads."
+    },
+    {
+      "source_id": "SRC-19-011",
+      "title": "Oral-B vs. Sonicare Electric Toothbrush Feature Comparison",
+      "publisher": "Oral-B",
+      "url": "https://oralb.com/en-us/oral-b-vs-sonicare/",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms oscillating-rotating vs sonic brushing technologies, pressure sensors, multiple brushing modes, and replacement head ecosystems."
+    },
+    {
+      "source_id": "SRC-19-012",
+      "title": "Power Plug, Socket & Mains Voltage in Ethiopia",
+      "publisher": "WorldStandards",
+      "url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/ethiopia/",
+      "access_date": "2026-12-01",
+      "version": "2025-07-12",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Confirms Ethiopia standard mains supply of 220-230V at 50Hz with Type C and Type F wall sockets (plus Type E/L and imported Type G appliances)."
+    },
+    {
+      "source_id": "SRC-19-013",
+      "title": "Plug and Outlet Types Used in Ethiopia (High-Wattage Appliance Caution)",
+      "publisher": "Wise",
+      "url": "https://wise.com/gb/plug-types/ethiopia",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Highlights Ethiopia's 220V/50Hz grid and critical voltage-mismatch hazard for 110-127V high-wattage hair dryers and styling tools."
+    },
+    {
+      "source_id": "SRC-19-014",
+      "title": "Ethiopian Food and Drug Authority (EFDA) — Medical Device Guidelines",
+      "publisher": "EFDA Ethiopia",
+      "url": "https://www.eris.efda.gov.et/guidelines",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Establishes regulatory separation for EFDA medical devices (BP monitors, glucometers, pulse oximeters, clinical thermometers, hearing aids, TENS) strictly excluded under EX-10."
+    },
+    {
+      "source_id": "SRC-19-015",
+      "title": "Jiji Ethiopia — Hair Trimmers & Clippers Listings",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/254-hair-trimmer",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "1,295+ listings in Ethiopia (ETB 850-13,900); top brands Kemei (490), Geemy (220), Wahl (24), Daling, Waer; key Amharic terms ቶንዶስ (tondos) and የፀጉር ማሽን."
+    },
+    {
+      "source_id": "SRC-19-016",
+      "title": "Jiji Ethiopia — Kemei Grooming Kits & Clippers",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/254-hair-trimmer/kemei",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents Kemei models sold in Ethiopia (KM-1113, KM-700h, KM-773 waterproof shaver, KM-8501/KM-8540 grooming kits, KM-1689A 8800 RPM 210-min runtime)."
+    },
+    {
+      "source_id": "SRC-19-017",
+      "title": "Jiji Ethiopia — Electric Shavers Listings",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/254-electric-shavers",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "343+ listings including Philips 1000 Series AquaTouch Wet/Dry (ETB 7,500-8,500) and rotary rechargeable shavers; also reveals Jiji mixes BP monitors and crutches into Tools & Accessories (EX-10 boundary risk)."
+    },
+    {
+      "source_id": "SRC-19-018",
+      "title": "Jiji Ethiopia — Dental Tools & Water Flossers in Addis Ababa",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/tools-accessories/dental",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents rechargeable portable water flossers (230 ml tank, 4-in-1 nozzles, ETB 1,700-7,200) and electric toothbrushes (Bitve ETB 9,000) sold in Addis Ababa."
+    },
+    {
+      "source_id": "SRC-19-019",
+      "title": "Jiji Ethiopia — Bathroom Scales Listings",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/22-bathroom-scales",
+      "access_date": "2026-12-01",
+      "version": "live",
+      "access_status": "VERIFIED_EVIDENCE",
+      "evidence_summary": "Documents digital personal bathroom weight scales (up to 180 kg, ETB 1,500-5,800, Amharic: ዲጂታል ሚዛን) and overlap with kitchen, luggage, and commercial price-computing scales."
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-19",
+      "parent_id": null,
+      "level": 1,
+      "name_ar": "أدوات العناية الشخصية",
+      "name_am": "የግል እንክብካቤ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Personal Care Tools",
+      "status": "APPROVED_BASELINE",
+      "approved_specialized_filters": [
+        {
+          "filter_ref": "FLT-CAT19-TYPE",
+          "label_ar": "النوع",
+          "label_am": "ዓይነት",
+          "am_status": "needs_native_review",
+          "label_en": "Type"
+        },
+        {
+          "filter_ref": "FLT-CAT19-USAGE",
+          "label_ar": "الاستخدام",
+          "label_am": "አጠቃቀም",
+          "am_status": "needs_native_review",
+          "label_en": "Usage"
+        },
+        {
+          "filter_ref": "FLT-CAT19-POWER",
+          "label_ar": "مصدر الطاقة",
+          "label_am": "የኃይል ምንጭ",
+          "am_status": "needs_native_review",
+          "label_en": "Power Source"
+        }
+      ],
+      "definition": "Physical, non-consumable personal grooming, hair styling, shaving, oral care hardware, nail/manicure tools, and non-medical wellness/measurement tools. Strictly excludes cosmetics/toiletries/creams/shampoos/soaps/toothpaste/waxing chemicals (EX-04), medical diagnostic/therapeutic devices (EX-10), and pressurized aerosols (EX-13).",
+      "source_ids": ["SRC-19-001", "SRC-19-002", "SRC-19-006"]
+    },
+    {
+      "category_id": "CAT-19-C0001",
+      "parent_id": "CAT-19",
+      "level": 2,
+      "name_ar": "أدوات تصفيف الشعر الكهربائية",
+      "name_am": "የኤሌክትሪክ የፀጉር ማስዋቢያ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Hair Styling Tools",
+      "status": "PROPOSED",
+      "inclusion_scope": "220-240V/50Hz electric hair dryers, flat irons/hair straighteners, curling irons/wands, and hot-air styling brushes.",
+      "exclusion_scope": "Non-electric hair clips/headbands/scrunchies (CAT-09); heat-protectant sprays, gels, serums, and shampoos (EX-04); 110V-only non-compatible appliances without explicit safety disclosure.",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_path": "Health & Beauty > Personal Care > Hair Care > Hair Styling Tools (6019)",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-19-003", "SRC-19-004", "SRC-19-012"]
+    },
+    {
+      "category_id": "CAT-19-S0001",
+      "parent_id": "CAT-19-C0001",
+      "level": 3,
+      "optional_l3_justification": "Isolates high-wattage airflow appliances (1200W-2400W, AC/DC/BLDC motor, nozzle/diffuser attachments) from heated plate/barrel stylers.",
+      "name_ar": "مجففات الشعر",
+      "name_am": "የፀጉር ማድረቂያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Hair Dryers",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-003", "SRC-19-013"]
+    },
+    {
+      "category_id": "CAT-19-S0002",
+      "parent_id": "CAT-19-C0001",
+      "level": 3,
+      "optional_l3_justification": "Groups thermal contact stylers requiring plate/barrel material (ceramic, titanium, tourmaline) and temperature range (°C).",
+      "name_ar": "مكواة فرد وتمويج الشعر والفرش الحرارية",
+      "name_am": "የፀጉር ማስተካከያ እና መጠምዘዣ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Hair Straighteners, Curlers & Hot Brushes",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-004", "SRC-19-006"]
+    },
+    {
+      "category_id": "CAT-19-C0002",
+      "parent_id": "CAT-19",
+      "level": 2,
+      "name_ar": "أدوات الحلاقة وقص الشعر وإزالة الشعر",
+      "name_am": "የፀጉር እና የፂም መቁረጫ እና መላጫ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Shaving, Clipping & Hair Removal Tools",
+      "status": "PROPOSED",
+      "inclusion_scope": "Corded/cordless hair clippers, beard/body/nose trimmers, rotary & foil electric shavers, manual safety/cartridge razors & metal replacement blades, and mechanical/electric epilators.",
+      "exclusion_scope": "Shaving foams, gels, aftershaves, depilatory creams, and waxing resins/stripping chemicals (EX-04); pressurized shaving aerosol cans (EX-13); medical laser/IPL clinical devices requiring EFDA authorization (EX-10).",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_path": "Health & Beauty > Personal Care > Shaving & Grooming (528)",
+          "match_type": "narrower"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "version": "published-pdf",
+          "external_path": "10000831 (Powered Razors) / 10000730 (Non-Powered Razors) / 10000369 (Shaving Blades)",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-19-003", "SRC-19-006", "SRC-19-015", "SRC-19-017"]
+    },
+    {
+      "category_id": "CAT-19-S0003",
+      "parent_id": "CAT-19-C0002",
+      "level": 3,
+      "optional_l3_justification": "Separates powered grooming motors (RPM, battery runtime, cutting length mm, IPX rating) — the largest CAT-19 segment on Jiji Ethiopia.",
+      "name_ar": "ماكينات قص الشعر وتحديد اللحية والحلاقة الكهربائية",
+      "name_am": "የኤሌክትሪክ ቶንዶስ እና መላጫዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Clippers, Trimmers & Shavers",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-007", "SRC-19-008", "SRC-19-015", "SRC-19-016", "SRC-19-017"]
+    },
+    {
+      "category_id": "CAT-19-S0004",
+      "parent_id": "CAT-19-C0002",
+      "level": 3,
+      "optional_l3_justification": "Separates manual blade systems (safety razors, cartridge razors, metal replacement blades) and epilators.",
+      "name_ar": "أمواس الحلاقة اليدوية والشفرات وأجهزة إزالة الشعر",
+      "name_am": "የእጅ መላጫዎች፣ ምላጮች እና ኤፒሌተሮች",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Razors, Blades & Epilators",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-006", "SRC-19-016"]
+    },
+    {
+      "category_id": "CAT-19-C0003",
+      "parent_id": "CAT-19",
+      "level": 2,
+      "name_ar": "أدوات الشعر والأظافر والعناية اليدوية",
+      "name_am": "የፀጉር፣ የጥፍር እና የእጅ እንክብካቤ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Hair, Nail & Grooming Tools",
+      "status": "PROPOSED",
+      "inclusion_scope": "Hairbrushes, combs, barber shears, nail clippers, metal manicure/pedicure tool sets, cuticle pushers, tweezers, eyelash curlers (non-chemical), and handheld/tabletop grooming mirrors.",
+      "exclusion_scope": "Wearable hair clips/headbands/scrunchies (CAT-09); nail polish, acetone removers, cuticle oils, glue, and cosmetics (EX-04); wall-mounted decorative room mirrors (CAT-10).",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_path": "Health & Beauty > Personal Care > Cosmetics > Cosmetic Tools > Nail Tools (2975) & Combs & Brushes (487)",
+          "match_type": "related"
+        }
+      ],
+      "source_ids": ["SRC-19-002", "SRC-19-004", "SRC-19-006"]
+    },
+    {
+      "category_id": "CAT-19-C0004",
+      "parent_id": "CAT-19",
+      "level": 2,
+      "name_ar": "أدوات العناية بالفم (الأجهزة والفرش)",
+      "name_am": "የአፍ እንክብካቤ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Oral Care Hardware",
+      "status": "PROPOSED",
+      "inclusion_scope": "Electric sonic/oscillating toothbrushes, replacement brush heads, manual toothbrushes, tongue scrapers, and cordless/countertop dental water flossers.",
+      "exclusion_scope": "Toothpaste, mouthwash, whitening gels/strips, and dental tablets (EX-04 / EX-10); clinical ultrasonic dental scalers intended for medical dentistry (EX-10).",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_path": "Health & Beauty > Personal Care > Oral Care (526)",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-19-003", "SRC-19-010", "SRC-19-011", "SRC-19-018"]
+    },
+    {
+      "category_id": "CAT-19-C0005",
+      "parent_id": "CAT-19",
+      "level": 2,
+      "name_ar": "أدوات الاستحمام والتدليك اليدوي والموازين الشخصية",
+      "name_am": "የመታጠቢያ፣ የእጅ ማሳጅ እና የግል ሚዛን መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Non-Medical Wellness, Bath & Bathroom Scales",
+      "status": "PROPOSED",
+      "inclusion_scope": "Manual facial/body massage rollers, gua sha stones, bath sponges/loofahs/back brushes, pumice stones, and non-medical digital/analog bathroom body weight scales.",
+      "exclusion_scope": "TENS/EMS electrical muscle stimulators, clinical scales, BP monitors, glucometers, pulse oximeters, thermometers, and medical derma-needling devices (EX-10); soaps, body washes, bath salts, and massage oils (EX-04); kitchen food scales (CAT-12); luggage scales (CAT-07).",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "version": "2021-09-21",
+          "external_path": "Health & Beauty > Personal Care > Cosmetics > Bath & Body > Bath Brushes (2876) & Bath Sponges (2875)",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-19-002", "SRC-19-014", "SRC-19-019"]
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-19-000001",
+      "primary_category_id": "CAT-19-S0001",
+      "name_ar": "مجفف شعر كهربائي",
+      "name_am": "የኤሌክትሪክ የፀጉር ማድረቂያ",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Hair Dryer",
+      "separation_rationale": "High-wattage airflow tool (1200W-2400W) requiring 220-240V/50Hz verification, heat/speed settings, and concentrator/diffuser attachment specs.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-003", "SRC-19-012", "SRC-19-013"]
+    },
+    {
+      "product_type_id": "PT-19-000002",
+      "primary_category_id": "CAT-19-S0002",
+      "name_ar": "مكواة فرد الشعر (سيراميك / تيتانيوم)",
+      "name_am": "የፀጉር ማስተካከያ (ፍላት አይረን)",
+      "am_status": "needs_native_review",
+      "name_en": "Hair Straightener (Flat Iron)",
+      "separation_rationale": "Defined by plate material (ceramic, titanium, tourmaline), plate width (mm), and max temperature (°C).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-004", "SRC-19-012"]
+    },
+    {
+      "product_type_id": "PT-19-000003",
+      "primary_category_id": "CAT-19-S0002",
+      "name_ar": "مكواة تمويج الشعر أو فرشاة حرارية",
+      "name_am": "የፀጉር መጠምዘዣ ወይም ሙቅ ብሩሽ",
+      "am_status": "needs_native_review",
+      "name_en": "Curling Iron / Wand & Hot Air Brush",
+      "separation_rationale": "Defined by barrel diameter (mm), thermal coating, and swivel-cord/auto-shutoff safety specs.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-004", "SRC-19-006"]
+    },
+    {
+      "product_type_id": "PT-19-000004",
+      "primary_category_id": "CAT-19-S0003",
+      "name_ar": "ماكينة قص شعر كهربائية (حلاقة رأس)",
+      "name_am": "የፀጉር መቁረጫ ማሽን (ቶንዶስ)",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Hair Clipper",
+      "separation_rationale": "Heavy-duty head-hair cutting tool (e.g., Wahl Magic Clip, Kemei KM-2273) with taper lever, RPM, and multi-size guide combs.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-007", "SRC-19-008", "SRC-19-015", "SRC-19-016"]
+    },
+    {
+      "product_type_id": "PT-19-000005",
+      "primary_category_id": "CAT-19-S0003",
+      "name_ar": "ماكينة تحديد اللحية والجسم والأنف (تريمر)",
+      "name_am": "የፂም እና የአፍንጫ ማስተካከያ (ትሪመር)",
+      "am_status": "needs_native_review",
+      "name_en": "Beard, Body & Nose Trimmer",
+      "separation_rationale": "Precision grooming/detailing tools (including 3-in-1/10-in-1 multi-grooming kits) with fine length increments (0.2-20 mm).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-007", "SRC-19-009", "SRC-19-015", "SRC-19-016"]
+    },
+    {
+      "product_type_id": "PT-19-000006",
+      "primary_category_id": "CAT-19-S0003",
+      "name_ar": "ماكينة حلاقة كهربائية (دوّارة / شبكية)",
+      "name_am": "የኤሌክትሪክ መላጫ (ሮታሪ / ፎይል)",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Shaver (Rotary & Foil)",
+      "separation_rationale": "Close skin-shaving devices (e.g., Philips AquaTouch 1000, Kemei KM-773) defined by foil vs rotary head type and IPX7 wet/dry rating.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-006", "SRC-19-017"]
+    },
+    {
+      "product_type_id": "PT-19-000007",
+      "primary_category_id": "CAT-19-S0004",
+      "name_ar": "موس حلاقة يدوي وشفرات معدنية بديلة",
+      "name_am": "የእጅ መላጫ እና ተለዋጭ ምላጮች",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Safety / Cartridge Razor & Replacement Blades",
+      "separation_rationale": "Non-powered shaving hardware requiring blade-mount compatibility (double-edge DE vs proprietary cartridge) and pack count.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-006", "SRC-19-016"]
+    },
+    {
+      "product_type_id": "PT-19-000008",
+      "primary_category_id": "CAT-19-S0004",
+      "name_ar": "جهاز إزالة الشعر الكهربائي (إبيليتور)",
+      "name_am": "የኤሌክትሪክ ፀጉር ነቃይ (ኤፒሌተር)",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Epilator",
+      "separation_rationale": "Mechanical tweezer-disc hair removal tool distinct from chemical depilatory creams (EX-04) and medical lasers (EX-10).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-016"]
+    },
+    {
+      "product_type_id": "PT-19-000009",
+      "primary_category_id": "CAT-19-C0003",
+      "name_ar": "فرشاة شعر أو مشط يدوي",
+      "name_am": "የፀጉር ብሩሽ እና ማበጠሪያ",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Hairbrush & Comb",
+      "separation_rationale": "Non-electric grooming tools (detangling brushes, wide-tooth Afro/curl combs, boar-bristle brushes) distinct from CAT-09 wearable clips.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-004"]
+    },
+    {
+      "product_type_id": "PT-19-000010",
+      "primary_category_id": "CAT-19-C0003",
+      "name_ar": "مقص أظافر وطقم مانيكير وباديكير معدني",
+      "name_am": "የጥፍር መቁረጫ እና የማኒኪዩር/ፔዲኪዩር መሳሪያ ስብስብ",
+      "am_status": "needs_native_review",
+      "name_en": "Nail Clipper & Metal Manicure/Pedicure Set",
+      "separation_rationale": "Stainless-steel nail care hardware (clippers, cuticle pushers, files, non-chemical sets) defined by piece count and steel grade.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-002"]
+    },
+    {
+      "product_type_id": "PT-19-000011",
+      "primary_category_id": "CAT-19-C0003",
+      "name_ar": "ملقط حواجب ومقص حلاقة ومرآة عناية شخصية",
+      "name_am": "መቆንጠጫ፣ የፀጉር መቀስ እና የመዋቢያ መስታወት",
+      "am_status": "needs_native_review",
+      "name_en": "Tweezers, Grooming Shears & Personal Mirror",
+      "separation_rationale": "Precision manual grooming tools and tabletop/handheld magnifying vanity mirrors (optionally LED-lit).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-002", "SRC-19-006"]
+    },
+    {
+      "product_type_id": "PT-19-000012",
+      "primary_category_id": "CAT-19-C0004",
+      "name_ar": "فرشاة أسنان كهربائية ورؤوس بديلة",
+      "name_am": "የኤሌክትሪክ የጥርስ ብሩሽ እና ተለዋጭ ራሶች",
+      "am_status": "needs_native_review",
+      "name_en": "Electric Toothbrush & Replacement Brush Heads",
+      "separation_rationale": "Powered oral hardware (sonic or oscillating-rotating) requiring brush-head compatibility, brushing modes, and waterproof rating.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-010", "SRC-19-011", "SRC-19-018"]
+    },
+    {
+      "product_type_id": "PT-19-000013",
+      "primary_category_id": "CAT-19-C0004",
+      "name_ar": "فرشاة أسنان يدوية ومكشطة لسان",
+      "name_am": "የእጅ የጥርስ ብሩሽ እና የምላስ ማጽጃ",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Toothbrush & Tongue Scraper",
+      "separation_rationale": "Non-powered oral care hardware specified by bristle softness (ultra-soft, soft, medium) and pack count; excludes toothpaste (EX-04).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-003"]
+    },
+    {
+      "product_type_id": "PT-19-000014",
+      "primary_category_id": "CAT-19-C0004",
+      "name_ar": "جهاز خيط أسنان مائي (مضخة تنظيف الفم)",
+      "name_am": "የውሃ የጥርስ ማጽጃ (ዎተር ፍሎሰር)",
+      "am_status": "needs_native_review",
+      "name_en": "Dental Water Flosser (Oral Irrigator)",
+      "separation_rationale": "High-demand item on Jiji Ethiopia; specified by water tank capacity (ml), pressure PSI modes, nozzle count, and IPX7 rating.",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-018"]
+    },
+    {
+      "product_type_id": "PT-19-000015",
+      "primary_category_id": "CAT-19-C0005",
+      "name_ar": "أداة تدليك يدوية وليفة أو فرشاة استحمام",
+      "name_am": "የእጅ ማሳጅ ሮለር እና የመታጠቢያ ስፖንጅ/ብሩሽ",
+      "am_status": "needs_native_review",
+      "name_en": "Manual Massage Roller & Bath Sponge/Brush",
+      "separation_rationale": "Non-electric bath exfoliation and manual jade/gua-sha/wooden rollers; excludes soaps (EX-04) and electrical TENS devices (EX-10).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-002"]
+    },
+    {
+      "product_type_id": "PT-19-000016",
+      "primary_category_id": "CAT-19-C0005",
+      "name_ar": "ميزان حمام شخصي (رقمي / تقليدي - غير طبي)",
+      "name_am": "የግል የክብደት ሚዛን (ዲጂታል / መደበኛ)",
+      "am_status": "needs_native_review",
+      "name_en": "Personal Bathroom Weight Scale (Non-Medical)",
+      "separation_rationale": "Home body-weight scale (e.g., 180 kg tempered glass) distinct from kitchen scales (CAT-12), luggage scales (CAT-07), and clinical medical scales (EX-10).",
+      "status": "PROPOSED",
+      "source_ids": ["SRC-19-019"]
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-19-001",
+      "group": "classification",
+      "label_ar": "النوع",
+      "label_am": "ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Tool Type",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT19-TYPE",
+      "applicable_product_types": ["ALL_CAT19"],
+      "example_values": ["Hair Dryer", "Flat Iron", "Hair Clipper", "Beard Trimmer", "Rotary Shaver", "Safety Razor", "Manicure Set", "Sonic Toothbrush", "Water Flosser", "Digital Bathroom Scale"],
+      "source_ids": ["SRC-19-002", "SRC-19-015"]
+    },
+    {
+      "attribute_id": "ATTR-19-002",
+      "group": "usage",
+      "label_ar": "الاستخدام",
+      "label_am": "አጠቃቀም",
+      "am_status": "needs_native_review",
+      "label_en": "Primary Usage Area",
+      "data_type": "multi-reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT19-USAGE",
+      "applicable_product_types": ["ALL_CAT19"],
+      "example_values": ["Head Hair", "Beard & Mustache", "Face", "Body", "Nose & Ear", "Nails", "Oral & Dental", "Bath & Exfoliation", "Weight Tracking"],
+      "source_ids": ["SRC-19-009", "SRC-19-015"]
+    },
+    {
+      "attribute_id": "ATTR-19-003",
+      "group": "power",
+      "label_ar": "مصدر الطاقة",
+      "label_am": "የኃይል ምንጭ",
+      "am_status": "needs_native_review",
+      "label_en": "Power Source",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "required",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FLT-CAT19-POWER",
+      "applicable_product_types": ["ALL_CAT19"],
+      "example_values": ["Manual (Non-Electric)", "Corded AC (220-240V)", "Cordless Rechargeable (Li-ion / USB)", "Corded & Cordless Dual", "Replaceable Battery (AA/AAA/CR2032)"],
+      "source_ids": ["SRC-19-007", "SRC-19-012"]
+    },
+    {
+      "attribute_id": "ATTR-19-004",
+      "group": "electrical_safety",
+      "label_ar": "الجهد والتردد الكهربائي",
+      "label_am": "ቮልቴጅ እና ፍሪኩዌንሲ",
+      "am_status": "needs_native_review",
+      "label_en": "Rated Voltage & Frequency",
+      "data_type": "enum/reference",
+      "unit_id": "UNIT-V-HZ",
+      "requiredness": "conditional",
+      "required_if": "ATTR-19-003 in ['Corded AC (220-240V)','Cordless Rechargeable (Li-ion / USB)','Corded & Cordless Dual']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000001", "PT-19-000002", "PT-19-000003", "PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["220-240V / 50Hz", "100-240V Dual Voltage / 50-60Hz", "5V USB Charging"],
+      "source_ids": ["SRC-19-007", "SRC-19-012", "SRC-19-013"]
+    },
+    {
+      "attribute_id": "ATTR-19-005",
+      "group": "electrical_safety",
+      "label_ar": "نوع القابس الكهربائي",
+      "label_am": "የሶኬት መሰኪያ ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Plug Type",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "ATTR-19-003 != 'Manual (Non-Electric)'",
+      "layer": "variant",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000001", "PT-19-000002", "PT-19-000003", "PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["Type C (Europlug)", "Type F (Schuko)", "Type G (UK 3-Pin)", "USB-C Cable Only"],
+      "source_ids": ["SRC-19-012", "SRC-19-013"]
+    },
+    {
+      "attribute_id": "ATTR-19-006",
+      "group": "power",
+      "label_ar": "القدرة الكهربائية (واط)",
+      "label_am": "የኤሌክትሪክ ኃይል (ዋት)",
+      "am_status": "needs_native_review",
+      "label_en": "Rated Power (Wattage)",
+      "data_type": "measurement",
+      "unit_id": "UNIT-W",
+      "min_max_supported": { "min": 2, "max": 2600 },
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000001','PT-19-000002','PT-19-000003','PT-19-000004']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000001", "PT-19-000002", "PT-19-000003", "PT-19-000004", "PT-19-000005"],
+      "example_values": ["8 W (Trimmer)", "45 W (Flat Iron)", "1800 W (Hair Dryer)", "2200 W (Salon Hair Dryer)"],
+      "source_ids": ["SRC-19-007", "SRC-19-015"]
+    },
+    {
+      "attribute_id": "ATTR-19-007",
+      "group": "battery",
+      "label_ar": "مدة التشغيل اللاسلكي",
+      "label_am": "የባትሪ የስራ ጊዜ",
+      "am_status": "needs_native_review",
+      "label_en": "Cordless Runtime",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MIN",
+      "min_max_supported": { "min": 15, "max": 300 },
+      "requiredness": "conditional",
+      "required_if": "ATTR-19-003 in ['Cordless Rechargeable (Li-ion / USB)','Corded & Cordless Dual']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["60 min", "100 min", "180 min", "210 min"],
+      "source_ids": ["SRC-19-007", "SRC-19-008", "SRC-19-016"]
+    },
+    {
+      "attribute_id": "ATTR-19-008",
+      "group": "battery",
+      "label_ar": "مدة الشحن الكامل",
+      "label_am": "ሙሉ የኃይል መሙያ ጊዜ",
+      "am_status": "needs_native_review",
+      "label_en": "Full Charge Time",
+      "data_type": "measurement",
+      "unit_id": "UNIT-MIN",
+      "min_max_supported": { "min": 30, "max": 960 },
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["60 min", "90 min", "120 min"],
+      "source_ids": ["SRC-19-007", "SRC-19-008"]
+    },
+    {
+      "attribute_id": "ATTR-19-009",
+      "group": "water_resistance",
+      "label_ar": "الاستخدام الرطب والجاف / مقاومة الماء",
+      "label_am": "የውሃ መከላከያ ደረጃ (IPX)",
+      "am_status": "needs_native_review",
+      "label_en": "Wet/Dry & IPX Water Resistance",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["Dry Use Only", "Washable Head Only", "IPX5 Splashproof", "IPX7 Fully Waterproof (Wet & Dry)"],
+      "source_ids": ["SRC-19-009", "SRC-19-017", "SRC-19-018"]
+    },
+    {
+      "attribute_id": "ATTR-19-010",
+      "group": "grooming_specs",
+      "label_ar": "نطاق أطوال القص (مم)",
+      "label_am": "የመቁረጫ ርዝመት ክልል (ሚሜ)",
+      "am_status": "needs_native_review",
+      "label_en": "Cutting Length Range",
+      "data_type": "range",
+      "unit_id": "UNIT-MM",
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000004','PT-19-000005']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000004", "PT-19-000005"],
+      "example_values": ["0.5 - 10 mm", "0.5 - 20 mm", "0.7 - 25 mm"],
+      "source_ids": ["SRC-19-007", "SRC-19-009"]
+    },
+    {
+      "attribute_id": "ATTR-19-011",
+      "group": "grooming_specs",
+      "label_ar": "خامة الشفرة",
+      "label_am": "የምላጭ ቁሳቁስ",
+      "am_status": "needs_native_review",
+      "label_en": "Blade Material",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000007", "PT-19-000010", "PT-19-000011"],
+      "example_values": ["Stainless Steel", "Carbon Steel", "Titanium-Coated Steel", "Ceramic"],
+      "source_ids": ["SRC-19-007"]
+    },
+    {
+      "attribute_id": "ATTR-19-012",
+      "group": "grooming_specs",
+      "label_ar": "عدد الأمشاط / الملحقات المرفقة",
+      "label_am": "የተካተቱ ማበጠሪያዎች / ክፍሎች ብዛት",
+      "am_status": "needs_native_review",
+      "label_en": "Included Guide Combs / Attachments Count",
+      "data_type": "integer",
+      "unit_id": "UNIT-COUNT",
+      "min_max_supported": { "min": 0, "max": 30 },
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000001", "PT-19-000004", "PT-19-000005", "PT-19-000008", "PT-19-000010", "PT-19-000014"],
+      "example_values": [4, 8, 10, 12],
+      "source_ids": ["SRC-19-007", "SRC-19-016", "SRC-19-018"]
+    },
+    {
+      "attribute_id": "ATTR-19-013",
+      "group": "shaver_specs",
+      "label_ar": "نوع رأس الحلاقة الكهربائية",
+      "label_am": "የመላጫ ራስ ዓይነት",
+      "am_status": "needs_native_review",
+      "label_en": "Shaver Head Mechanism",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id == 'PT-19-000006'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000006"],
+      "example_values": ["Rotary (3-Head)", "Foil (Single/Dual/Triple)", "Hybrid Trimmer-Shaver"],
+      "source_ids": ["SRC-19-017"]
+    },
+    {
+      "attribute_id": "ATTR-19-014",
+      "group": "styling_specs",
+      "label_ar": "خامة الألواح / الأسطوانة الحرارية",
+      "label_am": "የሙቀት ሳህን ቁሳቁስ",
+      "am_status": "needs_native_review",
+      "label_en": "Heating Plate / Barrel Material",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000002','PT-19-000003']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000002", "PT-19-000003"],
+      "example_values": ["Ceramic", "Tourmaline Ceramic", "Titanium"],
+      "source_ids": ["SRC-19-004"]
+    },
+    {
+      "attribute_id": "ATTR-19-015",
+      "group": "styling_specs",
+      "label_ar": "أقصى درجة حرارة",
+      "label_am": "ከፍተኛ የሙቀት መጠን",
+      "am_status": "needs_native_review",
+      "label_en": "Maximum Temperature",
+      "data_type": "measurement",
+      "unit_id": "UNIT-CELSIUS",
+      "min_max_supported": { "min": 120, "max": 250 },
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000002", "PT-19-000003"],
+      "example_values": ["200 °C", "210 °C", "230 °C"],
+      "source_ids": ["SRC-19-004"]
+    },
+    {
+      "attribute_id": "ATTR-19-016",
+      "group": "styling_specs",
+      "label_ar": "تقنية الأيونات والهواء البارد",
+      "label_am": "አዮኒክ እና ቀዝቃዛ አየር ባህሪ",
+      "am_status": "needs_native_review",
+      "label_en": "Ionic / Cool Shot Feature",
+      "data_type": "boolean",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000001", "PT-19-000002", "PT-19-000003"],
+      "example_values": [true, false],
+      "source_ids": ["SRC-19-003"]
+    },
+    {
+      "attribute_id": "ATTR-19-017",
+      "group": "oral_specs",
+      "label_ar": "تقنية تنظيف الأسنان",
+      "label_am": "የጥርስ ብሩሽ ቴክኖሎጂ",
+      "am_status": "needs_native_review",
+      "label_en": "Brushing / Irrigation Technology",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000012','PT-19-000014']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000012", "PT-19-000014"],
+      "example_values": ["Sonic (31,000+ strokes/min)", "Oscillating-Rotating", "Pulsating Water Jet"],
+      "source_ids": ["SRC-19-010", "SRC-19-011", "SRC-19-018"]
+    },
+    {
+      "attribute_id": "ATTR-19-018",
+      "group": "oral_specs",
+      "label_ar": "سعة خزان المياه",
+      "label_am": "የውሃ ታንክ አቅም",
+      "am_status": "needs_native_review",
+      "label_en": "Water Tank Capacity",
+      "data_type": "measurement",
+      "unit_id": "UNIT-ML",
+      "min_max_supported": { "min": 100, "max": 1000 },
+      "requiredness": "conditional",
+      "required_if": "product_type_id == 'PT-19-000014'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000014"],
+      "example_values": ["200 ml", "230 ml", "300 ml", "600 ml (Countertop)"],
+      "source_ids": ["SRC-19-018"]
+    },
+    {
+      "attribute_id": "ATTR-19-019",
+      "group": "oral_specs",
+      "label_ar": "نعومة الشعيرات",
+      "label_am": "የብሩሽ ፀጉር ልስላሴ",
+      "am_status": "needs_native_review",
+      "label_en": "Bristle Firmness",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000012','PT-19-000013']",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000012", "PT-19-000013"],
+      "example_values": ["Ultra-Soft", "Soft", "Medium"],
+      "source_ids": ["SRC-19-010", "SRC-19-011"]
+    },
+    {
+      "attribute_id": "ATTR-19-020",
+      "group": "scale_specs",
+      "label_ar": "الحد الأقصى للوزن ودقة القياس",
+      "label_am": "ከፍተኛ የክብደት አቅም",
+      "am_status": "needs_native_review",
+      "label_en": "Maximum Weight Capacity",
+      "data_type": "measurement",
+      "unit_id": "UNIT-KG",
+      "min_max_supported": { "min": 100, "max": 250 },
+      "requiredness": "conditional",
+      "required_if": "product_type_id == 'PT-19-000016'",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000016"],
+      "example_values": ["150 kg", "180 kg", "200 kg"],
+      "source_ids": ["SRC-19-019"]
+    },
+    {
+      "attribute_id": "ATTR-19-021",
+      "group": "appearance",
+      "label_ar": "اللون",
+      "label_am": "ቀለም",
+      "am_status": "needs_native_review",
+      "label_en": "Color",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["ALL_CAT19"],
+      "example_values": ["Black", "Silver", "Gold", "White", "Rose Gold", "Blue"],
+      "source_ids": ["SRC-19-010", "SRC-19-015"]
+    },
+    {
+      "attribute_id": "ATTR-19-022",
+      "group": "construction",
+      "label_ar": "خامة الهيكل / الأداة",
+      "label_am": "የመሳሪያው ቁሳቁስ",
+      "am_status": "needs_native_review",
+      "label_en": "Body / Tool Material",
+      "data_type": "enum/reference",
+      "unit_id": null,
+      "requiredness": "optional",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["ALL_CAT19"],
+      "example_values": ["Stainless Steel", "ABS Plastic", "Aluminum Alloy", "Tempered Glass", "Natural Wood", "Silicone"],
+      "source_ids": ["SRC-19-002", "SRC-19-019"]
+    },
+    {
+      "attribute_id": "ATTR-19-023",
+      "group": "packaging",
+      "label_ar": "عدد القطع / الشفرات / الرؤوس في العبوة",
+      "label_am": "በጥቅል ውስጥ ያለው ብዛት",
+      "am_status": "needs_native_review",
+      "label_en": "Pack Quantity",
+      "data_type": "integer",
+      "unit_id": "UNIT-PIECE",
+      "min_max_supported": { "min": 1, "max": 100 },
+      "requiredness": "optional",
+      "layer": "variant",
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000007", "PT-19-000009", "PT-19-000010", "PT-19-000012", "PT-19-000013", "PT-19-000015"],
+      "example_values": [1, 2, 4, 5, 10, 12],
+      "source_ids": ["SRC-19-010", "SRC-19-018"]
+    },
+    {
+      "attribute_id": "ATTR-19-024",
+      "group": "compatibility",
+      "label_ar": "موديلات الرؤوس / الشفرات المتوافقة",
+      "label_am": "ተኳሃኝ ሞዴሎች",
+      "am_status": "needs_native_review",
+      "label_en": "Compatible Head / Blade System",
+      "data_type": "string",
+      "unit_id": null,
+      "requiredness": "conditional",
+      "required_if": "product_type_id in ['PT-19-000007','PT-19-000012']",
+      "layer": "master",
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "applicable_product_types": ["PT-19-000006", "PT-19-000007", "PT-19-000012", "PT-19-000014"],
+      "example_values": ["Philips Sonicare Click-On", "Oral-B iO", "Standard Double-Edge (DE)", "Philips SH30 Rotary Head"],
+      "source_ids": ["SRC-19-010", "SRC-19-011"]
+    }
+  ],
+  "variant_rules": {
+    "master_product_grouping": "Group under one Master Product when Brand, Model Number, Product Type, Power Source, and Motor/Heating Technology are identical.",
+    "allowed_variant_axes_by_product_type": [
+      {
+        "product_type_ids": ["PT-19-000001", "PT-19-000002", "PT-19-000003", "PT-19-000004", "PT-19-000005", "PT-19-000006", "PT-19-000008", "PT-19-000014", "PT-19-000016"],
+        "axes": ["ATTR-19-021 (Color)"],
+        "split_master_rule": "Different model numbers (e.g., Kemei KM-8501 vs KM-8540), different wattages (1800W vs 2200W), or corded vs cordless editions must be separate Master Products."
+      },
+      {
+        "product_type_ids": ["PT-19-000007", "PT-19-000010", "PT-19-000015"],
+        "axes": ["ATTR-19-021 (Color)", "ATTR-19-023 (Pack Quantity)"],
+        "split_master_rule": "Razor handle kits vs standalone replacement blade packs must be separate Master Products."
+      },
+      {
+        "product_type_ids": ["PT-19-000012", "PT-19-000013"],
+        "axes": ["ATTR-19-021 (Color)", "ATTR-19-019 (Bristle Firmness)", "ATTR-19-023 (Pack Quantity)"],
+        "split_master_rule": "Electric toothbrush handles and replacement brush-head refills are separate Master Products linked via Compatibility Engine."
+      }
+    ],
+    "offer_layer_separation": "Price (ETB/USD), Warranty duration, Stock Quantity, Condition (New ONLY for skin/oral hygiene tools — see REG-19-004), and Merchant SKU reside strictly at the Merchant Offer layer."
+  },
+  "naming_rules": {
+    "canonical_pattern_en": "[Brand] [Model Number] [Power Source] [Key Spec: Wattage/Waterproof/Kit] [Product Type] - [Color/Pack]",
+    "canonical_pattern_ar": "[نوع المنتج] [العلامة التجارية] [رقم الموديل] [مصدر الطاقة] [الميزة الأساسية] - [اللون/العدد]",
+    "canonical_pattern_am": "[ብራንድ] [ሞዴል] [የኃይል ምንጭ] [ዋና ባህሪ] [የምርት ዓይነት] - [ቀለም]",
+    "am_status": "needs_native_review",
+    "prohibited_tokens_in_master_title": [
+      "Price/currency (ETB, USD)",
+      "Merchant names or delivery claims ('Delivery Free', 'Bulk prices')",
+      "Medical cure/diagnostic claims ('Cures gum disease', 'Medical grade laser', 'Slimming therapy')",
+      "Cosmetic consumable claims ('Includes whitening gel/shampoo')"
+    ],
+    "examples": [
+      {
+        "product_type_id": "PT-19-000004",
+        "title_en": "Wahl 5-Star Magic Clip Corded & Cordless Li-ion Hair Clipper 100-240V - Burgundy",
+        "title_ar": "ماكينة قص شعر واهل 5-Star Magic Clip سلكية ولاسلكية ليثيوم 100-240 فولت - عنابي",
+        "title_am": "Wahl 5-Star Magic Clip በገመድ እና ያለ ገመድ የፀጉር ቶንዶስ 100-240V - ቀይ ቡናማ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-19-000006",
+        "title_en": "Philips AquaTouch Series 1000 Cordless Wet & Dry Rotary Electric Shaver - Black",
+        "title_ar": "ماكينة حلاقة كهربائية فيليبس AquaTouch Series 1000 دوّارة لاسلكية رطب وجاف - أسود",
+        "title_am": "Philips AquaTouch Series 1000 ያለ ገመድ እርጥብ እና ደረቅ የኤሌክትሪክ መላጫ - ጥቁር",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-19-000014",
+        "title_en": "Generic Portable Rechargeable 230 ml IPX7 Dental Water Flosser (4 Nozzles) - White",
+        "title_ar": "جهاز خيط أسنان مائي لاسلكي قابل للشحن 230 مل IPX7 مع 4 رؤوس - أبيض",
+        "title_am": "ተንቀሳቃሽ ዳግም ሊሞላ የሚችል 230 ሚሊ የውሃ የጥርስ ማጽጃ (4 ጫፎች) - ነጭ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      }
+    ]
+  },
+  "brands_observed": [
+    {
+      "brand_name": "Kemei",
+      "origin_type": "International Mass-Market (China)",
+      "observed_categories": ["CAT-19-S0003", "CAT-19-S0004"],
+      "counterfeit_risk": "MEDIUM",
+      "evidence_note": "Dominant brand on Jiji Ethiopia (490+ trimmer listings: KM-1113, KM-700h, KM-773, KM-8501, KM-8540, KM-1689A; ETB 2,400-12,500).",
+      "source_ids": ["SRC-19-015", "SRC-19-016"]
+    },
+    {
+      "brand_name": "Geemy (Gemei)",
+      "origin_type": "International Mass-Market (China)",
+      "observed_categories": ["CAT-19-S0003"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Second most frequent clipper/trimmer brand on Jiji Ethiopia (220+ listings: GM-573 3-in-1, GM-6680; ETB 2,450-3,799).",
+      "source_ids": ["SRC-19-015"]
+    },
+    {
+      "brand_name": "Wahl",
+      "origin_type": "International Professional (USA)",
+      "observed_categories": ["CAT-19-S0003"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Professional barber clippers/trimmers on Jiji Ethiopia (5-Star Cordless Detailer Li, Launch Trimmer, ETB 13,500-13,900); high counterfeit risk for 5-Star series.",
+      "source_ids": ["SRC-19-007", "SRC-19-015"]
+    },
+    {
+      "brand_name": "Philips",
+      "origin_type": "International (Netherlands)",
+      "observed_categories": ["CAT-19-S0003", "CAT-19-C0004"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Observed on Jiji Ethiopia for AquaTouch Series 1000 Electric Shaver (ETB 5,100-8,500) and globally for Sonicare toothbrushes and hair clippers.",
+      "source_ids": ["SRC-19-008", "SRC-19-010", "SRC-19-017"]
+    },
+    {
+      "brand_name": "Braun / Oral-B",
+      "origin_type": "International (Germany / P&G)",
+      "observed_categories": ["CAT-19-S0003", "CAT-19-S0004", "CAT-19-C0004"],
+      "counterfeit_risk": "HIGH",
+      "evidence_note": "Benchmark 220-240V Euro-plug beard trimmers (BT3300/BT5342) and oscillating-rotating electric toothbrushes (Oral-B iO).",
+      "source_ids": ["SRC-19-007", "SRC-19-011"]
+    },
+    {
+      "brand_name": "Daling / Waer",
+      "origin_type": "International Mass-Market (China)",
+      "observed_categories": ["CAT-19-S0003"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Widely sold budget hair trimmers in Ethiopia (ETB 1,199-3,400).",
+      "source_ids": ["SRC-19-015"]
+    },
+    {
+      "brand_name": "Bitve / Generic Oral Irrigators",
+      "origin_type": "International Import",
+      "observed_categories": ["CAT-19-C0004"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Observed in Addis Ababa dental hardware listings (Bitve electric toothbrush ETB 9,000; 4-in-1 portable water flossers ETB 1,700-7,200).",
+      "source_ids": ["SRC-19-018"]
+    },
+    {
+      "brand_name": "Electromaster",
+      "origin_type": "Regional Import",
+      "observed_categories": ["CAT-19-C0005"],
+      "counterfeit_risk": "LOW",
+      "evidence_note": "Observed on Jiji Ethiopia for 180 kg personal bathroom scales (ETB 5,000).",
+      "source_ids": ["SRC-19-019"]
+    }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-19-001",
+      "label_ar": "متوافق مع كهرباء إثيوبيا 220V",
+      "label_am": "ለኢትዮጵያ 220V ኤሌክትሪክ ተስማሚ",
+      "am_status": "needs_native_review",
+      "label_en": "Ethiopia 220V/50Hz Compatible",
+      "assignment_rule": "Assign when ATTR-19-004 includes 220-240V/50Hz, 100-240V dual voltage, or 5V USB charging."
+    },
+    {
+      "tag_id": "TAG-19-002",
+      "label_ar": "مقاوم للماء (رطب وجاف)",
+      "label_am": "ውሃ የማያስገባ (እርጥብ እና ደረቅ)",
+      "am_status": "needs_native_review",
+      "label_en": "Wet & Dry Waterproof",
+      "assignment_rule": "Assign when ATTR-19-009 == 'IPX7 Fully Waterproof (Wet & Dry)'."
+    },
+    {
+      "tag_id": "TAG-19-003",
+      "label_ar": "مناسب لصالونات الحلاقة",
+      "label_am": "ለፀጉር ቤት (ፕሮፌሽናል)",
+      "am_status": "needs_native_review",
+      "label_en": "Barber & Salon Grade",
+      "assignment_rule": "Assign to professional-duty clippers (e.g., Wahl 5-Star, high-RPM metal-body clippers) and AC-motor 2000W+ hair dryers."
+    },
+    {
+      "tag_id": "TAG-19-004",
+      "label_ar": "قابل لإعادة الشحن عبر USB",
+      "label_am": "በUSB የሚሞላ",
+      "am_status": "needs_native_review",
+      "label_en": "USB Rechargeable",
+      "assignment_rule": "Assign when ATTR-19-005 == 'USB-C Cable Only' or USB-charging cordless tool (ideal during power outages in Ethiopia)."
+    },
+    {
+      "tag_id": "TAG-19-005",
+      "label_ar": "صديق لتقويم الأسنان",
+      "label_am": "ለጥርስ ብሬስ ተስማሚ",
+      "am_status": "needs_native_review",
+      "label_en": "Orthodontic / Braces Friendly",
+      "assignment_rule": "Assign to water flossers (PT-19-000014) and sonic toothbrushes with gentle/orthodontic nozzles."
+    },
+    {
+      "tag_id": "TAG-19-006",
+      "label_ar": "يدوي بدون كهرباء",
+      "label_am": "ያለ ኤሌክትሪክ (የእጅ)",
+      "am_status": "needs_native_review",
+      "label_en": "Manual / No Power Needed",
+      "assignment_rule": "Assign when ATTR-19-003 == 'Manual (Non-Electric)'."
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-19-001",
+      "type": "automatic",
+      "name_ar": "عدة الحلاقة والعناية باللحية للرجال",
+      "name_am": "የወንዶች የፂም እና የፀጉር እንክብካቤ",
+      "am_status": "needs_native_review",
+      "name_en": "Men's Shaving & Beard Grooming",
+      "inclusion_rule": "product_type_id in ['PT-19-000004','PT-19-000005','PT-19-000006','PT-19-000007']",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-19-002",
+      "type": "automatic",
+      "name_ar": "أدوات تصفيف الشعر المنزلية (220 فولت)",
+      "name_am": "የቤት ውስጥ የፀጉር ማስዋቢያ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "At-Home Hair Styling (220V Ready)",
+      "inclusion_rule": "category_id == 'CAT-19-C0001' AND 'TAG-19-001' in tags",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-19-003",
+      "type": "automatic",
+      "name_ar": "أجهزة العناية المتقدمة بالفم والأسنان",
+      "name_am": "ዘመናዊ የጥርስ እና የአፍ እንክብካቤ መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Advanced Oral Care Hardware",
+      "inclusion_rule": "product_type_id in ['PT-19-000012','PT-19-000014']",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-19-004",
+      "type": "automatic",
+      "name_ar": "أدوات لاسلكية مثالية للسفر وانقطاع الكهرباء",
+      "name_am": "ያለ ገመድ የሚሰሩ የግል መሳሪያዎች",
+      "am_status": "needs_native_review",
+      "name_en": "Cordless & Travel-Ready Grooming",
+      "inclusion_rule": "ATTR-19-003 in ['Cordless Rechargeable (Li-ion / USB)','Corded & Cordless Dual']",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "normalization_rules": [
+      "Map Ethiopian Amharic colloquial loanword 'ቶንዶስ' (tondos, from French tondeuse) and 'የፀጉር ማሽን' directly to PT-19-000004 (Electric Hair Clipper) and PT-19-000005 (Beard Trimmer).",
+      "Map 'ዲጂታል ሚዛን' (digital mizan) strictly within CAT-19 to personal bathroom weight scales (PT-19-000016) so it does not collide with kitchen food scales (CAT-12) or commercial shop scales (CAT-13).",
+      "Block consumable terms ('toothpaste', 'shampoo', 'cream', 'perfume', 'wax') from matching CAT-19 hardware queries."
+    ],
+    "synonym_groups": [
+      {
+        "canonical_en": "Electric Hair Clipper & Trimmer",
+        "en_synonyms": ["hair clipper", "beard trimmer", "tondos", "barber machine", "shaving machine", "grooming kit", "nose trimmer"],
+        "ar_synonyms": ["ماكينة حلاقة", "ماكينة قص شعر", "تريمر", "ماكينة تحديد لحية", "مكينة حلاقة رجالية"],
+        "am_synonyms": ["ቶንዶስ", "የፀጉር ማሽን", "የፀጉር መቁረጫ", "የፂም ማስተካከያ", "የፂም ቶንዶስ"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-19-S0003"]
+      },
+      {
+        "canonical_en": "Electric Shaver",
+        "en_synonyms": ["electric razor", "rotary shaver", "foil shaver", "wet dry shaver"],
+        "ar_synonyms": ["ماكينة تنعيم", "ماكينة حلاقة كهربائية", "ماكينة حلاقة دوارة"],
+        "am_synonyms": ["የኤሌክትሪክ መላጫ", "መላጫ ማሽን"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["PT-19-000006"]
+      },
+      {
+        "canonical_en": "Hair Dryer & Straightener",
+        "en_synonyms": ["blow dryer", "hairdryer", "flat iron", "hair straightener", "curling wand", "hot air brush"],
+        "ar_synonyms": ["سشوار", "مجفف شعر", "سيراميك شعر", "مكواة فرد شعر", "فير تمويج"],
+        "am_synonyms": ["የፀጉር ማድረቂያ", "የፀጉር ካውያ", "ፍላት አይረን"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-19-C0001"]
+      },
+      {
+        "canonical_en": "Oral Care Hardware",
+        "en_synonyms": ["electric toothbrush", "sonic toothbrush", "water flosser", "oral irrigator", "dental water jet", "tongue scraper"],
+        "ar_synonyms": ["فرشاة أسنان كهربائية", "خيط أسنان مائي", "مضخة تنظيف الأسنان", "مكشطة لسان"],
+        "am_synonyms": ["የኤሌክትሪክ የጥርስ ብሩሽ", "የውሃ የጥርስ ማጽጃ", "ዎተር ፍሎሰር"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-19-C0004"]
+      },
+      {
+        "canonical_en": "Nail & Manual Grooming Tools",
+        "en_synonyms": ["nail clipper", "nail cutter", "manicure set", "pedicure kit", "tweezers", "hairbrush", "detangling comb", "vanity mirror"],
+        "ar_synonyms": ["قصافة أظافر", "مقص أظافر", "طقم مانيكير", "ملقط حواجب", "مشط شعر", "فرشاة شعر", "مرآة مكياج"],
+        "am_synonyms": ["የጥፍር መቁረጫ", "ማበጠሪያ", "የፀጉር ብሩሽ", "መቆንጠጫ", "መስታወት"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["CAT-19-C0003"]
+      },
+      {
+        "canonical_en": "Bathroom Weight Scale",
+        "en_synonyms": ["bathroom scale", "body weight scale", "personal digital scale", "human weight scale"],
+        "ar_synonyms": ["ميزان شخصي", "ميزان حمام", "ميزان قياس الوزن"],
+        "am_synonyms": ["የግል ሚዛን", "የሰውነት ክብደት ሚዛን", "ዲጂታል ሚዛን"],
+        "am_status": "needs_native_review",
+        "scoped_to": ["PT-19-000016"]
+      }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "CMP-19-001",
+      "relation_type": "consumable_hardware_head_fitment",
+      "source_product_type": "PT-19-000012 (Replacement Electric Toothbrush Head)",
+      "target_product_type": "PT-19-000012 (Electric Toothbrush Handle)",
+      "matching_constraint": "Brush head mount system (ATTR-19-024: e.g., Philips Sonicare click-on vs Oral-B oscillating vs Oral-B iO magnetic) must match explicitly; Oral-B classic heads are incompatible with Oral-B iO handles.",
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "CMP-19-002",
+      "relation_type": "blade_fitment",
+      "source_product_type": "PT-19-000007 (Replacement Razor Blades / Shaver Foils)",
+      "target_product_type": "PT-19-000006 / PT-19-000007 (Shaver or Manual Razor Handle)",
+      "matching_constraint": "Standard Double-Edge (DE) blades fit universal DE safety razors; proprietary cartridge blades and rotary/foil replacement heads (e.g., Philips SH30) require exact model-series match.",
+      "status": "PROPOSED"
+    },
+    {
+      "rule_id": "CMP-19-003",
+      "relation_type": "electrical_grid_compatibility",
+      "source_product_type": "All Corded/Rechargeable CAT-19 Appliances",
+      "target_product_type": "Ethiopia Mains Grid (220-230V / 50Hz, Type C & F Sockets)",
+      "matching_constraint": "Devices rated 100-127V/60Hz only are marked INCOMPATIBLE for direct Ethiopia wall use and blocked or flagged for step-down transformer requirement. Type G (UK) plugs require a physical plug adapter in standard Ethiopian Type C/F outlets.",
+      "status": "PROPOSED"
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-19-001",
+      "topic": "Strict Exclusion of Cosmetics, Toiletries & Consumable Chemicals (EX-04) and Pressurized Aerosols (EX-13)",
+      "authority_or_standard": "Mutaz Baseline EX-04 & EX-13",
+      "requirement": "Strictly exclude ALL perfumes, cosmetics, makeup, skincare creams, shampoos, soaps, toothpaste, mouthwash, waxing resins/strips, hair dyes, and pressurized shaving-foam/hairspray aerosol cans. Even when bundled with a tool (e.g., toothbrush + toothpaste pack, razor + shaving foam can), the bundle MUST be rejected.",
+      "enforcement": "Automated negative keyword filter + component-level bundle audit.",
+      "source_ids": ["SRC-19-003"]
+    },
+    {
+      "rule_id": "REG-19-002",
+      "topic": "Strict Exclusion of Medical Diagnostic & Therapeutic Devices (EX-10)",
+      "authority_or_standard": "EFDA Ethiopia (https://www.eris.efda.gov.et/guidelines) & Mutaz Baseline EX-10",
+      "requirement": "Strictly exclude blood pressure monitors, glucometers, pulse oximeters, clinical thermometers, hearing aids, TENS/EMS electrical stimulators, crutches, orthopedic posture braces, and invasive microneedling/clinical laser devices. Note: Jiji Ethiopia lists BP monitors and crutches under Tools & Accessories; Mutaz must strictly block them.",
+      "enforcement": "Hard blocklist + EFDA medical-claim review queue.",
+      "source_ids": ["SRC-19-014", "SRC-19-017"]
+    },
+    {
+      "rule_id": "REG-19-003",
+      "topic": "Ethiopia 220-240V / 50Hz Electrical & Lithium-Ion Battery Shipping Safety",
+      "authority_or_standard": "Ethiopia Mains Standard (220-230V / 50Hz) & Lithium Battery Logistics Policy",
+      "requirement": "All corded CAT-19 tools (especially 1200W-2400W hair dryers and flat irons) must explicitly declare 220-240V / 50Hz or 100-240V dual-voltage rating and plug type (Type C/F preferred). Cordless Li-ion clippers, shavers, toothbrushes, and water flossers must be flagged for compliant battery handling/shipping.",
+      "enforcement": "Mandatory voltage/plug validation for all powered PT-19 items.",
+      "source_ids": ["SRC-19-012", "SRC-19-013"]
+    },
+    {
+      "rule_id": "REG-19-004",
+      "topic": "Hygiene & Condition Policy (New-Only Enforcement for Skin/Oral Contact Tools)",
+      "authority_or_standard": "Mutaz Marketplace Hygiene Governance",
+      "requirement": "Toothbrushes, water flossers, epilators, electric shavers, manual razors/blades, tweezers, nail clippers, and bath sponges are skin/mucosal-contact hygiene tools and MUST be listed in 'New' (factory-sealed) condition only; 'Used' offers are prohibited.",
+      "enforcement": "Offer-level condition constraint: condition == 'NEW' enforced for hygiene-critical PT-19 types.",
+      "source_ids": ["SRC-19-009", "SRC-19-018"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-09",
+      "other_department_name": "Personal Accessories (الإكسسوارات الشخصية)",
+      "overlap_items": ["Hair clips, headbands, scrunchies vs hairbrushes, combs, and electric stylers"],
+      "boundary_rule": "Non-electric wearable hair ornaments/holders (clips, headbands, scrunchies) belong in CAT-09. Hairbrushes, combs, salon shears, and all electric styling tools belong in CAT-19.",
+      "source_ids": ["SRC-19-004"]
+    },
+    {
+      "other_department_id": "CAT-04",
+      "other_department_name": "Home Appliances (الأجهزة المنزلية)",
+      "overlap_items": ["Personal bathroom scales, handheld facial steamers, small personal grooming appliances"],
+      "boundary_rule": "Body-contact personal grooming appliances (hair dryers, clippers, shavers, electric toothbrushes, water flossers, personal bathroom scales) belong in CAT-19. Room/home-environment appliances (garment steamers, irons, humidifiers, fans, water heaters) belong in CAT-04.",
+      "source_ids": ["SRC-19-019"]
+    },
+    {
+      "other_department_id": "CAT-12",
+      "other_department_name": "Home & Kitchen (الأدوات المنزلية والمطبخ)",
+      "overlap_items": ["Digital kitchen food scales vs personal bathroom weight scales"],
+      "boundary_rule": "Human body-weight bathroom scales (100-200 kg capacity) belong in CAT-19 (PT-19-000016). Food/baking scales (1-10 kg) belong in CAT-12; luggage scales belong in CAT-07; commercial price-computing scales belong in CAT-13.",
+      "source_ids": ["SRC-19-019"]
+    },
+    {
+      "other_department_id": "CAT-10",
+      "other_department_name": "Furniture (الأثاث)",
+      "overlap_items": ["Wall-mounted bathroom/bedroom mirrors vs handheld/tabletop vanity grooming mirrors"],
+      "boundary_rule": "Handheld and compact tabletop magnifying grooming/vanity mirrors belong in CAT-19 (PT-19-000011). Wall-mounted furniture mirrors and dressing tables belong in CAT-10.",
+      "source_ids": ["SRC-19-002", "SRC-19-006"]
+    },
+    {
+      "other_department_id": "CAT-17",
+      "other_department_name": "Mother & Baby (الأمومة والطفولة)",
+      "overlap_items": ["Baby electric hair trimmers (observed on Jiji Ethiopia), infant nail clippers, baby toothbrushes"],
+      "boundary_rule": "Products engineered specifically for infants/toddlers (e.g., quiet baby nail trimmers, infant-safe clippers) belong in CAT-17 (Mother & Baby); adult and general family grooming tools belong in CAT-19.",
+      "source_ids": ["SRC-19-015"]
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "Sports & Fitness (الرياضة واللياقة البدنية)",
+      "overlap_items": ["Electric percussion massage guns, foam rollers, sports recovery tools"],
+      "boundary_rule": "Athletic recovery equipment (foam rollers, percussion massage guns, fitness calipers) belongs in CAT-15; simple manual personal facial/bath massage rollers and loofahs belong in CAT-19.",
+      "source_ids": ["SRC-19-002"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-19-001",
+      "scenario": "Electric Toothbrush Bundle Including Travel Tube of Toothpaste",
+      "resolution": "Reject the bundle because toothpaste is an excluded consumable (EX-04); merchant must unbundle and list only the toothbrush hardware and brush heads under PT-19-000012.",
+      "source_ids": ["SRC-19-003", "SRC-19-010"]
+    },
+    {
+      "case_id": "EC-19-002",
+      "scenario": "Smart Body-Fat Scale Claiming Medical Diagnosis vs Standard Digital Bathroom Scale",
+      "resolution": "Permit standard consumer digital bathroom weight scales (PT-19-000016) with non-medical wellness disclaimer; reject any scale making clinical/medical diagnostic claims under EX-10.",
+      "source_ids": ["SRC-19-014", "SRC-19-019"]
+    },
+    {
+      "case_id": "EC-19-003",
+      "scenario": "Blood Pressure Monitor, Pulse Oximeter, or Derma Roller Listed Under Jiji 'Tools & Accessories'",
+      "resolution": "Strictly reject under EX-10 (Medical Supplies); never inherit Jiji Ethiopia's unsegmented Beauty & Personal Care > Tools & Accessories bucket.",
+      "source_ids": ["SRC-19-014", "SRC-19-017"]
+    },
+    {
+      "case_id": "EC-19-004",
+      "scenario": "US-Imported 120V/60Hz High-Wattage Hair Dryer (1875W) Listed for Ethiopia",
+      "resolution": "Block or require explicit incompatibility rejection because plugging a 120V-only hair dryer into Ethiopia's 220-230V/50Hz grid poses a severe fire/burnout hazard.",
+      "source_ids": ["SRC-19-012", "SRC-19-013"]
+    },
+    {
+      "case_id": "EC-19-005",
+      "scenario": "Clipper Kit Including Small Bottle of Blade Lubricating Oil (e.g., Wahl / Kemei boxes)",
+      "resolution": "Flag for conditional compliance review: standard factory-included 5-10 ml mineral blade-maintenance drops sealed inside a clipper kit may require logistics review against EX-05 (Industrial Oils/Liquids) or removal prior to shipping.",
+      "source_ids": ["SRC-19-007"]
+    },
+    {
+      "case_id": "EC-19-006",
+      "scenario": "Used / Second-Hand Electric Shaver or Water Flosser Offer",
+      "resolution": "Reject offer under REG-19-004 hygiene policy; skin-contact and oral-contact personal care tools must be New (factory-sealed) only.",
+      "source_ids": ["SRC-19-017", "SRC-19-018"]
+    }
+  ]
+}

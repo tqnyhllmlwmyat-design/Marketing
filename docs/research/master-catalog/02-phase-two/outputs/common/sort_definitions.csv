@@ -1,0 +1,10 @@
+sort_id,target,label_ar,label_en,tie_breaker_and_currency_policy,status
+SRT-P01,product,الأكثر صلة,Relevance,Text/synonym/exact-ID relevance score; tie-breaker: active offers count -> rating,APPROVED_BASELINE
+SRT-P02,product,الأكثر مبيعًا,Best Selling,Verified completed order units (no fabricated popularity),APPROVED_BASELINE
+SRT-P03,product,الأحدث,Newest,Master product publish timestamp,APPROVED_BASELINE
+SRT-P04,product,الأعلى تقييمًا,Top Rated,Bayesian weighted average rating; nulls last,APPROVED_BASELINE
+SRT-P05,product,السعر من الأقل إلى الأعلى,Price: Low to High,Min active matching offer price in unified comparison currency,APPROVED_BASELINE
+SRT-P06,product,السعر من الأعلى إلى الأقل,Price: High to Low,Max/min active matching offer price in unified comparison currency,APPROVED_BASELINE
+SRT-C01,category,الترتيب الإداري,Admin Order (Default),Platform admin display order,APPROVED_BASELINE
+SRT-C02,category,الأكثر رواجًا,Most Popular,Aggregated real shopper engagement/orders,APPROVED_BASELINE
+SRT-C03,category,الترتيب الأبجدي,Alphabetical,Locale-aware collation (AR/AM/EN),APPROVED_BASELINE

@@ -1,0 +1,628 @@
+{
+  "is_synthetic_example": true,
+  "rbac_test_cases": [
+    {
+      "test_id": "RBAC-SEC-001",
+      "category": "default_deny",
+      "title": "Default-deny for unmapped action or unknown role",
+      "baseline_ref": "ADR-0005 / DOC-0010",
+      "actor": {
+        "user_id": "USR-TEST-001",
+        "account_status": "Active",
+        "active_role": "Store_Auditor_Unregistered",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Auditor_Unregistered"
+          }
+        ]
+      },
+      "request": {
+        "action": "export_full_customer_pii",
+        "resource": "catalog",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "CAT-08"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "DEFAULT_DENY_UNKNOWN_ROLE_OR_ACTION"
+      },
+      "rule_ref": "common/roles_permissions.csv (closed allow-list; any unlisted role/action defaults to DENY)"
+    },
+    {
+      "test_id": "RBAC-SEC-002",
+      "category": "default_deny_mfa_gate",
+      "title": "Merchant role without mandatory 2FA blocked from offer inventory mutation",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 11",
+      "actor": {
+        "user_id": "USR-TEST-002",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": false,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Owner"
+          }
+        ]
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "OFFER-08-1001"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "MFA_2FA_REQUIRED_FOR_MERCHANT"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner edit_price_stock requires condition=verified_merchant_2fa"
+    },
+    {
+      "test_id": "RBAC-SEC-003",
+      "category": "idor_cross_store_isolation",
+      "title": "IDOR: Store_Owner of Store A attempts to edit offer price/stock of Store B",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 11",
+      "actor": {
+        "user_id": "USR-TEST-003",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Owner"
+          }
+        ]
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-B",
+        "target_entity_id": "OFFER-18-2004",
+        "payload": {
+          "price_etb": 1,
+          "stock_qty": 999
+        }
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "TENANT_SCOPE_VIOLATION_OWN_STORE_ONLY"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner edit_price_stock tenant_scope=own_store_only"
+    },
+    {
+      "test_id": "RBAC-SEC-004",
+      "category": "idor_cross_store_offer_link",
+      "title": "IDOR: Store_Manager of Store A attempts to link a merchant offer under Store B",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 4-5",
+      "actor": {
+        "user_id": "USR-TEST-004",
+        "account_status": "Active",
+        "active_role": "Store_Manager",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Manager"
+          }
+        ]
+      },
+      "request": {
+        "action": "link_merchant_offer",
+        "resource": "merchant_offer",
+        "target_store_id": "STORE-B",
+        "target_entity_id": "MP-08-CASIO-GA2100"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "TENANT_SCOPE_VIOLATION_ASSIGNED_STORE_ONLY"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Manager link_merchant_offer tenant_scope=assigned_store_only"
+    },
+    {
+      "test_id": "RBAC-SEC-005",
+      "category": "mdm_central_catalog_protection",
+      "title": "Merchant Store_Owner & Products_Officer blocked from editing Master Product without Admin approval",
+      "baseline_ref": "ADR-0005 / DOC-0010 & ADR-0006 / DOC-0011 Section 3",
+      "actor": {
+        "user_id": "USR-TEST-005",
+        "account_status": "Active",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Owner"
+          }
+        ]
+      },
+      "request": {
+        "action": "create_edit_master_product",
+        "resource": "master_product",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "MP-08-SEIKO-SRPD55"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "CENTRAL_MDM_ADMIN_APPROVAL_REQUIRED"
+      },
+      "follow_up_positive_check": {
+        "propose_central_item_by_store_owner": "ALLOW (creates pending mdm_proposal)",
+        "approve_central_item_by_store_owner": "DENY",
+        "create_edit_master_product_by_Admin_Product_Mgmt_with_2fa": "ALLOW"
+      },
+      "rule_ref": "common/roles_permissions.csv: Store_Owner propose_central_item=ALLOW, approve_central_item=DENY, create_edit_master_product=DENY; Admin_Product_Mgmt create_edit_master_product=ALLOW"
+    },
+    {
+      "test_id": "RBAC-SEC-006",
+      "category": "separation_of_duties_admin",
+      "title": "Admin_Product_Mgmt cannot mutate merchant offer prices or stock directly",
+      "baseline_ref": "ADR-0005 / DOC-0010 & ADR-0006 / DOC-0011 Section 2",
+      "actor": {
+        "user_id": "USR-ADMIN-001",
+        "account_status": "Active",
+        "active_role": "Admin_Product_Mgmt",
+        "mfa_verified": true,
+        "store_assignments": []
+      },
+      "request": {
+        "action": "edit_price_stock",
+        "resource": "offer_inventory",
+        "target_store_id": "STORE-A",
+        "target_entity_id": "OFFER-08-1001"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "SEPARATION_OF_DUTIES_ADMIN_CANNOT_EDIT_MERCHANT_OFFER"
+      },
+      "rule_ref": "common/roles_permissions.csv: Admin_Product_Mgmt link_merchant_offer=DENY, edit_price_stock=DENY"
+    },
+    {
+      "test_id": "RBAC-SEC-007",
+      "category": "account_lifecycle_suspension",
+      "title": "Suspended user blocked from store operations and customer checkout",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 7",
+      "actor": {
+        "user_id": "USR-TEST-007",
+        "account_status": "Suspended",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Owner"
+          }
+        ]
+      },
+      "requests": [
+        {
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-A",
+          "target_entity_id": "OFFER-18-3001",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ACCOUNT_STATUS_SUSPENDED"
+        },
+        {
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-7001",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ACCOUNT_STATUS_SUSPENDED"
+        }
+      ],
+      "rule_ref": "DOC-0010 Section 7: Account status Suspended overrides role-level ALLOW rules"
+    },
+    {
+      "test_id": "RBAC-SEC-008",
+      "category": "unverified_merchant_blocked",
+      "title": "Unverified merchant blocked from linking CAT-08 precious metal offers before KYB approval",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 8 & REG-08-001",
+      "actor": {
+        "user_id": "USR-TEST-008",
+        "account_status": "Unverified",
+        "active_role": "Store_Owner",
+        "mfa_verified": true,
+        "kyb_verified": false,
+        "store_assignments": [
+          {
+            "store_id": "STORE-UNVERIFIED-1",
+            "role": "Store_Owner"
+          }
+        ]
+      },
+      "request": {
+        "action": "link_merchant_offer",
+        "resource": "merchant_offer",
+        "target_store_id": "STORE-UNVERIFIED-1",
+        "target_entity_id": "MP-08-21K-MESKEL-PENDANT"
+      },
+      "expected": {
+        "decision": "DENY",
+        "http_status": 403,
+        "reason_code": "MERCHANT_VERIFICATION_REQUIRED_BEFORE_SELLING"
+      },
+      "rule_ref": "common/roles_permissions.csv: condition=verified_merchant_2fa; DOC-0010 Section 8"
+    },
+    {
+      "test_id": "RBAC-SEC-009",
+      "category": "guest_cart_to_authenticated_checkout",
+      "title": "Guest can browse and add to cart; checkout blocked until login while preserving cart",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 10",
+      "steps": [
+        {
+          "step": 1,
+          "actor_role": "Guest",
+          "session_id": "GUEST-SESS-991",
+          "action": "add_to_cart",
+          "resource": "cart",
+          "payload": {
+            "variant_id": "VAR-18-FX991EX-BLK",
+            "qty": 2
+          },
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200,
+          "expected_state": {
+            "cart_id": "CART-GUEST-991",
+            "items_count": 1
+          }
+        },
+        {
+          "step": 2,
+          "actor_role": "Guest",
+          "session_id": "GUEST-SESS-991",
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-GUEST-991",
+          "expected_decision": "DENY",
+          "expected_http_status": 401,
+          "reason_code": "AUTHENTICATION_REQUIRED_FOR_CHECKOUT",
+          "expected_state": {
+            "cart_preserved": true,
+            "cart_id": "CART-GUEST-991",
+            "items_count": 1
+          }
+        },
+        {
+          "step": 3,
+          "actor_role": "Customer",
+          "user_id": "USR-CUST-991",
+          "account_status": "Active",
+          "authenticated_from_guest_session": "GUEST-SESS-991",
+          "action": "complete_checkout",
+          "resource": "order_checkout",
+          "target_entity_id": "CART-GUEST-991",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200,
+          "expected_state": {
+            "cart_preserved_and_converted_to_order": true
+          }
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Guest add_to_cart=ALLOW, complete_checkout=DENY; Customer complete_checkout=ALLOW"
+    },
+    {
+      "test_id": "RBAC-SEC-010",
+      "category": "multi_store_role_isolation",
+      "title": "Unified user is Store_Owner at Store A and Inventory_Officer at Store B with strict per-store role isolation",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 4-5",
+      "actor": {
+        "user_id": "USR-MULTI-010",
+        "account_status": "Active",
+        "mfa_verified": true,
+        "store_assignments": [
+          {
+            "store_id": "STORE-A",
+            "role": "Store_Owner"
+          },
+          {
+            "store_id": "STORE-B",
+            "role": "Inventory_Officer"
+          }
+        ]
+      },
+      "assertions": [
+        {
+          "case": "A1_owner_link_offer_on_store_A",
+          "active_store_context": "STORE-A",
+          "action": "link_merchant_offer",
+          "resource": "merchant_offer",
+          "target_store_id": "STORE-A",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "case": "B1_inventory_officer_edit_stock_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-B",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "case": "B2_inventory_officer_denied_link_offer_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "link_merchant_offer",
+          "resource": "merchant_offer",
+          "target_store_id": "STORE-B",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ROLE_PERMISSION_DENIED_INVENTORY_OFFICER_CANNOT_LINK_OFFER"
+        },
+        {
+          "case": "B3_inventory_officer_denied_propose_central_item_on_store_B",
+          "active_store_context": "STORE-B",
+          "action": "propose_central_item",
+          "resource": "mdm_proposal",
+          "target_store_id": "STORE-B",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ROLE_PERMISSION_DENIED_INVENTORY_OFFICER_CANNOT_PROPOSE"
+        },
+        {
+          "case": "C1_cross_tenant_denied_on_unassigned_store_C",
+          "active_store_context": "STORE-A",
+          "action": "edit_price_stock",
+          "resource": "offer_inventory",
+          "target_store_id": "STORE-C",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "TENANT_SCOPE_VIOLATION_UNASSIGNED_STORE"
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Store_Owner vs Inventory_Officer per-store scope enforcement"
+    },
+    {
+      "test_id": "RBAC-SEC-011",
+      "category": "admin_role_boundary",
+      "title": "Admin_Merchant_Mgmt can suspend merchant but cannot approve central catalog items",
+      "baseline_ref": "ADR-0005 / DOC-0010 Section 6",
+      "actor": {
+        "user_id": "USR-ADMIN-002",
+        "account_status": "Active",
+        "active_role": "Admin_Merchant_Mgmt",
+        "mfa_verified": true
+      },
+      "assertions": [
+        {
+          "action": "suspend_disable_entity",
+          "resource": "account_or_listing",
+          "target_entity_id": "MERCHANT-FAKE-ROLEX",
+          "expected_decision": "ALLOW",
+          "expected_http_status": 200
+        },
+        {
+          "action": "approve_central_item",
+          "resource": "mdm_central",
+          "target_entity_id": "CAT-08-PROPOSAL-12",
+          "expected_decision": "DENY",
+          "expected_http_status": 403,
+          "reason_code": "ADMIN_DOMAIN_SCOPE_DENIED"
+        }
+      ],
+      "rule_ref": "common/roles_permissions.csv: Admin_Merchant_Mgmt suspend_disable_entity=ALLOW, approve_central_item=DENY"
+    }
+  ],
+  "tech0001_sync_fixtures": {
+    "policy_tag": "PROPOSED_DESIGN_TEST",
+    "is_synthetic_example": true,
+    "merchant_mappings_fixtures": [
+      {
+        "mapping_id": "MAP-SYN-T01-M",
+        "merchant_id": "MRC-SYN-04",
+        "external_system": "ERP_Sync_v2",
+        "external_sku": "MITAD-IND-50-M",
+        "external_name": "Induction Electric Injera Mitad 50cm 1500W (Merchant Store)",
+        "mapped_master_id": "MP-SYN-040001",
+        "mapped_variant_id": "VAR-SYN-040001",
+        "fulfillment_model": "two_sku_suffix",
+        "location_id": "LOC-MRC04-M01",
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "mapping_id": "MAP-SYN-T01-W",
+        "merchant_id": "MRC-SYN-04",
+        "external_system": "WMS_Platform_v1",
+        "external_sku": "MITAD-IND-50-W",
+        "external_name": "Induction Electric Injera Mitad 50cm 1500W (Platform Warehouse)",
+        "mapped_master_id": "MP-SYN-040001",
+        "mapped_variant_id": "VAR-SYN-040001",
+        "fulfillment_model": "two_sku_suffix",
+        "location_id": "LOC-PLT-W01",
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "mapping_id": "MAP-SYN-T02-FIXED",
+        "merchant_id": "MRC-SYN-14",
+        "external_system": "AutoParts_POS_v1",
+        "external_sku": "TOY-PAD-04465-02220",
+        "external_name": "Front Brake Pad Set Toyota Corolla 2014-2019 (04465-02220)",
+        "mapped_master_id": "MP-SYN-140001",
+        "mapped_variant_id": "VAR-SYN-140001",
+        "fulfillment_model": "fixed_sku_plus_location_id",
+        "location_ids": [
+          "LOC-MRC14-BOLE",
+          "LOC-MRC14-ADAMA"
+        ],
+        "match_status": "matched_verified",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      }
+    ],
+    "merchant_offers_fixtures": [
+      {
+        "fixture_id": "FIX-TWO-SKU-01",
+        "scenario": "Model A: 2-SKU (-M / -W) split for same Master Variant without PDP duplication",
+        "offer_id": "OFR-SYN-T01",
+        "merchant_id": "MRC-SYN-04",
+        "store_id": "STR-SYN-04",
+        "master_product_id": "MP-SYN-040001",
+        "variant_id": "VAR-SYN-040001",
+        "merchant_sku": "MITAD-IND-50-M",
+        "linked_warehouse_sku": "MITAD-IND-50-W",
+        "condition_id": "CND-01",
+        "price": 14500,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC04-M01",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 8,
+            "reserved_qty": 2,
+            "unsellable_qty": 1,
+            "in_transit_qty": 0,
+            "available_qty": 5,
+            "source_updated_at": "2026-12-01T15:00:00Z"
+          },
+          {
+            "location_id": "LOC-PLT-W01",
+            "location_type": "platform_warehouse",
+            "region": "Addis Ababa",
+            "city": "Kaliti",
+            "physical_qty": 10,
+            "reserved_qty": 1,
+            "unsellable_qty": 0,
+            "in_transit_qty": 4,
+            "available_qty": 9,
+            "source_updated_at": "2026-12-01T15:05:00Z"
+          }
+        ],
+        "eligible_carrier_candidates_unverified": [
+          "LOG-001",
+          "LOG-002"
+        ],
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-MULTI-LOC-02",
+        "scenario": "Model B: Fixed-SKU + LocationID multi-location stock (Bole + Adama)",
+        "offer_id": "OFR-SYN-T02",
+        "merchant_id": "MRC-SYN-14",
+        "store_id": "STR-SYN-14",
+        "master_product_id": "MP-SYN-140001",
+        "variant_id": "VAR-SYN-140001",
+        "merchant_sku": "TOY-PAD-04465-02220",
+        "condition_id": "CND-01",
+        "price": 4200,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC14-BOLE",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 6,
+            "reserved_qty": 1,
+            "unsellable_qty": 0,
+            "in_transit_qty": 2,
+            "available_qty": 5,
+            "source_updated_at": "2026-12-01T14:30:00Z"
+          },
+          {
+            "location_id": "LOC-MRC14-ADAMA",
+            "location_type": "merchant_branch",
+            "region": "Oromia",
+            "city": "Adama",
+            "physical_qty": 4,
+            "reserved_qty": 0,
+            "unsellable_qty": 1,
+            "in_transit_qty": 0,
+            "available_qty": 3,
+            "source_updated_at": "2026-12-01T14:35:00Z"
+          }
+        ],
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-IDEMPOTENCY-03",
+        "scenario": "Idempotency: duplicate reservation/sync event with identical idempotency_key must not double-deduct",
+        "event_type": "INVENTORY_RESERVE",
+        "idempotency_key": "IDEMP-SYN-20261201-0001",
+        "merchant_id": "MRC-SYN-14",
+        "merchant_sku": "TOY-PAD-04465-02220",
+        "location_id": "LOC-MRC14-BOLE",
+        "requested_qty": 1,
+        "attempt_1_result": {
+          "status": "APPLIED",
+          "reserved_qty_after": 2,
+          "available_qty_after": 4
+        },
+        "attempt_2_result": {
+          "status": "NO_OP_IDEMPOTENT_REPLAY",
+          "reserved_qty_after": 2,
+          "available_qty_after": 4
+        },
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-STALE-TS-04",
+        "scenario": "Stale-timestamp rejection: out-of-order sync payload older than current state is rejected",
+        "event_type": "INVENTORY_SYNC",
+        "idempotency_key": "IDEMP-SYN-20261201-0002",
+        "merchant_id": "MRC-SYN-04",
+        "merchant_sku": "MITAD-IND-50-M",
+        "location_id": "LOC-MRC04-M01",
+        "stored_last_updated_at": "2026-12-01T15:00:00Z",
+        "incoming_source_updated_at": "2026-12-01T14:40:00Z",
+        "incoming_physical_qty": 20,
+        "expected_outcome": {
+          "http_status": 409,
+          "error_code": "STALE_TIMESTAMP_REJECTED",
+          "physical_qty_unchanged": 8
+        },
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      },
+      {
+        "fixture_id": "FIX-OOS-05",
+        "scenario": "Out-of-stock: physical stock fully reserved/unsellable -> offer unavailable for this merchant only",
+        "offer_id": "OFR-SYN-T05",
+        "merchant_id": "MRC-SYN-04",
+        "store_id": "STR-SYN-04",
+        "master_product_id": "MP-SYN-040002",
+        "variant_id": "VAR-SYN-040002",
+        "merchant_sku": "HISENSE-297L-FREEZER",
+        "condition_id": "CND-01",
+        "price": 52000,
+        "currency": "ETB",
+        "stock_locations": [
+          {
+            "location_id": "LOC-MRC04-M01",
+            "location_type": "merchant_store",
+            "region": "Addis Ababa",
+            "city": "Bole",
+            "physical_qty": 2,
+            "reserved_qty": 2,
+            "unsellable_qty": 0,
+            "in_transit_qty": 3,
+            "available_qty": 0,
+            "source_updated_at": "2026-12-01T15:10:00Z"
+          }
+        ],
+        "expected_routing_action": "MARK_OFFER_OUT_OF_STOCK_INDEPENDENT_OF_OTHER_MERCHANTS",
+        "status": "PROPOSED_DESIGN_TEST",
+        "is_synthetic_example": true
+      }
+    ]
+  }
+}

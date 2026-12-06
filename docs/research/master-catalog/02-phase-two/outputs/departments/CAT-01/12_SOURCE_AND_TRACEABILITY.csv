@@ -1,0 +1,23 @@
+department_id,source_title,publisher,url,access_date,status
+CAT-01,Google Product Taxonomy (taxonomy-with-ids.en-US.txt),Google,https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Google Product Category [google_product_category] Specification,Google Merchant Center Help,https://support.google.com/merchants/answer/6324436?hl=en,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Shopify Standard Product Taxonomy (Release 2026-02),Shopify,https://shopify.github.io/product-taxonomy/releases/2026-02/,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Shopify Product Taxonomy Releases & Telephony Updates,Shopify (GitHub),https://github.com/Shopify/product-taxonomy/releases,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Beyond Classification: How AI Agents Are Evolving Shopify's Product Taxonomy at Scale,Shopify Engineering,https://shopify.engineering/product-taxonomy-at-scale,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,GS1 GPC Bricks Mapping to GDSN Context (Release 3.1.7),GS1,https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,GS1 GPC Code List,GS1 Malaysia,https://www.gs1my.com/member/r1/form/GPC_Listing.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Compare Samsung Galaxy A55 vs. Apple iPhone 16 Plus,GSMArena,https://www.gsmarena.com/compare.php3?idPhone1=12824&idPhone2=13316,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Compare Tecno Camon 30 vs. Infinix Note 40,GSMArena,https://www.gsmarena.com/compare.php3?idPhone1=12848&idPhone2=12877,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,iPhone 16 Pro Max - Technical Specifications,Apple Support,https://support.apple.com/en-eg/121032,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Samsung Galaxy A37 5G Features & Technical Specifications,Samsung UK,https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-256gb-sm-a376bzageub/,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,TECNO Mobile Ethiopia Official Website,TECNO Mobile (Transsion Holdings),https://www.tecno-mobile.com/et-en/,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,TRANSSION Holdings News & Ethiopia Factory Reference,"Shenzhen Transsion Holdings Co., Ltd.",https://transsion.com/en/news/old_svr_id_en_3b8c063f-3d0a-4dc4-a32e-a2868f70699c,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,oraimo Official Website,ORAIMO TECHNOLOGY LIMITED,https://www.oraimo.com/en,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Mobile Phones in Ethiopia for Sale,Jiji Ethiopia (jiji.com.et),https://jiji.com.et/mobile-phones,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Tecno Mobile Phones in Ethiopia for Sale,Jiji Ethiopia (jiji.com.et),https://jiji.com.et/mobile-phones/tecno,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Tablets in Ethiopia for Sale,Jiji Ethiopia (jiji.com.et),https://jiji.com.et/tablets,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Cell Phone Accessories for Phones & Tablets in Ethiopia,Jiji Ethiopia (jiji.com.et),https://jiji.com.et/cell-phones-tablets-accessories/cell-phone,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Power Banks in Ethiopia for Sale,Jiji Ethiopia (jiji.com.et),https://jiji.com.et/11-power-bank,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,Communications Service Proclamation No. 1148/2019,Ethiopian Communications Authority (ECA),https://www.eca.et/wp-content/uploads/2022/10/2022-06-23T12-21-40.305ZCommunications-service-proclamation-1148-2019.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,"ECA Equipment Type Approval Certificate (Article 23, Proclamation No. 1148/2019)",Ethiopian Communications Authority (ECA),https://pip-assets.raspberrypi.com/categories/563-approvals/documents/RP-000173-CF-1-Ethiopia.pdf,2026-12-01,VERIFIED_EVIDENCE
+CAT-01,IATA Lithium Battery Guidance Document,International Air Transport Association (IATA),https://www.iata.org/contentassets/05e6d8742b0047259bf3a700bc9d42b9/lithium-battery-guidance-document.pdf,2026-12-01,VERIFIED_EVIDENCE

@@ -1,0 +1,335 @@
+internal_id,entity_level,external_system,version,external_id,external_path,match_type,rationale
+PT-01-000001,product_type,Google Product Taxonomy,2021-09-21,267,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google ID 267 covers all mobile phones including feature phones and foldables.
+PT-01-000001,product_type,GS1 GPC,v20261130,10001198,SEE_RATIONALE_OR_EXTERNAL_ID,broader,GS1 Brick 10001198 groups smartphones and feature phones together.
+PT-01-000001,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Shopify groups standard and foldable smartphones under Mobile & Smart Phones.
+PT-01-000002,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google Taxonomy does not separate foldables into a distinct ID.
+PT-01-000002,product_type,GS1 GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Covered under general Mobile Phones/Smartphones brick.
+PT-01-000003,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Unlocked feature phones map under unlocked mobile phones in Google Taxonomy.
+PT-01-000003,product_type,GS1 GPC,v20261130,10001198,SEE_RATIONALE_OR_EXTERNAL_ID,broader,GS1 combines basic feature phones and smartphones in Brick 10001198.
+PT-01-000004,product_type,Google Product Taxonomy,2021-09-21,4745,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google Tablet Computers category ID 4745.
+PT-01-000004,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact match in Shopify Standard Product Taxonomy 2026-02.
+PT-01-000004,product_type,GS1 GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,GS1 combines tablets and e-book readers into one brick.
+PT-01-000005,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Dedicated E-Book Readers leaf in Google Product Taxonomy.
+PT-01-000005,product_type,GS1 GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,GS1 groups e-book readers with tablets.
+PT-01-000006,product_type,Google Product Taxonomy,2021-09-21,505295,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google ID 505295 covers all power adapters and chargers.
+PT-01-000006,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps under Shopify Electronics Accessories > Power.
+PT-01-000007,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Covered under Power Adapters & Chargers in Google Taxonomy.
+PT-01-000008,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps under Power Adapters & Chargers.
+PT-01-000008,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Supported by Shopify MagSafe compatibility attribute workflow.
+PT-01-000009,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google groups external portable chargers under Power Adapters & Chargers.
+PT-01-000009,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Categorized under Electronics Accessories > Power.
+PT-01-000010,product_type,Google Product Taxonomy,2021-09-21,500035,SEE_RATIONALE_OR_EXTERNAL_ID,related,Google splits charging/data cables across Storage & Data Transfer Cables (500035) and System & Power Cables (1763).
+PT-01-000010,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps under Shopify Electronics Accessories > Cables.
+PT-01-000011,product_type,Google Product Taxonomy,2021-09-21,2353,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google ID 2353.
+PT-01-000011,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact match in Shopify Telephony releases.
+PT-01-000012,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Direct match to Google Tablet Computer Cases leaf.
+PT-01-000013,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Matches Google Screen Protectors category.
+PT-01-000013,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Parent node in Shopify Product Taxonomy 2026-02.
+PT-01-000014,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact leaf added in Shopify Product Taxonomy Telephony releases.
+PT-01-000014,product_type,Google Product Taxonomy,2021-09-21,8111,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google groups phone lens protectors under Mobile Phone Camera Accessories (8111).
+PT-01-000015,product_type,Google Product Taxonomy,2021-09-21,499956,SEE_RATIONALE_OR_EXTERNAL_ID,related,Google splits tablet stands (499956) and mobile phone car mounts (5566).
+PT-01-000015,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Shopify distinguishes car mounts and grips/holders under Mobile Phone Accessories.
+PT-01-000016,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Direct match to Stylus Pens in Google Product Taxonomy.
+PT-01-000017,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Directly grounded in Shopify Telephony Camera Accessories release.
+PT-01-000017,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Covers smartphone tripods and selfie sticks in Google Taxonomy.
+PT-01-000018,product_type,Google Product Taxonomy,2021-09-21,258,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps under Electronics Accessories > Adapters (258).
+PT-01-000018,product_type,GS1 GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Covers physical SIM adapter kits (excluding active telecom SIM plans).
+PT-01-000019,product_type,Google Product Taxonomy,2021-09-21,7347,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google ID 7347 covers all mobile phone replacement parts.
+PT-01-000019,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps under Mobile Phone Replacement Parts.
+PT-01-000020,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Dedicated Mobile Phone Batteries leaf in Google Product Taxonomy.
+PT-01-000021,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Matches Shopify Mobile Phone Replacement Parts sub-leaves.
+PT-01-000021,product_type,Google Product Taxonomy,2021-09-21,7347,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Google ID 7347 covers all mobile replacement parts.
+CAT-02-C0001,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Computers > Laptops,related,Direct match to Shopify Laptops node.
+CAT-02-C0001,category,Google Product Taxonomy,en-US,328,Electronics > Computers > Laptops,exact,Matches GPC ID 328.
+CAT-02-C0001,category,GS1 GPC,v20261130,65000000,Segment 65000000 Computing,broader,Lives under GS1 Computing segment.
+CAT-02-S0001,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Computers > Gaming Computers > Gaming Laptops,narrower,Combines gaming and dGPU mobile workstations to prevent L4 depth.
+CAT-02-S0002,category,Google Product Taxonomy,en-US,328,Electronics > Computers > Laptops,broader,Subset of GPC 328 Laptops.
+CAT-02-C0002,category,Google Product Taxonomy,en-US,325,Electronics > Computers > Desktop Computers,broader,Covers GPC 325 Desktop Computers and 8539 Thin & Zero Clients plus servers.
+CAT-02-S0003,category,Google Product Taxonomy,en-US,8539,Electronics > Computers > Thin & Zero Clients,related,"Groups compact AIO, Mini PC, and Thin Client hardware observed on Jiji Ethiopia."
+CAT-02-S0004,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Computers,narrower,Separates enterprise compute hardware from consumer desktops.
+CAT-02-C0003,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Video > Computer Monitors,related,Assigned to CAT-02 per Mutaz CAT-02/CAT-03 boundary.
+CAT-02-C0004,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Computer Components,related,Maps directly to Shopify Computer Components.
+CAT-02-S0005,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Computer Components,narrower,Groups core compute & board components for compatibility workflows.
+CAT-02-S0006,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Memory,related,Combines Memory and physical chassis/power/air-cooling components.
+CAT-02-C0005,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Computer Components,related,Dedicated L2 node for high-volume storage hardware.
+CAT-02-C0006,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Networking,related,"Matches Shopify Networking (Bridges & Routers, Hubs & Switches)."
+CAT-02-C0007,category,Google Product Taxonomy,en-US,345,"Electronics > Print, Copy, Scan & Fax",narrower,Includes physical hardware only; excludes consumables (5258) pending compliance review.
+CAT-02-C0008,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories,narrower,Scoped strictly to physical IT peripherals and laptop power hardware.
+CAT-03-C0001,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Video > Televisions,broader,
+CAT-03-C0001,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Video > Televisions,broader,
+CAT-03-C0001,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Audio Visual/Photography > Televisions,related,
+CAT-03-C0002,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Video > Projectors,related,
+CAT-03-C0002,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Video > Projectors,related,
+CAT-03-C0003,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Headphones & Headsets,related,
+CAT-03-C0003,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Headphones & Headsets,related,
+CAT-03-C0004,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Speakers,broader,
+CAT-03-C0004,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Speakers,broader,
+CAT-03-C0005,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Microphones,broader,
+CAT-03-C0005,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Audio > Audio Components > Microphones,broader,
+CAT-03-C0006,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Cameras & Optics > Cameras,broader,
+CAT-03-C0006,category,Google,2021-09-21,141,Cameras & Optics (141),broader,
+CAT-03-C0006,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Audio Visual/Photography > Photographic Equipment,related,
+CAT-03-C0007,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Cameras & Optics > Cameras > Surveillance Cameras,broader,
+CAT-03-C0007,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Cameras & Optics > Cameras > Surveillance Cameras,broader,
+CAT-03-C0008,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Cables,broader,
+CAT-03-C0008,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Electronics > Electronics Accessories > Power > Surge Protectors,broader,
+CAT-04-C0001,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Refrigerators / Freezers,narrower,Grouped under refrigeration in CAT-04.
+CAT-04-S0001,category,GS1 GPC,GDSN 3.1.7,72000000,Home Appliances > Refrigeration,narrower,Optional L3 for high SKU volume in Ethiopia.
+CAT-04-S0002,category,GS1 GPC,GDSN 3.1.7,72000000,Home Appliances > Freezers,narrower,Distinct buying behavior and power-failure hold-time specs in Ethiopia.
+CAT-04-C0002,category,Shopify Product Taxonomy,2026-02,hg-9-8,Home & Garden > Household Appliances > Laundry Appliances,exact,Direct match to Shopify hg-9-8 and Google 2706.
+CAT-04-C0002,category,Google Product Taxonomy,2021-09-21,2706,Home & Garden > Household Appliances > Laundry Appliances,exact,Direct match.
+CAT-04-S0003,category,Google Product Taxonomy,2021-09-21,2706,Home & Garden > Household Appliances > Laundry Appliances,narrower,Separates washers from standalone dryers.
+CAT-04-S0004,category,Google Product Taxonomy,2021-09-21,2706,Home & Garden > Household Appliances > Laundry Appliances,narrower,Distinct power/venting specs from washing machines.
+CAT-04-C0003,category,Google Product Taxonomy,2021-09-21,730;683,Home & Garden > Kitchen & Dining > Kitchen Appliances > Ovens / Dishwashers,narrower,Groups major installed kitchen appliances.
+CAT-04-S0005,category,Google Product Taxonomy,2021-09-21,683,Home & Garden > Kitchen & Dining > Kitchen Appliances > Ovens,broader,Includes floor cookers and built-in hobs alongside ovens.
+CAT-04-S0006,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Dishwashers,narrower,Distinct place-setting capacity and cabinet cutout dimensions.
+CAT-04-C0004,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances,narrower,Covers countertop electrical kitchen appliances including Ethiopia-specific electric injera mitads.
+CAT-04-S0007,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances,narrower,Ethiopia-essential subcategory not natively isolated in Western taxonomies.
+CAT-04-S0008,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Blenders / Food Processors,narrower,High-volume Ethiopian market segment observed on Jiji.
+CAT-04-S0009,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Coffee Makers / Kettles,narrower,Distinct heating/brewing specs.
+CAT-04-S0010,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Microwave Ovens / Fryers,narrower,Countertop capacity (L) and wattage (W) filters.
+CAT-04-C0005,category,Shopify Product Taxonomy,2026-02,hg-9-1;hg-9-12,Home & Garden > Household Appliances > Climate Control Appliances + Water Heaters,exact,Maps directly to Shopify hg-9-1 and hg-9-12.
+CAT-04-C0005,category,Google Product Taxonomy,2021-09-21,1626;605;606;621,Home & Garden > Household Appliances > Climate Control Appliances (1626) + Water Heaters (621),exact,Direct match to Google climate and water heater branches.
+CAT-04-S0011,category,Google Product Taxonomy,2021-09-21,605,Home & Garden > Household Appliances > Climate Control Appliances > Air Conditioners,broader,Includes evaporative air coolers commonly cross-shopped in Ethiopia.
+CAT-04-S0012,category,Google Product Taxonomy,2021-09-21,606,Home & Garden > Household Appliances > Climate Control Appliances > Air Purifiers / Fans,broader,Combines air-movement and air-treatment small climate devices.
+CAT-04-S0013,category,Google Product Taxonomy,2021-09-21,621,Home & Garden > Household Appliances > Water Heaters,broader,Groups domestic electric heating devices.
+CAT-04-C0006,category,Shopify Product Taxonomy,2026-02,hg-9-10;hg-9-3,Home & Garden > Household Appliances > Vacuums + Floor & Steam Cleaners,broader,"Consolidates domestic floor cleaning, garment ironing, and electric water dispensers."
+CAT-04-S0014,category,Google Product Taxonomy,2021-09-21,619,Home & Garden > Household Appliances > Vacuums,exact,Direct match to Google 619 and Shopify hg-9-10.
+CAT-04-S0015,category,Google Product Taxonomy,2021-09-21,2706,Home & Garden > Household Appliances > Laundry Appliances > Irons,narrower,High local demand observed on Jiji Ethiopia (steam irons & vertical garment steamers).
+CAT-04-S0016,category,Google Product Taxonomy,2021-09-21,730,Home & Garden > Kitchen & Dining > Kitchen Appliances > Water Coolers,narrower,Distinct cooling/heating electrical appliance.
+PT-05-000001,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Clothing Tops > T-Shirts,related,
+PT-05-000001,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000002,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Clothing Tops > Shirts,narrower,
+PT-05-000002,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000003,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000004,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000005,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Pants > Jeans,related,
+PT-05-000006,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Pants,narrower,
+PT-05-000007,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Shorts,related,
+PT-05-000008,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Dresses,narrower,
+PT-05-000009,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Skirts,related,
+PT-05-000010,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,
+PT-05-000011,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Outerwear > Coats & Jackets,related,
+PT-05-000011,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000012,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,
+PT-05-000013,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Activewear,narrower,
+PT-05-000013,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-05-000014,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing,narrower,
+PT-05-000015,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing,narrower,
+PT-05-000016,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing,narrower,
+PT-05-000017,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Traditional & Ceremonial Clothing,narrower,
+PT-05-000018,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Underwear & Socks,related,
+PT-05-000019,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing > Uniforms > School Uniforms,related,
+CAT-06-S0001,category,Shopify Product Taxonomy,2026-02,aa-8-8,Apparel & Accessories > Shoes > Sneakers,narrower,
+CAT-06-S0002,category,GS1 GPC,v20261130,10001077,Footwear > Footwear > General Purpose Footwear > Shoes - General Purpose,narrower,
+CAT-06-S0003,category,Shopify Product Taxonomy,2026-02,aa-8-3,Apparel & Accessories > Shoes > Boots,narrower,
+CAT-06-S0004,category,Shopify Product Taxonomy,2026-02,aa-8-6,Apparel & Accessories > Shoes > Sandals,related,
+CAT-06-S0006,category,Shopify Product Taxonomy,2026-02,aa-8-10,Apparel & Accessories > Shoes > Heels,exact,
+CAT-06-S0007,category,Shopify Product Taxonomy,2026-02,aa-8-9,Apparel & Accessories > Shoes > Flats,exact,
+CAT-06-C0003,category,Shopify Product Taxonomy,2026-02,aa-8-11,Apparel & Accessories > Shoes > Baby & Children's Shoes,exact,
+CAT-06-S0010,category,Shopify Product Taxonomy,2026-02,aa-8-11-6,Apparel & Accessories > Shoes > Baby & Children's Shoes > First Steps & Crawlers,exact,
+CAT-06-S0011,category,Shopify Product Taxonomy,2026-02,aa-8-11-5,Apparel & Accessories > Shoes > Baby & Children's Shoes > Baby & Children's Sneakers,exact,
+CAT-06-C0004,category,Shopify Product Taxonomy,2026-02,aa-8-1,Apparel & Accessories > Shoes > Athletic Shoes,exact,
+CAT-06-C0004,category,GS1 GPC,v20261130,10001070,Footwear > Footwear > Athletic Footwear > Athletic Footwear - General Purpose,exact,
+CAT-06-C0005,category,GS1 GPC,v20261130,63010500,Footwear > Footwear > Safety/Protective Footwear,exact,
+CAT-06-C0006,category,Shopify Product Taxonomy,2026-02,aa-7,Apparel & Accessories > Shoe Accessories,narrower,
+CAT-06-C0006,category,GS1 GPC,v20261130,10001074,Footwear > Footwear > Footwear Accessories > Footwear Inserts,narrower,
+CAT-07-C0001,category,Shopify Product Taxonomy,2026-02,Suitcases,Luggage & Bags > Suitcases,exact,
+CAT-07-C0001,category,GS1 GPC,v20261130,10001099,Luggage/Suitcases/Garment Carriers,narrower,
+CAT-07-C0002,category,Google Product Taxonomy,2021-09-21,100,Luggage & Bags > Backpacks,exact,
+CAT-07-C0002,category,GS1 GPC,v20261130,10001100,Rucksacks/Backpacks/Holdalls,narrower,
+CAT-07-C0003,category,Shopify Product Taxonomy,2026-02,Tote Bags / Fanny Packs,Luggage & Bags > Tote Bags,related,
+CAT-07-C0003,category,Google Product Taxonomy,2021-09-21,104,Luggage & Bags > Fanny Packs,related,
+CAT-07-C0004,category,Google Product Taxonomy,2021-09-21,101,Luggage & Bags > Briefcases,exact,
+CAT-07-C0004,category,Shopify Product Taxonomy,2026-02,Briefcases / Laptop Bags / Messenger Bags,Luggage & Bags > Briefcases,exact,
+CAT-07-C0005,category,Google Product Taxonomy,2021-09-21,103,Luggage & Bags > Duffel Bags,exact,
+CAT-07-C0005,category,Shopify Product Taxonomy,2026-02,Duffel Bags,Luggage & Bags > Duffel Bags,exact,
+CAT-07-C0006,category,Google Product Taxonomy,2021-09-21,108 / 105,Luggage & Bags > Cosmetic & Toiletry Bags / Garment Bags,exact,
+CAT-07-C0006,category,GS1 GPC,v20261130,10005200,Toiletry Bags/Vanity Cases,related,
+CAT-07-C0007,category,Google Product Taxonomy,2021-09-21,110,Luggage & Bags > Luggage Accessories,exact,
+CAT-07-C0007,category,Shopify Product Taxonomy,2026-02,Luggage Accessories,Luggage & Bags > Luggage Accessories,exact,
+CAT-08-C0001,category,Google Product Taxonomy,2021-09-21,201,Apparel & Accessories > Jewelry > Watches,exact,
+CAT-08-C0001,category,GS1 GPC,v20261130,64010300,64000000 > 64010000 > 64010300 (Watches),exact,
+CAT-08-C0001,category,Shopify Product Taxonomy,2026-02,Watches,Apparel & Accessories > Jewelry > Watches,exact,
+CAT-08-C0002,category,Google Product Taxonomy,2021-09-21,5122,Apparel & Accessories > Jewelry > Watch Accessories,exact,
+CAT-08-C0002,category,Shopify Product Taxonomy,2026-02,Watch Accessories,Apparel & Accessories > Jewelry > Watch Accessories,exact,
+CAT-08-C0003,category,Google Product Taxonomy,2021-09-21,200,Apparel & Accessories > Jewelry > Rings,exact,
+CAT-08-C0003,category,GS1 GPC,v20261130,64010100,64000000 > 64010000 > 64010100 (Jewellery),narrower,
+CAT-08-C0004,category,Google Product Taxonomy,2021-09-21,196,Apparel & Accessories > Jewelry > Necklaces,broader,
+CAT-08-C0004,category,Google Product Taxonomy,2021-09-21,192,Apparel & Accessories > Jewelry > Charms & Pendants,narrower,
+CAT-08-C0005,category,Google Product Taxonomy,2021-09-21,191,Apparel & Accessories > Jewelry > Bracelets,broader,
+CAT-08-C0005,category,Google Product Taxonomy,2021-09-21,189,Apparel & Accessories > Jewelry > Anklets,narrower,
+CAT-08-C0006,category,Google Product Taxonomy,2021-09-21,194,Apparel & Accessories > Jewelry > Earrings,exact,
+CAT-08-C0007,category,Google Product Taxonomy,2021-09-21,6463,Apparel & Accessories > Jewelry > Jewelry Sets,exact,
+CAT-08-C0008,category,Google Product Taxonomy,2021-09-21,197,Apparel & Accessories > Jewelry > Brooches & Lapel Pins,related,
+CAT-09-C0001,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Sunglasses,narrower,
+CAT-09-C0001,category,Google Product Taxonomy,live-en-US,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Sunglasses,narrower,
+CAT-09-C0002,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Belts,related,
+CAT-09-C0002,category,Google Product Taxonomy,live-en-US,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Belts,related,
+CAT-09-C0003,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,"Apparel & Accessories > Handbags, Wallets & Cases > Wallets & Money Clips",related,
+CAT-09-C0003,category,GS1 GPC,published-pdf,64000000,64000000 > 64010000 > 10001103 (Wallets/Purses/Travel Document Holders),broader,
+CAT-09-C0004,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Scarves & Shawls,narrower,
+CAT-09-C0005,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Hats,related,
+CAT-09-C0005,category,Google Product Taxonomy,live-en-US,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Hats,related,
+CAT-09-C0006,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Gloves & Mittens,related,
+CAT-09-C0007,category,GS1 GPC,published-pdf,64000000,64000000 > 64010000 > 10001102 (Umbrellas - Personal),exact,
+CAT-09-C0008,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Hair Accessories,related,
+CAT-09-C0009,category,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,Apparel & Accessories > Clothing Accessories > Cufflinks,narrower,
+PT-10-000001,product_type,Google Product Taxonomy,2021-09-21,460,Furniture > Sofas,exact,
+PT-10-000001,product_type,Shopify Standard Product Taxonomy,2026-02,fr,Furniture > Sofas,exact,
+PT-10-000002,product_type,Google Product Taxonomy,2021-09-21,6499,"Furniture > Chairs > Arm Chairs, Recliners & Sleeper Chairs",exact,
+PT-10-000003,product_type,Google Product Taxonomy,2021-09-21,436,Furniture > Tables > Coffee Tables,narrower,
+PT-10-000004,product_type,Google Product Taxonomy,2021-09-21,457,Furniture > Entertainment Centers & TV Stands,exact,
+PT-10-000005,product_type,Google Product Taxonomy,2021-09-21,464,Furniture > Shelving,exact,
+PT-10-000006,product_type,Google Product Taxonomy,2021-09-21,505764,Furniture > Beds & Accessories > Beds & Bed Frames,exact,
+PT-10-000006,product_type,Shopify Standard Product Taxonomy,2026-02,fr-2,Furniture > Beds & Accessories,broader,
+PT-10-000007,product_type,Google Product Taxonomy,2021-09-21,2696,Furniture > Beds & Accessories > Mattresses,exact,
+PT-10-000007,product_type,Shopify Standard Product Taxonomy,2026-02,fr-2-6,Furniture > Beds & Accessories > Mattresses,exact,
+PT-10-000008,product_type,Google Product Taxonomy,2021-09-21,4063,Furniture > Cabinets & Storage > Armoires & Wardrobes,exact,
+PT-10-000008,product_type,Shopify Standard Product Taxonomy,2026-02,fr-4-1,Furniture > Cabinets & Storage > Armoires & Wardrobes,exact,
+PT-10-000009,product_type,Google Product Taxonomy,2021-09-21,462,Furniture > Tables > Nightstands,exact,
+PT-10-000010,product_type,Google Product Taxonomy,2021-09-21,4195,Furniture > Cabinets & Storage > Dressers,exact,
+PT-10-000011,product_type,Google Product Taxonomy,2021-09-21,6345,Furniture > Furniture Sets,related,
+PT-10-000012,product_type,Google Product Taxonomy,2021-09-21,5886,Furniture > Chairs > Kitchen & Dining Room Chairs,exact,
+PT-10-000013,product_type,Google Product Taxonomy,2021-09-21,4191,Furniture > Office Furniture > Desks,exact,
+PT-10-000014,product_type,Google Product Taxonomy,2021-09-21,2045,Furniture > Office Furniture > Office Chairs,exact,
+PT-10-000015,product_type,Google Product Taxonomy,2021-09-21,463,Furniture > Cabinets & Storage > File Cabinets,exact,
+PT-10-000016,product_type,Google Product Taxonomy,2021-09-21,4299,Furniture > Outdoor Furniture,exact,
+PT-10-000017,product_type,Google Product Taxonomy,2021-09-21,6851,Furniture > Benches > Storage & Entryway Benches,related,
+PT-10-000018,product_type,Google Product Taxonomy,2021-09-21,5938,Furniture > Cabinets & Storage > Storage Cabinets & Lockers,exact,
+PT-10-000018,product_type,Google Product Taxonomy,2021-09-21,447,Furniture > Cabinets & Storage > Buffets & Sideboards,related,
+PT-11-000001,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Maps to Google Bedding > Quilts & Comforters.
+PT-11-000001,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Parent Bedding node in Shopify Taxonomy 2026-02.
+PT-11-000002,product_type,Google Product Taxonomy,2021-09-21,2314,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google ID 2314.
+PT-11-000003,product_type,Google Product Taxonomy,2021-09-21,2541,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google ID 2541.
+PT-11-000004,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact match to Google Bedding > Pillows.
+PT-11-000005,product_type,Google Product Taxonomy,2021-09-21,4452,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google ID 4452.
+PT-11-000006,product_type,Google Product Taxonomy,2021-09-21,1985,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Exact match to Google ID 1985.
+PT-11-000007,product_type,Google Product Taxonomy,2021-09-21,1985,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Maps to Blankets (1985) as a culturally specific cotton blanket/throw.
+PT-11-000008,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Maps to Shopify Throw Pillows and Slipcovers leaves.
+PT-11-000009,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Direct match to Google Curtains & Drapes leaf.
+PT-11-000009,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,broader,Parent node in Shopify Standard Product Taxonomy 2026-02.
+PT-11-000010,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Dedicated Shower Curtains leaf in Google Taxonomy.
+PT-11-000011,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact match to Google Rugs leaf.
+PT-11-000011,product_type,Shopify Product Taxonomy,2026-02,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Exact match in Shopify Taxonomy 2026-02.
+PT-11-000012,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,Specialized functional floor mats under Rugs/Bath Accessories.
+PT-11-000013,product_type,Google Product Taxonomy,2021-09-21,4077,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Matches Google Towels (4077) > Bath Towels & Washcloths.
+PT-11-000013,product_type,GS1 GPC,v20261130,75020100,SEE_RATIONALE_OR_EXTERNAL_ID,exact,Maps to GS1 Fabric/Textile Towels under Class 75020100.
+PT-11-000014,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Grouped under Bath Textiles alongside towels in Mutaz taxonomy.
+PT-11-000015,product_type,Google Product Taxonomy,2021-09-21,4143,SEE_RATIONALE_OR_EXTERNAL_ID,exact,"Covers Google Table Linens sub-leaves 4143, 6325, 2547, and 4203."
+PT-11-000016,product_type,Google Product Taxonomy,2021-09-21,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,Maps to Google Kitchen Towels and Kitchen Linens Sets.
+CAT-12-C0001,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Cookware & Bakeware,related,Direct match scoped to non-electric cookware.
+CAT-12-C0001,category,GS1 GPC,v20261130,73000000,Segment 73000000 Kitchenware and Tableware,broader,Falls under GS1 Segment 73000000.
+CAT-12-S0001,category,Google Product Taxonomy,en-US,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Cookware & Bakeware,narrower,Localized Ethiopian cookware node absent from Western taxonomies.
+CAT-12-S0002,category,Google Product Taxonomy,en-US,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Cookware & Bakeware > Cookware,related,Maps to Google Cookware & Bakeware sub-branches.
+CAT-12-C0002,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Kitchen Tools & Utensils,related,Maps to non-electric kitchen prep tools.
+CAT-12-C0003,category,Google Product Taxonomy,en-US,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Food Storage,related,"Covers containers, jars, flasks, and lunch boxes."
+CAT-12-C0004,category,GS1 GPC,v20261130,73000000,73000000 Kitchenware and Tableware > 73050000 Tableware,exact,Direct alignment with GS1 Tableware.
+CAT-12-S0003,category,Google Product Taxonomy,en-US,UNSPECIFIED_IN_SOURCE,Home & Garden > Kitchen & Dining > Tableware > Drinkware,narrower,Fixes Jiji misclassification of Rekebot under Bar & Cocktail Tools.
+CAT-12-S0004,category,GS1 GPC,v20261130,73050000,73050000 Tableware,exact,Direct match to GS1 Tableware family.
+CAT-12-C0005,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Household Supplies,narrower,Dedicated node for high-demand kitchen and closet organizers.
+CAT-12-C0006,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Household Supplies,narrower,Strictly mechanical cleaning tools; excludes all chemical supplies.
+CAT-12-C0007,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Decor,related,Maps to Shopify Decor with strict exclusions for live plants and liquids.
+CAT-13-C0001,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Hardware > Tools > Hand Tools,broader,
+CAT-13-C0001,category,Google,2021-09-21,1167,Hardware > Tools (1167),narrower,
+CAT-13-C0001,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Tools Equipment - Hand,related,
+CAT-13-C0002,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Hardware > Tools > Power Tools,related,
+CAT-13-C0002,category,Google,2021-09-21,1217,Hardware > Tools > Drills (1217) / Grinders (1219),broader,
+CAT-13-C0002,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Tools Equipment - Power,related,
+CAT-13-C0003,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Hardware > Tools > Measuring Tools & Sensors,related,
+CAT-13-C0003,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Hardware > Tools > Measuring Tools & Sensors,related,
+CAT-13-C0004,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Hardware > Locks & Keys / Fasteners,broader,
+CAT-13-C0004,category,Google,2021-09-21,UNSPECIFIED_IN_SOURCE,Hardware > Locks & Keys,broader,
+CAT-13-C0005,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Hardware > Tools > Ladders & Scaffolding,broader,
+CAT-13-C0005,category,Google,2021-09-21,130,Hardware > Tools > Ladders & Scaffolding (130),broader,
+CAT-13-C0006,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Business & Industrial > Work Safety Protective Gear,related,
+CAT-13-C0006,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Safety Protection - DIY,related,
+CAT-13-C0007,category,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Home & Garden > Lawn & Garden > Gardening > Gardening Tools,related,
+CAT-13-C0007,category,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,Lawn/Garden Supplies,narrower,
+CAT-14-C0001,category,Google Product Taxonomy,2021-09-21,899,Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Parts,narrower,Excludes hazardous/liquid maintenance components.
+CAT-14-S0001,category,Google Product Taxonomy,2021-09-21,899,Motor Vehicle Parts > Motor Vehicle Braking,narrower,Safety-critical CoC-regulated segment in Ethiopia.
+CAT-14-S0002,category,Google Product Taxonomy,2021-09-21,899,Motor Vehicle Parts > Motor Vehicle Engine Parts,narrower,High-frequency routine maintenance dry parts.
+CAT-14-S0003,category,Google Product Taxonomy,2021-09-21,899,Motor Vehicle Parts > Motor Vehicle Lighting,narrower,Top-volume Jiji Ethiopia category.
+CAT-14-S0004,category,Google Product Taxonomy,2021-09-21,899,Motor Vehicle Parts > Motor Vehicle Frame & Body Parts,narrower,Major replacement segment for Toyota/Suzuki in Ethiopia.
+CAT-14-C0002,category,Google Product Taxonomy,2021-09-21,6090;6088,Motor Vehicle Parts > Motor Vehicle Wheel Systems,exact,Maps directly to Google Wheel Systems.
+CAT-14-S0005,category,Google Product Taxonomy,2021-09-21,899,Motor Vehicle Parts > Motor Vehicle Wheel Systems > Motor Vehicle Tires,exact,Regulated under Ethiopia CoC.
+CAT-14-S0006,category,Google Product Taxonomy,2021-09-21,6090,Motor Vehicle Wheel Systems > Motor Vehicle Rims & Wheels,exact,Direct match.
+CAT-14-C0003,category,Google Product Taxonomy,2021-09-21,8526,Vehicles & Parts > Vehicle Parts & Accessories > Motor Vehicle Electronics,exact,Direct match to Google 8526.
+CAT-14-S0007,category,Google Product Taxonomy,2021-09-21,8526,Motor Vehicle Electronics > Car Audio,narrower,Distinct 12V DIN fitment.
+CAT-14-S0008,category,Google Product Taxonomy,2021-09-21,8526,Motor Vehicle Electronics > Vehicle Video,narrower,Active Jiji Ethiopia category.
+CAT-14-S0009,category,Google Product Taxonomy,2021-09-21,8526,Motor Vehicle Electronics,narrower,"Covers diagnostics, inflators, and EV charging hardware observed on Jiji Ethiopia."
+CAT-14-C0004,category,Google Product Taxonomy,2021-09-21,913;8237,"Vehicle Maintenance, Care & Decor (913) + Vehicle Storage & Cargo (8237)",narrower,Strictly physical dry accessories only.
+CAT-14-S0010,category,Google Product Taxonomy,2021-09-21,913,"Vehicle Maintenance, Care & Decor",narrower,High-volume Ethiopian interior accessories.
+CAT-14-S0011,category,Google Product Taxonomy,2021-09-21,8237,Vehicle Storage & Cargo,broader,Includes car covers and exterior protection.
+CAT-14-C0005,category,Google Product Taxonomy,2021-09-21,899;8301,Motor Vehicle Parts + Vehicle Safety & Security,narrower,Dedicated branch for Ethiopia's motorcycle/Bajaj rider segment.
+PT-15-000001,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Weight Lifting > Dumbbells,related,
+PT-15-000002,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Weight Lifting > Weight Bars,narrower,
+PT-15-000003,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Weight Lifting > Kettlebells,related,
+PT-15-000004,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Weight Lifting > Weight Benches,related,
+PT-15-000005,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Exercise Bands,related,
+PT-15-000006,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Cardio > Treadmills,related,
+PT-15-000007,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Cardio > Exercise Bikes,narrower,
+PT-15-000008,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Jump Ropes,related,
+PT-15-000009,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Exercise & Fitness > Yoga & Pilates > Yoga & Pilates Mats,narrower,
+PT-15-000010,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Athletics > Team Sports,narrower,
+PT-15-000011,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Athletics > Team Sports,narrower,
+PT-15-000012,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Athletics > Racquet Sports,narrower,
+PT-15-000013,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Outdoor Recreation > Cycling > Bicycles,related,
+PT-15-000013,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,narrower,
+PT-15-000014,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,
+PT-15-000015,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Outdoor Recreation > Camping & Hiking > Tents,related,
+PT-15-000016,product_type,Shopify,2026-02,UNSPECIFIED_IN_SOURCE,Sporting Goods > Outdoor Recreation > Camping & Hiking > Sleeping Bags,related,
+PT-15-000017,product_type,GS1_GPC,v20261130,UNSPECIFIED_IN_SOURCE,SEE_RATIONALE_OR_EXTERNAL_ID,related,
+CAT-16-C0001,category,Google Product Taxonomy,2021-09-21,1253,Toys & Games > Toys,exact,
+CAT-16-S0002,category,Shopify Product Taxonomy,2026-02,tg-5-8-1,"Toys & Games > Toys > Dolls, Playsets & Toy Figures",narrower,
+CAT-16-C0002,category,Google Product Taxonomy,2021-09-21,3793,Toys & Games > Games,exact,
+CAT-16-S0006,category,Google Product Taxonomy,2021-09-21,1246,Toys & Games > Games > Board Games,exact,
+CAT-16-S0008,category,Google Product Taxonomy,2021-09-21,1247,Toys & Games > Games > Card Games,exact,
+CAT-16-C0003,category,Google Product Taxonomy,2021-09-21,1294,Electronics > Video Game Consoles,narrower,
+CAT-16-C0004,category,Google Product Taxonomy,2021-09-21,54,Arts & Entertainment > Hobbies & Creative Arts > Musical Instruments,exact,
+CAT-17-C0001,category,Shopify Product Taxonomy,2026-02,Baby Transport,Baby & Toddler > Baby Transport,exact,
+CAT-17-C0001,category,GS1 GPC,v20261130,10000793,Prams/Pushchairs/Strollers,narrower,
+CAT-17-C0002,category,GS1 GPC,v20261130,10000794 / 10000795,Baby Cot/Basket – Travel / Baby Carry Cots,related,
+CAT-17-C0002,category,Shopify Product Taxonomy,2026-02,Swaddling & Receiving Blankets,Baby & Toddler > Swaddling & Receiving Blankets,narrower,
+CAT-17-C0003,category,Google Product Taxonomy,2021-09-21,561 / 564,Baby & Toddler > Nursing & Feeding > Baby Bottles,narrower,
+CAT-17-C0003,category,Shopify Product Taxonomy,2026-02,Nursing & Feeding,Baby & Toddler > Nursing & Feeding,narrower,
+CAT-17-C0005,category,Shopify Product Taxonomy,2026-02,Baby Bathing,Baby & Toddler > Baby Bathing,narrower,
+CAT-17-C0006,category,Shopify Product Taxonomy,2026-02,Baby Safety,Baby & Toddler > Baby Safety,exact,
+CAT-18-C0001,category,Google Product Taxonomy,2021-09-21,543543,Media > Books > Print Books,exact,
+CAT-18-C0001,category,Shopify Product Taxonomy,2026-02,Books,Media > Books,narrower,
+CAT-18-C0002,category,Shopify Product Taxonomy,2026-02,Paper Handling,Office Supplies > Paper Handling,related,
+CAT-18-C0003,category,Shopify Product Taxonomy,2026-02,Office Instruments,Office Supplies > Office Instruments,narrower,
+CAT-18-C0004,category,Google Product Taxonomy,2021-09-21,923,Office Supplies > Filing & Organization,exact,
+CAT-18-C0004,category,Shopify Product Taxonomy,2026-02,Filing & Organization,Office Supplies > Filing & Organization,exact,
+CAT-18-C0005,category,Shopify Product Taxonomy,2026-02,General Office Supplies,Office Supplies > General Office Supplies,exact,
+CAT-19-C0001,category,Google Product Taxonomy,2021-09-21,6019,Health & Beauty > Personal Care > Hair Care > Hair Styling Tools (6019),exact,
+CAT-19-C0002,category,Google Product Taxonomy,2021-09-21,528,Health & Beauty > Personal Care > Shaving & Grooming (528),narrower,
+CAT-19-C0002,category,GS1 GPC,published-pdf,10000831,10000831 (Powered Razors) / 10000730 (Non-Powered Razors) / 10000369 (Shaving Blades),exact,
+CAT-19-C0003,category,Google Product Taxonomy,2021-09-21,2975,Health & Beauty > Personal Care > Cosmetics > Cosmetic Tools > Nail Tools (2975) & Combs & Brushes (487),related,
+CAT-19-C0004,category,Google Product Taxonomy,2021-09-21,526,Health & Beauty > Personal Care > Oral Care (526),narrower,
+CAT-19-C0005,category,Google Product Taxonomy,2021-09-21,2876,Health & Beauty > Personal Care > Cosmetics > Bath & Body > Bath Brushes (2876) & Bath Sponges (2875),narrower,
+PT-20-000001,product_type,Google Product Taxonomy,2021-09-21,5091,Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Boxes & Tins,exact,
+PT-20-000001,product_type,GS1 GPC,v20261130,10001201,62050100 > 10001201 Gift Wrap,broader,
+PT-20-000002,product_type,Google Product Taxonomy,2021-09-21,5838,Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Bags,exact,
+PT-20-000003,product_type,Google Product Taxonomy,2021-09-21,2816,Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Wrapping Paper,exact,
+PT-20-000003,product_type,GS1 GPC,v20261130,10001201,62050100 > 10001201 Gift Wrap,exact,
+PT-20-000004,product_type,Google Product Taxonomy,2021-09-21,8213,Arts & Entertainment > Party & Celebration > Gift Giving > Gift Wrapping > Gift Tags & Labels,related,
+PT-20-000004,product_type,GS1 GPC,v20261130,10001203,62050100 > 10001203 Gift Wrap Accessories,exact,
+PT-20-000005,product_type,Google Product Taxonomy,2021-09-21,95,Arts & Entertainment > Party & Celebration > Gift Giving > Greeting & Note Cards,exact,
+PT-20-000005,product_type,GS1 GPC,v20261130,10001209,62050300 > 10001209 Greeting Cards/Invitations,exact,
+PT-20-000006,product_type,Google Product Taxonomy,2021-09-21,1371,Arts & Entertainment > Party & Celebration > Party Supplies > Invitations,exact,
+PT-20-000006,product_type,GS1 GPC,v20261130,10001209,62050300 > 10001209 Greeting Cards/Invitations,exact,
+PT-20-000007,product_type,Google Product Taxonomy,2021-09-21,2587,Arts & Entertainment > Party & Celebration > Party Supplies > Balloons,exact,
+PT-20-000007,product_type,Google Product Taxonomy,2021-09-21,6311,Arts & Entertainment > Party & Celebration > Party Supplies > Balloon Kits,related,
+PT-20-000008,product_type,Google Product Taxonomy,2021-09-21,2531,Arts & Entertainment > Party & Celebration > Party Supplies > Banners,exact,
+PT-20-000008,product_type,Google Product Taxonomy,2021-09-21,502981,Arts & Entertainment > Party & Celebration > Party Supplies > Party Streamers & Curtains,related,
+PT-20-000009,product_type,Google Product Taxonomy,2021-09-21,4730,Arts & Entertainment > Party & Celebration > Party Supplies > Birthday Candles,related,
+PT-20-000010,product_type,Google Product Taxonomy,2021-09-21,502972,Arts & Entertainment > Party & Celebration > Party Supplies > Party Supply Kits,related,
+PT-20-000011,product_type,Google Product Taxonomy,2021-09-21,505763,Arts & Entertainment > Party & Celebration > Party Supplies > Chair Sashes,related,
+PT-20-000011,product_type,Google Product Taxonomy,2021-09-21,5472,Arts & Entertainment > Party & Celebration > Party Supplies > Place Card Holders,related,
+PT-20-000012,product_type,Google Product Taxonomy,2021-09-21,2559,Arts & Entertainment > Party & Celebration > Gift Giving,broader,
+PT-20-000012,product_type,GS1 GPC,v20261130,10001205,62050200 > 10001205 Greeting Cards/Gift Wrap/Occasion Supplies Variety Packs,related,
+PT-20-000013,product_type,Google Product Taxonomy,2021-09-21,2559,Arts & Entertainment > Party & Celebration > Gift Giving,related,
+PT-20-000014,product_type,Google Product Taxonomy,2021-09-21,5868,Arts & Entertainment > Party & Celebration > Trophies & Awards,exact,
+PT-20-000014,product_type,Shopify Standard Product Taxonomy,2026-02,ae-3,Arts & Entertainment > Party & Celebration > Trophies & Awards,exact,
+PT-20-000015,product_type,Google Product Taxonomy,2021-09-21,5453,Arts & Entertainment > Party & Celebration > Party Supplies > Party Favors > Wedding Favors,exact,

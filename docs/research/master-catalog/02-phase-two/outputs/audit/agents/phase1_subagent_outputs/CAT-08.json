@@ -1,0 +1,1663 @@
+{
+  "department_id": "CAT-08",
+  "sources": [
+    {
+      "source_id": "SRC-08-001",
+      "title": "Shopify Standard Product Taxonomy (Repository & 2026-02 Release)",
+      "publisher": "Shopify",
+      "url": "https://shopify.github.io/product-taxonomy/releases/2026-02/",
+      "secondary_urls": [
+        "https://github.com/Shopify/product-taxonomy",
+        "https://github.com/Shopify/product-taxonomy/releases"
+      ],
+      "access_date": "2026-12-01",
+      "version": "2026-02",
+      "scope": "Global taxonomy structure for Apparel & Accessories > Jewelry, Watches, Watch Accessories, Watch Parts, and Smart Watches separation.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-002",
+      "title": "Google Product Taxonomy (taxonomy-with-ids.en-US.txt)",
+      "publisher": "Google Merchant Center",
+      "url": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+      "secondary_urls": [
+        "https://support.google.com/merchants/answer/6324436?hl=en"
+      ],
+      "access_date": "2026-12-01",
+      "version": "en-US official feed",
+      "scope": "Canonical Google IDs under Apparel & Accessories > Jewelry (188): Anklets (189), Body Jewelry (190), Bracelets (191), Charms & Pendants (192), Earrings (194), Necklaces (196), Brooches & Lapel Pins (197), Rings (200), Watches (201), Watch Accessories (5122), Watch Bands (5123), Jewelry Sets (6463), Watch Winders (6870).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-003",
+      "title": "GS1 Global Product Classification (GPC) Browser & Implementation Guide",
+      "publisher": "GS1",
+      "url": "https://gpc-browser.gs1.org/",
+      "secondary_urls": [
+        "https://www.gs1.org/docs/gpc/GPC_Development_Implementation.pdf",
+        "https://www.gs1.org/docs/gdsn/3.1/GPC_Bricks_Mapping_To_GDS_r3.1.7_Context_i2_Oct2018.xlsx"
+      ],
+      "access_date": "2026-12-01",
+      "version": "GPC Segment 64000000 / GDSN r3.1.7",
+      "scope": "Segment 64000000 (Personal Accessories) -> Family 64010000 -> Class 64010100 (Jewellery) and Class 64010300 (Watches); GPC hierarchy and attribute rules.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-004",
+      "title": "Casio G-SHOCK GA-2100-1A Official Technical Specifications",
+      "publisher": "Casio America",
+      "url": "https://www.casio.com/us/watches/gshock/product.GA-2100-1A/",
+      "access_date": "2026-12-01",
+      "scope": "Analog-digital sport watch specs: 48.5 x 45.4 x 11.8 mm case, 51 g weight, Carbon/Resin case, Mineral glass, 200m (20 bar) water resistance, SR726W x 2 silver-oxide battery, 145-215 mm compatible band size, plus GA-B2100 Bluetooth/Tough Solar comparison.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-005",
+      "title": "Seiko 5 Sports SRPD55 Official Technical Specifications",
+      "publisher": "Seiko Watch Corporation",
+      "url": "https://www.seikowatches.com/us-en/products/5sports/srpd55",
+      "access_date": "2026-12-01",
+      "scope": "Automatic mechanical watch specs: 42.5 mm case diameter, 13.4 mm thickness, 46.0 mm lug-to-lug, 22 mm distance between lugs, Hardlex crystal, 10 bar water resistance, 4,800 A/m magnetic resistance, 170 g, unidirectional rotating bezel, three-fold push-button clasp.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-006",
+      "title": "Tissot PRX 41mm Chronograph (T1374171104100) Official Specifications",
+      "publisher": "Tissot",
+      "url": "https://www.tissotwatches.com/en-se/T1374171104100.html",
+      "access_date": "2026-12-01",
+      "scope": "Swiss quartz chronograph specs: 41.00 mm case width/length, 11.65 mm thickness, 13.00 mm integrated lug width, 316L stainless steel, sapphire crystal, 10 bar (100 m), G10.212 chronograph movement, quick-release bracelet reference T605052213.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-007",
+      "title": "Jiji Ethiopia — Men's Watches in Addis Ababa",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/mens-watches",
+      "access_date": "2026-12-01",
+      "scope": "6,262 local Ethiopian watch listings: observed brands (Casio, Tissot, Fossil, Naviforce, Poedagar, Megir, Binbond, Rolex, Patek Philippe, Hublot, Tag Heuer, Montblanc, Emporio Armani) and real misclassifications (smartwatches and alarm clocks mixed into wristwatches).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-008",
+      "title": "Jiji Ethiopia — Women's Watches in Addis Ababa",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/watches",
+      "access_date": "2026-12-01",
+      "scope": "1,841 listings: women's dress/bangle watches, Polo Air watch gift sets, kids digital sport watches with live Amharic titles ('የልጆች ዲጂታል ሰአት', 'አዲስ ዲጂታል ስፖርት የእጅ ሰዓት'), and Apple Watch/G-Tab smartwatch overlap.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-009",
+      "title": "Jiji Ethiopia — Women's Jewelry & Jewellery Sets in Ethiopia / Addis Ababa",
+      "publisher": "Jiji.com.et",
+      "url": "https://jiji.com.et/addis-ababa/jewellery-and-watches",
+      "secondary_urls": [
+        "https://jiji.com.et/jewellery-and-watches",
+        "https://jiji.com.et/addis-ababa/26-jewellery-sets",
+        "https://jiji.com.et/addis-ababa/26-jewellery-sets/milano"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "1,050 Ethiopia jewelry listings (285 sets, 241 necklaces, 217 earrings, 178 bracelets, 176 rings, 70 chains, 29 pendants, 12 bangles): local terms ('የጆሮ ጌጥ', 'የእግር ጌጥ', 'መስቀል', 'Ashenda መዋብያ ጌጦች', 'የባህል ጌጥ'), Milano/ShineOn/Venus brands, anti-tarnish stainless steel, and misfiled Smart Zikr Ring / wax seal gift set.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-010",
+      "title": "Transaction of Precious Minerals Proclamation No. 651/2009 (FDRE Ethiopia)",
+      "publisher": "Federal Democratic Republic of Ethiopia (via African Mining Legislation Atlas)",
+      "url": "https://www.a-mla.org/sites/default/files/amla-import/A%20Proclamation%20on%20Transaction%20of%20Precious%20minerals_0.pdf",
+      "access_date": "2026-12-01",
+      "scope": "Ethiopian legal framework for precious minerals transactions: Precious Minerals Crafting License, Precious Mineral Trade Certificate of Competence, mandatory verification of craft licensee mark on retail finished precious metal jewelry, and National Bank of Ethiopia (NBE) directives.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-011",
+      "title": "ISO 9202:2014 — Jewellery — Fineness of Precious Metal Alloys",
+      "publisher": "ISO (preview via iTeh Standards)",
+      "url": "https://cdn.standards.iteh.ai/samples/57656/69028920936047a0966ed085102534c8/ISO-9202-2014.pdf",
+      "access_date": "2026-12-01",
+      "scope": "International standard for precious metal fineness designations in parts per thousand (gold, silver, platinum, palladium) while deferring national stamping/marking rules to local law.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-012",
+      "title": "ISO 6425:2018 — Horology — Divers' Watches (referencing ISO 22810:2010, ISO 764, ISO 1413)",
+      "publisher": "ISO (preview via iTeh Standards)",
+      "url": "https://cdn.standards.iteh.ai/samples/66517/e437c422d9394ba6affe6e4c08512c07/ISO-6425-2018.pdf",
+      "access_date": "2026-12-01",
+      "scope": "Horology standards for divers' watches (min 100 m), water-resistant watches (ISO 22810), magnetic resistance (ISO 764), and shock resistance (ISO 1413).",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-013",
+      "title": "ISO 8653:2016 — Jewellery — Ring-Sizes — Definition, Measurement and Designation",
+      "publisher": "ISO (preview via iTeh Standards)",
+      "url": "https://cdn.standards.iteh.ai/samples/65408/3a0e7031aeea462e8e3157757e89edcf/ISO-8653-2016.pdf",
+      "access_date": "2026-12-01",
+      "scope": "Standard metric ring size measurement (inner circumference 41-76 mm using tapered ring stick) as authoritative physical baseline across US/UK/EU ring size conversions.",
+      "status": "VERIFIED_EVIDENCE"
+    },
+    {
+      "source_id": "SRC-08-014",
+      "title": "GIA 4Cs of Diamond Quality (Carat, Color, Clarity, Cut)",
+      "publisher": "Gemological Institute of America (GIA)",
+      "url": "https://4cs.gia.edu/en-us/",
+      "secondary_urls": [
+        "https://4cs.gia.edu/en-us/diamond-clarity/"
+      ],
+      "access_date": "2026-12-01",
+      "scope": "Global diamond grading standards including the 11-grade GIA Clarity Scale (FL to I3 under 10x magnification), Color, Cut, and Carat weight.",
+      "status": "VERIFIED_EVIDENCE"
+    }
+  ],
+  "categories": [
+    {
+      "category_id": "CAT-08-C0001",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "ساعات اليد",
+        "am": "የእጅ ሰዓቶች",
+        "en": "Wristwatches"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Traditional physical wrist-worn timepieces powered by quartz, mechanical/automatic, or solar movements (analog, digital, ana-digi, chronograph, dress, and sport).",
+      "include_scope": [
+        "Analog quartz watches",
+        "Mechanical & automatic watches",
+        "Digital & ana-digi sport watches",
+        "Chronograph watches",
+        "Dress, luxury, casual, and kids wristwatches"
+      ],
+      "exclude_scope": [
+        "Smartwatches & fitness trackers with OS/apps/health sensors (CAT-01)",
+        "Wall, desk, and alarm clocks (CAT-03 / CAT-12)"
+      ],
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "201",
+          "external_path": "Apparel & Accessories > Jewelry > Watches",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "64010300",
+          "external_path": "64000000 > 64010000 > 64010300 (Watches)",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "Watches",
+          "external_path": "Apparel & Accessories > Jewelry > Watches",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-08-001", "SRC-08-002", "SRC-08-003", "SRC-08-007", "SRC-08-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-S0001",
+      "parent_id": "CAT-08-C0001",
+      "level": 3,
+      "optional_l3": true,
+      "labels": {
+        "ar": "ساعات تناظرية وكلاسيكية",
+        "am": "አናሎግ እና ክላሲክ ሰዓቶች",
+        "en": "Analog & Dress Watches"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Traditional hand-driven quartz and dress wristwatches without chronograph sub-dials or digital LCD panels.",
+      "source_ids": ["SRC-08-007", "SRC-08-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-S0002",
+      "parent_id": "CAT-08-C0001",
+      "level": 3,
+      "optional_l3": true,
+      "labels": {
+        "ar": "ساعات ميكانيكية وأوتوماتيكية",
+        "am": "ሜካኒካል እና አውቶማቲክ ሰዓቶች",
+        "en": "Mechanical & Automatic Watches"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Mainspring-powered self-winding (automatic) and manual-wind horological wristwatches.",
+      "source_ids": ["SRC-08-005", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-S0003",
+      "parent_id": "CAT-08-C0001",
+      "level": 3,
+      "optional_l3": true,
+      "labels": {
+        "ar": "ساعات رقمية ورياضية وكرونوغراف",
+        "am": "ዲጂታል፣ ስፖርት እና ክሮኖግራፍ ሰዓቶች",
+        "en": "Digital, Sport & Chronograph Watches"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Stopwatch/chronograph watches, shock-resistant digital and analog-digital sport watches, and dive-rated non-smart watches.",
+      "source_ids": ["SRC-08-004", "SRC-08-006", "SRC-08-007", "SRC-08-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0002",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "أحزمة وصناديق الساعات",
+        "am": "የሰዓት ማሰሪያዎች እና ሳጥኖች",
+        "en": "Watch Straps, Boxes & Accessories"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Physical replacement bands, watch storage boxes, travel rolls, and automatic watch winders for traditional wristwatches.",
+      "include_scope": [
+        "Replacement leather, steel, silicone, resin, and NATO watch straps",
+        "Watch storage boxes and travel cases",
+        "Automatic watch winders"
+      ],
+      "exclude_scope": [
+        "Proprietary Apple Watch / Galaxy Watch smart bands (CAT-01)",
+        "Watchmaker bench repair tools & presses (CAT-13)",
+        "Liquid watch/metal cleaning chemicals (EX-06)"
+      ],
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "5122",
+          "external_path": "Apparel & Accessories > Jewelry > Watch Accessories",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "Shopify Product Taxonomy",
+          "external_id": "Watch Accessories",
+          "external_path": "Apparel & Accessories > Jewelry > Watch Accessories",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-08-001", "SRC-08-002", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0003",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "الخواتم",
+        "am": "ቀለበቶች",
+        "en": "Rings"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Fine precious-metal, gemstone, wedding/engagement, traditional Ethiopian Mera, and fashion finger rings.",
+      "include_scope": [
+        "Wedding bands & engagement rings",
+        "Fine gold (18K/21K/24K) and sterling silver 925 rings",
+        "Fashion, stainless steel, signet, and promise rings"
+      ],
+      "exclude_scope": [
+        "Electronic smart rings / Smart Zikr Rings / biometric health rings (CAT-01)",
+        "Toy plastic pretend rings (CAT-16)"
+      ],
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "200",
+          "external_path": "Apparel & Accessories > Jewelry > Rings",
+          "match_type": "exact"
+        },
+        {
+          "external_system": "GS1 GPC",
+          "external_id": "64010100",
+          "external_path": "64000000 > 64010000 > 64010100 (Jewellery)",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-003", "SRC-08-009", "SRC-08-013"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0004",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "القلائد والسلاسل والتعليقات",
+        "am": "የአንገት ሐብሎች እና ማንጠልጠያዎች",
+        "en": "Necklaces, Chains & Pendants"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Neck-worn fine and fashion jewelry including standalone chains, chokers, lockets, and pendants/charms (including Ethiopian traditional cross pendants).",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "196",
+          "external_path": "Apparel & Accessories > Jewelry > Necklaces",
+          "match_type": "broader"
+        },
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "192",
+          "external_path": "Apparel & Accessories > Jewelry > Charms & Pendants",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0005",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "الأساور والخلاخيل",
+        "am": "አምባሮች እና የእግር ጌጦች",
+        "en": "Bracelets, Bangles & Anklets"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Wrist-worn and ankle-worn fine and fashion jewelry including chain bracelets, tennis bracelets, cuffs, rigid bangles, and anklets.",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "191",
+          "external_path": "Apparel & Accessories > Jewelry > Bracelets",
+          "match_type": "broader"
+        },
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "189",
+          "external_path": "Apparel & Accessories > Jewelry > Anklets",
+          "match_type": "narrower"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0006",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "الأقراط",
+        "am": "የጆሮ ጌጦች",
+        "en": "Earrings"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Fine and fashion ear jewelry including studs, hoops, drops, dangles, ear cuffs, and clip-on earrings.",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "194",
+          "external_path": "Apparel & Accessories > Jewelry > Earrings",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0007",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "أطقم المجوهرات",
+        "am": "የጌጣጌጥ ስብስቦች",
+        "en": "Jewelry Sets"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Coordinated multi-piece matching jewelry sets (e.g., necklace + earrings + ring/bracelet), including bridal sets and Ethiopian traditional festival/Ashenda sets.",
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "6463",
+          "external_path": "Apparel & Accessories > Jewelry > Jewelry Sets",
+          "match_type": "exact"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "category_id": "CAT-08-C0008",
+      "parent_id": "CAT-08",
+      "level": 2,
+      "labels": {
+        "ar": "البروشات ومنظمات المجوهرات",
+        "am": "ብሮቾች እና የጌጣጌጥ ማስቀመጫዎች",
+        "en": "Fine Brooches & Jewelry Storage"
+      },
+      "translation_status": {
+        "ar": "verified_translation",
+        "am": "needs_native_review",
+        "en": "verified_translation"
+      },
+      "definition": "Precious-metal or gemstone brooches/lapel pins and dedicated physical jewelry boxes, trays, and travel organizers.",
+      "include_scope": [
+        "Fine/gemstone brooches and lapel pins",
+        "Jewelry boxes, ring cases, and velvet travel organizers"
+      ],
+      "exclude_scope": [
+        "Cufflinks, tie clips, and non-precious apparel pins (owned by CAT-09)",
+        "Liquid jewelry cleaners & dips (EX-06)"
+      ],
+      "external_mappings": [
+        {
+          "external_system": "Google Product Taxonomy",
+          "external_id": "197",
+          "external_path": "Apparel & Accessories > Jewelry > Brooches & Lapel Pins",
+          "match_type": "related"
+        }
+      ],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    }
+  ],
+  "product_types": [
+    {
+      "product_type_id": "PT-08-000001",
+      "primary_category_id": "CAT-08-S0001",
+      "parent_l2_id": "CAT-08-C0001",
+      "labels": {
+        "ar": "ساعة يد كوارتز تناظرية",
+        "am": "አናሎግ ኳርትዝ የእጅ ሰዓት",
+        "en": "Analog Quartz Wristwatch"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Battery- or solar-powered wristwatch displaying time via physical hour/minute hands without chronograph sub-dials.",
+      "split_rationale": "Distinct movement/power model (battery/solar quartz) and simpler feature schema compared to mechanical/automatic and chronograph watches.",
+      "source_ids": ["SRC-08-002", "SRC-08-007", "SRC-08-008"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000002",
+      "primary_category_id": "CAT-08-S0002",
+      "parent_l2_id": "CAT-08-C0001",
+      "labels": {
+        "ar": "ساعة يد ميكانيكية أو أوتوماتيكية",
+        "am": "ሜካኒካል ወይም አውቶማቲክ የእጅ ሰዓት",
+        "en": "Mechanical & Automatic Wristwatch"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Mainspring-driven horological wristwatch wound either automatically by wrist motion (rotor) or manually via the crown.",
+      "split_rationale": "Requires horological attributes (caliber, power reserve, caseback exhibition, watch winder compatibility) inapplicable to battery quartz.",
+      "source_ids": ["SRC-08-005", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000003",
+      "primary_category_id": "CAT-08-S0003",
+      "parent_l2_id": "CAT-08-C0001",
+      "labels": {
+        "ar": "ساعة يد رقمية أو هجينة رياضية",
+        "am": "ዲጂታል ወይም ድብልቅ የስፖርት ሰዓት",
+        "en": "Digital & Ana-Digi Sport Wristwatch"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Traditional digital LCD/LED or analog-digital rugged sport wristwatch (e.g., shock-resistant G-Shock, kids digital sport watch) without smartwatch OS/apps.",
+      "split_rationale": "Distinct display, shock resistance (ISO 1413), backlight, world time/alarm attributes, and boundary verification against CAT-01 smartwatches.",
+      "source_ids": ["SRC-08-004", "SRC-08-008", "SRC-08-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000004",
+      "primary_category_id": "CAT-08-S0003",
+      "parent_l2_id": "CAT-08-C0001",
+      "labels": {
+        "ar": "ساعة يد كرونوغراف",
+        "am": "ክሮኖግራፍ የእጅ ሰዓት",
+        "en": "Chronograph Wristwatch"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Wristwatch combining timekeeping with an independent stopwatch complication (pushers, sub-dials, and optional tachymeter bezel).",
+      "split_rationale": "High local demand on Jiji Ethiopia and distinct pusher/complication/sub-dial attributes.",
+      "source_ids": ["SRC-08-006", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000005",
+      "primary_category_id": "CAT-08-C0002",
+      "parent_l2_id": "CAT-08-C0002",
+      "labels": {
+        "ar": "حزام أو سوار ساعة بديل",
+        "am": "ተለዋጭ የሰዓት ማሰሪያ",
+        "en": "Replacement Watch Strap & Bracelet"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Detachable leather, metal link, silicone, resin, or woven NATO watch band for traditional wristwatches.",
+      "split_rationale": "Driven by lug width (mm), lug interface type (straight vs integrated), spring-bar/quick-release mechanism, and clasp type.",
+      "source_ids": ["SRC-08-002", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000006",
+      "primary_category_id": "CAT-08-C0002",
+      "parent_l2_id": "CAT-08-C0002",
+      "labels": {
+        "ar": "صندوق ساعات أو جهاز تدوير ساعات",
+        "am": "የሰዓት ሳጥን ወይም ማዞሪያ",
+        "en": "Watch Box, Travel Roll & Winder"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Protective multi-slot watch storage box, travel roll, or motorized watch winder for automatic wristwatches.",
+      "split_rationale": "Defined by slot count, pillow width/max case diameter, exterior material, and (for winders) power source & TPD setting.",
+      "source_ids": ["SRC-08-002"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000007",
+      "primary_category_id": "CAT-08-C0003",
+      "parent_l2_id": "CAT-08-C0003",
+      "labels": {
+        "ar": "خاتم",
+        "am": "ቀለበት",
+        "en": "Ring"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Circular finger band in precious metal (18K/21K/24K gold, 925 silver) or fashion alloys, including wedding, engagement, promise, signet, and Ethiopian Mera rings.",
+      "split_rationale": "Requires ISO 8653 / US / UK / EU ring sizing, band width, metal purity/hallmark, and optional gemstone 4Cs.",
+      "source_ids": ["SRC-08-002", "SRC-08-009", "SRC-08-013"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000008",
+      "primary_category_id": "CAT-08-C0004",
+      "parent_l2_id": "CAT-08-C0004",
+      "labels": {
+        "ar": "قلادة أو سلسلة عنق",
+        "am": "የአንገት ሐብል ወይም ሰንሰለት",
+        "en": "Necklace & Chain"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Fine or fashion chain, choker, locket necklace, beaded necklace, or gemstone necklace worn around the neck.",
+      "split_rationale": "Requires chain length (cm), chain link style/thickness (mm), clasp type, metal purity, and pendant compatibility.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000009",
+      "primary_category_id": "CAT-08-C0004",
+      "parent_l2_id": "CAT-08-C0004",
+      "labels": {
+        "ar": "تعليقة أو دلاية (بما في ذلك الصليب الإثيوبي)",
+        "am": "ማንጠልጠያ እና መስቀል",
+        "en": "Pendant & Charm"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Standalone hanging ornament attached to a necklace chain or charm bracelet, including traditional Ethiopian cross (Meskel / መስቀል) pendants and lockets.",
+      "split_rationale": "Sold independently from chains; requires bail inner diameter for chain-thickness compatibility.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000010",
+      "primary_category_id": "CAT-08-C0005",
+      "parent_l2_id": "CAT-08-C0005",
+      "labels": {
+        "ar": "سوار أو بنجري",
+        "am": "አምባር",
+        "en": "Bracelet & Bangle"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Flexible link/chain/beaded/tennis bracelet or rigid cuff/bangle worn on the wrist.",
+      "split_rationale": "Requires wrist circumference / length (cm) or inner bangle diameter (mm) and clasp/closure type.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000011",
+      "primary_category_id": "CAT-08-C0006",
+      "parent_l2_id": "CAT-08-C0006",
+      "labels": {
+        "ar": "قرط أذن",
+        "am": "የጆሮ ጌጥ",
+        "en": "Earring"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Pair or single ear ornament including stud, hoop, drop/dangle, huggie, and clip-on styles in precious or hypoallergenic fashion metals.",
+      "split_rationale": "Requires backing/fastening mechanism (push-back, screw-back, lever-back, clip-on) and pierced vs non-pierced indicator.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000012",
+      "primary_category_id": "CAT-08-C0005",
+      "parent_l2_id": "CAT-08-C0005",
+      "labels": {
+        "ar": "خلخال",
+        "am": "የእግር ጌጥ",
+        "en": "Anklet"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Fine or fashion chain, beaded, or charm ornament worn around the ankle.",
+      "split_rationale": "Distinct ankle-length sizing (typically 22-27 cm) and observed as a dedicated local listing type on Jiji Ethiopia ('የእግር ጌጥ').",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000013",
+      "primary_category_id": "CAT-08-C0007",
+      "parent_l2_id": "CAT-08-C0007",
+      "labels": {
+        "ar": "طقم مجوهرات متكامل",
+        "am": "ሙሉ የጌጣጌጥ ስብስብ",
+        "en": "Jewelry Set"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Matched multi-piece jewelry ensemble (2 to 5+ pieces: necklace, earrings, bracelet, ring) including bridal sets and Ethiopian Ashenda traditional sets.",
+      "split_rationale": "Largest jewelry segment observed on Jiji Ethiopia (285 sets); requires piece count and included-components breakdown.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000014",
+      "primary_category_id": "CAT-08-C0008",
+      "parent_l2_id": "CAT-08-C0008",
+      "labels": {
+        "ar": "بروش أو دبوس فاخر",
+        "am": "የጌጣጌጥ ብሮች",
+        "en": "Fine Brooch & Gemstone Lapel Pin"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Decorative precious-metal or gemstone-set pin worn on garments; non-precious apparel pins and cufflinks route to CAT-09.",
+      "split_rationale": "Requires pin-clasp type, metal purity, and gemstone specification while enforcing clean boundary with CAT-09.",
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "product_type_id": "PT-08-000015",
+      "primary_category_id": "CAT-08-C0008",
+      "parent_l2_id": "CAT-08-C0008",
+      "labels": {
+        "ar": "صندوق أو منظم مجوهرات",
+        "am": "የጌጣጌጥ ሳጥን እና ማደራጃ",
+        "en": "Jewelry Box & Organizer"
+      },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "definition": "Physical lined case, multi-tier box, or travel pouch designed specifically to store and protect rings, necklaces, earrings, and bracelets.",
+      "split_rationale": "Defined by compartment/tier count, exterior/lining material, and dimensions rather than wearable sizing.",
+      "source_ids": ["SRC-08-009"],
+      "status": "PROPOSED"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "ATTR-08-0001",
+      "canonical_key": "item_type_style",
+      "group": "classification_core",
+      "labels": { "ar": "النوع", "am": "ዓይነት", "en": "Type / Style" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["ALL_PT_08"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-08-TYPE (النوع)",
+      "example_values": ["Dress Watch", "Sport Watch", "Dive Watch", "Engagement Ring", "Wedding Band", "Stud Earring", "Hoop Earring", "Bridal Set", "Ashenda Traditional Set", "Cross Pendant"],
+      "source_ids": ["SRC-08-001", "SRC-08-007", "SRC-08-009"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-08-0002",
+      "canonical_key": "target_gender",
+      "group": "classification_core",
+      "labels": { "ar": "الجنس", "am": "ጾታ", "en": "Gender" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000005", "PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-08-GENDER (الجنس)",
+      "example_values": ["Men", "Women", "Unisex", "Kids"],
+      "source_ids": ["SRC-08-007", "SRC-08-008", "SRC-08-009"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-08-0003",
+      "canonical_key": "primary_material",
+      "group": "materials_and_metals",
+      "labels": { "ar": "الخامة", "am": "ቁሳቁስ", "en": "Material" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["ALL_PT_08"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-08-MATERIAL (الخامة)",
+      "example_values": ["Solid Gold", "Sterling Silver 925", "316L Stainless Steel", "Gold-Plated Brass", "Titanium", "Carbon/Resin", "Genuine Leather", "Velvet/Wood"],
+      "source_ids": ["SRC-08-004", "SRC-08-006", "SRC-08-009", "SRC-08-011"],
+      "status": "APPROVED_BASELINE"
+    },
+    {
+      "attribute_id": "ATTR-08-0004",
+      "canonical_key": "watch_movement_type",
+      "group": "horology_specs",
+      "labels": { "ar": "نوع الحركة", "am": "የሰዓት እንቅስቃሴ ዓይነት", "en": "Movement Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Quartz (Battery)", "Solar Quartz", "Automatic Mechanical", "Manual-Wind Mechanical", "Quartz Chronograph"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0005",
+      "canonical_key": "watch_display_type",
+      "group": "horology_specs",
+      "labels": { "ar": "نوع العرض", "am": "የማሳያ ዓይነት", "en": "Display Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Analog", "Digital", "Analog-Digital"],
+      "source_ids": ["SRC-08-004", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0006",
+      "canonical_key": "case_diameter_mm",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "قطر العلبة (مم)", "am": "የሰዓት ቀለበት ስፋት (ሚ.ሜ)", "en": "Case Diameter (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["25 mm", "35 mm", "40 mm", "41 mm", "42.5 mm", "45.4 mm"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0007",
+      "canonical_key": "case_thickness_mm",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "سماكة العلبة (مم)", "am": "የሰዓት ውፍረት (ሚ.ሜ)", "en": "Case Thickness (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["10.4 mm", "11.65 mm", "11.8 mm", "13.4 mm"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0008",
+      "canonical_key": "lug_to_lug_mm",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "المسافة بين العروات طوليًا (مم)", "am": "ከጫፍ እስከ ጫፍ ርዝመት (ሚ.ሜ)", "en": "Lug-to-Lug Length (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["44.6 mm", "46.0 mm", "48.5 mm"],
+      "source_ids": ["SRC-08-004", "SRC-08-005"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0009",
+      "canonical_key": "lug_width_mm",
+      "group": "compatibility",
+      "labels": { "ar": "عرض العروة / الحزام (مم)", "am": "የማሰሪያ ስፋት (ሚ.ሜ)", "en": "Lug Width / Strap Width (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-MM",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for PT-08-000005 (Watch Straps); recommended for all wristwatches",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000005"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["13 mm (Integrated PRX)", "18 mm", "20 mm", "22 mm", "24 mm"],
+      "source_ids": ["SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0010",
+      "canonical_key": "water_resistance_rating",
+      "group": "horology_specs",
+      "labels": { "ar": "مقاومة الماء", "am": "የውሃ መቋቋም ደረጃ", "en": "Water Resistance Rating" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "unit_id": "UNIT-ATM-M",
+      "layer": "master",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Not Water Resistant", "3 ATM (30 m)", "5 ATM (50 m)", "10 ATM (100 m)", "20 ATM (200 m)", "ISO 6425 Diver 200 m"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006", "SRC-08-012"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0011",
+      "canonical_key": "crystal_material",
+      "group": "horology_specs",
+      "labels": { "ar": "نوع الزجاج", "am": "የሰዓት መስታወት ዓይነት", "en": "Crystal / Glass Material" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Sapphire Crystal", "Mineral Glass", "Hardlex", "Acrylic / Resin"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0012",
+      "canonical_key": "strap_material",
+      "group": "materials_and_metals",
+      "labels": { "ar": "خامة الحزام / السوار", "am": "የሰዓት ማሰሪያ ቁሳቁስ", "en": "Strap / Band Material" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000005"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": "FILTER-08-MATERIAL (الخامة)",
+      "example_values": ["316L Stainless Steel", "Genuine Leather", "Resin", "Silicone", "Nylon / NATO", "Titanium"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0013",
+      "canonical_key": "clasp_buckle_type",
+      "group": "hardware_and_closure",
+      "labels": { "ar": "نوع المشبك / الإغلاق", "am": "የመዝጊያ ዓይነት", "en": "Clasp / Buckle / Backing Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000005", "PT-08-000008", "PT-08-000010", "PT-08-000011", "PT-08-000012"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["Pin Buckle", "Three-Fold Clasp with Push Button", "Butterfly Deployment Clasp", "Lobster Claw", "Spring Ring", "Butterfly Push-Back (Earring)", "Screw-Back (Earring)"],
+      "source_ids": ["SRC-08-001", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0014",
+      "canonical_key": "wrist_fit_range_mm",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "مقاس المعصم المناسب (مم)", "am": "የእጅ አንጓ መጠን ክልል (ሚ.ሜ)", "en": "Compatible Wrist Circumference (mm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "range",
+      "unit_id": "UNIT-MM",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000005", "PT-08-000010"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["145-215 mm", "150-200 mm"],
+      "source_ids": ["SRC-08-004"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0015",
+      "canonical_key": "watch_complications",
+      "group": "horology_specs",
+      "labels": { "ar": "الوظائف الإضافية للساعة", "am": "ተጨማሪ የሰዓት ተግባራት", "en": "Complications & Functions" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "multi_reference",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Date", "Day-Date", "Chronograph (1/10 sec)", "World Time (31 zones)", "Unidirectional Rotating Bezel", "Super-LumiNova / LumiBrite", "Shock Resistant"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0016",
+      "canonical_key": "precious_metal_fineness",
+      "group": "materials_and_metals",
+      "labels": { "ar": "عيار المعدن النفيس", "am": "የከበረ ብረት ካራት / ጥራት", "en": "Precious Metal Karat / Fineness" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required whenever primary_material is Solid Gold, Sterling Silver, or Platinum",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["24K (999)", "22K (916)", "21K (875)", "18K (750)", "14K (585)", "Sterling Silver 925", "Platinum 950"],
+      "source_ids": ["SRC-08-010", "SRC-08-011"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0017",
+      "canonical_key": "plating_and_finish",
+      "group": "materials_and_metals",
+      "labels": { "ar": "الطلاء والتشطيب السطحي", "am": "ሽፋን እና አጨራረስ", "en": "Plating & Surface Finish" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required when item is plated or PVD-coated rather than solid precious metal",
+      "applicable_product_types": ["ALL_PT_08"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["18K Gold Plated", "PVD Rose Gold", "Rhodium Plated", "Anti-Tarnish Polished Stainless", "Brushed Steel", "Oxidized Silver"],
+      "source_ids": ["SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0018",
+      "canonical_key": "net_weight_g",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "الوزن الصافي (غرام)", "am": "ክብደት (ግራም)", "en": "Net Weight (g)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-G",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for fine solid gold/silver/platinum jewelry; optional for fashion jewelry & watches",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004", "PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["3.5 g", "12.4 g", "51 g", "151 g", "170 g"],
+      "source_ids": ["SRC-08-004", "SRC-08-005", "SRC-08-006", "SRC-08-010"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0019",
+      "canonical_key": "ring_size",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "مقاس الخاتم", "am": "የቀለበት መጠን", "en": "Ring Size (ISO 8653 / US / UK / EU)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "unit_id": "UNIT-MM",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["PT-08-000007"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["US 7 / ISO 54.4 mm (17.3 mm ID)", "US 8 / ISO 57.0 mm (18.1 mm ID)", "Adjustable (Open Band)"],
+      "source_ids": ["SRC-08-013"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0020",
+      "canonical_key": "chain_bracelet_length_cm",
+      "group": "dimensions_and_fit",
+      "labels": { "ar": "طول السلسلة / السوار (سم)", "am": "የሰንሰለት / አምባር ርዝመት (ሴ.ሜ)", "en": "Chain / Bracelet / Anklet Length (cm)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CM",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Necklaces, Bracelets, and Anklets",
+      "applicable_product_types": ["PT-08-000008", "PT-08-000010", "PT-08-000012"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["18 cm (Bracelet)", "24 cm (Anklet)", "45 cm (Princess Necklace)", "50 cm", "60 cm"],
+      "source_ids": ["SRC-08-002", "SRC-08-009"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0021",
+      "canonical_key": "gemstone_type",
+      "group": "gemology",
+      "labels": { "ar": "نوع الحجر الكريم", "am": "የከበረ ድንጋይ ዓይነት", "en": "Gemstone Type" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "master",
+      "requiredness": "optional",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Natural Diamond", "Lab-Grown Diamond", "Ethiopian Welo Opal", "Sapphire", "Emerald", "Cultured Pearl", "Cubic Zirconia (CZ)", "None"],
+      "source_ids": ["SRC-08-009", "SRC-08-014"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0022",
+      "canonical_key": "gemstone_carat_weight",
+      "group": "gemology",
+      "labels": { "ar": "وزن الحجر (قيراط)", "am": "የድንጋይ ክብደት (ካራት)", "en": "Gemstone Total Carat Weight (ct)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "measurement",
+      "unit_id": "UNIT-CT",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required when gemstone_type is a precious or semi-precious natural/lab gemstone",
+      "applicable_product_types": ["PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": true,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["0.25 ct", "0.50 ct", "1.00 ct", "2.00 ct"],
+      "source_ids": ["SRC-08-014"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0023",
+      "canonical_key": "diamond_4cs_grading",
+      "group": "gemology",
+      "labels": { "ar": "تصنيف الألماس (GIA 4Cs)", "am": "የአልማዝ ደረጃ (GIA 4Cs)", "en": "Diamond Grading (Color / Clarity / Cut)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "layer": "master",
+      "requiredness": "conditional",
+      "required_if": "Required when gemstone_type is Natural Diamond or Lab-Grown Diamond",
+      "applicable_product_types": ["PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000013"],
+      "is_variant_candidate": false,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Color: G | Clarity: VS1 | Cut: Excellent | Lab: GIA"],
+      "source_ids": ["SRC-08-014"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0024",
+      "canonical_key": "hallmark_authenticity_proof",
+      "group": "authenticity_and_compliance",
+      "labels": { "ar": "دمغة العيار وإثبات الأصالة", "am": "የጥራት ማህተም እና የኦሪጂናልነት ማረጋገጫ", "en": "Hallmark Stamp & Authenticity Proof" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "structured_object",
+      "layer": "offer",
+      "requiredness": "conditional",
+      "required_if": "Mandatory conditional review for solid precious metals (Proclamation 651/2009) and high-value branded watches",
+      "applicable_product_types": ["PT-08-000001", "PT-08-000002", "PT-08-000004", "PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012", "PT-08-000013", "PT-08-000014"],
+      "is_variant_candidate": false,
+      "is_searchable": false,
+      "approved_filter_ref": null,
+      "example_values": ["750 Fineness Stamp + Craft Licensee Mark", "925 Stamp", "Manufacturer Warranty Card + Serial Verification"],
+      "source_ids": ["SRC-08-010", "SRC-08-011"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0025",
+      "canonical_key": "primary_dial_or_metal_color",
+      "group": "appearance",
+      "labels": { "ar": "اللون الأساسي / لون الميناء", "am": "ዋና ቀለም / የሰዓት ፊት ቀለም", "en": "Primary / Dial Color" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "enum_reference",
+      "layer": "variant",
+      "requiredness": "required",
+      "applicable_product_types": ["ALL_PT_08"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["Black", "Silver", "Yellow Gold", "Rose Gold", "Two-Tone", "Blue", "Mint Green"],
+      "source_ids": ["SRC-08-004", "SRC-08-006", "SRC-08-007"],
+      "status": "PROPOSED"
+    },
+    {
+      "attribute_id": "ATTR-08-0026",
+      "canonical_key": "piece_or_slot_count",
+      "group": "packaging_and_capacity",
+      "labels": { "ar": "عدد القطع / الخانات", "am": "የቁራጮች / ክፍሎች ብዛት", "en": "Piece Count / Watch Slot Capacity" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "data_type": "integer",
+      "layer": "variant",
+      "requiredness": "conditional",
+      "required_if": "Required for Jewelry Sets (PT-08-000013), Watch Boxes/Winders (PT-08-000006), and Jewelry Organizers (PT-08-000015)",
+      "applicable_product_types": ["PT-08-000006", "PT-08-000013", "PT-08-000015"],
+      "is_variant_candidate": true,
+      "is_searchable": true,
+      "approved_filter_ref": null,
+      "example_values": ["3 pcs (Necklace + Earrings + Ring)", "6-Slot Watch Box", "12-Slot Watch Box"],
+      "source_ids": ["SRC-08-009"],
+      "status": "PROPOSED"
+    }
+  ],
+  "variant_rules": {
+    "mdm_separation": "One Master Product represents a single watch model family or jewelry design. Variants represent buyable customer-selectable options. Merchant offers (ETB/USD price, stock, condition New/Used, merchant SKU, warranty, hallmark proof) attach to specific variants without duplicating the master product.",
+    "allowed_variant_axes_by_family": [
+      {
+        "family": "Wristwatches (PT-08-000001..000004)",
+        "valid_axes": ["primary_dial_or_metal_color", "strap_material", "case_diameter_mm"],
+        "requires_separate_master_product_when": [
+          "Movement changes (e.g., Tissot PRX Quartz vs Tissot PRX Powermatic 80 Automatic vs PRX Chronograph)",
+          "Distinct manufacturer reference/MPN with different complication set (e.g., Casio GA-2100 battery vs GA-B2100 Tough Solar/Bluetooth)"
+        ]
+      },
+      {
+        "family": "Watch Straps (PT-08-000005)",
+        "valid_axes": ["lug_width_mm", "primary_dial_or_metal_color", "strap_material"],
+        "requires_separate_master_product_when": [
+          "Lug interface changes (standard straight spring-bar vs proprietary curved/integrated Tissot PRX quick-release)"
+        ]
+      },
+      {
+        "family": "Rings (PT-08-000007)",
+        "valid_axes": ["ring_size", "primary_dial_or_metal_color", "precious_metal_fineness", "gemstone_carat_weight"],
+        "requires_separate_master_product_when": [
+          "Setting design or base metal class changes fundamentally (e.g., Solid 18K Gold vs Fashion Gold-Plated Stainless Steel must never share one master product)"
+        ]
+      },
+      {
+        "family": "Necklaces, Bracelets & Anklets (PT-08-000008, 000010, 000012)",
+        "valid_axes": ["chain_bracelet_length_cm", "primary_dial_or_metal_color", "precious_metal_fineness"],
+        "requires_separate_master_product_when": [
+          "Chain weave/style or solid-vs-plated material class changes"
+        ]
+      },
+      {
+        "family": "Jewelry Sets & Storage Boxes (PT-08-000006, 000013, 000015)",
+        "valid_axes": ["primary_dial_or_metal_color", "piece_or_slot_count"],
+        "requires_separate_master_product_when": [
+          "Manual watch box vs motorized automatic watch winder"
+        ]
+      }
+    ],
+    "invalid_cartesian_prevention": "Only explicitly existing manufacturer/merchant combinations may be instantiated; never auto-generate all Color x Ring Size x Karat combinations. Faceted search must match all selected variant attributes within the SAME variant and price/condition/location within the SAME merchant offer.",
+    "source_ids": ["SRC-08-004", "SRC-08-006", "SRC-08-013"]
+  },
+  "naming_rules": {
+    "global_policy": [
+      "Preserve official brand names and alphanumeric model/MPN codes verbatim (never translate model codes like GA-2100-1A, SRPD55, T1374171104100).",
+      "Forbid merchant names, prices, ETB/USD amounts, promotional claims ('Best Price', 'Original 100%'), or stock counts in master product titles.",
+      "Clearly distinguish Solid Precious Metal (with karat/fineness) vs Gold-Plated / Stainless Steel in the title to prevent buyer deception.",
+      "Support AR (RTL), AM (LTR, default), and EN (LTR) with unified invariant master_product_id."
+    ],
+    "templates": [
+      {
+        "applies_to": ["PT-08-000001", "PT-08-000002", "PT-08-000003", "PT-08-000004"],
+        "pattern_en": "{Brand} {Collection/Model} {MPN} {Gender} {Movement} {Display/Type} Watch - {CaseDiameter}, {DialColor} Dial, {StrapMaterial}",
+        "pattern_ar": "ساعة {Brand} {Collection/Model} {MPN} {Gender} {Movement} - مقاس {CaseDiameter}، ميناء {DialColor}، سوار {StrapMaterial}",
+        "pattern_am_draft": "{Brand} {Collection/Model} {MPN} {Gender} {Movement} የእጅ ሰዓት - {CaseDiameter}፣ {DialColor}፣ {StrapMaterial}",
+        "am_status": "needs_native_review",
+        "verified_example_en": "Seiko 5 Sports SRPD55K1 Men's Automatic Watch - 42.5 mm, Black Dial, Stainless Steel Bracelet",
+        "verified_example_source": "SRC-08-005"
+      },
+      {
+        "applies_to": ["PT-08-000005"],
+        "pattern_en": "{Brand/Unbranded} {LugWidth} {StrapMaterial} Watch Strap - {Color}, {ClaspType}, {InterfaceType}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] 22 mm Genuine Leather Watch Strap - Dark Brown, Pin Buckle, Quick-Release Straight Lug"
+      },
+      {
+        "applies_to": ["PT-08-000007", "PT-08-000008", "PT-08-000009", "PT-08-000010", "PT-08-000011", "PT-08-000012"],
+        "pattern_en": "{Brand/Artisan} {Material+Fineness_or_Plating} {Gemstone_if_any} {Style} {ProductType} - {Gender}, {Size/Length}, {Color}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] Artisan 21K (875) Solid Gold Traditional Meskel Cross Pendant - Women's, 4.2 g, Yellow Gold"
+      },
+      {
+        "applies_to": ["PT-08-000013"],
+        "pattern_en": "{Brand/Artisan} {PieceCount}-Piece {Material/Plating} {Style} Jewelry Set ({IncludedComponents}) - {Gender}, {Color}",
+        "synthetic_test_example_en": "[SYNTHETIC_TEST] 3-Piece 18K Gold-Plated Bridal Jewelry Set (Necklace, Earrings, Ring) - Women's, Gold"
+      }
+    ],
+    "no_brand_and_artisan_rule": "Unbranded Ethiopian artisan jewelry (e.g., Ashenda sets, Mera rings, handmade silver Meskel crosses) uses canonical brand value 'Unbranded / Artisan' (no fabricated GTIN; requires high-resolution hallmark or craft description)."
+  },
+  "brands_observed": [
+    { "brand_name": "Casio (incl. G-Shock)", "segment": "Watches", "origin_country": "Japan", "counterfeit_risk": "high", "observed_in": ["SRC-08-004", "SRC-08-007", "SRC-08-008"] },
+    { "brand_name": "Seiko (incl. Seiko 5 Sports)", "segment": "Watches", "origin_country": "Japan", "counterfeit_risk": "medium", "observed_in": ["SRC-08-005"] },
+    { "brand_name": "Tissot", "segment": "Watches", "origin_country": "Switzerland", "counterfeit_risk": "high", "observed_in": ["SRC-08-006", "SRC-08-007"] },
+    { "brand_name": "Fossil", "segment": "Watches", "origin_country": "United States", "counterfeit_risk": "medium", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Naviforce", "segment": "Watches (Budget)", "origin_country": "China", "counterfeit_risk": "low", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Poedagar", "segment": "Watches (Budget)", "origin_country": "China", "counterfeit_risk": "low", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Megir", "segment": "Watches (Budget)", "origin_country": "China", "counterfeit_risk": "low", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Binbond", "segment": "Watches (Budget)", "origin_country": "China", "counterfeit_risk": "low", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Polo Air", "segment": "Watch Gift Sets", "origin_country": "Turkey (market-observed, needs_verification)", "counterfeit_risk": "low", "observed_in": ["SRC-08-008"] },
+    { "brand_name": "Rolex", "segment": "Luxury Watches", "origin_country": "Switzerland", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-007", "SRC-08-008"] },
+    { "brand_name": "Patek Philippe", "segment": "Luxury Watches", "origin_country": "Switzerland", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Hublot", "segment": "Luxury Watches", "origin_country": "Switzerland", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "TAG Heuer", "segment": "Luxury Watches", "origin_country": "Switzerland", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Montblanc", "segment": "Luxury Watches", "origin_country": "Germany / Switzerland", "counterfeit_risk": "high", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Emporio Armani", "segment": "Fashion Watches", "origin_country": "Italy", "counterfeit_risk": "high", "observed_in": ["SRC-08-007"] },
+    { "brand_name": "Calvin Klein", "segment": "Fashion Watches", "origin_country": "United States", "counterfeit_risk": "medium", "observed_in": ["SRC-08-008"] },
+    { "brand_name": "Gucci", "segment": "Luxury Fashion Watches", "origin_country": "Italy", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-008"] },
+    { "brand_name": "Versace", "segment": "Luxury Fashion Watches", "origin_country": "Italy", "counterfeit_risk": "critical_mandatory_auth_review", "observed_in": ["SRC-08-008"] },
+    { "brand_name": "Milano (local fashion jewelry label)", "segment": "Fashion Jewelry & Sets", "origin_country": "Unverified (local market label)", "counterfeit_risk": "low", "observed_in": ["SRC-08-009"] },
+    { "brand_name": "ShineOn", "segment": "Fashion Jewelry & Sets", "origin_country": "United States / Global", "counterfeit_risk": "low", "observed_in": ["SRC-08-009"] }
+  ],
+  "tags": [
+    {
+      "tag_id": "TAG-08-001",
+      "labels": { "ar": "مجوهرات فاخرة مدموغة", "am": "ማህተም ያለው የከበረ ጌጣጌጥ", "en": "Hallmarked Fine Jewelry" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Solid gold (18K/21K/22K/24K), sterling silver 925, or platinum 950 with verified hallmark_authenticity_proof.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-002",
+      "labels": { "ar": "مقاوم للتأكسد والصدأ", "am": "የማይዝግ እና ቀለም የማይለቅ", "en": "Anti-Tarnish Waterproof Jewelry" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "316L stainless steel or PVD-coated fashion jewelry marketed for daily wear.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-003",
+      "labels": { "ar": "مجوهرات زفاف وخطوبة", "am": "የሰርግ እና የእጮኝነት ጌጣጌጥ", "en": "Bridal & Wedding" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Engagement rings, wedding bands, Mera rings, and bridal jewelry sets.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-004",
+      "labels": { "ar": "مجوهرات إثيوبية تراثية", "am": "የኢትዮጵያ ባህላዊ ጌጣጌጥ", "en": "Ethiopian Traditional & Ashenda" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Traditional Meskel crosses, Ashenda festival sets, and cultural Habesha jewelry.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-005",
+      "labels": { "ar": "ساعة رياضية مقاومة للماء", "am": "ውሃ የሚቋቋም የስፖርት ሰዓት", "en": "Water-Resistant Sport Watch" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Wristwatches rated >= 10 ATM (100 m) or ISO 6425 diver rated.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-006",
+      "labels": { "ar": "ساعة شمسية بدون بطارية", "am": "በፀሐይ የሚሰራ ሰዓት", "en": "Solar Powered Watch" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Wristwatches with movement_type = Solar Quartz (e.g., Casio Tough Solar).",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-007",
+      "labels": { "ar": "زجاج ياقوتي مقاوم للخدش", "am": "የማይቧጨር ሰፋየር መስታወት", "en": "Sapphire Crystal" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Wristwatches with crystal_material = Sapphire Crystal.",
+      "status": "PROPOSED"
+    },
+    {
+      "tag_id": "TAG-08-008",
+      "labels": { "ar": "أحجار كريمة معتمدة", "am": "የተረጋገጠ የከበረ ድንጋይ", "en": "Certified Gemstone" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "assignment_condition": "Jewelry accompanied by GIA or recognized gemological grading report.",
+      "status": "PROPOSED"
+    }
+  ],
+  "collections": [
+    {
+      "collection_id": "COL-08-001",
+      "type": "automated",
+      "labels": { "ar": "مجموعة الساعات الميكانيكية والأوتوماتيكية", "am": "የሜካኒካል እና አውቶማቲክ ሰዓቶች ስብስብ", "en": "Automatic & Mechanical Horology" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "product_type_id == PT-08-000002 AND merchant_auth_status == verified",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-08-002",
+      "type": "automated",
+      "labels": { "ar": "مجوهرات الزفاف والأشيندا التراثية", "am": "የሰርግ እና የአሸንዳ ጌጣጌጦች", "en": "Wedding, Bridal & Ashenda Jewelry" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "department_id == CAT-08 AND tags INTERSECTS [TAG-08-003, TAG-08-004]",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-08-003",
+      "type": "automated",
+      "labels": { "ar": "ذهب عيار 18 و21 و24 مدموغ", "am": "ማህተም ያለው 18K/21K/24K ወርቅ", "en": "Verified Hallmarked Gold (18K / 21K / 24K)" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "primary_material == 'Solid Gold' AND precious_metal_fineness IN ['18K (750)', '21K (875)', '22K (916)', '24K (999)'] AND compliance_review == APPROVED",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-08-004",
+      "type": "automated",
+      "labels": { "ar": "ساعات يومية ومقاومة للماء", "am": "የዕለት ተዕለት ውሃ የሚቋቋሙ ሰዓቶች", "en": "Everyday & Sport Water-Resistant Watches" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "parent_l2_id == CAT-08-C0001 AND tags CONTAINS TAG-08-005",
+      "status": "PROPOSED"
+    },
+    {
+      "collection_id": "COL-08-005",
+      "type": "manual",
+      "labels": { "ar": "هدايا الساعات والمجوهرات", "am": "የሰዓት እና የጌጣጌጥ ስጦታዎች", "en": "Curated Watch & Jewelry Gifts" },
+      "translation_status": { "ar": "verified_translation", "am": "needs_native_review", "en": "verified_translation" },
+      "rule": "Admin-curated gift-ready CAT-08 items (strictly excluding mixed boxes containing EX-04 perfumes or EX-06 cleaners).",
+      "status": "PROPOSED"
+    }
+  ],
+  "keywords_and_synonyms": {
+    "keywords_by_scope": [
+      {
+        "scope_id": "CAT-08-C0001",
+        "ar": ["ساعة يد", "ساعة رجالية", "ساعة نسائية", "ساعة أوتوماتيك", "ساعة كرونوغراف", "ساعة رياضية", "ساعة كوارتز"],
+        "am": ["የእጅ ሰዓት", "ዲጂታል ሰዓት", "የወንዶች ሰዓት", "የሴቶች ሰዓት", "የልጆች ዲጂታል ሰአት", "አውቶማቲክ ሰዓት"],
+        "am_status": "needs_native_review (note: 'የእጅ ሰዓት' and 'የልጆች ዲጂታል ሰአት' observed live on Jiji Ethiopia)",
+        "en": ["wristwatch", "analog watch", "automatic watch", "chronograph", "G-Shock", "dress watch", "diver watch"]
+      },
+      {
+        "scope_id": "CAT-08-C0003",
+        "ar": ["خاتم ذهب", "خاتم فضة 925", "دبلة زواج", "خاتم خطوبة", "خاتم ألماس"],
+        "am": ["ቀለበት", "የጋብቻ ቀለበት", "የእጮኝነት ቀለበት", "መራ", "የወርቅ ቀለበት"],
+        "am_status": "needs_native_review (note: 'መራ' / Mera ring observed in Ethiopian context)",
+        "en": ["gold ring", "wedding band", "engagement ring", "promise ring", "sterling silver 925 ring", "signet ring"]
+      },
+      {
+        "scope_id": "CAT-08-C0004",
+        "ar": ["قلادة", "سلسلة ذهب", "تعليقة", "دلاية", "عقد"],
+        "am": ["የአንገት ሐብል", "ሰንሰለት", "መስቀል", "ማንጠልጠያ"],
+        "am_status": "needs_native_review (note: 'መስቀል' observed live on Jiji Ethiopia)",
+        "en": ["necklace", "gold chain", "pendant", "locket", "Ethiopian cross pendant", "choker"]
+      },
+      {
+        "scope_id": "CAT-08-C0005",
+        "ar": ["سوار", "أساور", "بنجري", "خلخال"],
+        "am": ["አምባር", "የእጅ መዋቢያ ጌጥ", "የእግር ጌጥ"],
+        "am_status": "needs_native_review (note: 'የእጅ መዋቢያ ጌጥ' and 'የእግር ጌጥ' observed live on Jiji Ethiopia)",
+        "en": ["bracelet", "bangle", "cuff bracelet", "tennis bracelet", "anklet"]
+      },
+      {
+        "scope_id": "CAT-08-C0006",
+        "ar": ["قرط", "حلق أذن", "أقراط"],
+        "am": ["የጆሮ ጌጥ", "ጉትቻ"],
+        "am_status": "needs_native_review (note: 'የጆሮ ጌጥ' observed live on Jiji Ethiopia)",
+        "en": ["earrings", "stud earrings", "hoop earrings", "drop earrings", "clip-on earrings"]
+      },
+      {
+        "scope_id": "CAT-08-C0007",
+        "ar": ["طقم مجوهرات", "طقم ذهب", "طقم عروس"],
+        "am": ["የጌጣጌጥ ስብስብ", "የባህል ጌጥ", "አሸንዳ መዋብያ ጌጦች"],
+        "am_status": "needs_native_review (note: 'የባህል ጌጥ' and 'Ashenda መዋብያ ጌጦች' observed live on Jiji Ethiopia)",
+        "en": ["jewelry set", "bridal jewelry set", "Ashenda jewelry set", "3-piece set"]
+      }
+    ],
+    "automatic_synonyms": [
+      { "canonical_term": "wristwatch", "scoped_to": "CAT-08", "synonyms": ["watch", "timepiece", "ساعة يد", "ساعه", "የእጅ ሰዓት", "ሰአት"], "disambiguation_rule": "Do NOT expand to 'smartwatch' (CAT-01) or 'wall clock' (CAT-03)." },
+      { "canonical_term": "watch strap", "scoped_to": "CAT-08-C0002", "synonyms": ["watch band", "watch bracelet", "سير ساعة", "حزام ساعة", "قشاط ساعة", "የሰዓት ማሰሪያ"], "disambiguation_rule": "Scoped to CAT-08-C0002 so it does not collide with leather apparel belts (CAT-09)." },
+      { "canonical_term": "sterling silver 925", "scoped_to": "CAT-08", "synonyms": ["925 silver", "S925", "فضة إسترليني", "فضة 925", "925 ብር"], "disambiguation_rule": "Strictly material purity 925/1000; never synonymize with 'silver color' / 'silver-plated'." },
+      { "canonical_term": "earrings", "scoped_to": "CAT-08-C0006", "synonyms": ["حلق", "حلق أذن", "أقراط", "تراكي", "የጆሮ ጌጥ", "ጉትቻ"], "disambiguation_rule": "Scoped to CAT-08-C0006 to prevent Arabic 'حلق' colliding with shaving/throat terms." },
+      { "canonical_term": "wedding ring", "scoped_to": "CAT-08-C0003", "synonyms": ["دبلة", "دبلة زواج", "خاتم زواج", "wedding band", "mera ring", "መራ", "የጋብቻ ቀለበት"], "disambiguation_rule": "Scoped to CAT-08-C0003." },
+      { "canonical_term": "stainless steel", "scoped_to": "CAT-08", "synonyms": ["316L", "ستانلس ستيل", "فولاذ مقاوم للصدأ", "steelness (Jiji typo)", "አይዝጌ ብረት"], "disambiguation_rule": "Spell-normalization captures local typo 'steelness' observed on Jiji Ethiopia." }
+    ]
+  },
+  "compatibility_rules": [
+    {
+      "rule_id": "COMP-08-001",
+      "relation_type": "strap_fits_watch",
+      "source_product_type": "PT-08-000005",
+      "target_product_type": "PT-08-000001..000004",
+      "matching_criteria": "Strap lug_width_mm MUST equal Watch lug_width_mm (exact mm match, e.g., 20 mm == 20 mm or 22 mm == 22 mm per Seiko SRPD55) AND lug_interface_type MUST match ('standard_straight' vs 'proprietary_integrated' such as Tissot PRX 13 mm quick-release T605052213).",
+      "states": ["compatible", "incompatible", "unknown"],
+      "safety_rule": "Never display 'unknown' as compatible; integrated-lug watches (e.g., Tissot PRX, G-Shock GA-2100) are incompatible with standard straight spring-bar straps unless an explicit adapter/model match is verified.",
+      "source_ids": ["SRC-08-005", "SRC-08-006"]
+    },
+    {
+      "rule_id": "COMP-08-002",
+      "relation_type": "winder_fits_watch",
+      "source_product_type": "PT-08-000006 (Watch Winder)",
+      "target_product_type": "PT-08-000002 (Automatic Wristwatch)",
+      "matching_criteria": "Target watch MUST have movement_type == 'Automatic Mechanical' (not quartz or manual-wind) AND watch case_diameter_mm <= winder max_case_clearance_mm.",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-08-002", "SRC-08-005"]
+    },
+    {
+      "rule_id": "COMP-08-003",
+      "relation_type": "box_fits_watch",
+      "source_product_type": "PT-08-000006 (Watch Box)",
+      "target_product_type": "PT-08-000001..000004",
+      "matching_criteria": "Watch case_diameter_mm <= box_slot_width_mm AND case_thickness_mm <= box_lid_clearance_mm.",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-08-004", "SRC-08-005"]
+    },
+    {
+      "rule_id": "COMP-08-004",
+      "relation_type": "pendant_fits_chain",
+      "source_product_type": "PT-08-000009 (Pendant)",
+      "target_product_type": "PT-08-000008 (Necklace Chain)",
+      "matching_criteria": "Pendant bail_inner_diameter_mm >= chain_end_clasp_or_link_width_mm + 0.5 mm clearance.",
+      "states": ["compatible", "incompatible", "unknown"],
+      "source_ids": ["SRC-08-002", "SRC-08-009"]
+    },
+    {
+      "rule_id": "COMP-08-005",
+      "relation_type": "ring_size_conversion_equivalence",
+      "source_product_type": "PT-08-000007",
+      "target_product_type": "PT-08-000007",
+      "matching_criteria": "Normalize US/UK/EU ring sizes to ISO 8653 inner circumference (mm) / inside diameter (mm) as the authoritative physical key; flag half-step rounding tolerances explicitly.",
+      "states": ["exact_mm_match", "approximate_conversion", "unknown"],
+      "source_ids": ["SRC-08-013"]
+    }
+  ],
+  "regulatory_and_safety": [
+    {
+      "rule_id": "REG-08-001",
+      "topic": "Ethiopian Precious Minerals Licensing & Hallmarking (Conditional Review)",
+      "jurisdiction": "Ethiopia (FDRE)",
+      "status": "CONDITIONAL_REVIEW",
+      "requirement": "Under Proclamation No. 651/2009 (Transaction of Precious Minerals), retail sale of finished precious metal jewelry (gold, silver, platinum) requires a valid Precious Mineral Trade Certificate of Competence and Trade License, and retailers must ensure finished items carry the proper mark of a Precious Mineral Craft Licensee. Raw/unprocessed gold and silver bullion are restricted and subject to National Bank of Ethiopia (NBE) directives.",
+      "platform_enforcement": "Gate all Solid Gold (18K/21K/22K/24K), Sterling Silver 925, and Platinum 950 merchant offers behind KYB license verification and mandatory hallmark/purity stamp disclosure. Prohibit raw/unprocessed gold bullion or ore listings.",
+      "source_ids": ["SRC-08-010", "SRC-08-011"]
+    },
+    {
+      "rule_id": "REG-08-002",
+      "topic": "Exclusion of Liquid Jewelry & Watch Cleaning Chemicals (EX-06)",
+      "jurisdiction": "Mutaz Launch Scope (ADR-0002 / DOC-0007)",
+      "status": "EXCLUDED",
+      "requirement": "Chemical cleaners (EX-06: المنظفات الكيميائية) are strictly excluded from launch scope.",
+      "platform_enforcement": "Block liquid jewelry dips, silver-polishing solutions, ultrasonic chemical detergents, and watch-cleaning solvents both as standalone listings and inside care-kit bundles. Dry untreated microfiber polishing cloths may be reviewed separately under non-chemical accessories.",
+      "source_ids": ["SRC-08-001"]
+    },
+    {
+      "rule_id": "REG-08-003",
+      "topic": "Luxury Watch Counterfeit Prevention & Brand Authorization",
+      "jurisdiction": "Ethiopia / Mutaz MDM Policy",
+      "status": "CONDITIONAL_REVIEW",
+      "requirement": "Jiji Ethiopia exhibits widespread low-priced listings labeled Rolex, Patek Philippe, Hublot, TAG Heuer, Gucci, and Versace (ETB 4,000-10,000), signaling high counterfeit/replica risk.",
+      "platform_enforcement": "Require brand authorization, serial/warranty card verification, or explicit authenticity audit before publishing offers for high-risk luxury watch brands; ban replica/copy listings.",
+      "source_ids": ["SRC-08-007", "SRC-08-008"]
+    },
+    {
+      "rule_id": "REG-08-004",
+      "topic": "Button-Cell / Silver-Oxide Watch Batteries & Shipping Safety",
+      "jurisdiction": "Logistics & Hazmat Screening (EX-13 boundary)",
+      "status": "CONDITIONAL_REVIEW",
+      "requirement": "Quartz watches contain installed button cells (e.g., Casio GA-2100 uses SR726W x 2). Installed cells inside finished watches are permitted subject to carrier rules, whereas loose bulk lithium coin cells require logistics/hazmat screening and child-safety packaging.",
+      "platform_enforcement": "Flag quartz watches with installed battery metadata; do not list loose batteries under CAT-08.",
+      "source_ids": ["SRC-08-004"]
+    },
+    {
+      "rule_id": "REG-08-005",
+      "topic": "Precious Metal Fineness & Gemstone Truth-in-Labeling",
+      "jurisdiction": "International Standards (ISO 9202 / GIA 4Cs)",
+      "status": "PROPOSED",
+      "requirement": "Plated, gold-filled, and stainless-steel items must never be labeled as 'Solid Gold' or 'Pure Gold'. Synthetic/lab-grown stones and Cubic Zirconia (CZ) must be explicitly distinguished from natural diamonds and natural Ethiopian opals.",
+      "platform_enforcement": "Automated validation rule blocking solid-gold fineness tags when primary_material is Plated or Stainless Steel.",
+      "source_ids": ["SRC-08-011", "SRC-08-014"]
+    }
+  ],
+  "cross_department_overlaps": [
+    {
+      "other_department_id": "CAT-01",
+      "other_department_name": "الهواتف والأجهزة اللوحية | Mobiles & Tablets",
+      "overlap_items": ["Smartwatches (Apple Watch, Samsung Galaxy Watch7, Mibro Lite 3 Pro, G-Tab GT8)", "Fitness bands", "Smart Zikr Rings / electronic biometric rings", "Proprietary smartwatch straps"],
+      "owning_department": "CAT-01",
+      "boundary_rule": "CAT-08 owns traditional horology (quartz, mechanical/automatic, digital/ana-digi, chronograph) without mobile OS, app ecosystems, cellular/calling, or biometric health sensors. Smartwatches, fitness bands, and electronic Smart Zikr Rings (observed misfiled in Jiji watches/jewelry) belong strictly to CAT-01. Traditional analog/ana-digi watches with passive Bluetooth time-sync only (e.g., Casio G-Shock GA-B2100) stay in CAT-08.",
+      "source_ids": ["SRC-08-001", "SRC-08-004", "SRC-08-007", "SRC-08-008", "SRC-08-009"]
+    },
+    {
+      "other_department_id": "CAT-09",
+      "other_department_name": "الإكسسوارات الشخصية | Personal Accessories",
+      "overlap_items": ["Cufflinks", "Tie clips & tie bars", "Fashion hairpins/headbands", "Non-precious enamel lapel pins", "Keychains & wallet chains", "Sunglasses"],
+      "owning_department": "CAT-09 (with fine-metal exception noted)",
+      "boundary_rule": "Cufflinks, tie clips, non-precious fashion brooches/pins, hair accessories, and keychains are owned by CAT-09 to keep CAT-08 focused on watches and body jewelry. Precious-metal/gemstone fine brooches stay in CAT-08-C0008; if fine solid-gold/gemstone cufflinks are onboarded later, they require an explicit owner decision between CAT-08 and CAT-09.",
+      "source_ids": ["SRC-08-002"]
+    },
+    {
+      "other_department_id": "CAT-03",
+      "other_department_name": "الإلكترونيات | Electronics",
+      "overlap_items": ["Digital alarm clocks", "Wall clocks", "Desk clocks"],
+      "owning_department": "CAT-03 (electronic clocks) / CAT-12 (decorative non-electronic home clocks)",
+      "boundary_rule": "Non-wearable clocks (such as the Alarm Clock observed in Jiji Men's Watches) are excluded from CAT-08.",
+      "source_ids": ["SRC-08-007"]
+    },
+    {
+      "other_department_id": "CAT-13",
+      "other_department_name": "الأدوات والمعدات | Tools & Equipment",
+      "overlap_items": ["Watchmaker bench tools", "Spring-bar removal tools", "Case-back openers", "Ring sizer mandrels"],
+      "owning_department": "CAT-13",
+      "boundary_rule": "Hand tools and repair equipment for watches or jewelry belong in CAT-13, not CAT-08.",
+      "source_ids": ["SRC-08-001"]
+    },
+    {
+      "other_department_id": "CAT-15",
+      "other_department_name": "الرياضة واللياقة البدنية | Sports & Fitness",
+      "overlap_items": ["Dedicated GPS running watches", "Dive computers", "Handheld stopwatches"],
+      "owning_department": "CAT-15 (or CAT-01 for smart GPS wearables)",
+      "boundary_rule": "Pure sport telemetry devices and handheld stopwatches route outside CAT-08; traditional wrist-worn sport/diver watches (ISO 6425 / G-Shock) stay in CAT-08.",
+      "source_ids": ["SRC-08-004", "SRC-08-012"]
+    },
+    {
+      "other_department_id": "CAT-16",
+      "other_department_name": "الألعاب والترفيه | Toys & Entertainment",
+      "overlap_items": ["Pretend plastic toy jewelry", "Costume play tiaras & play watches"],
+      "owning_department": "CAT-16",
+      "boundary_rule": "Non-functional toy watches and pretend play jewelry (Google Taxonomy 'Pretend Jewelry') belong in CAT-16; functional kids digital sport watches belong in CAT-08.",
+      "source_ids": ["SRC-08-002", "SRC-08-008"]
+    },
+    {
+      "other_department_id": "CAT-20",
+      "other_department_name": "الهدايا والمناسبات | Gifts & Occasions",
+      "overlap_items": ["Watch + wallet + belt gift boxes", "Watch + bracelet gift sets (e.g., Polo Air)", "Watch + perfume gift sets"],
+      "owning_department": "CAT-08 (watch+bracelet sets) / CAT-20 (cross-category gift boxes)",
+      "boundary_rule": "Watch + matching bracelet sets stay in CAT-08. Multi-department gift boxes (e.g., watch + belt + wallet) route to CAT-20. Any gift set containing perfume/cologne (EX-04) or liquid polish (EX-06) is strictly BLOCKED across all departments.",
+      "source_ids": ["SRC-08-008", "SRC-08-009"]
+    }
+  ],
+  "edge_cases": [
+    {
+      "case_id": "EC-08-001",
+      "title": "Hybrid Bluetooth Analog-Digital Watch (Casio G-Shock GA-B2100) vs Smartwatch",
+      "scenario": "A traditional G-Shock watch includes passive Bluetooth time-sync and phone-finder without a touchscreen, apps, or health tracking.",
+      "expected_handling": "Classify in CAT-08 (PT-08-000003) because its primary function is traditional horology. Reject Apple Watch, Samsung Galaxy Watch7, and Mibro Lite 3 Pro into CAT-01.",
+      "source_ids": ["SRC-08-004", "SRC-08-007", "SRC-08-008"]
+    },
+    {
+      "case_id": "EC-08-002",
+      "title": "Smart Zikr Ring Observed in Jiji Jewelry Listings",
+      "scenario": "Merchant attempts to list an electronic Bluetooth tally/counter ring ('Smart Zikr Ring') under CAT-08-C0003 Rings.",
+      "expected_handling": "Reject from CAT-08 and route to CAT-01 (wearable electronics) because it contains electronic circuitry, screen/vibration, and rechargeable battery.",
+      "source_ids": ["SRC-08-009"]
+    },
+    {
+      "case_id": "EC-08-003",
+      "title": "Mixed Gift Set Containing Excluded Perfume (EX-04) or Liquid Cleaner (EX-06)",
+      "scenario": "Merchant lists a 'Women's Watch + Necklace + Perfume Gift Box' or 'Silver Ring + Liquid Silver Dip Cleaner'.",
+      "expected_handling": "Hard-block the entire bundle at catalog intake; excluded groups (EX-04 perfumes, EX-06 chemical cleaners) cannot re-enter via bundles.",
+      "source_ids": ["SRC-08-008"]
+    },
+    {
+      "case_id": "EC-08-004",
+      "title": "Unhallmarked 21K Gold Claim Without Ethiopian Trade Certificate of Competence",
+      "scenario": "Unverified merchant lists a '21K Solid Gold Ethiopian Cross Necklace' without craft licensee mark or Precious Mineral Trade Certificate.",
+      "expected_handling": "Place offer in CONDITIONAL_REVIEW / BLOCKED state per Proclamation No. 651/2009 until merchant KYB and hallmark verification pass.",
+      "source_ids": ["SRC-08-010", "SRC-08-011"]
+    },
+    {
+      "case_id": "EC-08-005",
+      "title": "Suspected Counterfeit Luxury Watch Priced Far Below Market (Jiji Pattern)",
+      "scenario": "Offer for 'Rolex Submariner' or 'Patek Philippe' submitted at ETB 5,500 without valid GTIN/MPN or authenticity documentation.",
+      "expected_handling": "Auto-quarantine for brand-authenticity review; never merge onto an official luxury Master Product without verified reference and proof of authenticity.",
+      "source_ids": ["SRC-08-007", "SRC-08-008"]
+    },
+    {
+      "case_id": "EC-08-006",
+      "title": "Integrated Bracelet Incompatibility (Tissot PRX 13 mm vs Standard 20 mm)",
+      "scenario": "Buyer owning a 41 mm Tissot PRX searches for a 20 mm replacement leather strap.",
+      "expected_handling": "Compatibility engine marks standard 20 mm straight-lug straps as 'incompatible' with Tissot PRX (13 mm integrated quick-release lug interface T605052213).",
+      "source_ids": ["SRC-08-006"]
+    },
+    {
+      "case_id": "EC-08-007",
+      "title": "Unbranded Ethiopian Artisan Jewelry (Ashenda / Mera / Meskel) Without GTIN",
+      "scenario": "Local Addis Ababa artisan submits traditional Ashenda jewelry set or handmade Mera wedding rings with no GTIN/EAN or international brand.",
+      "expected_handling": "Allow creation under 'Unbranded / Artisan' with GTIN exemption, mandatory material/plating disclosure, piece count, and clear physical dimensions.",
+      "source_ids": ["SRC-08-009"]
+    },
+    {
+      "case_id": "EC-08-008",
+      "title": "Faceted Search Variant-Level & Offer-Level Exact Match Negative Test",
+      "scenario": "Master Ring has Variant A (18K Gold, US Size 6) and Variant B (Sterling Silver 925, US Size 8). Merchant 1 offers Variant A at ETB 45,000 in Addis Ababa; Merchant 2 offers Variant B at ETB 3,000 in Hawassa.",
+      "expected_handling": "Query for (Material=Solid Gold AND Ring Size=US 8) MUST return 0 results; query for (Price<=5,000 ETB AND City=Addis Ababa) MUST return 0 results. Master product never duplicates across merchants.",
+      "source_ids": ["SRC-08-013"]
+    },
+    {
+      "case_id": "EC-08-009",
+      "title": "Pre-Owned / Vintage Mechanical Watch vs Refurbished Label",
+      "scenario": "Merchant lists a vintage Seiko 5 automatic watch labeled 'Refurbished'.",
+      "expected_handling": "Approved launch conditions are strictly 'New' (جديد) and 'Used' (مستعمل). Map/route 'Refurbished' to admin review rather than creating an unapproved condition value.",
+      "source_ids": ["SRC-08-005"]
+    },
+    {
+      "case_id": "EC-08-010",
+      "title": "Body Piercing Jewelry & Teeth Grills Observed on Jiji Ethiopia",
+      "scenario": "Listings for 'Teeth Grills' or invasive body piercing jewelry appear under jewelry.",
+      "expected_handling": "Flag for hygiene/safety policy review before admission; keep outside core CAT-08 launch product types unless explicitly approved by marketplace owner.",
+      "source_ids": ["SRC-08-009"]
+    }
+  ]
+}

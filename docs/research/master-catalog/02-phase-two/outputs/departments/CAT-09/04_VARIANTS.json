@@ -1,0 +1,113 @@
+{
+  "department_id": "CAT-09",
+  "variant_rules": {
+    "master_product_grouping": "Group under one Master Product when Brand, Model, Product Type, Primary Material, and core design are identical.",
+    "allowed_variant_axes_by_product_type": [
+      {
+        "product_type_ids": [
+          "PT-09-000001",
+          "PT-09-000002",
+          "PT-09-000003"
+        ],
+        "axes": [
+          "ATTR-09-002 (Frame Color)",
+          "ATTR-09-012 (Lens Color)",
+          "ATTR-09-005 (Lens Width mm)",
+          "ATTR-09-010 (Polarized)"
+        ],
+        "split_master_rule": "Different model codes (e.g., Ray-Ban RB3025 vs RB3479 Folding Aviator) or different frame materials (Acetate vs Titanium) must be separate Master Products."
+      },
+      {
+        "product_type_ids": [
+          "PT-09-000004"
+        ],
+        "axes": [
+          "ATTR-09-002 (Color)",
+          "ATTR-09-013 (Belt Length cm)",
+          "ATTR-09-024 (Pack Quantity)"
+        ],
+        "split_master_rule": "Different buckle types (Ratchet vs Pin) or different strap materials (Full-Grain Leather vs Canvas Webbing) must be separate Master Products."
+      },
+      {
+        "product_type_ids": [
+          "PT-09-000006",
+          "PT-09-000007",
+          "PT-09-000008",
+          "PT-09-000009",
+          "PT-09-000013",
+          "PT-09-000015",
+          "PT-09-000016"
+        ],
+        "axes": [
+          "ATTR-09-002 (Color)",
+          "ATTR-09-024 (Pack Quantity)"
+        ],
+        "split_master_rule": "Different structural designs (e.g., Bifold vs Pop-Up Aluminum Cardholder, Manual vs Auto-Open Umbrella) must be separate Master Products."
+      },
+      {
+        "product_type_ids": [
+          "PT-09-000010",
+          "PT-09-000011",
+          "PT-09-000012"
+        ],
+        "axes": [
+          "ATTR-09-002 (Color)",
+          "ATTR-09-019 (Hat Size)",
+          "ATTR-09-021 (Glove Size)"
+        ],
+        "split_master_rule": "One-size adjustable caps vary by Color only; fitted hats and sized gloves vary by Color x Size."
+      },
+      {
+        "product_type_ids": [
+          "PT-09-000014"
+        ],
+        "axes": [
+          "ATTR-09-002 (Color)",
+          "ATTR-09-024 (Pack Quantity)"
+        ],
+        "split_master_rule": "Claw clips, headbands, and scrunchies are separate Master Products even within the same brand."
+      }
+    ],
+    "cartesian_product_guardrail": "Never auto-generate invalid Color x Size combinations; merchants attach offers only to explicitly existing variants.",
+    "offer_layer_separation": "Price (ETB/USD), Stock Quantity, Condition (New/Used), Merchant SKU, and Stock Location belong strictly to the Merchant Offer layer, never to the Master Product or Variant identity."
+  },
+  "naming_rules": {
+    "canonical_pattern_en": "[Brand] [Model/Line if known] [Gender/Unisex if applicable] [Key Material/Feature] [Product Type] [Key Dimension/Spec] - [Color]",
+    "canonical_pattern_ar": "[نوع المنتج] [العلامة التجارية] [الموديل إن وجد] [الخامة/الميزة الأساسية] [الفئة] [المقاس/البعد] - [اللون]",
+    "canonical_pattern_am": "[ብራንድ] [ሞዴል] [ቁሳቁስ/ባህሪ] [የምርት ዓይነት] [መጠን] - [ቀለም]",
+    "am_status": "needs_native_review",
+    "prohibited_tokens_in_master_title": [
+      "Price or currency (ETB, Br, USD, $)",
+      "Merchant or shop name (e.g., Prime Hub Ethiopia, Bole Shop)",
+      "Promotional hype ('Original!!', 'Best Quality', 'Discount', 'Bulk prices')",
+      "Medical claims ('Prescription', 'Cures eye strain', 'Weight loss', 'Postpartum recovery')"
+    ],
+    "model_preservation_rule": "Preserve alphanumeric model numbers (e.g., RB3025, RB3741, 9FIFTY) verbatim across AR/AM/EN without transliteration.",
+    "examples": [
+      {
+        "product_type_id": "PT-09-000001",
+        "title_en": "Ray-Ban RB3025 Unisex Metal Polarized Aviator Sunglasses 58-14-135 mm - Gold / Green",
+        "title_ar": "نظارة شمسية راي بان RB3025 طيار معدنية مستقطبة للجنسين 58-14-135 مم - ذهبي / أخضر",
+        "title_am": "Ray-Ban RB3025 የብረት ፖላራይዝድ አቪዬተር የፀሐይ መነጽር 58-14-135 ሚሜ - ወርቃማ / አረንጓዴ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-09-000004",
+        "title_en": "Remer Deri Men's Full-Grain Leather Pin-Buckle Belt 115 cm - Black",
+        "title_ar": "حزام خصر ريمير ديري رجالي جلد طبيعي بإبزيم دبوس 115 سم - أسود",
+        "title_am": "Remer Deri የወንድ ንጹህ ቆዳ ቀበቶ 115 ሴሜ - ጥቁር",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      },
+      {
+        "product_type_id": "PT-09-000007",
+        "title_en": "ZAAF Unisex Handcrafted Ethiopian Leather Cardholder - Cognac",
+        "title_ar": "حاملة بطاقات زاف جلد إثيوبي يدوي الصنع للجنسين - بني كونياك",
+        "title_am": "ZAAF በእጅ የተሰራ የኢትዮጵያ ቆዳ የካርድ መያዣ - ቡናማ",
+        "am_status": "needs_native_review",
+        "synthetic_example": true
+      }
+    ]
+  }
+}
